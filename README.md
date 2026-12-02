@@ -2,7 +2,7 @@
 
 **An open-source, no-code Android IDE that runs on Android. Design screens visually, build logic with blocks, and export an APK.**
 
-![Version](https://img.shields.io/badge/version-0.1.5-blueviolet)
+![Version](https://img.shields.io/badge/version-0.2.0-blueviolet)
 ![Platform](https://img.shields.io/badge/platform-Android%205.0%2B-3DDC84)
 ![Language](https://img.shields.io/badge/language-Java-orange)
 ![Build](https://img.shields.io/badge/build-Gradle-02303A)
@@ -54,7 +54,7 @@ Screenshots are in the [`screenshots/`](screenshots/) folder.
 
 | | | |
 | :---: | :---: | :---: |
-| <img src="screenshots/Screenshot_20261202_175106.jpg" width="200"> | <img src="screenshots/Screenshot_20261202_175610.jpg" width="200"> | <img src="screenshots/Screenshot_20260303_125506.jpg" width="200"> |
+| <img src="screenshots/Screenshot_20261202_175106.jpg" width="200"> | <img src="screenshots/Screenshot_20261202_175610.jpg" width="200"> | <img src="screenshots/Screenshot_20261202_175935.jpg" width="200"> |
 
 ## Getting started
 
