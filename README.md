@@ -18,8 +18,6 @@ BlackLogics is an Android app for building Android apps. You lay out a UI with d
 
 It is inspired by Sketchware-style block coding tools and is developed by **NexusTeam (SmartIndiaGaming)**.
 
-> **Status:** early development (v0.1.x). Expect rough edges. See [Known limitations](#known-limitations).
-
 ## Features
 
 **Design and logic**
@@ -56,7 +54,7 @@ Screenshots are in the [`screenshots/`](screenshots/) folder.
 
 | | | |
 | :---: | :---: | :---: |
-| <img src="screenshots/Screenshot_20260303_124642.jpg" width="200"> | <img src="screenshots/Screenshot_20260303_125253.jpg" width="200"> | <img src="screenshots/Screenshot_20260303_125506.jpg" width="200"> |
+| <img src="screenshots/Screenshot_20261202_175106.jpg" width="200"> | <img src="screenshots/Screenshot_20260303_125253.jpg" width="200"> | <img src="screenshots/Screenshot_20260303_125506.jpg" width="200"> |
 
 ## Getting started
 
