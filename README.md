@@ -54,7 +54,7 @@ Screenshots are in the [`screenshots/`](screenshots/) folder.
 
 | | | |
 | :---: | :---: | :---: |
-| <img src="screenshots/Screenshot_20261202_175106.jpg" width="200"> | <img src="screenshots/Screenshot_20260303_125253.jpg" width="200"> | <img src="screenshots/Screenshot_20260303_125506.jpg" width="200"> |
+| <img src="screenshots/Screenshot_20261202_175106.jpg" width="200"> | <img src="screenshots/Screenshot_20261202_175610.jpg" width="200"> | <img src="screenshots/Screenshot_20260303_125506.jpg" width="200"> |
 
 ## Getting started
 
