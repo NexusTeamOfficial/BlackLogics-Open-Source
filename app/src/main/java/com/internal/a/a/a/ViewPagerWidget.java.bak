@@ -1,0 +1,144 @@
+package com.nexusteam.internal;
+
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.RectF;
+import android.view.MotionEvent;
+import android.view.View;
+
+import com.nexusteam.internal.beans.ViewBean;
+import com.nexusteam.blacklogics.R;
+
+/**
+ * Canvas widget for ViewPager (type 40 / 41 / 75).
+ *
+ * SAFE PLACEHOLDER — same pattern as jd (WebView) / iv (MapView).
+ * Real android ViewPager extend NAHI karta, isliye
+ * ViewPager$LayoutParams -> RelativeLayout$LayoutParams cast crash kabhi nahi hoga.
+ *
+ * Canvas par 3 fake pages + dots indicator draw hote hain (preview ke liye).
+ * Exported app mein real ViewPager banega kyunki ViewBean.type = 40/41/75 se export hota hai.
+ *
+ * Java 7 compatible.
+ */
+public class ViewPagerWidget extends il {
+
+    private final Paint paint;
+    private final RectF rect;
+    private final float dip;
+    private ViewBean viewBean;
+
+    public ViewPagerWidget(Context context) {
+        super(context);
+        this.dip = kp.a(context, 1.0f);
+        this.paint = new Paint(Paint.ANTI_ALIAS_FLAG);
+        this.rect = new RectF();
+
+        setWillNotDraw(false);
+        setMinimumWidth((int) (120 * this.dip));
+        setMinimumHeight((int) (80 * this.dip));
+        setClickable(false);
+        setFocusable(false);
+    }
+
+    @Override
+    public void a(Context context) {
+        super.a(context);
+        try {
+            setWidgetImage(R.drawable.widget_view_pager);
+        } catch (Throwable t) {
+            // drawable na ho to ignore
+        }
+        setWidgetName("ViewPager");
+    }
+
+    @Override
+    public ViewBean getBean() {
+        if (this.viewBean != null) {
+            return this.viewBean;
+        }
+        ViewBean viewBean = new ViewBean();
+        viewBean.type = 40;                 // ViewPager
+        viewBean.layout.paddingLeft = 0;
+        viewBean.layout.paddingTop = 0;
+        viewBean.layout.paddingRight = 0;
+        viewBean.layout.paddingBottom = 0;
+        viewBean.layout.width = -1;
+        viewBean.layout.height = -1;
+        this.viewBean = viewBean;
+        return viewBean;
+    }
+
+    @Override
+    public void setBean(ViewBean viewBean) {
+        this.viewBean = viewBean;
+        invalidate();
+    }
+
+    @Override
+    public boolean onInterceptTouchEvent(MotionEvent ev) {
+        // editor canvas mein drag handle ho, page scroll na ho
+        return true;
+    }
+
+    @Override
+    public boolean onTouchEvent(MotionEvent event) {
+        return false;
+    }
+
+    @Override
+    protected void onDraw(Canvas canvas) {
+        super.onDraw(canvas);
+
+        int w = getWidth();
+        int h = getHeight();
+        if (w <= 0 || h <= 0) {
+            return;
+        }
+
+        // ---- background ----
+        paint.setColor(0xFFF5F5F5);
+        canvas.drawRect(0f, 0f, (float) w, (float) h, paint);
+
+        // ---- 3 fake pages ----
+        float pad = 8f * dip;
+        float pageW = (w - pad * 4f) / 3f;
+        float pageH = h - pad * 4f;
+        if (pageW <= 0f || pageH <= 0f) {
+            return;
+        }
+        paint.setColor(0xFFE0E0E0);
+        for (int i = 0; i < 3; i++) {
+            float left = pad + i * (pageW + pad);
+            rect.set(left, pad, left + pageW, pad + pageH);
+            canvas.drawRoundRect(rect, 6f * dip, 6f * dip, paint);
+        }
+
+        // ---- dots indicator ----
+        paint.setColor(0xFF757575);
+        float dotR = 3f * dip;
+        float dotGap = 4f * dip;
+        float dotY = h - pad - dotR;
+        float totalW = 3 * (2 * dotR) + 2 * dotGap;
+        float startX = (w - totalW) / 2f + dotR;
+        for (int i = 0; i < 3; i++) {
+            canvas.drawCircle(startX + i * (2 * dotR + dotGap), dotY, dotR, paint);
+        }
+
+        // ---- "ViewPager" label ----
+        paint.setColor(0xFF616161);
+        paint.setTextAlign(Paint.Align.CENTER);
+        paint.setTextSize(12f * dip);
+        canvas.drawText("ViewPager", w / 2f, pad + pageH / 2f + 4f * dip, paint);
+    }
+
+    @Override
+    public void setPadding(int left, int top, int right, int bottom) {
+        super.setPadding(
+                (int) (left * dip),
+                (int) (top * dip),
+                (int) (right * dip),
+                (int) (bottom * dip));
+    }
+}

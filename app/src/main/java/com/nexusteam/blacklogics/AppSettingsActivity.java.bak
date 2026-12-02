@@ -1,0 +1,350 @@
+package com.nexusteam.blacklogics;
+
+import android.app.Activity;
+import android.content.Intent;
+import android.content.SharedPreferences;
+import android.os.Bundle;
+import android.view.View;
+import android.widget.ImageView;
+import android.widget.LinearLayout;
+import android.widget.RadioButton;
+import android.widget.RadioGroup;
+import android.widget.ScrollView;
+import android.widget.TextView;
+import android.widget.Toast;
+
+import androidx.appcompat.app.AppCompatDelegate;
+
+import com.google.android.gms.ads.MobileAds;
+import com.google.android.gms.ads.RequestConfiguration;
+import com.nexusteam.blacklogics.block_manager.BlocksManagerActivity;
+import com.nexusteam.blacklogics.lib.language.LanguageManager;
+import com.nexusteam.blacklogics.utils.Helper;
+import com.nexusteam.blacklogics.widget.AdLayout;
+import com.nexusteam.internal.editor.component.ComponentMakeActivity;
+import com.nexusteam.internal.help.ProgramInfoActivity;
+import com.nexusteam.internal.kb;
+import com.nexusteam.internal.kc;
+import com.nexusteam.internal.kd;
+import com.nexusteam.internal.ki;
+import com.nexusteam.internal.kp;
+
+import java.util.Arrays;
+
+
+public class AppSettingsActivity extends com.nexusteam.blacklogics.lib.base.LocaleBaseActivity
+implements View.OnClickListener {
+	
+	private static final int REQUEST_MAKE_COMPONENT = 1001;
+	
+	private static final String THEME_PREF = "AppSettings";
+	private static final String KEY_THEME_MODE = "theme_mode";
+	
+	private static final int KEY_BLOCK_MANAGER = 1;
+	private static final int KEY_ABOUT_APP = 2;
+	private static final int KEY_COMPONENT_MANAGER = 3;
+	private static final int KEY_THEME = 4;
+	private static final int KEY_LANGUAGE = 5;
+	
+	private LinearLayout contentTools;
+	private LinearLayout contentPrefs;
+	private AdLayout adLayout;
+	private SharedPreferences prefs;
+	
+	private kc themeRow;
+	private kc languageRow;
+	
+	@Override
+	protected void onCreate(Bundle savedInstanceState) {
+		super.onCreate(savedInstanceState);
+		setContentView(R.layout.app_settings);
+		prefs = getSharedPreferences(THEME_PREF, Activity.MODE_PRIVATE);
+		
+		try {
+			MobileAds.initialize(this);
+			MobileAds.setRequestConfiguration(
+			new RequestConfiguration.Builder()
+			.setTestDeviceIds(Arrays.<String>asList())
+			.build());
+		} catch (Throwable ignored) {}
+		
+		setupToolbar();
+		contentTools = (LinearLayout) findViewById(R.id.content_tools);
+		contentPrefs = (LinearLayout) findViewById(R.id.content_prefs);
+		adLayout = (AdLayout) findViewById(R.id.adLayout);
+		
+		buildToolRows();
+		buildPrefRows();
+		
+		if (adLayout != null) {
+			try {
+				adLayout.loadBannerAd();
+			} catch (Throwable ignored) {}
+		}
+	}
+	
+	private void setupToolbar() {
+		ImageView back = (ImageView) findViewById(R.id.ig_toolbar_back);
+		TextView title = (TextView) findViewById(R.id.tx_toolbar_title);
+		ImageView more = (ImageView) findViewById(R.id.ig_toolbar_load_file);
+		if (back != null) {
+			Helper.applyRippleToToolbarView(back);
+			back.setOnClickListener(Helper.getBackPressedClickListener(this));
+		}
+		if (title != null) {
+			title.setText(R.string.settings);
+		}
+		if (more != null) {
+			more.setVisibility(View.GONE);
+		}
+	}
+	
+	// ------------------------------------------------------------------
+	// Rows — kb / kc (same as Program Info)
+	// ------------------------------------------------------------------
+	
+	private void buildToolRows() {
+		contentTools.removeAllViews();
+		addTwoLine(contentTools, KEY_BLOCK_MANAGER,
+		getString(R.string.block_manager_title),
+		getString(R.string.block_manager_sub_title));
+		addTwoLine(contentTools, KEY_ABOUT_APP,
+		getString(R.string.about_app_title),
+		getString(R.string.application_environment_desc));
+		addTwoLine(contentTools, KEY_COMPONENT_MANAGER,
+		getString(R.string.title_component_manager),
+		getString(R.string.component_manager_desc));
+	}
+	
+	private void buildPrefRows() {
+		contentPrefs.removeAllViews();
+		themeRow = addTwoLine(contentPrefs, KEY_THEME,
+		getString(R.string.app_dark_mode_title),
+		themeLabel());
+		languageRow = addTwoLine(contentPrefs, KEY_LANGUAGE,
+		getString(R.string.language),
+		languageLabel());
+	}
+	
+	private kc addTwoLine(LinearLayout parent, int key, String name, String desc) {
+		kc item = new kc(this);
+		item.setKey(key);
+		item.setName(name);
+		item.setDesc(desc);
+		item.setOnClickListener(this);
+		parent.addView(item);
+		return item;
+	}
+	
+	private kb addOneLine(LinearLayout parent, int key, String name) {
+		kb item = new kb(this);
+		item.setKey(key);
+		item.setName(name);
+		item.setOnClickListener(this);
+		parent.addView(item);
+		return item;
+	}
+	
+	// ------------------------------------------------------------------
+	// Clicks
+	// ------------------------------------------------------------------
+	
+	@Override
+	public void onClick(View view) {
+		if (ki.a()) {
+			return;
+		}
+		int key = -1;
+		if (view instanceof kc) {
+			key = ((kc) view).getKey();
+		} else if (view instanceof kb) {
+			key = ((kb) view).getKey();
+		}
+		switch (key) {
+			case KEY_BLOCK_MANAGER:
+			startActivity(new Intent(this, BlocksManagerActivity.class)
+			.setFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP));
+			break;
+			case KEY_ABOUT_APP:
+			try {
+				startActivity(new Intent(this, ProgramInfoActivity.class));
+			} catch (Throwable t) {
+				Toast.makeText(this, R.string.about_app_title, Toast.LENGTH_SHORT).show();
+			}
+			break;
+			case KEY_COMPONENT_MANAGER:
+			startActivityForResult(
+			new Intent(this, ComponentMakeActivity.class),
+			REQUEST_MAKE_COMPONENT);
+			break;
+			case KEY_THEME:
+			showThemeDialog();
+			break;
+			case KEY_LANGUAGE:
+			showLanguageDialog();
+			break;
+			default:
+			break;
+		}
+	}
+	
+	// ------------------------------------------------------------------
+	// Dialogs — kd (Material-backed, same API as editor/property dialogs)
+	// ------------------------------------------------------------------
+	
+	private int getSavedThemeMode() {
+		return prefs.getInt(KEY_THEME_MODE, AppCompatDelegate.MODE_NIGHT_FOLLOW_SYSTEM);
+	}
+	
+	private String themeLabel() {
+		switch (getSavedThemeMode()) {
+			case AppCompatDelegate.MODE_NIGHT_NO:
+			return getString(R.string.theme_light);
+			case AppCompatDelegate.MODE_NIGHT_YES:
+			return getString(R.string.theme_dark);
+			default:
+			return getString(R.string.theme_system_default);
+		}
+	}
+	
+	private String languageLabel() {
+		String lang = LanguageManager.getLanguage(this);
+		switch (lang) {
+			case "hi": return "हिन्दी";
+			case "mr": return "मराठी";
+			case "gu": return "ગુજરાતી";
+			default:   return "English";
+		}
+	}
+	
+	/**
+* Single-choice list inside kd custom view — same pattern as property selectors.
+*/	
+	private void showThemeDialog() {
+		final String[] options = {
+			getString(R.string.theme_system_default),
+			getString(R.string.theme_light),
+			getString(R.string.theme_dark)
+		};
+		final int[] modes = {
+			AppCompatDelegate.MODE_NIGHT_FOLLOW_SYSTEM,
+			AppCompatDelegate.MODE_NIGHT_NO,
+			AppCompatDelegate.MODE_NIGHT_YES
+		};
+		int current = getSavedThemeMode();
+		int checked = 0;
+		for (int i = 0; i < modes.length; i++) {
+			if (modes[i] == current) {
+				checked = i;
+				break;
+			}
+		}
+		
+		final RadioGroup group = new RadioGroup(this);
+		group.setOrientation(RadioGroup.VERTICAL);
+		int pad = (int) (16 * getResources().getDisplayMetrics().density);
+		group.setPadding(pad, pad / 2, pad, pad / 2);
+		for (int i = 0; i < options.length; i++) {
+			RadioButton rb = new RadioButton(this);
+			rb.setText(options[i]);
+			rb.setId(i);
+			rb.setPadding(pad / 2, pad / 2, pad / 2, pad / 2);
+			group.addView(rb);
+			if (i == checked) {
+				rb.setChecked(true);
+			}
+		}
+		
+		ScrollView scroll = new ScrollView(this);
+		scroll.addView(group);
+		
+		final kd dialog = new kd(this);
+		dialog.a(getString(R.string.theme_title));
+		dialog.a(scroll);
+		dialog.a(getString(R.string.common_word_select), new View.OnClickListener() {
+			@Override
+			public void onClick(View v) {
+				int id = group.getCheckedRadioButtonId();
+				if (id < 0 || id >= modes.length) {
+					dialog.dismiss();
+					return;
+				}
+				int newMode = modes[id];
+				prefs.edit().putInt(KEY_THEME_MODE, newMode).apply();
+				if (AppCompatDelegate.getDefaultNightMode() != newMode) {
+					AppCompatDelegate.setDefaultNightMode(newMode);
+				}
+				if (themeRow != null) {
+					themeRow.setDesc(themeLabel());
+				}
+				dialog.dismiss();
+			}
+		});
+		dialog.b(getString(R.string.common_word_cancel), new View.OnClickListener() {
+			@Override
+			public void onClick(View v) {
+				dialog.dismiss();
+			}
+		});
+		dialog.show();
+	}
+	private void showLanguageDialog() {
+		final String[] names = {"English", "हिन्दी", "मराठी", "ગુજરાતી"};
+		final String[] codes = {"en", "hi", "mr", "gu"};
+		String current = LanguageManager.getLanguage(this);
+		int checked = 0;
+		for (int i = 0; i < codes.length; i++) {
+			if (codes[i].equals(current)) {
+				checked = i;
+				break;
+			}
+		}
+		
+		final RadioGroup group = new RadioGroup(this);
+		group.setOrientation(RadioGroup.VERTICAL);
+		int pad = (int) (16 * getResources().getDisplayMetrics().density);
+		group.setPadding(pad, pad / 2, pad, pad / 2);
+		for (int i = 0; i < names.length; i++) {
+			RadioButton rb = new RadioButton(this);
+			rb.setText(names[i]);
+			rb.setId(i);
+			rb.setPadding(pad / 2, pad / 2, pad / 2, pad / 2);
+			group.addView(rb);
+			if (i == checked) {
+				rb.setChecked(true);
+			}
+		}
+		
+		ScrollView scroll = new ScrollView(this);
+		scroll.addView(group);
+		
+		final kd dialog = new kd(this);
+		dialog.a(getString(R.string.language_title));
+		dialog.a(scroll);
+		dialog.a(getString(R.string.common_word_select), new View.OnClickListener() {
+			@Override
+			public void onClick(View v) {
+				int id = group.getCheckedRadioButtonId();
+				if (id < 0 || id >= codes.length) {
+					dialog.dismiss();
+					return;
+				}
+				String code = codes[id];
+				if (!code.equals(LanguageManager.getLanguage(AppSettingsActivity.this))) {
+					LanguageManager.changeLanguage(AppSettingsActivity.this, code);
+				}
+				if (languageRow != null) {
+					languageRow.setDesc(languageLabel());
+				}
+				dialog.dismiss();
+			}
+		});
+		dialog.b(getString(R.string.common_word_cancel), new View.OnClickListener() {
+			@Override
+			public void onClick(View v) {
+				dialog.dismiss();
+			}
+		});
+		dialog.show();
+	}
+}
