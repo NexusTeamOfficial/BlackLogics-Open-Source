@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cus_events_title">Custom events</string>
+    <string name="cus_listeners_title">Custom listeners</string>
+    <string name="cus_cd_back">Back</string>
+    <string name="cus_cd_next">Open</string>
+    <string name="cus_cd_icon">Event icon</string>
+    <string name="cus_new">New</string>
+    <string name="cus_saved">Saved</string>
+    <string name="cus_save_fail">Could not save</string>
+    <string name="cus_delete_title">Delete entry?</string>
+    <string name="cus_delete_msg">%1$s will be removed.</string>
+    <string name="cus_deleted">Deleted</string>
+    <string name="cus_empty">Nothing here yet</string>
+    <string name="cus_empty_msg">Tap + to add one</string>
+    <string name="cus_head_basic">Basics</string>
+    <string name="cus_head_code">Code</string>
+    <string name="cus_head_meta">Details</string>
+    <string name="cus_hint_name">Name</string>
+    <string name="cus_hint_spec">Header spec</string>
+    <string name="cus_hint_var">Target var</string>
+    <string name="cus_hint_listener">Listener</string>
+    <string name="cus_hint_desc">Description</string>
+    <string name="cus_hint_params">Parameters</string>
+    <string name="cus_hint_code">Code template</string>
+    <string name="cus_hint_imports">Imports</string>
+    <string name="cus_icon_title">Icon</string>
+    <string name="cus_icon_none">No icon selected</string>
+    <string name="cus_enabled">Enabled</string>
+    <string name="cus_error_name">Name is required</string>
+    <string name="cus_error_code">Code is required</string>
+    <string name="cus_dup_name">This name already exists</string>
+    <string name="cus_edit_title">Edit entry</string>
+    <string name="cus_note_code">%s is replaced by the block body</string>
+    <string name="cus_discard_title">Unsaved changes</string>
+    <string name="cus_discard_msg">Discard this entry?</string>
+    <string name="cus_discard">Discard</string>
+</resources>

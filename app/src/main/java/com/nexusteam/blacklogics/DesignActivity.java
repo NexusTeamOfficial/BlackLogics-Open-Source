@@ -37,7 +37,6 @@ import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import androidx.core.*;
 import androidx.core.view.GravityCompat;
 import androidx.customview.*;
-import androidx.draganddrop.*;
 import androidx.drawerlayout.widget.DrawerLayout;
 import androidx.dynamicanimation.*;
 import androidx.fragment.app.DialogFragment;
@@ -69,6 +68,7 @@ import com.google.android.gms.ads.interstitial.InterstitialAdLoadCallback;
 import com.google.android.material.*;
 import com.google.android.material.appbar.AppBarLayout;
 import com.google.android.material.appbar.MaterialToolbar;
+import com.google.android.material.color.DynamicColors;
 import com.google.android.material.button.*;
 import com.google.android.material.card.*;
 import com.google.android.material.color.MaterialColors;
@@ -98,19 +98,18 @@ import org.benf.cfr.reader.*;
 import org.json.*;
 import a.a.a.Lx;
 import com.nexusteam.blacklogics.generator.source.AndroidManifestGenerator;
-import com.nexusteam.blacklogics.manager.ProjectLogicManager;
 import com.nexusteam.blacklogics.manager.ActivityManager;
-import mod.SketchwareUtil;
+import com.nexusteam.blacklogics.utils.BlackLogicsUtil;
 import android.widget.Space;
 import com.nexusteam.blacklogics.model.*;
 import com.nexusteam.blacklogics.development.*;
-import com.nexusteam.blacklogics.custom.CustomActivityDialog;
 import com.nexusteam.blacklogics.design.DesignDrawer;
+import com.nexusteam.blacklogics.design.MaterialManagerActivity;
 import com.nexusteam.blacklogics.interfaces.CompilerLogListener;
 import com.nexusteam.blacklogics.util.FileHandler;
-import com.nexusteam.blacklogics.util.ProjectActivityManager;
+import com.nexusteam.internal.*;
+import com.nexusteam.internal.beans.*;
 import androidx.lifecycle.ViewModelProvider;
-import com.nexusteam.internal.os.layouteditor.custom.MyDragWidget;
 import com.nexusteam.internal.os.layouteditor.widget.Widget;
 import com.google.gson.Gson;
 import com.google.gson.internal.LinkedTreeMap;
@@ -118,9 +117,11 @@ import android.widget.LinearLayout.LayoutParams;
 import androidx.cardview.widget.CardView;
 import com.nexusteam.internal.os.layouteditor.widget.*;
 import com.nexusteam.internal.os.layouteditor.util.*;
-import com.nexusteam.internal.os.layouteditor.adapter.*;
 import com.nexusteam.internal.os.layouteditor.color.*;
-import com.nexusteam.blacklogics.model.ActivityData;
+
+
+import com.nexusteam.blacklogics.design.LogcatViewerActivity;
+
 import android.view.View.OnDragListener;
 import android.view.View.OnLongClickListener;
 import android.view.DragEvent;
@@ -129,25 +130,22 @@ import android.widget.AdapterView;
 import android.os.Environment;
 import android.util.Base64;
 import com.google.gson.reflect.TypeToken;
-import com.nexusteam.blacklogics.model.WidgetViewModel;
 import android.content.Context;
 import java.net.URISyntaxException;
 import java.util.function.Consumer;
 import java.lang.reflect.Type;
-import com.apk.builder.model.Project;
-import com.apk.builder.model.Library;
-import com.apk.builder.FileUtil;
-import com.apk.builder.logger.*;
-import com.tyron.compiler.CompilerAsyncTask;
-import com.apk.builder.SystemLogPrinter;
-import com.apk.builder.model.BuildSettings.DexCompilerType;
+import com.nexusteam.blacklogics.builder.model.Project;
+import com.nexusteam.blacklogics.builder.model.Library;
+import com.nexusteam.blacklogics.utils.FileUtil;
+import com.nexusteam.blacklogics.builder.logger.*;
+import com.nexusteam.blacklogics.compiler.CompilerAsyncTask;
+import com.nexusteam.blacklogics.builder.SystemLogPrinter;
+import com.nexusteam.blacklogics.builder.model.BuildSettings.DexCompilerType;
 import com.google.android.material.snackbar.Snackbar;
-import com.nexusteam.blacklogics.model.DesignDataManager;
 import com.nexusteam.blacklogics.util.FileHandler;
-import com.nexusteam.blacklogics.beans.SelectedActivityState;
-import com.nexusteam.blacklogics.image_manager.ManageImageActivity;
+
+
 import com.nexusteam.blacklogics.font_manager.ManageFontActivity;
-import com.nexusteam.blacklogics.sound_manager.ManageSoundActivity;
 import com.nexusteam.internal.beans.ProjectFileBean;
 import com.nexusteam.internal.editor.view.ProjectFileSelector;
 import com.nexusteam.blacklogics.activityfile.ProjectFileBootstrap;
@@ -155,37 +153,25 @@ import com.nexusteam.blacklogics.activityfile.HoBridge;
 import com.nexusteam.blacklogics.activityfile.OnProjectFileChangeListener;
 import com.nexusteam.blacklogics.activityfile.ActivityFileController;
 import com.nexusteam.blacklogics.manage.view.ManageViewActivity;
-import com.nexusteam.blacklogics.custom.CustomViewPager;
 import com.nexusteam.blacklogics.activities.ViewCodeEditorActivity;
-import com.nexusteam.blacklogics.beans.ProjectActivityBean;
-import com.nexusteam.blacklogics.file.WidgetClickListenerManager;
 import com.nexusteam.blacklogics.file.AssetCopyUtil;
 import com.nexusteam.blacklogics.development.Complex.ViewItem;
-import com.nexusteam.blacklogics.custom.CustomSpinner;
-import com.nexusteam.blacklogics.design.CreateCustomViewDialog;
-import com.nexusteam.blacklogics.sdk.layouteditor.XmlLayoutGenerator;
-import com.nexusteam.blacklogics.design.CreateActivityDialog;
-import com.nexusteam.blacklogics.design.CreateActivityDialogFragment;
-import com.nexusteam.blacklogics.design.CustomSpinnerDialog;
 import com.nexusteam.blacklogics.design.*;
-import com.nexusteam.blacklogics.sdk.layouteditor.ViewEditor;
+import com.nexusteam.internal.beans.ProjectFileBean;
+import com.nexusteam.internal.helper.ProjectFileBeanFactory;
 import java.lang.ref.WeakReference;
 import com.nexusteam.blacklogics.lib.base.BaseActivity;
-import com.nexusteam.blacklogics.beans.ActivityBean;
-import com.nexusteam.blacklogics.model.ActivityData;
 import com.nexusteam.blacklogics.model.BuildSettings;
-import com.nexusteam.blacklogics.logcat.LogcatActivity;
 import com.nexusteam.blacklogics.ui.BuildSettingsDialog;
 import com.nexusteam.blacklogics.ui.SourceCodeDialog;
 import com.nexusteam.blacklogics.activities.ManageAssetsActivity;
 import com.nexusteam.blacklogics.permission.ManagePermissionActivity;
 import com.nexusteam.blacklogics.utils.Helper;
 import com.nexusteam.sdk.compilerlog.CompileErrorSaver;
-import com.nexusteam.blacklogics.beans.ProjectBean;
 import com.nexusteam.blacklogics.custom_blocks.CustomBlocksDialog;
 import com.nexusteam.sdk.java.ManageJavaActivity;
 import com.nexusteam.sdk.resource.ManageResourceActivity;
-import dev.aldi.sayuti.editor.manage.ManageLocalLibraryActivity;
+import com.nexusteam.sdk.manage.ManageLocalLibraryActivity;
 import com.nexusteam.sdk.nativelib.ManageNativelibsActivity;
 import com.nexusteam.blacklogics.tools.CompileLogActivity;
 import com.nexusteam.sdk.activities.tools.ConfigActivity;
@@ -196,7 +182,6 @@ import com.nexusteam.blacklogics.generator.source.SourceCodeGenerator;
 import android.util.Log;
 import java.net.URI;
 import java.io.File;
-import com.nexusteam.blacklogics.custom.LoadingDialog;
 import com.nexusteam.blacklogics.utils.LoadingAsyncTask;
 import com.nexusteam.blacklogics.interfaces.AsyncTaskListener;
 
@@ -209,7 +194,7 @@ import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
 
-public class DesignActivity extends BaseActivity implements CompilerLogListener, CustomBlocksDialog.OnBlocksSelectedListener, Complex.SyncData, WidgetInteractionListener {
+public class DesignActivity extends BaseActivity implements CompilerLogListener, CustomBlocksDialog.OnBlocksSelectedListener, Complex.SyncData {
 	
 	private String _ad_unit_id;
 	
@@ -221,42 +206,16 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 	
 	public static View selectedWidget;
 	
-	private UiUpdateManager uiUpdateManager;
+	
 	
 	private static final String TAG = "DesignActivity";
 	
 	private BuildSettings settings;
 	
-	private ArrayList<ActivityBean> activityList = new ArrayList<>();
-	public ActivityBean activityBean;
+	// activityList / ActivityBean removed.
+	// Use activityName, layoutName fields + BaseActivity.fileBean (ProjectFileBean) as single source of truth.
 	
-	public static CardView widget_width;
-	public static CardView widget_height;
-	public static CardView widget_text;
-	public static CardView widget_src;
-	public static LinearLayout widgetpropertiesLinearLayout1;
-	public static CardView translationX;
-	public static CardView transY;
-	public static CardView colorText;
-	public static CardView textSize;
-	public static CardView Lines;
-	public static CardView textStyle;
-	public static int mListView = 1;
-	public static CardView padding;
-	public static CardView margin;
-	public static CardView background;
-	public static CardView widget_id;
-	public static CardView widget_inject_attributes;
-	public static CardView gravityLayout;
-	public static CardView layoutGravity;
-	public static CardView checkState;
-	public static CardView switchCheckState;
-	public static CardView progressStyle;
-	public static CardView widget_scale;
-	public static CardView max_progress;
-	public static CardView widget_orientation;
-	public static CardView widget_convert;
-	public static CardView widget_weight;
+	
 	private Toolbar _toolbar;
 	private AppBarLayout _app_bar;
 	private CoordinatorLayout _coordinator;
@@ -266,7 +225,6 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 	private ProjectFileSelector projectFileSelector;
 	private String pkgName = "";
 	public int pos = 0;
-	public ViewEditorFragmentActivity viewEditor;
 	private String varCode = "";
 	private String varName = "";
 	public Logger mLogger;
@@ -274,12 +232,11 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 	private String jsonLibraryPath = "";
 	private String apkPath = "";
 	private String baseMYSC = "";
-	public ProjectBean projectBean;
 	public static String scId;
 	private boolean isViewLoading = false;
 	public Dialog loadingDialog;
-	public static List<ProjectActivityBean.ViewBean> currentLayoutWidgets;
-	public static ArrayMap<String, List<ProjectActivityBean.ViewBean>> allWidgetsMap;
+	
+	
 	public static String ROOT_VIEW_PATH;
 	private String basePath = "";
 	public static DesignActivity abc;
@@ -289,21 +246,19 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 	private String xmlOutput = "";
 	public int savedSpinnerPosition = 0;
 	public boolean isMainActivity = true;
-	public ProjectActivityManager projectActivityManager;
 	public Complex complex;
-	public ProjectActivityBean currentActivityBean;
+	
 	public String defaultAcName = "MainActivity";
-	public TabAdapterFragmentAdapter adapter;
 	public static ObjectAnimator anim = new ObjectAnimator();
 	public String activityName = "MainActivity";
 	public String layoutName = "main";
 	private boolean suppressEditorSave = false;
 	private String projectPathBase = "";
 	public static String sCId;
-	public ActivityData activityData;
-	public OnActivityNameChangeListener activityNameChangeListener;
+	
+	
 	private DesignAdapterFragmentAdapter designAdapterFragmentAdapter;
-	private SelectedActivityState currentState = new SelectedActivityState();
+	
 	private boolean isFirstLoad = true;
 	
 	private ArrayList<String> s = new ArrayList<>();
@@ -311,24 +266,14 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 	private MaterialToolbar designToolbar;
 	private MenuItem undoMenuItem;
 	private MenuItem redoMenuItem;
-	private LinearLayoutCompat toolbar_improved;
 	private TabLayout tab_layout;
 	private ViewPager customViewPager;
 	private RecyclerView ah;
 	private LinearLayoutCompat anchor;
 	private MaterialCardView controlPanelCard;
-	private MaterialCardView propertiesCard;
-	private CircleImageView circleimageview1;
-	public static LinearLayout linear18;
-	private Space linear16;
-	private Space linear14;
-	private Space linear17;
-	private Space linear12;
 	private LinearLayoutCompat control_panel;
 	private ImageView project_detail;
-	private Space linear15;
 	private MaterialButton execute_button;
-	public static LinearLayoutCompat ll_properties;
 	private DesignDrawer _drawer_drawer_layout_base_d;
 	
 	private InterstitialAd adS;
@@ -338,6 +283,8 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 	
 	@Override
 	protected void onCreate(Bundle _savedInstanceState) {
+		// same Material You colours as the other (already polished) screens
+		DynamicColors.applyToActivityIfAvailable(this);
 		super.onCreate(_savedInstanceState);
 		setContentView(R.layout.design);
 		initialize(_savedInstanceState);
@@ -352,7 +299,6 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 	private void initialize(Bundle _savedInstanceState) {
 		abc = this;
 		context = DesignActivity.this;
-		viewEditor = new ViewEditorFragmentActivity();
 		complex = new Complex();
 		complex.setC(DesignActivity.this);
 		complex.setId(getIntent().getStringExtra("sc_id"));
@@ -377,19 +323,14 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 		LinearLayout _nav_view = findViewById(R.id._nav_view);
 		
 		designToolbar = findViewById(R.id.designToolbar);
-		toolbar_improved = findViewById(R.id.toolbar_improved);
 		tab_layout = findViewById(R.id.tab_layout);
 		customViewPager = findViewById(R.id.customViewPager);
 		ah = findViewById(R.id.ah);
 		anchor = findViewById(R.id.anchor);
 		controlPanelCard = findViewById(R.id.controlPanelCard);
-		propertiesCard = findViewById(R.id.propertiesCard);
-		circleimageview1 = findViewById(R.id.circleimageview1);
-		linear18 = findViewById(R.id.linear18);
 		control_panel = findViewById(R.id.control_panel);
 		project_detail = findViewById(R.id.project_detail);
 		execute_button = findViewById(R.id.execute_button);
-		ll_properties = findViewById(R.id.ll_properties);
 		_drawer_drawer_layout_base_d = _nav_view.findViewById(R.id.drawer_layout_base_d);
 		
 		Menu _tbMenu = designToolbar.getMenu();
@@ -410,7 +351,7 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 					return;
 				}
 				
-				if (viewFragment.viewEditor.isHiddenProperties()) {
+				if (viewFragment.isHiddenProperties()) {
 					int n = tab_layout.getSelectedTabPosition();
 					if (n != 0) {
 						tab_layout.getTabAt(n - 1).select();
@@ -420,7 +361,7 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 					return;
 				}
 				
-				viewFragment.viewEditor.hideProperties();
+				viewFragment.hideProperties();
 			}
 		});
 		
@@ -431,14 +372,14 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 				if (id == R.id.action_undo) {
 					ViewBuilderFragmentActivity viewFragment = (ViewBuilderFragmentActivity) getFragmentFromViewPager(0);
 					if (viewFragment != null) {
-						viewFragment.viewEditor.undo();
+						viewFragment.undo();
 						_updateUndoRedoIcons();
 					}
 					return true;
 				} else if (id == R.id.action_redo) {
 					ViewBuilderFragmentActivity viewFragment = (ViewBuilderFragmentActivity) getFragmentFromViewPager(0);
 					if (viewFragment != null) {
-						viewFragment.viewEditor.redo();
+						viewFragment.redo();
 						_updateUndoRedoIcons();
 					}
 					return true;
@@ -459,6 +400,9 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 				PopupMenu popupMenu = new PopupMenu(DesignActivity.this, project_detail);
 				Menu menu = popupMenu.getMenu();
 				
+				if (pos == 0) {
+					menu.add(Menu.NONE, 7, Menu.NONE, "Canvas & device");
+				}
 				menu.add(Menu.NONE, 1, Menu.NONE, "Build Settings");
 				menu.add(Menu.NONE, 2, Menu.NONE, "Clean temporary files");
 				menu.add(Menu.NONE, 3, Menu.NONE, "Show last compile error");
@@ -479,6 +423,13 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 						
 						switch (item.getItemId()) {
 							
+							case 7:
+							{
+								ViewBuilderFragmentActivity vf = (ViewBuilderFragmentActivity) getFragmentFromViewPager(0);
+								if (vf != null) vf.openCanvasSettings();
+							}
+							break;
+
 							case 1:
 							new BuildSettingsDialog(
 							DesignActivity.this, sc_id
@@ -498,8 +449,8 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 							if (FileUtil.isExistFile(apkPath)) {
 								installBuiltApk();
 							} else {
-								SketchwareUtil.toast(
-								"APK doesn't exist anymore"
+								BlackLogicsUtil.toast(
+								StringResourceManager.a().a(DesignActivity.this, R.string.ui_apk_doesn_t_exist_anymore)
 								);
 							}
 							break;
@@ -527,7 +478,7 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 		execute_button.setOnClickListener(new View.OnClickListener() {
 			@Override
 			public void onClick(View _view) {
-				flushDesignBeforeRun();
+				saveDesignBeforeRun();
 				ViewBuilderFragmentActivity viewFragment = (ViewBuilderFragmentActivity) getFragmentFromViewPager(0);
 				viewFragment.saveLayout();
 				
@@ -572,73 +523,148 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 	private void initializeLogic() {
 		context = DesignActivity.this;
 		getSupportActionBar().hide();
+		
 		complex = new Complex();
 		complex.setC(DesignActivity.this);
 		complex.setId(getIntent().getStringExtra("sc_id"));
 		complex.setActivityName(defaultAcName);
 		complex.refreshDataWithListener(this);
-		sc_id = getIntent().getStringExtra("sc_id");
-		sCId = getIntent().getStringExtra("sc_id");
+		
+		// ✅ Force load 'lw' and 'ly' from disk
+		try {
+			String sc = getIntent().getStringExtra("sc_id");
+			lw viewManager = com.nexusteam.internal.ma.a(sc, true); 
+			ly projectManager = com.nexusteam.internal.ma.b(sc, true);
+			
+			if (viewManager != null) {
+				// Force reload from disk if needed
+				viewManager.j(); 
+				viewManager.k();
+				android.util.Log.e("VIEW_DEBUG", "Force loaded lw. Views in main.xml: " + viewManager.a("main.xml").size());
+			}
+		} catch (Throwable t) {
+			android.util.Log.e("VIEW_DEBUG", "Force load failed", t);
+		}
+		
+		sc_id    = getIntent().getStringExtra("sc_id");
+		sCId     = getIntent().getStringExtra("sc_id");
+		scId     = getIntent().getStringExtra("sc_id");
 		projectPath = getIntent().getStringExtra("projectPath");
-		ROOT_VIEW_PATH = FileUtil.getExternalStorageDir().concat("/.blacklogics/data/".concat(sc_id.concat("/root_view")));
-		scId = getIntent().getStringExtra("sc_id");
-		pkgName = getIntent().getStringExtra("pkgName");
-		varCode = getIntent().getStringExtra("varCode");
-		varName = getIntent().getStringExtra("varName");
-		scName = getIntent().getStringExtra("scName");
-		getSupportActionBar().setTitle(scName);
-		getSupportActionBar().setSubtitle(sc_id);
-		getSupportActionBar().setDisplayHomeAsUpEnabled(true);
-		jsonLibraryPath = FileUtil.getExternalStorageDir().concat("/.blacklogics/data/".concat(sc_id.concat("/local_library")));
-		apkPath = FileUtil.getExternalStorageDir().concat("/.blacklogics/mysc/".concat(sc_id.concat("/bin/".concat(scName + ".apk"))));
-		baseMYSC = FileUtil.getExternalStorageDir().concat("/.blacklogics/mysc/".concat(sc_id.concat("/")));
-		basePath = FileUtil.getExternalStorageDir().concat("/.blacklogics/data/".concat(sc_id));
-		com.nexusteam.blacklogics.project.ProjectDataHelper.setScId(this, sc_id);
-		com.nexusteam.blacklogics.project.ProjectDataHelper.setActivityName(this, defaultAcName);
-		LinearLayout _nav_view = (LinearLayout) findViewById(R.id._nav_view);
-		androidx.drawerlayout.widget.DrawerLayout
-		.LayoutParams lp = new androidx.drawerlayout.widget.DrawerLayout
-		.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.MATCH_PARENT);
+		pkgName  = getIntent().getStringExtra("pkgName");
+		varCode  = getIntent().getStringExtra("varCode");
+		varName  = getIntent().getStringExtra("varName");
+		scName   = getIntent().getStringExtra("scName");
+		
+		ROOT_VIEW_PATH  = FileUtil.getExternalStorageDir()
+		.concat("/.blacklogics/data/".concat(sc_id.concat("/root_view")));
+		jsonLibraryPath = FileUtil.getExternalStorageDir()
+		.concat("/.blacklogics/data/".concat(sc_id.concat("/local_library")));
+		apkPath         = FileUtil.getExternalStorageDir()
+		.concat("/.blacklogics/mysc/".concat(sc_id.concat("/bin/".concat(scName + ".apk"))));
+		baseMYSC        = FileUtil.getExternalStorageDir()
+		.concat("/.blacklogics/mysc/".concat(sc_id.concat("/")));
+		basePath        = FileUtil.getExternalStorageDir()
+		.concat("/.blacklogics/data/".concat(sc_id));
+		projectPathBase = FileUtil.getExternalStorageDir() + "/.blacklogics/data/" + sc_id;
+		
+		
+		ProjectFileBean intentBean = getIntent().getParcelableExtra("project_file");
+		if (intentBean != null
+		&& intentBean.fileType == ProjectFileBean.PROJECT_FILE_TYPE_ACTIVITY) {
+			ProjectFileBean _stI = storedFileBean(intentBean.getXmlName());
+			fileBean = _stI != null ? _stI : intentBean;
+			defaultAcName = intentBean.getActivityName();          // "MainActivity"
+			String xml = intentBean.getXmlName();                  // "main.xml"
+			defaultLayName = (xml != null && xml.endsWith(".xml"))
+			? xml.substring(0, xml.length() - 4) : "main";
+		} else {
+			// Fallback — MainActivity
+			ProjectFileBean _stM = storedFileBean("main");
+			fileBean = _stM != null ? _stM : ProjectFileBeanFactory.createActivity(
+			"main", 0, false, false, true, false);
+			defaultAcName = fileBean.getActivityName();
+			defaultLayName = "main";
+		}
+		// activityName safety (SK: never null/empty)
+		if (defaultAcName == null || defaultAcName.trim().isEmpty()) {
+			defaultAcName = "MainActivity";
+		}
+		activityName = defaultAcName;
+		layoutName   = defaultLayName;
+		isMainActivity = "MainActivity".equalsIgnoreCase(defaultAcName);
+		
+		// BaseActivity session sync
+		currentActivityName = defaultAcName;
+		currentLayoutName   = defaultLayName;
+		setCurrentActivityName(defaultAcName);
+		setCurrentLayoutName(defaultLayName);
+		
+		
+		
+		LinearLayout _nav_view = findViewById(R.id._nav_view);
+		androidx.drawerlayout.widget.DrawerLayout.LayoutParams lp =
+		new androidx.drawerlayout.widget.DrawerLayout.LayoutParams(
+		LinearLayout.LayoutParams.MATCH_PARENT,
+		LinearLayout.LayoutParams.MATCH_PARENT);
 		lp.gravity = Gravity.END;
 		_nav_view.setBackgroundDrawable(new android.graphics.drawable.ColorDrawable(Color.TRANSPARENT));
 		_nav_view.setLayoutParams(lp);
-		projectPathBase = FileUtil.getExternalStorageDir() + "/.blacklogics/data/" + sc_id;
-		activityData = new ActivityData("MainActivity.java", "main.xml", true);
-		activityData.setActivityName("MainActivity");
-		_initUI();
-		designToolbar.setTitle(getIntent().getStringExtra("scName"));
-		designToolbar.setSubtitle(getIntent().getStringExtra("sc_id"));
-		_setupTabs();
-		currentActivityBean = new ProjectActivityBean(
-		defaultAcName,
-		defaultLayName,
-		pkgName,
-		isMainActivity,
-		sc_id,
-		scName
-		);
 		
-		currentActivityBean.setUseAndroidX(complex.getAndroidXEnable());
-		currentActivityBean.setScId(sc_id);
-		activityBean = new ActivityBean("MainActivity", "main");
-		activityList.add(activityBean);
+		
+		designToolbar.setTitle(scName);
+		designToolbar.setSubtitle(sc_id);
+		_setupTabs();
+		
+		
+		
+		// ProjectFileBean (fileBean) already holds activity/layout — no ActivityBean needed
 		setupActivityFileSystem();
+		
 		File logicFile = new File(basePath, ".blacklogics/data/" + sc_id + "/root_logic");
 		if (logicFile.isFile() && logicFile.length() > 0) {
 			complex.extractAllLogicsFromJson(logicFile.getAbsolutePath());
 		}
 		
 		settings = new BuildSettings(sc_id);
-		projectBean = new ProjectBean();
-		projectBean.screens.add(complex.getAllJavaActivity());
 		mLogger = new Logger();
 		mLogger.attach(ah);
+		
 		initializeActivityList();
 		_ensureJavaCode("BlackLogicsUtil", Lx.i(pkgName));
 		_setupViewPagerListener();
-		uiUpdateManager = new UiUpdateManager(new ImageView(this), new ImageView(this), customViewPager);
 		_updateUndoRedoIcons();
-		_setCurrentActivity("MainActivity");
+		_setCurrentActivity(defaultAcName);
+		if (customViewPager != null) {
+			customViewPager.post(new Runnable() {
+				@Override
+				public void run() {
+					try {
+						// One-time BlockStorage → lw (before fragment refresh)
+						migrateBlockStorageToLw();
+						
+						if (designAdapterFragmentAdapter == null) return;
+						
+						// View tab
+						Fragment f0 = getFragmentFromViewPager(0);
+						if (f0 instanceof ViewBuilderFragmentActivity && fileBean != null) {
+							((ViewBuilderFragmentActivity) f0).setProjectFile(fileBean);
+						}
+						
+						// Event/Logic tab — ProjectFileBean + lw only
+						Fragment f1 = getFragmentFromViewPager(1);
+						if (f1 instanceof com.nexusteam.internal.editor.LogicListFragment
+						&& fileBean != null) {
+							com.nexusteam.internal.editor.LogicListFragment lf =
+							(com.nexusteam.internal.editor.LogicListFragment) f1;
+							lf.setProjectFile(fileBean);
+							lf.refreshEvents();
+						}
+					} catch (Throwable t) {
+						android.util.Log.e("DesignActivity", "post bean push failed", t);
+					}
+				}
+			});
+		}
 	}
 	
 	@Override
@@ -657,7 +683,7 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 				return;
 			}
 			
-			if (viewFragment.viewEditor.isHiddenProperties()) {
+			if (viewFragment.isHiddenProperties()) {
 				int n = tab_layout.getSelectedTabPosition();
 				if (n != 0) {
 					tab_layout.getTabAt(n - 1).select();
@@ -671,8 +697,8 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 				return;
 			}
 			
-			viewFragment.viewEditor.unselectSelectedWidget();
-			viewFragment.viewEditor.hideProperties();
+			viewFragment.unselectSelectedWidget();
+			viewFragment.hideProperties();
 			
 		} catch (Exception e) {
 			exibirMensagemEdt(
@@ -682,6 +708,21 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 		}
 	}
 	
+	
+	/**
+	 * Keyboard shortcuts of the design canvas (Ctrl 0 = fit, Ctrl B blueprint, Ctrl G grid,
+	 * Ctrl R rotate, Ctrl K canvas sheet, F5 run) also work while the activity has focus — that is
+	 * what a PC emulator or a Chromebook with a real keyboard expects.
+	 */
+	@Override
+	public boolean dispatchKeyEvent(android.view.KeyEvent _event) {
+		try {
+			ViewBuilderFragmentActivity viewFragment = (ViewBuilderFragmentActivity) getFragmentFromViewPager(0);
+			if (viewFragment != null && viewFragment.handleCanvasKey(_event)) return true;
+		} catch (Throwable ignored) {
+		}
+		return super.dispatchKeyEvent(_event);
+	}
 	
 	@Override
 	public boolean onCreateOptionsMenu(Menu menu) {
@@ -704,7 +745,7 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 			(ViewBuilderFragmentActivity) getFragmentFromViewPager(0);
 			
 			if (viewFragmentQ != null) {
-				viewFragmentQ.viewEditor.undo();
+				viewFragmentQ.undo();
 			}
 			
 			return true;
@@ -714,7 +755,7 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 			(ViewBuilderFragmentActivity) getFragmentFromViewPager(0);
 			
 			if (viewFragment != null) {
-				viewFragment.viewEditor.redo();
+				viewFragment.redo();
 			}
 			
 			return true;
@@ -737,9 +778,8 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 		outState.putString("currentLayout", defaultLayName);
 		outState.putString("sc_id", sc_id);
 		outState.putInt("currentTab", tab_layout.getSelectedTabPosition());
-		outState.putParcelable("selectedState", currentState);
-		outState.putString("activityName", activityBean.getActivityName());
-		outState.putString("layoutName", activityBean.getLayoutName());
+		outState.putString("activityName", activityName != null ? activityName : defaultAcName);
+		outState.putString("layoutName", layoutName != null ? layoutName : defaultLayName);
 		super.onSaveInstanceState(outState);
 	}
 	
@@ -751,11 +791,8 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 		int tabPos = savedInstanceState.getInt("currentTab", 0);
 		tab_layout.getTabAt(tabPos).select();
 		_setCurrentActivity(savedInstanceState.getString("activityName"));
-		if (activityBean == null) {
-			initializeActivityList();
-		}
-		SelectedActivityState saved = savedInstanceState.getParcelable("selectedState");
-		if (saved != null) currentState = saved;
+		// fileBean / activityName already restored via BaseActivity + fields
+		
 		
 		super.onRestoreInstanceState(savedInstanceState);
 	}
@@ -763,8 +800,18 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 	@Override
 	public void onDestroy() {
 		super.onDestroy();
-		uiUpdateManager.cleanup();
-		generateJavaCode();
+		// The project list can open this screen again before the previous instance is destroyed. That
+		// older instance must NOT export / overwrite the layout now: its editor is gone (empty) and the
+		// newer instance already owns the shared project data - that overlap is what crashed on the
+		// 2nd / 3rd launch.
+		if (abc != null && abc != this) return;
+		if (abc == this) abc = null;   // do not keep a destroyed activity alive
+		if (isChangingConfigurations()) return;   // recreated at once: it exports when it really closes
+		try {
+			generateJavaCode();
+		} catch (Throwable t) {
+			android.util.Log.e(TAG, "onDestroy export failed", t);
+		}
 	}
 	
 	@Override
@@ -792,7 +839,7 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 					@Override
 					public void run() {
 						try {
-							vf.viewEditor.forceRegistryRecovery();
+							vf.forceRegistryRecovery();
 						} catch (Throwable t) {
 							android.util.Log.e("DesignActivity", "onResume recovery failed", t);
 						}
@@ -872,14 +919,14 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 		.setIcon(R.drawable.exit_96)
 		.setTitle(titulo)
 		.setMessage(texto)
-		.setNegativeButton("Exit", new DialogInterface.OnClickListener() {
+		.setNegativeButton(StringResourceManager.a().a((Context) this, R.string.ui_exit), new DialogInterface.OnClickListener() {
 			@Override
 			public void onClick(DialogInterface dialog, int which) {
 				dialog.cancel();
 				finish();
 			}
 		})
-		.setPositiveButton("Save & exit", new DialogInterface.OnClickListener() {
+		.setPositiveButton(StringResourceManager.a().a((Context) this, R.string.ui_save_exit), new DialogInterface.OnClickListener() {
 			@Override
 			public void onClick(DialogInterface dialog, int which) {
 				dialog.cancel();
@@ -889,7 +936,7 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 				if (activity != null && activity.viewEditor != null) {
 					activity.saveLayout();
 				}
-				TheBlockLogicsUtil.showToast(getApplicationContext(), "Projeto Saved!");
+				TheBlockLogicsUtil.showToast(getApplicationContext(), StringResourceManager.a().a(DesignActivity.this, R.string.ui_project_saved));
 				finish();
 			}
 		})
@@ -911,146 +958,11 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 		}
 	}
 	
-	public void setCurrentProjectScreen(String screenName) {
-		projectBean.setCurrentScreen(screenName);
-		android.util.Log.d("ScreenChange", "Switched to: " + projectBean.getCurrentScreen());
-	}
-	
-	private String convertToActivityName(String input) {
-		if (input == null || input.isEmpty()) {
-			return input;
-		}
-		
-		StringBuilder result = new StringBuilder();
-		boolean capitalizeNext = true;
-		
-		for (char c : input.toCharArray()) {
-			if (c == '_') {
-				capitalizeNext = true;
-			} else {
-				if (capitalizeNext) {
-					result.append(Character.toUpperCase(c));
-					capitalizeNext = false;
-				} else {
-					result.append(Character.toLowerCase(c));
-				}
-			}
-		}
-		
-		return result.toString() + (ViewEditorFragmentActivity.useAndroidX ? "AppCompatActivity" : "Activity");
-	}
-	
-	private void showCustomSpinnerDialog() {
-		new CustomSpinnerDialog(this, sc_id, complex).show();
-	}
-	
-	public void handleItemSelection(final ViewItem item) {
-		
-		if (!isAdapterReady()) {
-			return;
-		}
-		
-		final ViewBuilderFragmentActivity viewFragment =
-		(ViewBuilderFragmentActivity) getFragmentFromViewPager(0);
-		
-		if (viewFragment == null) return;
-		
-		final String newXml = item.getXmlFileName() != null ? item.getXmlFileName() : "";
-		final String newJava = item.getJavaName() != null ? item.getJavaName() : "";
-		
-		String curLay = viewFragment.layoutName != null ? viewFragment.layoutName : "";
-		if (curLay.endsWith(".xml")) curLay = curLay.substring(0, curLay.length() - 4);
-		String wantLay = newXml;
-		if (wantLay.endsWith(".xml")) wantLay = wantLay.substring(0, wantLay.length() - 4);
-		
-		String curAct = viewFragment.activityName != null ? viewFragment.activityName : "";
-		if (curAct.endsWith(".java")) curAct = curAct.substring(0, curAct.length() - 5);
-		String wantAct = newJava;
-		if (wantAct.endsWith(".java")) wantAct = wantAct.substring(0, wantAct.length() - 5);
-		
-		boolean layoutChanged = !wantLay.equals(curLay);
-		boolean activityChanged = !wantAct.equals(curAct);
-		
-		if (layoutChanged || activityChanged) {
-			try {
-				viewFragment.saveLayout();
-			} catch (Throwable t) {
-				android.util.Log.e("DesignActivity", "save before switch", t);
-			}
-		}
-		
-		if (layoutChanged || activityChanged) {
-			try {
-				if (viewFragment.viewEditor != null) {
-					viewFragment.viewEditor.idManager.clearAllIds();
-				}
-			} catch (Throwable ignore) {}
-		}
-		
-		if (!wantLay.isEmpty() && layoutChanged) {
-			updateLayoutName(viewFragment, item);
-		}
-		
-		if (!wantAct.isEmpty() && activityChanged) {
-			updateActivityName(viewFragment, item);
-		}
-		
-		if (layoutChanged || activityChanged) {
-			runOnUiThread(new Runnable() {
-				@Override
-				public void run() {
-					viewFragment.loadLayout();
-				}
-			});
-		}
-		
-		try {
-			notifyComponentListActivityChanged(wantAct);
-		} catch (Throwable t) {
-			android.util.Log.w("DesignActivity", "component refresh", t);
-		}
-		
-		if (ComponentFragmentActivity.componentFragmentActivity != null) {
-			ComponentFragmentActivity.componentFragmentActivity.refreshUi();
-		}
-		if (EventFragmentActivity.eventFragmentActivity != null) {
-			EventFragmentActivity.eventFragmentActivity.displaySelectedEvents();
-		}
-		
-		boolean isMain = "MainActivity".equalsIgnoreCase(newJava);
-		isMainActivity = isMain;
-		currentActivityBean.setMainActivity(isMain);
-		
-		if (!activityBean.hasListener()) {
-			activityBean.addListener(new ActivityBean.OnChangeListener() {
-				@Override
-				public void onChanged(ActivityBean updated) {
-					if (viewFragment != null) {
-						viewFragment.viewEditor.tv_view_name
-						.setText(item.getXmlName() + ".xml");
-					}
-				}
-			});
-		}
-		
-		currentState = new SelectedActivityState(
-		item.getXmlName(),
-		item.getXmlFileName(),
-		item.getJavaName(),
-		item.getJavaFileName(),
-		savedXmlPosition,
-		savedJavaPosition
-		);
-	}
-	
-	
 	private void notifyComponentListActivityChanged(String activityName) {
 		if (activityName == null) return;
 		String act = activityName;
 		if (act.endsWith(".java")) act = act.substring(0, act.length() - 5);
-		try {
-			com.nexusteam.blacklogics.project.ProjectDataHelper.setActivityName(this, act);
-		} catch (Throwable ignore) {}
+		
 		try {
 			Object frag = getFragmentFromViewPager(2);
 			if (frag != null) {
@@ -1082,49 +994,6 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 		}
 	}
 	
-	private void updateActivityName(ViewBuilderFragmentActivity viewFragment, ViewItem item) {
-		viewFragment.activityName = item.getJavaName();
-		EventFragmentActivity.myData = item.getJavaName();
-		currentActivityBean.setActivityName(item.getJavaName());
-		defaultAcName = item.getJavaName();
-		activityName = item.getJavaName();
-		activityData.setActivityName(item.getJavaName());
-		
-		_setCurrentActivity(item.getJavaName());
-		complex.setActivityName(defaultAcName);
-		activityBean.setActivityName(item.getJavaName());
-		com.nexusteam.blacklogics.project.ProjectDataHelper.setActivityName(this, item.getJavaName());
-		
-		setCurrentActivityName(item.getJavaName());
-		if (activityNameChangeListener != null) {
-			activityNameChangeListener.onActivityNameChanged(item.getJavaName());
-		}
-	}
-	
-	private void updateLayoutName(ViewBuilderFragmentActivity viewFragment, ViewItem item) {
-		final String xmlFileName = item.getXmlFileName();
-		final String xmlName = item.getXmlName();
-		
-		viewFragment.layoutName = xmlFileName;
-		defaultLayName = layoutName = xmlName;
-		viewFragment.viewEditor.tv_view_name.setText(xmlFileName);
-		setCurrentLayoutName(xmlName);
-		
-		if (activityNameChangeListener != null) {
-			activityNameChangeListener.onLayoutNameChanged(xmlName);
-		}
-		
-		new Thread(new Runnable() {
-			
-			@Override
-			public void run() {
-				currentActivityBean.setLayoutName(xmlName);
-				activityBean.setLayoutName(xmlName);
-				activityData.setLayoutName(xmlFileName);
-			}
-		}).start();
-		
-	}
 	
 	private void showCreateCustomViewDialog() {
 		Intent intent = new Intent(getApplicationContext(),
@@ -1141,7 +1010,7 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 	@Override
 	public void onBlocksSelected(List<CustomBlocksDialog.Block> selectedBlocks) {
 		if (selectedBlocks == null || selectedBlocks.isEmpty()) {
-			showMessage("No blocks selected");
+			showMessage(StringResourceManager.a().a((Context) this, R.string.ui_no_blocks_selected));
 			return;
 		}
 		
@@ -1187,13 +1056,13 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 			}
 			
 			FileUtil.writeFile(blocksFile.getAbsolutePath(), existingBlocks.toString(2));
-			showMessage("Custom blocks imported successfully");
+			showMessage(StringResourceManager.a().a((Context) this, R.string.ui_custom_blocks_imported_successfully));
 			
 			refreshBlocksView();
 			
 		} catch (Exception e) {
 			e.printStackTrace();
-			showMessage("Error importing blocks: " + e.getMessage());
+			showMessage(StringResourceManager.a().a((Context) this, R.string.ui_error_importing_blocks, e.getMessage()));
 		}
 	}
 	
@@ -1220,7 +1089,7 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 				android.util.Log.e("TAG", "Error in opening the file!");
 			}
 		} else {
-			Toast.makeText(this, "APK not found", Toast.LENGTH_LONG).show();
+			Toast.makeText(this, StringResourceManager.a().a((Context) this, R.string.ui_apk_not_found), Toast.LENGTH_LONG).show();
 		}
 	}
 	
@@ -1254,8 +1123,8 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 		Intent intent = new Intent(getApplicationContext(), com.nexusteam.blacklogics.activities.ViewCodeEditorActivity.class);
 		intent.setFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
 		intent.putExtra("sc_id", sc_id);
-		intent.putExtra("activityBean", currentActivityBean);
-		intent.putExtra("layoutName", currentActivityBean.getActivityName());
+		// activityBean extra removed; use project_file (ProjectFileBean) + layoutName
+		intent.putExtra("layoutName", "main");
 		intent.putExtra("code", getXmlCode());
 		intent.putExtra("pkgName", pkgName);
 		intent.putExtra("projectPath", getIntent().getStringExtra("projectPath"));
@@ -1320,54 +1189,6 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 				Toast.makeText(getApplicationContext(), _s, Toast.LENGTH_SHORT).show();
 			}
 		});
-	}
-	
-	private void saveWidgetsToFile() {
-		try {
-			Gson gson = new Gson();
-			JSONObject wrapper = new JSONObject();
-			wrapper.put("activityName", ViewEditorFragmentActivity.activityName);
-			wrapper.put("layoutName", ViewEditorFragmentActivity.layoutName);
-			wrapper.put("widgets", new JSONArray(gson.toJson(currentLayoutWidgets)));
-			String json = wrapper.toString();
-			String savePath = String.format(ROOT_VIEW_PATH, sc_id);
-			FileUtil.writeFile(savePath, json);
-		} catch (Exception e) {
-		}
-	}
-	
-	public static void saveBlockLogic(String activityName, String logic) {
-	}
-	
-	private String getBlockLogicForWidget(String widgetId) {
-		return "";
-	}
-	
-	public static boolean isBlockLogicAvailable(String activityName, String widgetId) {
-		return false;
-	}
-	
-	public static void saveBlockLogicForWidget(String activityName, String widgetId, String logic) {
-	}
-	
-	private String getBlockLogic(String widgetId) {
-		try {
-			String blockLogicPath = projectPath + "/block_logic/project_logic.json";
-			if (FileUtil.isExistFile(blockLogicPath)) {
-				String encodedJson = FileUtil.readFile(blockLogicPath);
-				String decodedJson = new String(Base64.decode(encodedJson, Base64.DEFAULT));
-				Type mapType = new TypeToken<Map<String, Map<String, String>>>() {
-				}.getType();
-				Map<String, Map<String, String>> logicMap = new Gson().fromJson(decodedJson, mapType);
-				Map<String, String> activityLogic = logicMap.get(currentActivityBean.getActivityName());
-				if (activityLogic != null) {
-					String val = activityLogic.get(widgetId);
-					return val != null ? val : "";
-				}
-			}
-		} catch (Exception e) {
-		}
-		return "";
 	}
 	
 	private void copyDirRecursive(File src, File dst) {
@@ -1435,192 +1256,30 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 		AssetCopyUtil.copyAssetsToExternalStorage(this, "default_image", ".blacklogics/mysc/" + sc_id + "/app/src/main/res/drawable-xhdpi/");
 	}
 	
-	public static boolean isToolbarEnabled(String acName) {
-		Complex c = new Complex();
-		return c.isToolbarEnabled(acName);
+	/** Stored bean (ly) for a layout name, or null. Single source of truth for toolbar/statusbar/fab. */
+	private ProjectFileBean storedFileBean(String layoutOrXml) {
+		try {
+			if (layoutOrXml == null || layoutOrXml.isEmpty() || sc_id == null) return null;
+			String xml = layoutOrXml.endsWith(".xml") ? layoutOrXml : layoutOrXml + ".xml";
+			ly l = ma.b(sc_id);
+			return l == null ? null : l.a(xml);
+		} catch (Throwable t) { return null; }
 	}
 	
-	public static boolean isEnableFab(String activityName) {
-		Complex c = new Complex();
-		return c.getEnableFabBoolean(activityName);
+	public static boolean isToolbarEnabled(String scId, String layoutName) {
+		try {
+			String xml = layoutName.endsWith(".xml") ? layoutName : layoutName + ".xml";
+			ProjectFileBean b = ma.b(scId).a(xml);
+			return b != null && b.hasActivityOption(1);
+		} catch (Throwable t) { return false; }
 	}
 	
-	private boolean isValidInput(String input) {
-		return input.matches("^[a-z_][a-z0-9_]*$");
-	}
-	
-	private String formatToCamelCase(String input) {
-		StringBuilder result = new StringBuilder();
-		String[] parts = input.split("_");
-		for (String part : parts) {
-			if (!part.isEmpty()) {
-				result.append(part.substring(0, 1).toUpperCase())
-				.append(part.substring(1));
-			}
-		}
-		return result.toString();
-	}
-	
-	private String inputTypeToString(int inputType) {
-		switch (inputType) {
-			case InputType.TYPE_CLASS_TEXT:
-			return "text";
-			case InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_PASSWORD:
-			return "textPassword";
-			case InputType.TYPE_CLASS_NUMBER:
-			return "number";
-			case InputType.TYPE_CLASS_NUMBER | InputType.TYPE_NUMBER_VARIATION_PASSWORD:
-			return "numberPassword";
-			case InputType.TYPE_CLASS_PHONE:
-			return "phone";
-			case InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_EMAIL_ADDRESS:
-			return "textEmailAddress";
-			default:
-			return "text";
-		}
-	}
-	
-	public static void saveComponentLogic(String activityName, String componentName, String fieldName) {
-		ProjectLogicManager.saveComponentLogic(activityName, componentName, fieldName);
-	}
-	
-	public static List<HashMap<String, String>> loadComponentLogic(String activityName) {
-		return ProjectLogicManager.loadComponentLogic(activityName);
-	}
-	
-	public static List<HashMap<String, String>> loadIntentComponents(String activityName) {
-		return ProjectLogicManager.loadComponentFromName(activityName, "Intent");
-	}
-	
-	public static List<HashMap<String, String>> loadCalendarComponents(String activityName) {
-		return ProjectLogicManager.loadComponentFromName(activityName, "Calendar");
-	}
-	
-	public static void removeComponentLogic(String activityName, String componentName, String fieldName) {
-		ProjectLogicManager.removeComponentLogic(activityName, componentName, fieldName);
-	}
-	
-	private String getImageScaleType(String scaleType) {
-		if (scaleType == null || scaleType.equals("fitCenter")) {
-			return null;
-		}
-		
-		switch (scaleType) {
-			case "fitXY":
-			case "centerCrop":
-			case "centerInside":
-			case "fitStart":
-			case "fitEnd":
-			case "center":
-			case "matrix":
-			return scaleType;
-			default:
-			return "fitCenter";
-		}
-	}
-	
-	public static void saveVariable(String activityName, String componentName, String fieldName) {
-		ProjectLogicManager.saveVariable(activityName, componentName, fieldName);
-	}
-	
-	public static Map<String, List<String>> getVariables(String activityName) {
-		Map<String, List<String>> vars = variableMap.get(activityName);
-		if (vars == null) {
-			vars = new HashMap<String, List<String>>();
-		}
-		return vars;
-	}
-	
-	public static List<String> getVariable(String activityName, String varType) {
-		Map<String, List<String>> activityVars = variableMap.get(activityName);
-		if (activityVars == null) {
-			activityVars = new HashMap<String, List<String>>();
-		}
-		
-		List<String> vars = activityVars.get(varType);
-		if (vars == null) {
-			vars = new ArrayList<String>();
-		}
-		
-		return vars;
-	}
-	
-	public static void removeVariable(String activityName, String componentName, String fieldName) {
-		ProjectLogicManager.removeVariable(activityName, componentName, fieldName);
-	}
-	
-	public static List<HashMap<String, String>> loadVariableLogic(String activityName) {
-		return ProjectLogicManager.loadVariableLogic(activityName);
-	}
-	
-	public static void addFunction(String activityName, String functionName, String returnType, List<HashMap<String, String>> parameters) {
-	}
-	
-	public static List<HashMap<String, Object>> loadFunctions(String activityName) {
-		return null;
-	}
-	
-	public static void removeFunction(String activityName, String functionName) {
-	}
-	
-	public static List<HashMap<String, String>> loadComponentFromName(String activityName, String componentName) {
-		return ProjectLogicManager.loadComponentFromName(activityName, componentName);
-	}
-	
-	public static void saveBlockLogicForEvent(String activityName, String widgetId, String logic) {
-		ProjectLogicManager.saveBlockLogicForEvent(activityName, widgetId, logic);
-	}
-	
-	public static String getBlockLogics(String activityName) {
-		return "";
-	}
-	
-	private String getBlockLogicForEvent(String widgetId) {
-		return "";
-	}
-	
-	public static void saveWidgetInfo(String activityName, String widgetType, String widgetId) {
-	}
-	
-	public static Map<String, List<String>> getWidgetInfoForActivity(String activityName) {
-		return null;
-	}
-	
-	public static List<String> getWidgetIds(String activityName, String widgetType) {
-		return null;
-	}
-	
-	public interface WidgetInteractionListener {
-		void onWidgetClicked(View widget);
-		
-		void onWidgetLongClicked(View widget);
-		
-		void onWidgetSelected(View widget);
-		
-		void onWidgetDeselected();
-	}
-	
-	@Override
-	public void onWidgetClicked(View widget) {
-		Log.d(TAG, "DesignActivity: Widget clicked - " + widget.getClass().getSimpleName());
-		WidgetPropertyManager.selectWidget(widget);
-	}
-	
-	@Override
-	public void onWidgetLongClicked(View widget) {
-		Log.d(TAG, "DesignActivity: Widget long clicked - " + widget.getClass().getSimpleName());
-	}
-	
-	@Override
-	public void onWidgetSelected(View widget) {
-		Log.d(TAG, "DesignActivity: Widget selected - " + widget.getClass().getSimpleName());
-		
-	}
-	
-	@Override
-	public void onWidgetDeselected() {
-		Log.d(TAG, "DesignActivity: Widget deselected");
-		WidgetPropertyManager.unselectSelectedWidget();
+	public static boolean isEnableFab(String scId, String layoutName) {
+		try {
+			String xml = layoutName.endsWith(".xml") ? layoutName : layoutName + ".xml";
+			ProjectFileBean b = ma.b(scId).a(xml);
+			return b != null && b.hasActivityOption(8);
+		} catch (Throwable t) { return false; }
 	}
 	
 	
@@ -1637,81 +1296,25 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 	}
 	
 	private void initializeActivityList() {
-		activityList.clear();
-		loadSavedActivities();
-		boolean mainExists = false;
-		for (ActivityBean act : activityList) {
-			if (act.getActivityName().equals("MainActivity")) {
-				mainExists = true;
-				activityBean = act;
-				break;
-			}
+		// No-op: activity list is owned by project storage / ProjectFileBean (ma.b(scId).a(...))
+		// Keep activityName / layoutName / fileBean in sync instead.
+		if (activityName == null || activityName.isEmpty()) {
+			activityName = "MainActivity";
+			defaultAcName = "MainActivity";
 		}
-		if (!mainExists) {
-			activityBean = new ActivityBean("MainActivity", "main");
-			activityList.add(activityBean);
+		if (layoutName == null || layoutName.isEmpty()) {
+			layoutName = "main";
+			defaultLayName = "main";
 		}
 	}
 	
-	public void addActivity(String activityName, String layoutName) {
-		ActivityBean newActivity = new ActivityBean(activityName, layoutName);
-		activityList.add(newActivity);
-		saveActivities();
+	/** @deprecated Use getCurrentFileBean() / activityName + layoutName. Kept for any leftover callers. */
+	public com.nexusteam.internal.beans.ProjectFileBean getCurrentActivityBean() {
+		return fileBean != null ? fileBean : ProjectFileBeanFactory.createActivity(
+		layoutName != null ? layoutName : "main", 0, false, false, true, false);
 	}
 	
-	public ActivityBean getCurrentActivityBean() {
-		return new ActivityBean(activityName, layoutName);
-	}
 	
-	private void saveActivities() {
-		try {
-			Gson gson = new Gson();
-			String json = gson.toJson(activityList);
-			
-			String encoded = Base64.encodeToString(json.getBytes(), Base64.DEFAULT);
-			FileUtil.writeFile(getActivitiesFilePath(), encoded);
-		} catch (Exception e) {
-			Log.e("DesignActivity", "Error saving activities: " + e.getMessage());
-		}
-	}
-	
-	private void loadSavedActivities() {
-		try {
-			String filePath = getActivitiesFilePath();
-			if (FileUtil.isExistFile(filePath)) {
-				String encoded = FileUtil.readFile(filePath);
-				String json = new String(Base64.decode(encoded, Base64.DEFAULT));
-				Gson gson = new Gson();
-				Type listType = new TypeToken<ArrayList<ActivityBean>>() {
-				}.getType();
-				ArrayList<ActivityBean> savedActivities = gson.fromJson(json, listType);
-				if (savedActivities != null && !savedActivities.isEmpty()) {
-					activityList.addAll(savedActivities);
-				}
-			}
-		} catch (Exception e) {
-			Log.e("DesignActivity", "Error loading activities: " + e.getMessage());
-			
-			activityBean = new ActivityBean("MainActivity", "main");
-			activityList.add(activityBean);
-		}
-	}
-	
-	private String getActivitiesFilePath() {
-		return FileUtil.getExternalStorageDir() + "/.blacklogics/data/" + sc_id + "/base_activities.json";
-	}
-	
-	private Map<String, String> createMainActivityAttributes(String themeName) {
-		Map<String, String> attrs = new HashMap<>();
-		attrs.put("exported", "true");
-		attrs.put("launchMode", "singleTop");
-		attrs.put("configChanges", "orientation|keyboardHidden|screenSize");
-		attrs.put("windowSoftInputMode", "adjustResize");
-		
-		attrs.put("theme", "@style/" + themeName);
-		
-		return attrs;
-	}
 	
 	public static String getScId() {
 		return scId;
@@ -1728,7 +1331,7 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 			String formattedXml = "";
 			
 			if (viewFragment.viewEditor != null) {
-				formattedXml = viewFragment.viewEditor.getXMLCode();
+				formattedXml = viewFragment.getXMLCodeForEditor();
 			}
 			
 			if (formattedXml == null || formattedXml.trim().isEmpty()) {
@@ -1784,7 +1387,7 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 		@Override
 		public Fragment getItem(int position) {
 			if (position == 0) return new ViewBuilderFragmentActivity();
-			if (position == 1) return new EventFragmentActivity();
+			if (position == 1) return new com.nexusteam.internal.editor.LogicListFragment();
 			if (position == 2) return new com.nexusteam.internal.editor.ComponentListFragment();
 			return new Fragment();
 		}
@@ -1818,8 +1421,8 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 				runOnUiThread(new Runnable() {
 					@Override
 					public void run() {
-						SketchwareUtil.toast(
-						"Done cleaning temporary files!"
+						BlackLogicsUtil.toast(
+						StringResourceManager.a().a(DesignActivity.this, R.string.ui_done_cleaning_temporary_files)
 						);
 					}
 				});
@@ -1834,7 +1437,36 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 	}
 	
 	public void _processApk() {
-		flushDesignBeforeRun();
+		// UI thread: sirf editor save + objects banana. Baaki sab heavy kaam task ke andar hota hai.
+		saveDesignBeforeRun();
+		
+		final Project project = new Project();
+		project.setId(sc_id);
+		project.setLogger(mLogger);
+		final int minSdk = getMinSdk();
+		final int targetSdk = getTargetSdk();
+		
+		CompilerAsyncTask task = new CompilerAsyncTask(DesignActivity.this);
+		task.setProject(project);
+		task.setLogListener(this);
+		task.setProjectJson(FileUtil.getExternalStorageDir().concat("/.blacklogics/data/".concat(sc_id.concat("/project.json"))));
+		if (FileUtil.isExistFile(jsonLibraryPath)) {
+			task.setLibraryJsonPath(jsonLibraryPath);
+		}
+		task.setScId(sc_id);
+		task.setRecycler(ah);
+		task.setProgressPanel((View) findViewById(R.id.compile_panel), (TextView) findViewById(R.id.compile_status), (Button) findViewById(R.id.compile_cancel));
+		task.setPreBuildAction(new Runnable() {
+			@Override
+			public void run() {
+				prepareProjectForBuild(project, minSdk, targetSdk);
+			}
+		});
+		task.execute(project);
+	}
+	
+	/** CompilerAsyncTask.doInBackground ke start me chalta hai (background thread). */
+	private void prepareProjectForBuild(Project project, int minSdk, int targetSdk) {
 		String projectRoot = FileUtil.getExternalStorageDir() + "/.blacklogics/mysc/" + sc_id;
 		String projectBase = FileUtil.getExternalStorageDir() + "/.blacklogics/data/" + sc_id;
 		String binPath = projectRoot + "/bin";
@@ -1855,8 +1487,6 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 		
 		SystemLogPrinter.start(mLogger);
 		
-		Project project = new Project();
-		project.setId(sc_id);
 		AndroidManifestGenerator freshManifest = new AndroidManifestGenerator();
 		freshManifest.load(this, sc_id);
 		String freshPkgName = freshManifest.getPackageName();
@@ -1873,6 +1503,9 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 		} else if (BuildSettings.SETTING_DEXER_DX.equals(dexer)) {
 			project.getBuildSettings().setDexCompilerType(DexCompilerType.DX);
 		}
+		
+		project.getBuildSettings().setJavaVersion(
+		settings.getValue(BuildSettings.SETTING_JAVA_VERSION, BuildSettings.SETTING_JAVA_VERSION_1_7));
 		
 		File workingDir = new File(projectRoot, "build_temp");
 		if (!workingDir.exists() && !workingDir.mkdirs()) {
@@ -1901,6 +1534,13 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 		List<File> javaFiles = new ArrayList<>();
 		javaFiles.add(new File(projectRoot + "/app/src/main/java/" + pkgName.replace(".", "/") + "/"));
 		javaFiles.add(new File(FileUtil.getExternalStorageDir() + "/.blacklogics/data/" + sc_id + "/files/java/"));
+		// The generated support classes (BlockRuntime, RequestNetwork, BluetoothConnect,
+		// MyFirebaseMessagingService ...) are written into app/src/main/java/com/nexusteam/blacklogics.
+		// That folder was never given to the compiler, so ECJ only compiled the activity package and
+		// every palette block calling BlockRuntime.setColorAttr(...) failed with "cannot find symbol".
+		File supportDir = new File(projectRoot + "/app/src/main/java/com/nexusteam/blacklogics/");
+		javaFiles.add(supportDir);
+		ensureBlockRuntime(supportDir);
 		project.setJavaFiles(javaFiles);
 		
 		project.setManifestFile(new File(projectRoot + "/app/src/main/AndroidManifest.xml"));
@@ -1920,23 +1560,55 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 		}
 		
 		project.setLogger(mLogger);
-		project.setMinSdk(getMinSdk());
+		project.setMinSdk(minSdk);
 		project.setVersionCode(Integer.parseInt(varCode));
-		project.setTargetSdk(getTargetSdk());
+		project.setTargetSdk(targetSdk);
 		
-		CompilerAsyncTask task = new CompilerAsyncTask(DesignActivity.this);
-		task.setProject(project);
-		task.setLogListener(this);
-		task.setProjectJson(FileUtil.getExternalStorageDir().concat("/.blacklogics/data/".concat(sc_id.concat("/project.json"))));
-		if (FileUtil.isExistFile(jsonLibraryPath)) {
-			task.setLibraryJsonPath(jsonLibraryPath);
+	}
+
+	/**
+	 * Makes sure com/nexusteam/blacklogics/BlockRuntime.java is on disk before the compiler runs.
+	 * The palette blocks (setColorAttr / setIntAttr / setBoolAttr / setMenu ...) call it, and a
+	 * project that was created or restored before this file existed had no such class at all.
+	 */
+	private void ensureBlockRuntime(File supportDir) {
+		try {
+			File target = new File(supportDir, "BlockRuntime.java");
+			if (target.isFile() && target.length() > 0) return;
+			if (!supportDir.exists() && !supportDir.mkdirs()) {
+				mLogger.e("ProjectSetup", "Cannot create support dir " + supportDir.getAbsolutePath());
+				return;
+			}
+			java.io.FileWriter writer = null;
+			try {
+				writer = new java.io.FileWriter(target);
+				writer.write(Lx.m());
+				mLogger.d("ProjectSetup", "BlockRuntime.java written to " + supportDir.getAbsolutePath());
+			} finally {
+				if (writer != null) {
+					try { writer.close(); } catch (Exception ignored) {}
+				}
+			}
+		} catch (Throwable t) {
+			mLogger.e("ProjectSetup", "BlockRuntime.java could not be written: " + t.getMessage());
 		}
-		task.setScId(sc_id);
-		task.setRecycler(ah);
-		task.execute(project);
 	}
 	
 	public void _a() {
+	}
+	
+	public void toAABManager() {
+		Intent intent = new Intent(getApplicationContext(),
+		com.nexusteam.sdk.project.aab.ManageAABActivity.class);
+		intent.putExtra("sc_id", sc_id);
+		startActivity(intent);
+	}
+	
+	public void toKeystoreManager() {
+		Intent intent = new Intent(getApplicationContext(),
+		com.nexusteam.sdk.project.keystore.ManageKeystoreActivity.class);
+		intent.putExtra("sc_id", sc_id);
+		startActivity(intent);
 	}
 	
 	public void toAssets() {
@@ -1944,6 +1616,12 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 		intent.setFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
 		intent.putExtra("sc_id", sc_id);
 		startActivity(intent);
+	}
+	
+	public void toMaterialManager() {
+		Intent i = new Intent(getApplicationContext(), MaterialManagerActivity.class);
+		i.putExtra("sc_id", sc_id);
+		startActivity(i);
 	}
 	
 	public void toJava() {
@@ -2005,10 +1683,10 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 	}
 	
 	public void toManageFontActivity() {
-		Intent intent = new Intent(getApplicationContext(), com.nexusteam.blacklogics.font_manager.ManageFontActivity.class);
+		Intent intent = new Intent(getApplicationContext(), com.nexusteam.internal.editor.manage.font.ManageFontActivity.class);
 		intent.setFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
 		intent.putExtra("sc_id", sc_id);
-		startActivity(intent);
+		startActivityForResult(intent, 228);
 	}
 	
 	public void toManageSoundActivity() {
@@ -2034,10 +1712,10 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 	}
 	
 	public void toLibraryManager() {
-		Intent intent = new Intent(getApplicationContext(), LibraryManagerActivity.class);
-		intent.setFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
+		Intent intent = new Intent(getApplicationContext(), com.nexusteam.internal.editor.manage.library.ManageLibraryActivity.class);
+		intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
 		intent.putExtra("sc_id", sc_id);
-		startActivity(intent);
+		startActivityForResult(intent, 10); 
 	}
 	
 	public void toEncryptManager() {
@@ -2055,10 +1733,9 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 	}
 	
 	public void toLogcatViewer() {
-		Intent intent = new Intent(getApplicationContext(), LogcatActivity.class);
-		intent.setFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
-		intent.putExtra("sc_id", sc_id);
-		startActivity(intent);
+		Intent i = new Intent(this, LogcatViewerActivity.class);
+		i.putExtra("package_name", pkgName);
+		startActivity(i);
 	}
 	
 	public void toManifestEditor() {
@@ -2073,7 +1750,7 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 	
 	
 	public void _q(final String _q) {
-		Snackbar snackbar = Snackbar.make(anchor, "Show compile log", Snackbar.LENGTH_LONG);
+		Snackbar snackbar = Snackbar.make(anchor, StringResourceManager.a().a((Context) this, R.string.ui_show_compile_log), Snackbar.LENGTH_LONG);
 		
 		snackbar.setAnchorView(R.id.anchor);
 		
@@ -2092,12 +1769,6 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 	}
 	
 	
-	public boolean _save_view() {
-		
-		return true;
-	}
-	
-	
 	public void _setupTabs() {
 		designAdapterFragmentAdapter =
 		new DesignAdapterFragmentAdapter(getSupportFragmentManager());
@@ -2109,70 +1780,12 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 		customViewPager.setOffscreenPageLimit(2);
 		customViewPager.setCurrentItem(0);
 		
-		tab_layout.addTab(tab_layout.newTab().setText("View"));
-		tab_layout.addTab(tab_layout.newTab().setText("Event"));
-		tab_layout.addTab(tab_layout.newTab().setText("Component"));
+		tab_layout.addTab(tab_layout.newTab().setText(StringResourceManager.a().a((Context) this, R.string.view)));
+		tab_layout.addTab(tab_layout.newTab().setText(StringResourceManager.a().a((Context) this, R.string.ui_event)));
+		tab_layout.addTab(tab_layout.newTab().setText(StringResourceManager.a().a((Context) this, R.string.ui_component)));
 		
 		tab_layout.setupWithViewPager(customViewPager);
 		tab_layout.setInlineLabel(true);
-	}
-	
-	
-	public void _initUI() {
-		WidgetPropertyManager.widgetpropertiesLinearLayout1 = findViewById(R.id.widgetpropertiesLinearLayout1);
-		WidgetPropertyManager.widget_width = findViewById(R.id.widget_width);
-		WidgetPropertyManager.widget_height = findViewById(R.id.widget_height);
-		WidgetPropertyManager.widget_text = findViewById(R.id.text);
-		WidgetPropertyManager.widget_id = findViewById(R.id.widget_id);
-		WidgetPropertyManager.widget_src = findViewById(R.id.widget_src);
-		WidgetPropertyManager.translationX = findViewById(R.id.translationX);
-		WidgetPropertyManager.transY = findViewById(R.id.transY);
-		WidgetPropertyManager.colorText = findViewById(R.id.colorText);
-		WidgetPropertyManager.textSize = findViewById(R.id.textSize);
-		WidgetPropertyManager.textStyle = findViewById(R.id.textStyle);
-		WidgetPropertyManager.Lines = findViewById(R.id.Lines);
-		WidgetPropertyManager.margin = findViewById(R.id.margin);
-		WidgetPropertyManager.padding = findViewById(R.id.padding);
-		WidgetPropertyManager.background = findViewById(R.id.background);
-		WidgetPropertyManager.widget_inject_attributes = findViewById(R.id.widget_inject_attributes);
-		WidgetPropertyManager.gravityLayout = findViewById(R.id.gravityLayout);
-		WidgetPropertyManager.layoutGravity = findViewById(R.id.layoutGravity);
-		WidgetPropertyManager.checkState = findViewById(R.id.checkState);
-		WidgetPropertyManager.switchCheckState = findViewById(R.id.switchCheckState);
-		WidgetPropertyManager.progressStyle = findViewById(R.id.progressStyle);
-		WidgetPropertyManager.widget_scale = findViewById(R.id.widget_scale);
-		WidgetPropertyManager.max_progress = findViewById(R.id.max_progress);
-		WidgetPropertyManager.widget_orientation = findViewById(R.id.widget_orientation);
-		WidgetPropertyManager.widget_convert = findViewById(R.id.widget_convert);
-		WidgetPropertyManager.widget_weight = findViewById(R.id.widget_weight);
-		WidgetPropertyManager.ll_properties = findViewById(R.id.ll_properties);
-		widgetpropertiesLinearLayout1 = findViewById(R.id.widgetpropertiesLinearLayout1);
-		widget_width = findViewById(R.id.widget_width);
-		widget_height = findViewById(R.id.widget_height);
-		widget_text = findViewById(R.id.text);
-		widget_id = findViewById(R.id.widget_id);
-		widget_src = findViewById(R.id.widget_src);
-		translationX = findViewById(R.id.translationX);
-		transY = findViewById(R.id.transY);
-		colorText = findViewById(R.id.colorText);
-		textSize = findViewById(R.id.textSize);
-		textStyle = findViewById(R.id.textStyle);
-		Lines = findViewById(R.id.Lines);
-		margin = findViewById(R.id.margin);
-		padding = findViewById(R.id.padding);
-		background = findViewById(R.id.background);
-		widget_inject_attributes = findViewById(R.id.widget_inject_attributes);
-		gravityLayout = findViewById(R.id.gravityLayout);
-		layoutGravity = findViewById(R.id.layoutGravity);
-		checkState = findViewById(R.id.checkState);
-		switchCheckState = findViewById(R.id.switchCheckState);
-		progressStyle = findViewById(R.id.progressStyle);
-		widget_scale = findViewById(R.id.widget_scale);
-		max_progress = findViewById(R.id.max_progress);
-		widget_orientation = findViewById(R.id.widget_orientation);
-		widget_convert = findViewById(R.id.widget_convert);
-		widget_weight = findViewById(R.id.widget_weight);
-		ll_properties = findViewById(R.id.ll_properties);
 	}
 	
 	
@@ -2183,12 +1796,16 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 		
 	}
 	
-	
 	public void _setupViewPagerListener() {
 		customViewPager.addOnPageChangeListener(new ViewPager.OnPageChangeListener() {
 			@Override
 			public void onPageSelected(int position) {
 				pos = position;
+				try {
+					ViewBuilderFragmentActivity editorFrag =
+					(ViewBuilderFragmentActivity) getFragmentFromViewPager(0);
+					if (editorFrag != null) editorFrag.setPropertyPanelVisible(position == 0);
+				} catch (Throwable ignore) {}
 				
 				if (position == 0) {
 					if (projectFileSelector != null) {
@@ -2223,8 +1840,8 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 		boolean canRedo = false;
 		
 		if (viewFragment != null && viewFragment.viewEditor != null) {
-			canUndo = viewFragment.viewEditor.canUndo();
-			canRedo = viewFragment.viewEditor.canRedo();
+			canUndo = viewFragment.canUndo();
+			canRedo = viewFragment.canRedo();
 		}
 		
 		applyUndoRedoIconState(undoMenuItem, canUndo);
@@ -2242,142 +1859,139 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 		}
 	}
 	
-	
 	public void _setCurrentActivity(final String _activityName) {
 		if (_activityName == null || _activityName.trim().isEmpty()) return;
-		final String act = _activityName.trim();
-		if (act.equals(activityName) && act.equals(defaultAcName)
-		&& layoutName != null && layoutName.equals(defaultLayName)) {
+		
+		String act = _activityName.trim();
+		if (act.endsWith(".java")) act = act.substring(0, act.length() - 5);   // ✅ strip
+		
+		if (act.equals(activityName)
+		&& act.equals(defaultAcName)
+		&& layoutName != null
+		&& layoutName.equals(defaultLayName)) {
 			applyActivitySwitchToFragments(act, layoutName);
 			return;
 		}
 		
 		setCurrentActivityName(act);
-		activityName = act;
+		activityName  = act;
 		defaultAcName = act;
 		
+		// Derive layout from ProjectFileBean / naming convention — single source of truth
 		String linkedLayout = null;
-		for (ActivityBean activity : activityList) {
-			if (activity != null && act.equals(activity.getActivityName())) {
-				activityBean = activity;
-				linkedLayout = activity.getLayoutName();
-				break;
-			}
-		}
-		try {
-			if (linkedLayout == null && complex != null) {
-				linkedLayout = null;
-			}
-		} catch (Throwable ignore) {
-		}
-		if (linkedLayout == null && activityBean != null) {
-			linkedLayout = activityBean.getLayoutName();
+		if (fileBean != null && act.equals(fileBean.getActivityName())) {
+			linkedLayout = fileBean.fileName; // layout name without .xml
 		}
 		if (linkedLayout == null || linkedLayout.isEmpty()) {
-			if ("MainActivity".equalsIgnoreCase(act)) linkedLayout = "main";
-			else {
-				String base = act.endsWith("Activity") ? act.substring(0, act.length() - 8) : act;
+			if ("MainActivity".equalsIgnoreCase(act)) {
+				linkedLayout = "main";
+			} else {
+				String base = act.endsWith("Activity")
+				? act.substring(0, act.length() - 8) : act;
 				if (base.length() > 0) {
-					linkedLayout = Character.toLowerCase(base.charAt(0)) + (base.length() > 1 ? base.substring(1) : "");
+					linkedLayout = Character.toLowerCase(base.charAt(0))
+					+ (base.length() > 1 ? base.substring(1) : "");
 				}
 			}
 		}
 		
-		if (activityBean != null) {
-			activityBean.setActivityName(act);
-			if (linkedLayout != null) activityBean.setLayoutName(linkedLayout);
-		}
-		if (currentActivityBean != null) {
-			currentActivityBean.setActivityName(act);
-			currentActivityBean.setMainActivity("MainActivity".equalsIgnoreCase(act));
-		}
-		if (activityData != null) {
-			activityData.setActivityName(act);
-			if (linkedLayout != null) activityData.setLayoutName(linkedLayout);
-		}
+		// ✅ Bean refresh — ProjectFileBean authoritative
+		String beanLayout = linkedLayout != null ? linkedLayout : "main";
 		try {
-			complex.setActivityName(act);
-		} catch (Throwable ignore) {
-		}
-		try {
-			com.nexusteam.blacklogics.project.ProjectDataHelper.setActivityName(this, act);
-		} catch (Throwable ignore) {
-		}
+			ProjectFileBean _st1 = storedFileBean(beanLayout);
+			fileBean = _st1 != null ? _st1 : ProjectFileBeanFactory.createActivity(
+			beanLayout, 0, false, false, true, false);
+		} catch (Throwable ignore) {}
 		
-		if (activityNameChangeListener != null) {
-			activityNameChangeListener.onActivityNameChanged(act);
-			if (linkedLayout != null) {
-				activityNameChangeListener.onLayoutNameChanged(linkedLayout);
-			}
-		}
+		// keep simple fields in sync
+		activityName = act;
+		if (linkedLayout != null) layoutName = linkedLayout;
 		
+		
+		try { complex.setActivityName(act); } catch (Throwable ignore) {}
+	
 		applyActivitySwitchToFragments(act, linkedLayout);
 		
 		if (projectFileSelector != null) {
 			projectFileSelector.setFileType(0);
-			if (linkedLayout != null) {
-				projectFileSelector.setShownText(linkedLayout);
-			}
+			if (linkedLayout != null) projectFileSelector.setShownText(linkedLayout);
 		}
 	}
 	
 	
 	public void _setCurrentLayout(final String _layoutName) {
 		if (_layoutName == null || _layoutName.trim().isEmpty()) return;
+		
 		String lay = _layoutName.trim();
 		if (lay.endsWith(".xml")) lay = lay.substring(0, lay.length() - 4);
 		final String layout = lay;
 		
-		if (!suppressEditorSave) {
-			saveCurrentEditorLayoutNow();
-		}
+		if (!suppressEditorSave) saveCurrentEditorLayoutNow();
 		setFragmentCustomFlag(false);
 		
 		setCurrentLayoutName(layout);
 		defaultLayName = layoutName = layout;
-		if (activityBean != null) activityBean.setLayoutName(layout);
-		if (activityData != null) activityData.setLayoutName(layout);
+		
+		// keep fields + ProjectFileBean in sync (single source of truth)
+		layoutName = layout;
 		
 		String linkedAct = activityName;
-		for (ActivityBean activity : activityList) {
-			if (activity != null && layout.equals(activity.getLayoutName())) {
-				linkedAct = activity.getActivityName();
-				activityBean = activity;
-				break;
-			}
-		}
-		try {
-			String fromComplex = null;
-			if (fromComplex != null && fromComplex.length() > 0) linkedAct = fromComplex;
-		} catch (Throwable ignore) {
+		if (fileBean != null && layout.equals(fileBean.fileName)) {
+			linkedAct = fileBean.getActivityName();
 		}
 		
 		if (linkedAct != null && !linkedAct.isEmpty() && !linkedAct.equals(activityName)) {
 			activityName = linkedAct;
 			defaultAcName = linkedAct;
 			setCurrentActivityName(linkedAct);
-			try {
-				complex.setActivityName(linkedAct);
-			} catch (Throwable ignore) {
-			}
-			try {
-				com.nexusteam.blacklogics.project.ProjectDataHelper.setActivityName(this, linkedAct);
-			} catch (Throwable ignore) {
-			}
+			try { complex.setActivityName(linkedAct); } catch (Throwable ignore) {}
+			
 		}
 		
-		if (activityNameChangeListener != null) {
-			activityNameChangeListener.onLayoutNameChanged(layout);
-			if (linkedAct != null) {
-				activityNameChangeListener.onActivityNameChanged(linkedAct);
-			}
-		}
+		// ✅ Bean refresh — layout ke saath
+		try {
+			ProjectFileBean _st2 = storedFileBean(layout);
+			fileBean = _st2 != null ? _st2 : ProjectFileBeanFactory.createActivity(
+			layout, 0, false, false, true, false);
+			
+		} catch (Throwable ignore) {}
+		
+		
 		
 		applyActivitySwitchToFragments(linkedAct, layout);
 		
 		if (projectFileSelector != null) {
 			projectFileSelector.setFileType(0);
 			projectFileSelector.setShownText(layout);
+		}
+	}
+	
+	/** One-time: migrate BlockStorage keys (id_event_activity) → lw (id_event). Call once, then delete. */
+	private void migrateBlockStorageToLw() {
+		if (sc_id == null) return;
+		try {
+			ly project = ma.b(sc_id);
+			if (project == null) return;
+			ArrayList<ProjectFileBean> acts = project.a();
+			if (acts == null) return;
+			for (ProjectFileBean bean : acts) {
+				String javaName = bean.getJavaName();
+				if (javaName == null) continue;
+				ArrayList<EventBean> events = ma.a(sc_id).j(javaName);
+				if (events == null) continue;
+				for (EventBean ev : events) {
+					String oldKey = ev.targetId + "_" + ev.eventName + "_" + javaName;
+					ArrayList<BlockBean> old = com.nexusteam.internal.BlockStorage.load(oldKey);
+					if (old != null && !old.isEmpty()) {
+						String newKey = ev.targetId + EventBean.SEPARATOR + ev.eventName;
+						ma.a(sc_id).a(javaName, newKey, old);
+					}
+				}
+			}
+			ma.a(sc_id).d();
+			android.util.Log.d("MIGRATION", "BlockStorage→lw done");
+		} catch (Throwable t) {
+			android.util.Log.e("MIGRATION", "failed", t);
 		}
 	}
 	
@@ -2397,12 +2011,9 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 						if (curLay != null && curLay.endsWith(".xml")) {
 							curLay = curLay.substring(0, curLay.length() - 4);
 						}
-						boolean layoutChanged = wantLay != null
-						&& !wantLay.equals(curLay);
+						boolean layoutChanged = wantLay != null && !wantLay.equals(curLay);
 						boolean activityChanged = actName != null
 						&& !actName.equals(viewFragment.activityName);
-						boolean customModeChanged = false;
-						
 						
 						if (actName != null && !viewFragment.isCustomLayout) {
 							viewFragment.activityName = actName;
@@ -2410,26 +2021,19 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 						if (wantLay != null) {
 							viewFragment.layoutName = wantLay;
 							try {
-								if (viewFragment.viewEditor != null
-								&& viewFragment.viewEditor.idManager != null) {
-									viewFragment.viewEditor.idManager.clearAllIds();
+								if (viewFragment.viewEditor != null) {
+									viewFragment.clearAllIds();
 								}
-							} catch (Throwable ignore) {
-							}
+							} catch (Throwable ignore) {}
 							try {
-								if (viewFragment.viewEditor != null
-								&& viewFragment.viewEditor.tv_view_name != null) {
-									viewFragment.viewEditor.tv_view_name.setText(wantLay + ".xml");
+								if (viewFragment.viewEditor != null) {
+									viewFragment.setViewName(wantLay + ".xml");
 								}
-							} catch (Throwable ignore) {
-							}
+							} catch (Throwable ignore) {}
 						}
 						if (layoutChanged || activityChanged || viewFragment.isCustomLayout) {
 							viewFragment.loadLayout();
-							try {
-								viewFragment.u();
-							} catch (Throwable ignore) {
-							}
+							try { viewFragment.u(); } catch (Throwable ignore) {}
 						}
 					}
 				} catch (Throwable t) {
@@ -2437,24 +2041,22 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 				}
 				
 				try {
-					if (EventFragmentActivity.eventFragmentActivity != null) {
-						EventFragmentActivity.myData = actName != null ? actName : activityName;
-						EventFragmentActivity.eventFragmentActivity.displaySelectedEvents();
+					Fragment f1 = getFragmentFromViewPager(1);
+					if (f1 instanceof com.nexusteam.internal.editor.LogicListFragment
+					&& fileBean != null) {
+						com.nexusteam.internal.editor.LogicListFragment lf =
+						(com.nexusteam.internal.editor.LogicListFragment) f1;
+						lf.setProjectFile(fileBean);
+						lf.refreshEvents();
 					}
-				} catch (Throwable ignore) {
+				} catch (Throwable t) {
+					android.util.Log.w("DesignActivity", "logic fragment refresh", t);
 				}
 				
 				try {
 					notifyComponentListActivityChanged(actName != null ? actName : activityName);
 				} catch (Throwable t) {
 					android.util.Log.w("DesignActivity", "component refresh on switch", t);
-				}
-				
-				try {
-					if (ComponentFragmentActivity.componentFragmentActivity != null) {
-						ComponentFragmentActivity.componentFragmentActivity.refreshUi();
-					}
-				} catch (Throwable ignore) {
 				}
 			}
 		});
@@ -2494,21 +2096,18 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 	@Override
 	protected void onActivityResult(int requestCode, int resultCode, Intent data) {
 		super.onActivityResult(requestCode, resultCode, data);
-
-		// Edit Properties (See All) — apply attributes to selected widget
-		try {
-			if (requestCode == com.nexusteam.blacklogics.sdk.layouteditor.EditPropertiesLauncher.REQ_EDIT_PROPERTIES) {
-				ViewBuilderFragmentActivity vf =
-						(ViewBuilderFragmentActivity) getFragmentFromViewPager(0);
-				if (vf != null && vf.viewEditor != null) {
-					vf.viewEditor.handleEditPropertiesResult(requestCode, resultCode, data);
-				}
-				return;
+		
+		if (requestCode == 231 && resultCode == RESULT_OK) {
+			try {
+				ViewBuilderFragmentActivity editorFrag =
+				(ViewBuilderFragmentActivity) getFragmentFromViewPager(0);
+				if (editorFrag != null) editorFrag.reloadViews();
+			} catch (Throwable t) {
+				android.util.Log.w("DesignActivity", "ManageImage result", t);
 			}
-		} catch (Throwable t) {
-			android.util.Log.w("DesignActivity", "EditProperties result", t);
 		}
-
+		
+		
 		if ((requestCode == 263 || requestCode == 264 || requestCode == 266 || requestCode == 270) && resultCode == RESULT_OK) {
 			try {
 				if (data != null && data.hasExtra("project_file")) {
@@ -2582,19 +2181,16 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 			try {
 				if (ViewBuilderFragmentActivity.instance != null) {
 					try {
-						if (ViewBuilderFragmentActivity.instance.activityConfig != null && sc_id != null) {
-							ViewBuilderFragmentActivity.instance.activityConfig.init(
-							DesignActivity.this, sc_id);
-						}
-					} catch (Throwable ignore) {}
-					try {
-						ViewBuilderFragmentActivity.instance.u();
-					} catch (Throwable ignore) {}
-					try {
 						ViewBuilderFragmentActivity.instance.refreshUI();
 					} catch (Throwable ignore) {}
 					if (ViewBuilderFragmentActivity.instance.viewEditor != null) {
-						ViewBuilderFragmentActivity.instance.viewEditor.syncActivityUiPreview();
+						// preset / activity config changed in ManageView: re-apply stored bean + widgets right now
+						try {
+							ViewBuilderFragmentActivity.instance.refreshFromStore();
+							com.nexusteam.internal.beans.ProjectFileBean _fresh =
+							ViewBuilderFragmentActivity.instance.getProjectFileBean();
+							if (_fresh != null) fileBean = _fresh;
+						} catch (Throwable ignore) {}
 					}
 				}
 			} catch (Throwable ignore) {
@@ -2628,30 +2224,51 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 		}
 	}
 	
+	public com.nexusteam.internal.beans.ProjectFileBean getCurrentFileBean() {
+		return fileBean;
+	}
+	
 	public void switchToProjectFile(com.nexusteam.internal.beans.ProjectFileBean bean) {
 		if (bean == null) return;
+		
+		// ✅ fileBean update FIRST (BaseActivity.fileBean static hai)
+		fileBean = bean;
+		
 		saveCurrentEditorLayoutNow();
 		suppressEditorSave = true;
 		try {
-			if (bean.fileType == 0) {
-				String java = bean.getJavaName();
-				String xml = bean.getXmlName();
-				if (xml != null && xml.endsWith(".xml")) xml = xml.substring(0, xml.length() - 4);
+			if (bean.fileType == ProjectFileBean.PROJECT_FILE_TYPE_ACTIVITY) {
+				String java = bean.getJavaName();          // "MainActivity.java"
+				String xml  = bean.getXmlName();           // "main.xml"
+				if (xml  != null && xml.endsWith(".xml"))   xml  = xml.substring(0, xml.length() - 4);
 				if (java != null && java.endsWith(".java")) java = java.substring(0, java.length() - 5);
+				
 				setFragmentCustomFlag(false);
 				if (java != null && java.length() > 0) _setCurrentActivity(java);
-				if (xml != null && xml.length() > 0) _setCurrentLayout(xml);
-			} else if (bean.fileType == 1 || bean.fileType == 2) {
+				if (xml  != null && xml.length()  > 0) _setCurrentLayout(xml);
+				
+			} else if (bean.fileType == ProjectFileBean.PROJECT_FILE_TYPE_CUSTOM_VIEW
+			|| bean.fileType == ProjectFileBean.PROJECT_FILE_TYPE_DRAWER) {
 				String xml = bean.getXmlName();
 				if (xml == null || xml.isEmpty()) xml = bean.fileName;
 				if (xml != null && xml.endsWith(".xml")) xml = xml.substring(0, xml.length() - 4);
 				setFragmentCustomFlag(true);
-				if (xml != null && xml.length() > 0) {
-					_setCurrentLayoutForCustom(xml);
-				}
+				if (xml != null && xml.length() > 0) _setCurrentLayoutForCustom(xml);
 			}
 		} finally {
 			suppressEditorSave = false;
+		}
+		setFragmentProjectFile(bean);
+		pushBeanToLogicFragment();
+	}
+	
+	private void setFragmentProjectFile(com.nexusteam.internal.beans.ProjectFileBean bean) {
+		try {
+			ViewBuilderFragmentActivity vf =
+			(ViewBuilderFragmentActivity) getFragmentFromViewPager(0);
+			if (vf != null) vf.setProjectFile(bean);
+		} catch (Throwable t) {
+			android.util.Log.e("DesignActivity", "setFragmentProjectFile", t);
 		}
 	}
 	
@@ -2683,12 +2300,8 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 		
 		setCurrentLayoutName(layout);
 		defaultLayName = layoutName = layout;
-		if (activityBean != null) activityBean.setLayoutName(layout);
-		if (activityData != null) activityData.setLayoutName(layout);
+		// layoutName / fileBean already updated
 		
-		if (activityNameChangeListener != null) {
-			activityNameChangeListener.onLayoutNameChanged(layout);
-		}
 		
 		setFragmentCustomFlag(true);
 		applyActivitySwitchToFragments(activityName, layout);
@@ -2700,71 +2313,23 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 		}
 	}
 	
-	public void _generators() {
-	}
 	
 	@Override
 	public void generateJavaCode() {
 		flushDesignBeforeRun();
 	}
 	
-	private void declareWidgetFields(String activityName, StringBuilder javaCode) {
-		Map<String, String> widgets = ViewEditor.getIdsWithClass("all", activityName);
-		for (Map.Entry<String, String> entry : widgets.entrySet()) {
-			String id = entry.getKey();
-			String type = entry.getValue();
-			javaCode.append("    private ").append(type).append(" ").append(id).append(";\n");
-		}
-	}
-	
-	private void initializeWidgetFields(String activityName, StringBuilder javaCode) {
-		Map<String, String> widgets = ViewEditor.getIdsWithClass("all", activityName);
-		for (String id : widgets.keySet()) {
-			javaCode.append("        ").append(id)
-			.append(" = findViewById(R.id.").append(id).append(");\n");
-		}
-	}
 	
 	public String getJavaCode() {
 		SourceCodeGenerator codeGenerator = new SourceCodeGenerator(this, sc_id);
-		return codeGenerator.generateCompleteJavaCode(activityBean.getActivityName(), activityBean.getLayoutName());
+		return codeGenerator.generateCompleteJavaCode(
+		activityName != null ? activityName : "MainActivity",
+		layoutName != null ? layoutName : "main");
 	}
 	
 	public void generateJavaCode(String acName, String layoutName) {
 	}
 	
-	private void bindWidgetEvents(String activityName, StringBuilder javaCode) {
-	}
-	
-	private void initPermissions(StringBuilder javaCode) {
-	}
-	
-	private void initImports(String acName, StringBuilder javaCode) {
-	}
-	
-	private String getInitialValue(String varType) {
-		switch (varType) {
-			case "int":
-			case "byte":
-			case "short":
-			case "long":
-			case "float":
-			case "double":
-			return "0";
-			case "boolean":
-			return "false";
-			case "String":
-			return "\"\"";
-			case "ArrayList<String>":
-			return "new ArrayList<>()";
-			case "ArrayList<Double>":
-			return "new ArrayList<>()";
-			case "HashMap<String, String>":
-			return "new HashMap<>()";
-			default:
-			return "";
-		}
-	}
 	
 	{
 	}
@@ -2773,15 +2338,6 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 	public void _interfaces() {
 	}
 	
-	public interface OnActivityNameChangeListener {
-		void onActivityNameChanged(String newActivityName);
-		
-		void onLayoutNameChanged(String newLayoutName);
-	}
-	
-	public void setOnActivityNameChangeListener(OnActivityNameChangeListener listener) {
-		this.activityNameChangeListener = listener;
-	}
 	
 	public void toAppCompatManager() {
 		Intent intent = new Intent(getApplicationContext(), AppCompatManagerActivity.class);
@@ -2793,9 +2349,18 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 	}
 	
 	
+	/** true while a save started by the Save button is running (a second tap must not start another). */
+	private volatile boolean saving = false;
+
 	public void _loading() {
-		final LoadingDialog loadingDialog = new LoadingDialog(this);
-		loadingDialog.show();
+		if (saving) return;
+		// BadTokenException ("token is not valid; is your activity running?"): the click can arrive after
+		// this activity is already finishing (quick relaunch from the project list, double tap) and
+		// there is no window left to attach the dialog to.
+		if (isFinishing() || isDestroyed()) return;
+		// BaseAppCompatActivity ka loading dialog (wahi jo LogicEditor me dikhta hai).
+		m();
+		saving = true;
 		
 		ExecutorService executor = Executors.newSingleThreadExecutor();
 		final Handler mainHandler = new Handler(Looper.getMainLooper());
@@ -2821,26 +2386,36 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 					@Override
 					public void run() {
 						
-						if (loadingDialog.isShowing()) {
-							loadingDialog.hide();
-						}
+						saving = false;
+						o();
 						
 						if (finalError == null) {
 							TheBlockLogicsUtil.showToast(
 							getApplicationContext(),
-							"Projeto Saved;"
+							StringResourceManager.a().a(DesignActivity.this, R.string.ui_project_saved_2)
 							);
 						} else {
 							TheBlockLogicsUtil.showToast(
 							getApplicationContext(),
-							"Projeto Save Failed: " + finalError.getMessage()
+							StringResourceManager.a().a(DesignActivity.this, R.string.ui_project_save_failed, finalError.getMessage())
 							);
 						}
 					}
 				});
 			}
 		});
+		executor.shutdown();   // the thread used to stay alive after every save
 		
+	}
+	
+	/** Run se pehle sirf editor ka current layout save karta hai. XML/Java extraction ab
+*  CompilerAsyncTask ke "Generating source code..." step (ProjectBuilder) me hota hai. */	
+	private void saveDesignBeforeRun() {
+		try {
+			saveCurrentEditorLayoutNow();
+		} catch (Throwable t) {
+			android.util.Log.e("DesignActivity", "saveDesignBeforeRun: saveLayout failed", t);
+		}
 	}
 	
 	private void flushDesignBeforeRun() {
@@ -2857,8 +2432,24 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 		} catch (Throwable t) {
 			android.util.Log.e("DesignActivity", "flush: extract code failed", t);
 			try {
-				Toast.makeText(this, "Layout export failed: " + t.getMessage(), Toast.LENGTH_LONG).show();
+				Toast.makeText(this, StringResourceManager.a().a((Context) this, R.string.ui_layout_export_failed, t.getMessage()), Toast.LENGTH_LONG).show();
 			} catch (Throwable ignore) {}
+		}
+	}
+	
+	private void pushBeanToLogicFragment() {
+		try {
+			if (designAdapterFragmentAdapter == null) return;
+			Fragment f = getFragmentFromViewPager(1);
+			if (f instanceof com.nexusteam.internal.editor.LogicListFragment
+			&& fileBean != null) {
+				com.nexusteam.internal.editor.LogicListFragment lf =
+				(com.nexusteam.internal.editor.LogicListFragment) f;
+				lf.setProjectFile(fileBean);
+				lf.refreshEvents();
+			}
+		} catch (Throwable t) {
+			android.util.Log.e("DesignActivity", "pushBeanToLogicFragment failed", t);
 		}
 	}
 	

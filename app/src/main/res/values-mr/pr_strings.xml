@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pr_cd_menu">मेनू उघडा</string>
+    <string name="pr_cd_logo">BlackLogics</string>
+    <string name="pr_cd_more">प्रोजेक्ट ऑप्शन्स</string>
+    <string name="pr_new_project">नवीन प्रोजेक्ट</string>
+
+    <string name="pr_search">शोध</string>
+    <string name="pr_search_hint">प्रोजेक्ट्स सर्च करा</string>
+    <string name="pr_sort_by">यानुसार क्रमवारी लावा</string>
+    <string name="pr_sort_newest">नवीन आधी</string>
+    <string name="pr_sort_opened">अलीकडे उघडलेले</string>
+    <string name="pr_sort_name_asc">नाव A ते Z</string>
+    <string name="pr_sort_name_desc">नाव Z ते A</string>
+    <string name="pr_refresh">रिफ्रेश</string>
+
+    <plurals name="pr_projects">
+        <item quantity="one">%1$d प्रकल्प</item>
+        <item quantity="other">%1$d प्रकल्प</item>
+    </plurals>
+    <string name="pr_projects_filtered">%1$d पैकी %2$d प्रकल्प</string>
+
+    <string name="pr_empty_title">अद्याप कोणतेही प्रकल्प नाहीत</string>
+    <string name="pr_empty_msg">सुरुवात करण्यासाठी तुमचा पहिला प्रकल्प तयार करा.</string>
+    <string name="pr_no_results_title">कोणतेही मॅचेस नाहीत</string>
+    <string name="pr_no_results_msg">तुमच्या शोधाशी जुळणारा कोणताही प्रकल्प नाही.</string>
+    <string name="pr_clear_search">शोध स्पष्ट करा</string>
+
+    <string name="pr_open">उघडा</string>
+    <string name="pr_edit">प्रकल्प संपादित करा</string>
+    <string name="pr_settings">प्रकल्पाच्या सेटिंग्ज</string>
+    <string name="pr_copy_package">पॅकेजचे नाव कॉपी करा</string>
+    <string name="pr_details">तपशील</string>
+    <string name="pr_delete">काढून टाका</string>
+    <string name="pr_copied">कॉपी केले</string>
+    <string name="pr_deleted">%1$s काढून टाकले</string>
+    <string name="pr_opened_ago">%1$s उघडले</string>
+    <string name="pr_import_failed">इम्पोर्ट अयशस्वी: %1$s</string>
+
+    <string name="pr_det_project">प्रकल्प</string>
+    <string name="pr_det_app">अॅपचे नाव</string>
+    <string name="pr_det_package">पॅकेज</string>
+    <string name="pr_det_version">आवृत्ती</string>
+    <string name="pr_det_id">प्रकल्पाचा आयडी</string>
+    <string name="pr_det_path">मार्ग</string>
+    <string name="pr_det_size">डिस्कवरील आकार</string>
+    <string name="pr_det_modified">शेवटचा बदल</string>
+    <string name="pr_det_calculating">कॅल्क्युलेट करत आहे…</string>
+    <string name="pr_ok">ठीक आहे</string>
+</resources>

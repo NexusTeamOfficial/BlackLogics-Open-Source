@@ -2,7 +2,6 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
-	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="wrap_content"
 	android:fillViewport="true"
@@ -25,6 +24,7 @@
 			android:layout_marginBottom="4dp"
 			android:text="@string/app_create_new_project_title"
 			android:textSize="12sp"
+			android:textColor="?attr/colorOnSurface"
 			android:textAppearance="?attr/textAppearanceHeadlineSmall"
 			android:focusable="false" />
 		<TextView
@@ -34,6 +34,7 @@
 			android:layout_marginBottom="20dp"
 			android:text="@string/project_setup_subtitle"
 			android:textSize="12sp"
+			android:textColor="?attr/colorOnSurfaceVariant"
 			android:textAppearance="?attr/textAppearanceBodyMedium"
 			android:focusable="false" />
 		<LinearLayout
@@ -92,6 +93,7 @@
 					android:gravity="center_horizontal|center_vertical"
 					android:text="@string/word_type_to_change_icon"
 					android:textSize="12sp"
+					android:textColor="?attr/colorOnSurfaceVariant"
 					android:textAppearance="?attr/textAppearanceLabelSmall"
 					android:focusable="false" />
 			</LinearLayout>
@@ -108,6 +110,7 @@
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
 					android:textSize="12sp"
+					android:textColor="?attr/colorOnSurface"
 					android:inputType="textCapWords"
 					android:textAppearance="?attr/textAppearanceBodyLarge"
 					android:maxLines="1"
@@ -155,6 +158,7 @@
 					android:layout_height="wrap_content"
 					android:text="@string/app_advance_settings_word"
 					android:textSize="12sp"
+					android:textColor="?attr/colorOnSurface"
 					android:layout_weight="1"
 					android:textAppearance="?attr/textAppearanceTitleMedium"
 					android:maxLines="1"
@@ -211,6 +215,7 @@
 						android:gravity="center_horizontal|center_vertical"
 						android:text="@string/word_color_accent"
 						android:textSize="12sp"
+						android:textColor="?attr/colorOnSurfaceVariant"
 						android:textAppearance="?attr/textAppearanceLabelSmall"
 						android:maxLines="1"
 						android:ellipsize="end"
@@ -241,6 +246,7 @@
 						android:gravity="center_horizontal|center_vertical"
 						android:text="@string/word_color_primary"
 						android:textSize="12sp"
+						android:textColor="?attr/colorOnSurfaceVariant"
 						android:textAppearance="?attr/textAppearanceLabelSmall"
 						android:maxLines="1"
 						android:ellipsize="end"
@@ -271,6 +277,7 @@
 						android:gravity="center_horizontal|center_vertical"
 						android:text="@string/word_color_primary_dark"
 						android:textSize="12sp"
+						android:textColor="?attr/colorOnSurfaceVariant"
 						android:textAppearance="?attr/textAppearanceLabelSmall"
 						android:maxLines="1"
 						android:ellipsize="end"
@@ -301,6 +308,7 @@
 						android:gravity="center_horizontal|center_vertical"
 						android:text="@string/word_color_primary_highlight"
 						android:textSize="12sp"
+						android:textColor="?attr/colorOnSurfaceVariant"
 						android:textAppearance="?attr/textAppearanceLabelSmall"
 						android:maxLines="1"
 						android:ellipsize="end"
@@ -330,6 +338,7 @@
 						android:gravity="center_horizontal|center_vertical"
 						android:text="@string/word_color_primary_normal"
 						android:textSize="12sp"
+						android:textColor="?attr/colorOnSurfaceVariant"
 						android:textAppearance="?attr/textAppearanceLabelSmall"
 						android:maxLines="1"
 						android:ellipsize="end"
@@ -383,6 +392,7 @@
 						android:layout_marginBottom="4dp"
 						android:text="@string/project_template_package_name_title"
 						android:textSize="12sp"
+						android:textColor="?attr/colorOnSurfaceVariant"
 						android:textAppearance="?attr/textAppearanceLabelMedium"
 						android:focusable="false" />
 					<com.google.android.material.textfield.TextInputLayout
@@ -395,6 +405,7 @@
 							android:layout_width="match_parent"
 							android:layout_height="wrap_content"
 							android:textSize="12sp"
+							android:textColor="?attr/colorOnSurface"
 							android:inputType="textNoSuggestions"
 							android:textAppearance="?attr/textAppearanceBodyMedium"
 							android:maxLines="1"
@@ -442,6 +453,7 @@
 						android:layout_marginBottom="4dp"
 						android:text="@string/project_name_label"
 						android:textSize="12sp"
+						android:textColor="?attr/colorOnSurfaceVariant"
 						android:textAppearance="?attr/textAppearanceLabelMedium"
 						android:focusable="false" />
 					<com.google.android.material.textfield.TextInputLayout
@@ -454,6 +466,7 @@
 							android:layout_width="match_parent"
 							android:layout_height="wrap_content"
 							android:textSize="12sp"
+							android:textColor="?attr/colorOnSurface"
 							android:textAppearance="?attr/textAppearanceBodyMedium"
 							android:maxLines="1"
 							android:focusable="true"
@@ -513,6 +526,7 @@
 								android:layout_marginBottom="4dp"
 								android:text="@string/word_version_code_label"
 								android:textSize="12sp"
+								android:textColor="?attr/colorOnSurfaceVariant"
 								android:textAppearance="?attr/textAppearanceLabelSmall"
 								android:focusable="false" />
 							<TextView
@@ -524,6 +538,7 @@
 								android:gravity="center_horizontal|center_vertical"
 								android:text="@string/version_code_default"
 								android:textSize="12sp"
+								android:textColor="?attr/colorOnSecondaryContainer"
 								android:paddingStart="12dp"
 								android:paddingEnd="12dp"
 								android:backgroundTint="?attr/colorSecondaryContainer"
@@ -547,6 +562,7 @@
 								android:layout_marginBottom="4dp"
 								android:text="@string/word_version_name_label"
 								android:textSize="12sp"
+								android:textColor="?attr/colorOnSurfaceVariant"
 								android:textAppearance="?attr/textAppearanceLabelSmall"
 								android:focusable="false" />
 							<TextView
@@ -558,6 +574,7 @@
 								android:gravity="center_horizontal|center_vertical"
 								android:text="@string/version_name_default"
 								android:textSize="12sp"
+								android:textColor="?attr/colorOnPrimaryContainer"
 								android:paddingStart="12dp"
 								android:paddingEnd="12dp"
 								android:backgroundTint="?attr/colorPrimaryContainer"

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings for the Material 3 About screen.
+     Merge into res/values/strings.xml (mirror in res/values-*/ if you localise). -->
+<resources>
+    <string name="about_title">BlackLogics વિશે</string>
+    <string name="about_tab_team">ટીમ મેમ્બર્સ</string>
+    <string name="about_tab_changelog">ચેન્જલોગ</string>
+    <string name="about_tab_major">મુખ્ય ફેરફારો</string>
+
+    <string name="about_join_discord">અમારા Discord માં જોડાઓ</string>
+    <string name="about_refresh">રિફ્રેશ</string>
+    <string name="about_copy_invite">Discord ઇન્વાઇટ કોપી કરો</string>
+    <string name="about_updated_on">અપડેટ થયેલ %1$s</string>
+
+    <string name="about_loading_title">ડેટા મેળવી રહ્યા છીએ</string>
+    <string name="about_loading_desc">ચિંતા કરશો નહીં, તેમાં એક સેકન્ડથી વધુ સમય નહીં લાગે…</string>
+    <string name="about_retry">ફરી પ્રયાસ કરો</string>
+    <string name="about_error_fetch">ટીમ ડેટા લોડ થઈ શક્યો નથી. તમારું કનેક્શન તપાસો અને ફરી પ્રયાસ કરો.</string>
+    <string name="about_error_parse">ટીમ ડેટા વાંચી શકાયો નથી. કૃપા કરીને થોડા સમય પછી ફરી પ્રયાસ કરો.</string>
+    <string name="about_offline">સેવ કરેલો ડેટા બતાવી રહ્યા છીએ — સર્વર સુધી પહોંચી શકાયું નથી</string>
+
+    <string name="about_empty_team_title">અત્યાર સુધી કોઈ ટીમ મેમ્બર્સ નથી</string>
+    <string name="about_empty_team_msg">ટીમની વિગતો પબ્લિશ થયા પછી અહીં દેખાશે.</string>
+    <string name="about_empty_changelog_title">આ ફિલ્ટરમાં કંઈ નથી</string>
+    <string name="about_empty_changelog_msg">અલગ ફિલ્ટર અજમાવો અથવા નવો ડેટા લો.</string>
+
+    <string name="about_filter_all">બધા</string>
+    <string name="about_filter_official">ઓફિશિયલ</string>
+    <string name="about_filter_beta">બેટા</string>
+    <string name="about_variant_beta">બેટા</string>
+    <string name="about_variant_official">ઓફિશિયલ</string>
+
+    <string name="about_major_changes">BlackLogics માં મુખ્ય ફેરફારો અહીં દેખાશે.</string>
+    <string name="about_cd_toggle_details">વિગતો ટૉગલ કરો</string>
+    <string name="about_discord_unavailable">Discord ઇન્વાઇટ લિંક હજુ ઉપલબ્ધ નથી</string>
+    <string name="about_invite_copied">Discord ઇન્વાઇટ ક્લિપબોર્ડમાં કોપી થઈ ગઈ છે</string>
+    <string name="about_invite_missing">કોપી કરવા માટે હજુ કોઈ ઇન્વાઇટ લિંક નથી</string>
+</resources>

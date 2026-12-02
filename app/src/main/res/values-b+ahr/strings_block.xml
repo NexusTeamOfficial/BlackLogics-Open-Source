@@ -1,0 +1,1232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Extra palette blocks: label per block, one entry per opcode (bl_spec_<opcode>). -->
+<resources>
+    <!-- Text -->
+    <string name="bl_spec_nbTxtLength" formatted="false">%s ची लांबी</string>
+    <string name="bl_spec_nbTxtTrim" formatted="false">%s चे दोनू बाजूचं स्पेस काढ</string>
+    <string name="bl_spec_nbTxtUpper" formatted="false">%s मोट्ठ्या अक्षरांत</string>
+    <string name="bl_spec_nbTxtLower" formatted="false">%s धाकट्या अक्षरांत</string>
+    <string name="bl_spec_nbTxtReverse" formatted="false">%s उलटं कर</string>
+    <string name="bl_spec_nbTxtFirstChar" formatted="false">%s चं पयलं अक्षर</string>
+    <string name="bl_spec_nbTxtLastChar" formatted="false">%s चं शेवटचं अक्षर</string>
+    <string name="bl_spec_nbTxtIsEmpty" formatted="false">%s रिकामं हाय का</string>
+    <string name="bl_spec_nbTxtIsNumber" formatted="false">%s नंबर हाय का</string>
+    <string name="bl_spec_nbTxtIsAlpha" formatted="false">%s फक्त अक्षरं हायत का</string>
+    <string name="bl_spec_nbTxtDigitCount" formatted="false">%s मधल्या आंकांची गिनती</string>
+    <string name="bl_spec_nbTxtWordCount" formatted="false">%s मधल्या शब्दांची गिनती</string>
+    <string name="bl_spec_nbTxtHash" formatted="false">%s चा हॅश</string>
+    <string name="bl_spec_nbTxtToChars" formatted="false">%s ची अक्षरं</string>
+    <string name="bl_spec_nbTxtCapitalize" formatted="false">%s चं पयलं अक्षर मोट्ठं कर</string>
+    <string name="bl_spec_nbTxtContains" formatted="false">%s मा %s हाय का</string>
+    <string name="bl_spec_nbTxtStartsWith" formatted="false">does %s start with %s</string>
+    <string name="bl_spec_nbTxtEndsWith" formatted="false">does %s end with %s</string>
+    <string name="bl_spec_nbTxtIndexOf" formatted="false">%s ची जागा %s मा</string>
+    <string name="bl_spec_nbTxtLastIndexOf" formatted="false">%s ची शेवटची जागा %s मा</string>
+    <string name="bl_spec_nbTxtEquals" formatted="false">%s आन %s सारखं हाय का</string>
+    <string name="bl_spec_nbTxtEqualsIgnoreCase" formatted="false">%s आन %s केस न घेता सारखं का</string>
+    <string name="bl_spec_nbTxtCompare" formatted="false">%s ची %s शी तुलना</string>
+    <string name="bl_spec_nbTxtReplace" formatted="false">%s मा %s च्या जागी %s</string>
+    <string name="bl_spec_nbTxtReplaceAll" formatted="false">%s मा पॅटर्न %s च्या जागी %s</string>
+    <string name="bl_spec_nbTxtConcat" formatted="false">%s आन %s जोड</string>
+    <string name="bl_spec_nbTxtSubstring" formatted="false">%s चा %s ते %s भाग</string>
+    <string name="bl_spec_nbTxtSplitCount" formatted="false">%s ला %s नी वाटून कती भाग</string>
+    <string name="bl_spec_nbTxtSplitAt" formatted="false">%s चा %s वा भाग %s नी वाटून</string>
+    <string name="bl_spec_nbTxtRepeat" formatted="false">repeat %s for %s times</string>
+    <string name="bl_spec_nbTxtPadLeft" formatted="false">%s डावीकडे %s रुंदीपर्यंत भरा</string>
+    <string name="bl_spec_nbTxtPadRight" formatted="false">%s उजवीकडे %s रुंदीपर्यंत भरा</string>
+    <string name="bl_spec_nbTxtRemoveSpaces" formatted="false">%s मधून सगळं स्पेस काढ</string>
+    <string name="bl_spec_nbTxtKeepDigits" formatted="false">%s मधले फक्त आंक ठेव</string>
+    <string name="bl_spec_nbTxtKeepLetters" formatted="false">%s मधली फक्त अक्षरं ठेव</string>
+    <string name="bl_spec_nbTxtIsEmail" formatted="false">%s बरं ईमेल हाय का</string>
+    <string name="bl_spec_nbTxtIsPhone" formatted="false">%s बरा मोबाइल नंबर हाय का</string>
+    <string name="bl_spec_nbTxtIsUrl" formatted="false">%s बरी लिंक हाय का</string>
+    <!-- Numbers -->
+    <string name="bl_spec_nbNumAbs" formatted="false">%s चं मोट्ठं मोल</string>
+    <string name="bl_spec_nbNumRound" formatted="false">%s ला पूरा आंक कर</string>
+    <string name="bl_spec_nbNumFloor" formatted="false">%s चा सगळ्यात धाकटं पूरा आंक</string>
+    <string name="bl_spec_nbNumCeil" formatted="false">%s चा सगळ्यात मोट्ठा पूरा आंक</string>
+    <string name="bl_spec_nbNumSqrt" formatted="false">%s चं वर्गमूळ</string>
+    <string name="bl_spec_nbNumCbrt" formatted="false">%s चं घनमूळ</string>
+    <string name="bl_spec_nbNumSin" formatted="false">%s चं साइन</string>
+    <string name="bl_spec_nbNumCos" formatted="false">%s चं कोसाइन</string>
+    <string name="bl_spec_nbNumTan" formatted="false">%s चं टॅन</string>
+    <string name="bl_spec_nbNumAsin" formatted="false">%s चं आर्क साइन</string>
+    <string name="bl_spec_nbNumAcos" formatted="false">%s चं आर्क कोसाइन</string>
+    <string name="bl_spec_nbNumAtan" formatted="false">%s चं आर्क टॅन</string>
+    <string name="bl_spec_nbNumLog" formatted="false">%s चा नैसर्गिक लॉग</string>
+    <string name="bl_spec_nbNumLog10" formatted="false">%s चा लॉग 10 आधार</string>
+    <string name="bl_spec_nbNumExp" formatted="false">e चा घात %s</string>
+    <string name="bl_spec_nbNumSignum" formatted="false">%s ची खूण</string>
+    <string name="bl_spec_nbNumToRadians" formatted="false">%s अंश रेडियनमा</string>
+    <string name="bl_spec_nbNumToDegrees" formatted="false">%s रेडियन अंशात</string>
+    <string name="bl_spec_nbNumIsEven" formatted="false">%s सम हाय का</string>
+    <string name="bl_spec_nbNumIsOdd" formatted="false">%s विषम हाय का</string>
+    <string name="bl_spec_nbNumIsPositive" formatted="false">%s धन हाय का</string>
+    <string name="bl_spec_nbNumIsNegative" formatted="false">%s ऋण हाय का</string>
+    <string name="bl_spec_nbNumIsZero" formatted="false">%s शून्य हाय का</string>
+    <string name="bl_spec_nbNumDigitCount" formatted="false">%s च्या आंकांची गिनती</string>
+    <string name="bl_spec_nbNumReverseDigits" formatted="false">%s चे आंक उलटे कर</string>
+    <string name="bl_spec_nbNumFactorial" formatted="false">%s चा फॅक्टोरियल</string>
+    <string name="bl_spec_nbNumSumDigits" formatted="false">%s च्या आंकांची बेरीज</string>
+    <string name="bl_spec_nbNumPow" formatted="false">%s चा घात %s</string>
+    <string name="bl_spec_nbNumMin" formatted="false">%s आन %s मदलो धाकटं</string>
+    <string name="bl_spec_nbNumMax" formatted="false">%s आन %s मदलो मोट्ठा</string>
+    <string name="bl_spec_nbNumHypot" formatted="false">%s आन %s चा कर्ण</string>
+    <string name="bl_spec_nbNumFloorMod" formatted="false">%s ला %s नी भागून उरलेलं</string>
+    <string name="bl_spec_nbNumPercentOf" formatted="false">%s चे %s टक्के</string>
+    <string name="bl_spec_nbNumClamp" formatted="false">keep %s between %s and %s</string>
+    <string name="bl_spec_nbNumGcd" formatted="false">%s आन %s चा म.सा.वि.</string>
+    <string name="bl_spec_nbNumLcm" formatted="false">%s आन %s चा ल.सा.वि.</string>
+    <string name="bl_spec_nbNumAverage" formatted="false">%s आन %s ची सरासरी</string>
+    <string name="bl_spec_nbNumSumOfRange" formatted="false">%s ते %s पर्यंतची बेरीज</string>
+    <string name="bl_spec_nbNumRandomBetween" formatted="false">%s आन %s मा रॅंडम नंबर</string>
+    <string name="bl_spec_nbNumCompare" formatted="false">%s ची %s शी तुलना</string>
+    <!-- List & Map -->
+    <string name="bl_spec_nbListSize" formatted="false">%s चा आकार</string>
+    <string name="bl_spec_nbListIsEmpty" formatted="false">%s रिकामी हाय का</string>
+    <string name="bl_spec_nbListAdd" formatted="false">%s मा %s घाला</string>
+    <string name="bl_spec_nbListAddAt" formatted="false">%s मा %s जागी %s घाला</string>
+    <string name="bl_spec_nbListRemove" formatted="false">%s मधून %s काढ</string>
+    <string name="bl_spec_nbListRemoveAt" formatted="false">%s चा %s वा आयटम काढ</string>
+    <string name="bl_spec_nbListGet" formatted="false">%s चा %s वा आयटम</string>
+    <string name="bl_spec_nbListSet" formatted="false">%s चा %s आयटम %s कर</string>
+    <string name="bl_spec_nbListClear" formatted="false">%s रिकामी कर</string>
+    <string name="bl_spec_nbListContains" formatted="false">%s मा %s हाय का</string>
+    <string name="bl_spec_nbListIndexOf" formatted="false">%s ची जागा %s मा</string>
+    <string name="bl_spec_nbListFirst" formatted="false">%s चा पयला आयटम</string>
+    <string name="bl_spec_nbListLast" formatted="false">%s चा शेवटचा आयटम</string>
+    <string name="bl_spec_nbListSub" formatted="false">%s चे %s ते %s आयटम</string>
+    <string name="bl_spec_nbListSort" formatted="false">%s क्रमाने लावा</string>
+    <string name="bl_spec_nbListReverse" formatted="false">%s उलटं कर</string>
+    <string name="bl_spec_nbListShuffle" formatted="false">%s मिसळा</string>
+    <string name="bl_spec_nbListMax" formatted="false">%s चा सगळ्यात मोट्ठा आयटम</string>
+    <string name="bl_spec_nbListMin" formatted="false">%s चा सगळ्यात धाकटं आयटम</string>
+    <string name="bl_spec_nbListJoin" formatted="false">join %s with %s</string>
+    <string name="bl_spec_nbListAddAll" formatted="false">%s चे सगळं %s मा घाला</string>
+    <string name="bl_spec_nbListToArray" formatted="false">%s चे आयटम अ‍ॅरेमा</string>
+    <string name="bl_spec_nbListSum" formatted="false">%s मधल्या नंबरांची बेरीज</string>
+    <string name="bl_spec_nbListAvg" formatted="false">%s मधल्या नंबरांची सरासरी</string>
+    <string name="bl_spec_nbListDistinct" formatted="false">%s मधून डुप्लिकेट काढ</string>
+    <string name="bl_spec_nbListCountOf" formatted="false">%s मा %s कती वेळा</string>
+    <string name="bl_spec_nbMapPut" formatted="false">%s मा %s = %s घाला</string>
+    <string name="bl_spec_nbMapGet" formatted="false">%s ची व्हॅल्यू %s मा</string>
+    <string name="bl_spec_nbMapRemove" formatted="false">%s मधून %s काढ</string>
+    <string name="bl_spec_nbMapContainsKey" formatted="false">%s मा %s किल्ली हाय का</string>
+    <string name="bl_spec_nbMapContainsValue" formatted="false">%s मा %s व्हॅल्यू हाय का</string>
+    <string name="bl_spec_nbMapSize" formatted="false">%s चा आकार</string>
+    <string name="bl_spec_nbMapKeys" formatted="false">%s च्या किल्ल्यो</string>
+    <string name="bl_spec_nbMapValues" formatted="false">%s च्या व्हॅल्यू</string>
+    <string name="bl_spec_nbMapClear" formatted="false">%s रिकामं कर</string>
+    <string name="bl_spec_nbMapIsEmpty" formatted="false">%s रिकामं हाय का</string>
+    <string name="bl_spec_nbMapGetOrDefault" formatted="false">%s ची व्हॅल्यू %s मा किंवा %s</string>
+    <string name="bl_spec_nbMapPutAll" formatted="false">%s च्या सगळ्या किल्ल्यो %s मा</string>
+    <!-- Time & File -->
+    <string name="bl_spec_nbTimeNow" formatted="false">आत्ताची वेळ मिलिसेकंदात</string>
+    <string name="bl_spec_nbTimeNowSeconds" formatted="false">आत्ताची वेळ सेकंदात</string>
+    <string name="bl_spec_nbTimeFormat" formatted="false">आजची तारीख %s फॉरमॅटमा</string>
+    <string name="bl_spec_nbTimeFormatMillis" formatted="false">time %s as %s</string>
+    <string name="bl_spec_nbTimeYear" formatted="false">आत्ताचं वर्ष</string>
+    <string name="bl_spec_nbTimeMonth" formatted="false">आत्ताचा महिना नंबर</string>
+    <string name="bl_spec_nbTimeDay" formatted="false">आत्ताची तारीख</string>
+    <string name="bl_spec_nbTimeHour" formatted="false">आत्ताचा तास</string>
+    <string name="bl_spec_nbTimeMinute" formatted="false">आत्ताचा मिनिट</string>
+    <string name="bl_spec_nbTimeSecond" formatted="false">आत्ताचा सेकंद</string>
+    <string name="bl_spec_nbTimeDayOfWeek" formatted="false">आठवड्याचा दिवस नंबर</string>
+    <string name="bl_spec_nbTimeAddDays" formatted="false">वेळ %s मा %s दिवस जोड</string>
+    <string name="bl_spec_nbTimeAddHours" formatted="false">वेळ %s मा %s तास जोड</string>
+    <string name="bl_spec_nbTimeAddMinutes" formatted="false">वेळ %s मा %s मिनिटं जोड</string>
+    <string name="bl_spec_nbTimeDiffDays" formatted="false">%s आन %s मधले दिवस</string>
+    <string name="bl_spec_nbTimeDiffHours" formatted="false">%s आन %s मधले तास</string>
+    <string name="bl_spec_nbTimeIsToday" formatted="false">%s आज हाय का</string>
+    <string name="bl_spec_nbTimeFileRead" formatted="false">फाइल %s चो मजकूर</string>
+    <string name="bl_spec_nbTimeFileWrite" formatted="false">%s फाइल %s मा लिहा</string>
+    <string name="bl_spec_nbFileExists" formatted="false">फाइल %s हाय का</string>
+    <string name="bl_spec_nbFileDelete" formatted="false">फाइल %s काढ</string>
+    <string name="bl_spec_nbFileRename" formatted="false">फाइल %s चं नाव %s कर</string>
+    <string name="bl_spec_nbFileSize" formatted="false">फाइल %s चा आकार</string>
+    <string name="bl_spec_nbFileMkdirs" formatted="false">फोल्डर %s बनवा</string>
+    <string name="bl_spec_nbFileList" formatted="false">%s मधल्या फाइलो</string>
+    <string name="bl_spec_nbFileName" formatted="false">%s चं फाइल नाव</string>
+    <string name="bl_spec_nbFilePathParent" formatted="false">%s चं फोल्डर</string>
+    <string name="bl_spec_nbFileExt" formatted="false">%s चा एक्स्टेंशन</string>
+    <string name="bl_spec_nbFileCopy" formatted="false">फाइल %s ची %s मा कॉपी कर</string>
+    <string name="bl_spec_nbFileIsFolder" formatted="false">%s फोल्डर हाय का</string>
+    <!-- Device & UI -->
+    <string name="bl_spec_nbDevToast" formatted="false">%s मा टोस्ट %s दाखव</string>
+    <string name="bl_spec_nbDevCopy" formatted="false">%s नी %s कॉपी कर</string>
+    <string name="bl_spec_nbDevPaste" formatted="false">%s चो क्लिपबोर्ड मजकूर</string>
+    <string name="bl_spec_nbDevVibrate" formatted="false">%s ला %s मिलिसेकंद कंपवा</string>
+    <string name="bl_spec_nbDevShare" formatted="false">%s मधून %s शेअर कर %s नावाने</string>
+    <string name="bl_spec_nbDevOpenUrl" formatted="false">%s मधून लिंक %s उघडा</string>
+    <string name="bl_spec_nbDevDial" formatted="false">%s मधून %s वर कॉल कर</string>
+    <string name="bl_spec_nbDevScreenWidth" formatted="false">%s ची स्क्रीन रुंदी</string>
+    <string name="bl_spec_nbDevScreenHeight" formatted="false">%s ची स्क्रीन उंची</string>
+    <string name="bl_spec_nbDevDensity" formatted="false">%s ची स्क्रीन डेन्सिटी</string>
+    <string name="bl_spec_nbDevDpToPx" formatted="false">%s dp %s च्या पिक्सेलमा</string>
+    <string name="bl_spec_nbDevPxToDp" formatted="false">%s पिक्सेल %s च्या dp मा</string>
+    <string name="bl_spec_nbDevLocale" formatted="false">डिव्हाइसची भाषा</string>
+    <string name="bl_spec_nbDevSdk" formatted="false">अँड्रॉइड एसडीके व्हर्जन</string>
+    <string name="bl_spec_nbDevModel" formatted="false">डिव्हाइस मॉडेल</string>
+    <string name="bl_spec_nbDevBrand" formatted="false">डिव्हाइस ब्रँड</string>
+    <string name="bl_spec_nbDevIsOnline" formatted="false">%s इंटरनेटावर हाय का</string>
+    <string name="bl_spec_nbDevIsWifi" formatted="false">%s वायफायवर हाय का</string>
+    <string name="bl_spec_nbDevBattery" formatted="false">%s ची बॅटरी टक्केवारी</string>
+    <string name="bl_spec_nbDevUptime" formatted="false">डिव्हाइस अपटाइम मिलिसेकंदात</string>
+    <string name="bl_spec_nbDevRandomString" formatted="false">रॅंडम युनिक आयडी</string>
+    <string name="bl_spec_nbDevKeyboardHide" formatted="false">%s मा %s चो कीबोर्ड लपव</string>
+    <string name="bl_spec_nbDevRunOnUi" formatted="false">%s वर %s यूआय मा चलवा</string>
+    <string name="bl_spec_nbDevDelay" formatted="false">run %s after %s ms</string>
+    <string name="bl_spec_nbUiVisible" formatted="false">%s दाखव</string>
+    <string name="bl_spec_nbUiGone" formatted="false">%s लपव</string>
+    <string name="bl_spec_nbUiToggle" formatted="false">%s दाखव/लपव</string>
+    <string name="bl_spec_nbUiEnabled" formatted="false">set %s enabled %b</string>
+    <string name="bl_spec_nbUiAlpha" formatted="false">%s ची पारदर्शकता %s</string>
+    <string name="bl_spec_nbUiBgColor" formatted="false">%s चो बॅकग्राउंड %s</string>
+    <string name="bl_spec_nbUiTextColor" formatted="false">%s चो मजकूर रंग %s</string>
+    <string name="bl_spec_nbUiTextSize" formatted="false">%s चो मजकूर आकार %s</string>
+    <string name="bl_spec_nbUiPadding" formatted="false">%s चं पॅडिंग</string>
+    <string name="bl_spec_nbUiRotation" formatted="false">rotate %s by %s</string>
+    <string name="bl_spec_nbUiScaleX" formatted="false">%s ची रुंदी स्केल %s</string>
+    <string name="bl_spec_nbUiScaleY" formatted="false">%s ची उंची स्केल %s</string>
+    <string name="bl_spec_nbUiTranslationX" formatted="false">move %s right by %s</string>
+    <string name="bl_spec_nbUiTranslationY" formatted="false">move %s down by %s</string>
+    <string name="bl_spec_nbUiRequestFocus" formatted="false">%s वर फोकस कर</string>
+    <string name="bl_spec_nbUiPerformClick" formatted="false">%s वर क्लिक कर</string>
+    <string name="bl_spec_nbUiInvalidate" formatted="false">%s परत काढ</string>
+    <string name="bl_spec_nbUiRemove" formatted="false">%s त्याच्या पॅरेंटमधून काढ</string>
+    <string name="bl_spec_nbUiIsVisible" formatted="false">%s दिसत का</string>
+    <string name="bl_spec_nbUiGetWidth" formatted="false">%s ची रुंदी</string>
+    <string name="bl_spec_nbUiGetHeight" formatted="false">%s ची उंची</string>
+    <string name="bl_spec_nbUiSetHint" formatted="false">%s चो हिंट %s</string>
+    <string name="bl_spec_nbUiSetError" formatted="false">%s वर एरर %s</string>
+    <string name="bl_spec_nbUiClearError" formatted="false">%s चा एरर काढ</string>
+    <string name="bl_spec_nbUiGetText" formatted="false">%s चो मजकूर</string>
+    <string name="bl_spec_nbUiSetText" formatted="false">%s वर मजकूर %s लावा</string>
+    <string name="bl_spec_nbUiScrollTo" formatted="false">scroll %s to %s</string>
+    <!-- Convert & Logic -->
+    <string name="bl_spec_nbCvToInt" formatted="false">%s ला पूर्णांक कर</string>
+    <string name="bl_spec_nbCvToDouble" formatted="false">%s ला दशांश नंबर कर</string>
+    <string name="bl_spec_nbCvToString" formatted="false">%s ला मजकूर कर</string>
+    <string name="bl_spec_nbCvToBool" formatted="false">%s ला बरं/चूक कर</string>
+    <string name="bl_spec_nbCvToHex" formatted="false">%s हेक्समा</string>
+    <string name="bl_spec_nbCvFromHex" formatted="false">हेक्स %s ला नंबर कर</string>
+    <string name="bl_spec_nbCvToBinary" formatted="false">%s बायनरीमा</string>
+    <string name="bl_spec_nbCvBase64Encode" formatted="false">%s चं बेस64</string>
+    <string name="bl_spec_nbCvBase64Decode" formatted="false">बेस64 %s चो मजकूर</string>
+    <string name="bl_spec_nbCvUrlEncode" formatted="false">%s यूआरएल एनकोड कर</string>
+    <string name="bl_spec_nbCvUrlDecode" formatted="false">%s यूआरएल डिकोड कर</string>
+    <string name="bl_spec_nbCvMd5" formatted="false">%s चा md5</string>
+    <string name="bl_spec_nbCvSha1" formatted="false">%s चा sha1</string>
+    <string name="bl_spec_nbCvSha256" formatted="false">%s चा sha256</string>
+    <string name="bl_spec_nbCvFormatNumber" formatted="false">%s formatted as %s</string>
+    <string name="bl_spec_nbCvFormatCurrency" formatted="false">%s पैशांच्या रूपात</string>
+    <string name="bl_spec_nbCvRound2" formatted="false">%s दोन दशांशांपर्यंत</string>
+    <string name="bl_spec_nbCvIsNull" formatted="false">%s null हाय का</string>
+    <string name="bl_spec_nbCvDefaultIfNull" formatted="false">%s किंवा रिकामं असल्यास %s</string>
+    <string name="bl_spec_nbCvJsonGet" formatted="false">जेसन %s मा %s</string>
+    <string name="bl_spec_nbCvJsonPut" formatted="false">जेसन %s मा %s = %s</string>
+    <string name="bl_spec_nbCvJsonArraySize" formatted="false">जेसन %s चे आयटम</string>
+    <string name="bl_spec_nbCvJsonArrayItem" formatted="false">जेसन %s चा %s आयटम</string>
+    <string name="bl_spec_nbCvRandomColor" formatted="false">रॅंडम रंग</string>
+    <string name="bl_spec_nbCvColorToHex" formatted="false">रंग %s हेक्समा</string>
+    <string name="bl_spec_nbCvHexToColor" formatted="false">%s चा रंग नंबर</string>
+    <string name="bl_spec_nbCvAlphaOfColor" formatted="false">रंग %s ची पारदर्शकता</string>
+    <string name="bl_spec_nbCvRedOfColor" formatted="false">रंग %s चो लाल</string>
+    <string name="bl_spec_nbCvGreenOfColor" formatted="false">रंग %s चो हिरवा</string>
+    <string name="bl_spec_nbCvBlueOfColor" formatted="false">रंग %s चो निळा</string>
+    <string name="bl_spec_nbCvRandomPick" formatted="false">randomPick %s a %s b %s c</string>
+    <string name="bl_spec_nbCvTernary" formatted="false">जर %s तर %s न्हायतर %s</string>
+    <string name="bl_spec_nbCvCoalesce" formatted="false">firstNonNull %s first %s second %s third</string>
+    <string name="bl_spec_nbCvAnd" formatted="false">%s आन %s</string>
+    <string name="bl_spec_nbCvOr" formatted="false">%s किंवा %s</string>
+    <string name="bl_spec_nbCvNot" formatted="false">%s न्हाय</string>
+    <string name="bl_spec_nbCvBetween" formatted="false">%s between %s and %s</string>
+    <string name="bl_spec_nbCvInList" formatted="false">is %s in %s a %s b %s c</string>
+    <string name="bl_spec_nbCvDefaultNumber" formatted="false">%s किंवा रिकामं असल्यास %s</string>
+    <string name="bl_spec_nbCvSafeDivide" formatted="false">%s ला %s नी भाग (शून्यावर 0)</string>
+    <string name="bl_spec_nbCvCounter" formatted="false">%s चा काउंटर</string>
+    <string name="bl_spec_nbCvIncrementCounter" formatted="false">काउंटर %s वाढवा</string>
+    <string name="bl_spec_nbCvResetCounter" formatted="false">काउंटर %s रीसेट कर</string>
+    <string name="bl_spec_nbCvSavePref" formatted="false">%s प्रेफ्स %s मा %s नावाने ठेव</string>
+    <string name="bl_spec_nbCvReadPref" formatted="false">%s ची प्रेफ %s किंवा %s</string>
+    <string name="bl_spec_nbCvClearPrefs" formatted="false">%s च्या सगळ्या प्रेफ्स काढ</string>
+    <string name="bl_spec_nbCvStartActivity" formatted="false">%s मधून %s उघडा %s मा</string>
+    <string name="bl_spec_nbCvFinish" formatted="false">स्क्रीन %s बंद कर</string>
+    <string name="bl_spec_nbCvRestart" formatted="false">स्क्रीन %s परत उघडा</string>
+    <string name="bl_spec_nbCvSetTitle" formatted="false">%s चं टायटल %s</string>
+    <string name="bl_spec_nbCvDialogOk" formatted="false">%m.activity alertDialog %s title %s message %s button</string>
+    <string name="bl_spec_nbCvSnackbar" formatted="false">%s वर स्नॅकबार %s</string>
+    <string name="bl_spec_nbCvWebOpen" formatted="false">वेब %s मा %s उघडा</string>
+    <string name="bl_spec_nbCvWebReload" formatted="false">वेब %s रीलोड कर</string>
+    <string name="bl_spec_nbCvWebBack" formatted="false">वेब %s मागे जा</string>
+    <string name="bl_spec_nbCvMediaPlay" formatted="false">%s सुरू कर</string>
+    <string name="bl_spec_nbCvMediaPause" formatted="false">%s थांबवा</string>
+    <string name="bl_spec_nbCvMediaStop" formatted="false">%s बंद कर</string>
+    <!-- Number tools -->
+    <string name="bl_spec_nbNxMedian" formatted="false">median %s a %s b %s c</string>
+    <string name="bl_spec_nbNxStdDev" formatted="false">spread %s a %s b %s c</string>
+    <string name="bl_spec_nbNxVariance" formatted="false">variance %s a %s b %s c</string>
+    <string name="bl_spec_nbNxSum3" formatted="false">sum %s a %s b %s c</string>
+    <string name="bl_spec_nbNxProduct3" formatted="false">product %s a %s b %s c</string>
+    <string name="bl_spec_nbNxPercentChange" formatted="false">%s ते %s पर्यंत %s मा टक्के बदल</string>
+    <string name="bl_spec_nbNxRatio" formatted="false">%s ला %s नी भाग</string>
+    <string name="bl_spec_nbNxRemainder" formatted="false">%s ला %s नी भागून उरलेलं</string>
+    <string name="bl_spec_nbNxIsMultiple" formatted="false">is %s a multiple of %s</string>
+    <string name="bl_spec_nbNxNextMultiple" formatted="false">%s नंतर %s चो पुढचो पट %s</string>
+    <string name="bl_spec_nbNxRoundUpTo" formatted="false">round %s up to %s steps of %s</string>
+    <string name="bl_spec_nbNxClampPercent" formatted="false">%s 0 ते 100 मा ठेव</string>
+    <string name="bl_spec_nbNxFormatBytes" formatted="false">%s केबी एमबी जीबी मा</string>
+    <string name="bl_spec_nbNxFormatTimeAgo" formatted="false">%s कती वेळापयली</string>
+    <string name="bl_spec_nbNxFormatDuration" formatted="false">%s मिनिट:सेकंद मा</string>
+    <string name="bl_spec_nbNxPow10" formatted="false">10 चा घात %s</string>
+    <string name="bl_spec_nbNxDigitAt" formatted="false">%s चा %s आंक</string>
+    <string name="bl_spec_nbNxSumToN" formatted="false">1 ते %s पर्यंत बेरीज</string>
+    <string name="bl_spec_nbNxIsPrime" formatted="false">%s मूळ हाय का</string>
+    <string name="bl_spec_nbNxNextPrime" formatted="false">%s नंतर पुढचं मूळ</string>
+    <string name="bl_spec_nbNxFibonacci" formatted="false">फिबोनाची नंबर %s</string>
+    <string name="bl_spec_nbNxGcd3" formatted="false">gcd %s a %s b %s c</string>
+    <string name="bl_spec_nbNxDegreesToCompass" formatted="false">%s अंशांची दिशा</string>
+    <string name="bl_spec_nbNxMapRange" formatted="false">map %s from %s-%s to %s-%s</string>
+    <string name="bl_spec_nbNxIsBetween" formatted="false">is %s strictly between %s and %s</string>
+    <string name="bl_spec_nbNxMinOf3" formatted="false">smallest %s a %s b %s c</string>
+    <string name="bl_spec_nbNxMaxOf3" formatted="false">biggest %s a %s b %s c</string>
+    <string name="bl_spec_nbNxAbsDiff" formatted="false">%s आन %s मधलो फरक</string>
+    <string name="bl_spec_nbNxSign" formatted="false">%s ची खूण</string>
+    <string name="bl_spec_nbNxZeroPad" formatted="false">%s padded with zeros to %s</string>
+    <string name="bl_spec_nbNxToWords" formatted="false">%s शब्दांत</string>
+    <string name="bl_spec_nbNxOrdinal" formatted="false">%s क्रमवाचक रूपात</string>
+    <string name="bl_spec_nbNxStep" formatted="false">%s stepping by %s from %s</string>
+    <string name="bl_spec_nbNxSumEvenTo" formatted="false">%s पर्यंत सम संख्यांची बेरीज</string>
+    <string name="bl_spec_nbNxSumOddTo" formatted="false">%s पर्यंत विषम संख्यांची बेरीज</string>
+    <string name="bl_spec_nbNxCountDivisors" formatted="false">%s चे विभाजक</string>
+    <string name="bl_spec_nbNxSumDivisors" formatted="false">%s च्या विभाजकांची बेरीज</string>
+    <string name="bl_spec_nbNxIsPerfectSquare" formatted="false">%s पूर्ण वर्ग हाय का</string>
+    <string name="bl_spec_nbNxSqrtInt" formatted="false">%s चं पूर्णांक वर्गमूळ</string>
+    <!-- Intent -->
+    <string name="bl_spec_nbInStart" formatted="false">%m.activity startActivity %m.intent</string>
+    <string name="bl_spec_nbInStartForResult" formatted="false">%m.activity startForResult %m.intent code %d</string>
+    <string name="bl_spec_nbInNew" formatted="false">newIntent %m.activity to %s</string>
+    <string name="bl_spec_nbInPutExtra" formatted="false">%m.intent putExtra %s = %s</string>
+    <string name="bl_spec_nbInGetExtra" formatted="false">%m.intent getStringExtra %s</string>
+    <string name="bl_spec_nbInGetExtraInt" formatted="false">%m.intent getIntExtra %s</string>
+    <string name="bl_spec_nbInHasExtra" formatted="false">%m.intent hasExtra %s</string>
+    <string name="bl_spec_nbInSetAction" formatted="false">%m.intent setAction %m.intentAction</string>
+    <string name="bl_spec_nbInSetFlags" formatted="false">%m.intent setFlags %m.intentFlags</string>
+    <string name="bl_spec_nbInSetType" formatted="false">%m.intent setType %s</string>
+    <string name="bl_spec_nbInShare" formatted="false">%m.activity share %m.intent as %s</string>
+    <string name="bl_spec_nbInOpenLink" formatted="false">%m.activity openLink %s</string>
+    <string name="bl_spec_nbInDial" formatted="false">%m.activity dial %s</string>
+    <string name="bl_spec_nbInPickImage" formatted="false">%m.activity pickImage code %d</string>
+    <string name="bl_spec_nbInCapture" formatted="false">%m.activity capturePhoto code %d</string>
+    <string name="bl_spec_nbInFinishWith" formatted="false">%m.activity finishWithResult %d code</string>
+    <!-- Firebase Auth -->
+    <string name="bl_spec_nbFaSignIn" formatted="false">sign in %m.firebaseauth with %s and %s</string>
+    <string name="bl_spec_nbFaSignUp" formatted="false">create user in %m.firebaseauth with %s and %s</string>
+    <string name="bl_spec_nbFaSignOut" formatted="false">%m.firebaseauth मधून साइन आउट</string>
+    <string name="bl_spec_nbFaEmail" formatted="false">%m.firebaseauth चो साइन इन ईमेल</string>
+    <string name="bl_spec_nbFaUid" formatted="false">%m.firebaseauth चो युजर आयडी</string>
+    <string name="bl_spec_nbFaIsSignedIn" formatted="false">%m.firebaseauth साइन इन हाय का</string>
+    <string name="bl_spec_nbFaResetPassword" formatted="false">%m.firebaseauth मा %s चो पासवर्ड रीसेट</string>
+    <string name="bl_spec_nbFaDisplayName" formatted="false">%m.firebaseauth मा नाव %s</string>
+    <string name="bl_spec_nbFaDeleteUser" formatted="false">%m.firebaseauth चो युजर काढ</string>
+    <string name="bl_spec_nbFaUpdatePassword" formatted="false">%m.firebaseauth पासवर्ड बदल %s</string>
+    <string name="bl_spec_nbFaUpdateEmail" formatted="false">%m.firebaseauth ईमेल बदल %s</string>
+    <string name="bl_spec_nbFaVerifyEmail" formatted="false">%m.firebaseauth ईमेल व्हेरिफाय पाठव</string>
+    <string name="bl_spec_nbFaEmailVerified" formatted="false">%m.firebaseauth ईमेल व्हेरिफाइड हाय का</string>
+    <string name="bl_spec_nbFaProvider" formatted="false">%m.firebaseauth प्रोव्हायडर</string>
+    <string name="bl_spec_nbFaReload" formatted="false">%m.firebaseauth युजर रीलोड</string>
+    <!-- Firebase Database -->
+    <string name="bl_spec_nbFdSave" formatted="false">in %m.firebase save %s at %s</string>
+    <string name="bl_spec_nbFdUpdate" formatted="false">%m.firebase मा %s अपडेट %s</string>
+    <string name="bl_spec_nbFdDelete" formatted="false">%m.firebase मा %s काढ</string>
+    <string name="bl_spec_nbFdRead" formatted="false">%m.firebase मधून %s वाचा</string>
+    <string name="bl_spec_nbFdPushKey" formatted="false">%m.firebase मा %s वर नवीन किल्ली</string>
+    <string name="bl_spec_nbFdOffline" formatted="false">%m.firebase चो ऑफलाइन मोड</string>
+    <string name="bl_spec_nbFdOnline" formatted="false">%m.firebase चो ऑनलाइन मोड</string>
+    <string name="bl_spec_nbFdChild" formatted="false">%m.firebase save %s at %s child %s</string>
+    <string name="bl_spec_nbFdExists" formatted="false">%m.firebase मा %s हाय का</string>
+    <string name="bl_spec_nbFdSetPriority" formatted="false">%m.firebase मा %s ची प्राथमिकता %s</string>
+    <string name="bl_spec_nbFdTransaction" formatted="false">%m.firebase मा %s वर ट्रान्झॅक्शन</string>
+    <!-- Firebase Storage -->
+    <string name="bl_spec_nbFsUpload" formatted="false">%m.firebasestorage मा %s अपलोड %s मधून</string>
+    <string name="bl_spec_nbFsUrl" formatted="false">%m.firebasestorage मा %s ची लिंक</string>
+    <string name="bl_spec_nbFsDelete" formatted="false">%m.firebasestorage मधून %s काढ</string>
+    <string name="bl_spec_nbFsDownload" formatted="false">%m.firebasestorage मधून %s डाउनलोड %s मा</string>
+    <string name="bl_spec_nbFsMetadata" formatted="false">%m.firebasestorage मा %s चो मेटाडेटा</string>
+    <string name="bl_spec_nbFsBytes" formatted="false">%m.firebasestorage मा %s चो आकार</string>
+    <!-- Phone Auth -->
+    <string name="bl_spec_nbPaSendCode" formatted="false">%s ला फोन कोड पाठव %m.activity मधून</string>
+    <string name="bl_spec_nbPaSignInCredential" formatted="false">sign in %m.firebaseauth with code %s and %s</string>
+    <string name="bl_spec_nbPaPhoneOfUser" formatted="false">%m.firebaseauth चो फोन नंबर</string>
+    <string name="bl_spec_nbPaLinkPhone" formatted="false">link phone %s number %s code to %m.firebaseauth</string>
+    <string name="bl_spec_nbPaResend" formatted="false">%m.activity मधून %s ला परत कोड</string>
+    <string name="bl_spec_nbPaUnlink" formatted="false">%m.firebaseauth फोन अनलिंक</string>
+    <!-- Animators -->
+    <string name="bl_spec_nbAnObject" formatted="false">animate %m.animatorproperty of %m.view to %d in %d ms</string>
+    <string name="bl_spec_nbAnInterpolator" formatted="false">%m.objectanimator वर %m.aniInterpolator</string>
+    <string name="bl_spec_nbAnStart" formatted="false">%m.objectanimator सुरू कर</string>
+    <string name="bl_spec_nbAnCancel" formatted="false">%m.objectanimator थांबवा</string>
+    <string name="bl_spec_nbAnRotate" formatted="false">rotate %m.view to %d degrees in %d ms</string>
+    <string name="bl_spec_nbAnScale" formatted="false">scale %m.view to %d in %d ms</string>
+    <string name="bl_spec_nbAnFade" formatted="false">fade %m.view to %d in %d ms</string>
+    <string name="bl_spec_nbAnMove" formatted="false">move %m.view by %d and %d in %d ms</string>
+    <string name="bl_spec_nbAnShake" formatted="false">%m.view हलवा</string>
+    <string name="bl_spec_nbAnFlash" formatted="false">%m.view चमकवा</string>
+    <string name="bl_spec_nbAnCancelView" formatted="false">%m.view चं अ‍ॅनिमेशन थांबवा</string>
+    <string name="bl_spec_nbAnOfInt" formatted="false">%m.view animateInt %m.animatorproperty to %d in %d ms</string>
+    <string name="bl_spec_nbAnRepeat" formatted="false">%m.objectanimator रिपीट %d</string>
+    <string name="bl_spec_nbAnDuration" formatted="false">%m.objectanimator कालावधी %d</string>
+    <string name="bl_spec_nbAnPause" formatted="false">%m.objectanimator थांबवा</string>
+    <string name="bl_spec_nbAnResume" formatted="false">%m.objectanimator परत सुरू</string>
+    <!-- Dialogs & Toast -->
+    <string name="bl_spec_nbDgToast" formatted="false">%m.activity toast %s</string>
+    <string name="bl_spec_nbDgToastLong" formatted="false">%m.activity toastLong %s</string>
+    <string name="bl_spec_nbDgSnackbar" formatted="false">%m.view snackbar %s</string>
+    <string name="bl_spec_nbDgAlert" formatted="false">%m.activity alertDialog %s title %s message</string>
+    <string name="bl_spec_nbDgInput" formatted="false">%m.activity inputDialog %s</string>
+    <string name="bl_spec_nbDgConfirm" formatted="false">%m.activity confirmDialog</string>
+    <string name="bl_spec_nbDgProgressShow" formatted="false">%m.progressdialog show</string>
+    <string name="bl_spec_nbDgProgressHide" formatted="false">%m.progressdialog dismiss</string>
+    <string name="bl_spec_nbDgDatePicker" formatted="false">%m.activity datePicker</string>
+    <string name="bl_spec_nbDgTimePicker" formatted="false">%m.activity timePicker</string>
+    <!-- Permissions & Device -->
+    <string name="bl_spec_nbPmAsk" formatted="false">%m.activity askPermission %s name code %d</string>
+    <string name="bl_spec_nbPmHas" formatted="false">%m.activity hasPermission %s</string>
+    <string name="bl_spec_nbPmBattery" formatted="false">%m.activity batteryPercent</string>
+    <string name="bl_spec_nbPmOnline" formatted="false">%m.activity isOnline</string>
+    <string name="bl_spec_nbPmWifi" formatted="false">%m.activity isOnWifi</string>
+    <string name="bl_spec_nbPmVibrate" formatted="false">%m.vibrator vibrate %d ms</string>
+    <string name="bl_spec_nbPmBrightness" formatted="false">%m.activity setBrightness %d value</string>
+    <string name="bl_spec_nbPmAppSettings" formatted="false">%m.activity appSettings</string>
+    <string name="bl_spec_nbPmNotify" formatted="false">%m.activity notify %s title %s text</string>
+    <string name="bl_spec_nbPmChannel" formatted="false">%m.activity notificationChannel %s</string>
+    <string name="bl_spec_nbPmClipboard" formatted="false">%m.activity copyToClipboard %s</string>
+    <string name="bl_spec_nbPmPrefsSave" formatted="false">%m.activity prefsSave %s key = %s value</string>
+    <string name="bl_spec_nbPmPrefsRead" formatted="false">%m.activity prefsRead %s key or %s fallback</string>
+    <string name="bl_spec_nbPmPrefsClear" formatted="false">%m.activity prefsClear</string>
+    <!-- Views -->
+    <string name="bl_spec_nbVwSetText" formatted="false">%m.textview setText %s</string>
+    <string name="bl_spec_nbVwGetText" formatted="false">%m.textview getText</string>
+    <string name="bl_spec_nbVwHint" formatted="false">%m.edittext setHint %s</string>
+    <string name="bl_spec_nbVwError" formatted="false">%m.edittext setError %s</string>
+    <string name="bl_spec_nbVwVisible" formatted="false">%m.view setVisibility %m.visible</string>
+    <string name="bl_spec_nbVwBgColor" formatted="false">%m.view setBackgroundColor %m.color</string>
+    <string name="bl_spec_nbVwTextColor" formatted="false">%m.textview setTextColor %m.color</string>
+    <string name="bl_spec_nbVwTextSize" formatted="false">%m.textview setTextSize %d size sp</string>
+    <string name="bl_spec_nbVwAlpha" formatted="false">%m.view setAlpha %d opacity</string>
+    <string name="bl_spec_nbVwPadding" formatted="false">%m.view setPadding %d left %d top %d right %d bottom</string>
+    <string name="bl_spec_nbVwRounded" formatted="false">%m.view roundedBackground %m.color</string>
+    <string name="bl_spec_nbVwBorder" formatted="false">%m.view border %m.color</string>
+    <string name="bl_spec_nbVwRipple" formatted="false">%m.view ripple</string>
+    <string name="bl_spec_nbVwEnabled" formatted="false">%m.view setEnabled %b</string>
+    <string name="bl_spec_nbVwClick" formatted="false">%m.view performClick</string>
+    <string name="bl_spec_nbVwImageRes" formatted="false">%m.imageview setImageResource %m.resource</string>
+    <string name="bl_spec_nbVwImageUrl" formatted="false">%m.imageview loadImage %s</string>
+    <string name="bl_spec_nbVwWebLoad" formatted="false">%m.webview loadUrl %s</string>
+    <string name="bl_spec_nbVwWebReload" formatted="false">%m.webview reload</string>
+    <string name="bl_spec_nbVwVideoPlay" formatted="false">%m.videoview start</string>
+    <string name="bl_spec_nbVwVideoPause" formatted="false">%m.videoview pause</string>
+    <string name="bl_spec_nbVwRecyclerScroll" formatted="false">%m.recyclerview scrollToPosition %d item</string>
+    <string name="bl_spec_nbVwListScroll" formatted="false">%m.listview setSelection %d item</string>
+    <string name="bl_spec_nbVwTabSelect" formatted="false">%m.tablayout selectTab %d index</string>
+    <string name="bl_spec_nbVwPagerGo" formatted="false">%m.viewpager setCurrentItem %d page</string>
+    <string name="bl_spec_nbVwCheckbox" formatted="false">%m.checkbox setChecked %b</string>
+    <string name="bl_spec_nbVwProgress" formatted="false">%m.progressbar setProgress %d value</string>
+    <string name="bl_spec_nbVwFocus" formatted="false">%m.view requestFocus</string>
+    <!-- Activity & Status bar -->
+    <string name="bl_spec_nbAcStatusBar" formatted="false">%m.activity setStatusBarColor %m.color</string>
+    <string name="bl_spec_nbAcNavBar" formatted="false">%m.activity setNavigationBarColor %m.color</string>
+    <string name="bl_spec_nbAcSystemUi" formatted="false">%m.activity setSystemUiVisibility %d flags</string>
+    <string name="bl_spec_nbAcImmersive" formatted="false">%m.activity immersiveMode</string>
+    <string name="bl_spec_nbAcOrientation" formatted="false">%m.activity setOrientation %d degrees</string>
+    <string name="bl_spec_nbAcKeepScreenOn" formatted="false">%m.activity keepScreenOn</string>
+    <string name="bl_spec_nbAcTitle" formatted="false">%m.activity setTitle %s</string>
+    <string name="bl_spec_nbAcRecreate" formatted="false">%m.activity recreate</string>
+    <string name="bl_spec_nbAcFinish" formatted="false">%m.activity finish</string>
+    <string name="bl_spec_nbAcToastFromActivity" formatted="false">%m.activity toast %s</string>
+    <!-- Media -->
+    <string name="bl_spec_nbMdPlay" formatted="false">%m.mediaplayer चालवा</string>
+    <string name="bl_spec_nbMdPause" formatted="false">%m.mediaplayer थांबवा</string>
+    <string name="bl_spec_nbMdStop" formatted="false">%m.mediaplayer बंद कर</string>
+    <string name="bl_spec_nbMdSeek" formatted="false">seek %m.mediaplayer to %d ms</string>
+    <string name="bl_spec_nbMdLooping" formatted="false">loop %m.mediaplayer as %s</string>
+    <string name="bl_spec_nbMdPosition" formatted="false">%m.mediaplayer ची जागा</string>
+    <string name="bl_spec_nbMdDuration" formatted="false">%m.mediaplayer ची लांबी</string>
+    <string name="bl_spec_nbMdIsPlaying" formatted="false">%m.mediaplayer चालू हाय का</string>
+    <string name="bl_spec_nbMdVolume" formatted="false">%m.mediaplayer व्हॉल्यूम %d डावे %d उजवे</string>
+    <string name="bl_spec_nbMdReset" formatted="false">%m.mediaplayer रीसेट</string>
+    <string name="bl_spec_nbMdRelease" formatted="false">%m.mediaplayer बंद कर</string>
+    <string name="bl_spec_nbMdDataSource" formatted="false">%m.mediaplayer स्रोत %s</string>
+    <string name="bl_spec_nbMdPrepare" formatted="false">%m.mediaplayer तयार कर</string>
+    <!-- Shared Preferences -->
+    <string name="bl_spec_nbSpSave" formatted="false">%m.activity च्या प्रेफ्स %s मा %s = %s ठेव</string>
+    <string name="bl_spec_nbSpRead" formatted="false">%m.activity च्या प्रेफ्स %s मा %s किंवा %s</string>
+    <string name="bl_spec_nbSpRemove" formatted="false">%m.activity च्या प्रेफ्स %s मधून %s काढ</string>
+    <string name="bl_spec_nbSpClear" formatted="false">%m.activity च्या प्रेफ्स %s रिकाम्या कर</string>
+    <string name="bl_spec_nbSpPutInt" formatted="false">%m.activity प्रेफ्समा %s = %s = %d</string>
+    <string name="bl_spec_nbSpGetInt" formatted="false">%m.activity प्रेफ्स %s मा %s किंवा %d</string>
+    <string name="bl_spec_nbSpPutBool" formatted="false">%m.activity प्रेफ्समा %s = %s = %s</string>
+    <string name="bl_spec_nbSpGetBool" formatted="false">%m.activity प्रेफ्स %s मा %s किंवा %s</string>
+    <string name="bl_spec_nbSpContains" formatted="false">%m.activity प्रेफ्स %s मा %s हाय का</string>
+    <!-- Calendar -->
+    <string name="bl_spec_nbClNow" formatted="false">आत्ताची कॅलेंडर वेळ</string>
+    <string name="bl_spec_nbClAddDays" formatted="false">तारीख %s मा %s दिवस जोड</string>
+    <string name="bl_spec_nbClFormat" formatted="false">date %s as %s</string>
+    <string name="bl_spec_nbClField" formatted="false">तारीख %s चे %s</string>
+    <string name="bl_spec_nbClAddHours" formatted="false">तारीख %s मा %s तास</string>
+    <string name="bl_spec_nbClAddMinutes" formatted="false">तारीख %s मा %s मिनिटं</string>
+    <string name="bl_spec_nbClDayName" formatted="false">तारीख %s चो दिवस</string>
+    <string name="bl_spec_nbClMonthName" formatted="false">तारीख %s चो महिना</string>
+    <!-- Vibrator -->
+    <string name="bl_spec_nbVbVibrate" formatted="false">%m.vibrator ला %d मिलिसेकंद कंपवा</string>
+    <string name="bl_spec_nbVbPattern" formatted="false">%m.vibrator कंपन पॅटर्न %d सुरू %d बंद</string>
+    <string name="bl_spec_nbVbCancel" formatted="false">%m.vibrator चे कंपन थांबवा</string>
+    <string name="bl_spec_nbVbHas" formatted="false">%m.activity मा व्हायब्रेटर हाय का</string>
+    <string name="bl_spec_nbVbOnce" formatted="false">%m.vibrator एकदा कंपव</string>
+    <!-- Timer -->
+    <string name="bl_spec_nbTmStart" formatted="false">टाइमर %s सुरू कर</string>
+    <string name="bl_spec_nbTmStop" formatted="false">टाइमर %s थांबवून मिलिसेकंद</string>
+    <string name="bl_spec_nbTmRepeat" formatted="false">दर %d मिलिसेकंद %d मिलिसेकंदांपर्यंत कर</string>
+    <string name="bl_spec_nbTmOnce" formatted="false">%d मिलिसेकंदांनी एकदा कर</string>
+    <string name="bl_spec_nbTmCancelAll" formatted="false">सगळं टाइमर बंद कर</string>
+    <!-- Dialog -->
+    <string name="bl_spec_nbDlShow" formatted="false">%m.dialog दाखव</string>
+    <string name="bl_spec_nbDlDismiss" formatted="false">%m.dialog बंद कर</string>
+    <string name="bl_spec_nbDlSetTitle" formatted="false">%m.dialog चं टायटल %s कर</string>
+    <string name="bl_spec_nbDlSetMessage" formatted="false">%m.dialog चो मेसेज %s कर</string>
+    <string name="bl_spec_nbDlIsShowing" formatted="false">%m.dialog उघडा हाय का</string>
+    <string name="bl_spec_nbDlSetCancelable" formatted="false">%m.dialog रद्द करण्याजोगो %b</string>
+    <string name="bl_spec_nbDlSetCanceledOnTouch" formatted="false">%m.dialog भायर टचवर बंद %b</string>
+    <!-- SoundPool -->
+    <string name="bl_spec_nbSoPlay" formatted="false">%m.soundpool मा आवाज %d वाजवा</string>
+    <string name="bl_spec_nbSoLoad" formatted="false">%m.activity च्या %m.soundpool मा %m.resource लोड कर</string>
+    <string name="bl_spec_nbSoStop" formatted="false">%m.soundpool मा आवाज %d थांबवा</string>
+    <string name="bl_spec_nbSoVolume" formatted="false">%m.soundpool setVolume sound %d left %s right %s</string>
+    <string name="bl_spec_nbSoPause" formatted="false">%m.soundpool आवाज %d थांबव</string>
+    <string name="bl_spec_nbSoResume" formatted="false">%m.soundpool आवाज %d परत सुरू</string>
+    <string name="bl_spec_nbSoRelease" formatted="false">%m.soundpool बंद कर</string>
+    <!-- Gyroscope -->
+    <string name="bl_spec_nbGyStart" formatted="false">%m.gyroscope सुरू कर</string>
+    <string name="bl_spec_nbGyStop" formatted="false">%m.gyroscope बंद कर</string>
+    <string name="bl_spec_nbGyValue" formatted="false">%m.gyroscope चं मोल</string>
+    <string name="bl_spec_nbGyX" formatted="false">%m.gyroscope चं x मोल</string>
+    <string name="bl_spec_nbGyY" formatted="false">%m.gyroscope चं y मोल</string>
+    <string name="bl_spec_nbGyZ" formatted="false">%m.gyroscope चं z मोल</string>
+    <string name="bl_spec_nbGyAvailable" formatted="false">%m.gyroscope उपलब्ध हाय का</string>
+    <!-- Ads -->
+    <string name="bl_spec_nbAdInterLoad" formatted="false">%m.interstitialad लोड कर</string>
+    <string name="bl_spec_nbAdInterShow" formatted="false">%m.interstitialad दाखव</string>
+    <string name="bl_spec_nbAdInterLoaded" formatted="false">%m.interstitialad तयार हाय का</string>
+    <string name="bl_spec_nbAdRewardLoad" formatted="false">%m.videoad लोड कर</string>
+    <string name="bl_spec_nbAdRewardShow" formatted="false">%m.videoad दाखव</string>
+    <string name="bl_spec_nbAdInterShowIfLoaded" formatted="false">%m.interstitialad तयार असेल तर दाखव %s</string>
+    <string name="bl_spec_nbAdRewardLoaded" formatted="false">%m.videoad तयार हाय का</string>
+    <!-- Camera -->
+    <string name="bl_spec_nbCaOpen" formatted="false">%m.activity मधून कॅमेरा उघडा %d</string>
+    <string name="bl_spec_nbCaHasCamera" formatted="false">%m.activity मा कॅमेरा हाय का</string>
+    <string name="bl_spec_nbCaFrontCamera" formatted="false">%m.activity मा पुढचो कॅमेरा %d</string>
+    <string name="bl_spec_nbCaRecordVideo" formatted="false">%m.activity मधून व्हिडिओ %d</string>
+    <string name="bl_spec_nbCaHasFront" formatted="false">%m.activity मा पुढचो कॅमेरा हाय का</string>
+    <!-- File Picker -->
+    <string name="bl_spec_nbFpPickFile" formatted="false">%m.activity मा फाइल निवडा %d</string>
+    <string name="bl_spec_nbFpPickFolder" formatted="false">%m.activity मा फोल्डर निवडा %d</string>
+    <string name="bl_spec_nbFpPathOf" formatted="false">%m.activity मा निवडलेल्या फाइल %s चो पाथ</string>
+    <string name="bl_spec_nbFpPickImage" formatted="false">%m.activity मा इमेज फाइल %d</string>
+    <string name="bl_spec_nbFpPickAudio" formatted="false">%m.activity मा ऑडियो फाइल %d</string>
+    <!-- Network -->
+    <string name="bl_spec_nbNwGet" formatted="false">%m.requestnetwork नी %s वर GET पाठव</string>
+    <string name="bl_spec_nbNwPost" formatted="false">%m.requestnetwork नी %s वर POST %s</string>
+    <string name="bl_spec_nbNwHeader" formatted="false">%m.requestnetwork मा हेडर %s = %s घाला</string>
+    <string name="bl_spec_nbNwCancel" formatted="false">%m.requestnetwork रद्द कर</string>
+    <string name="bl_spec_nbNwResponseCode" formatted="false">%m.requestnetwork चो रिस्पॉन्स कोड</string>
+    <string name="bl_spec_nbNwDownload" formatted="false">download %s to %s</string>
+    <!-- Text to Speech -->
+    <string name="bl_spec_nbTsSpeak" formatted="false">%m.texttospeech नी %s बोल</string>
+    <string name="bl_spec_nbTsStop" formatted="false">%m.texttospeech थांबवा</string>
+    <string name="bl_spec_nbTsLanguage" formatted="false">%m.texttospeech ची भाषा %s कर</string>
+    <string name="bl_spec_nbTsIsSpeaking" formatted="false">%m.texttospeech बोलत हाय का</string>
+    <string name="bl_spec_nbTsPitch" formatted="false">%m.texttospeech पिच %s</string>
+    <string name="bl_spec_nbTsRate" formatted="false">%m.texttospeech गती %s</string>
+    <string name="bl_spec_nbTsShutdown" formatted="false">%m.texttospeech बंद कर</string>
+    <!-- Speech to Text -->
+    <string name="bl_spec_nbStStart" formatted="false">%m.speechtotext नी ऐकणं सुरू कर</string>
+    <string name="bl_spec_nbStStop" formatted="false">%m.speechtotext नी ऐकणं बंद कर</string>
+    <string name="bl_spec_nbStIsListening" formatted="false">%m.speechtotext ऐकत हाय का</string>
+    <string name="bl_spec_nbStResult" formatted="false">%m.speechtotext चो निकाल</string>
+    <string name="bl_spec_nbStLanguage" formatted="false">%m.speechtotext भाषा %s</string>
+    <!-- Bluetooth -->
+    <string name="bl_spec_nbBtEnable" formatted="false">%m.bluetoothconnect सुरू कर</string>
+    <string name="bl_spec_nbBtIsEnabled" formatted="false">%m.bluetoothconnect सुरू हाय का</string>
+    <string name="bl_spec_nbBtDevices" formatted="false">%m.bluetoothconnect ची जोडलेली उपकरणं</string>
+    <string name="bl_spec_nbBtDisable" formatted="false">%m.bluetoothconnect बंद कर</string>
+    <string name="bl_spec_nbBtDiscoverable" formatted="false">%m.bluetoothconnect दिसतो का</string>
+    <string name="bl_spec_nbBtStartDiscovery" formatted="false">%m.bluetoothconnect उपकरणं शोध</string>
+    <string name="bl_spec_nbBtBondedCount" formatted="false">%m.bluetoothconnect जोडलेली उपकरणं</string>
+    <!-- Location -->
+    <string name="bl_spec_nbLcLast" formatted="false">%m.locationmanager मधून शेवटचं स्थान</string>
+    <string name="bl_spec_nbLcRequest" formatted="false">%m.activity मा %m.locationmanager मधून स्थान सुरू कर</string>
+    <string name="bl_spec_nbLcStop" formatted="false">%m.locationmanager मधून स्थान बंद कर</string>
+    <string name="bl_spec_nbLcLatitude" formatted="false">%m.locationmanager अक्षांश</string>
+    <string name="bl_spec_nbLcLongitude" formatted="false">%m.locationmanager रेखांश</string>
+    <string name="bl_spec_nbLcAccuracy" formatted="false">%m.locationmanager अचूकता</string>
+    <!-- Progress Dialog -->
+    <string name="bl_spec_nbPgShow" formatted="false">%m.progressdialog दाखव</string>
+    <string name="bl_spec_nbPgHide" formatted="false">%m.progressdialog लपव</string>
+    <string name="bl_spec_nbPgMessage" formatted="false">%m.progressdialog चो मेसेज %s कर</string>
+    <string name="bl_spec_nbPgIsShowing" formatted="false">%m.progressdialog उघडा हाय का</string>
+    <string name="bl_spec_nbPgSetTitle" formatted="false">%m.progressdialog टायटल %s</string>
+    <string name="bl_spec_nbPgSetProgress" formatted="false">%m.progressdialog प्रोग्रेस %d</string>
+    <string name="bl_spec_nbPgSetMax" formatted="false">%m.progressdialog कमाल %d</string>
+    <string name="bl_spec_nbPgSetIndeterminate" formatted="false">%m.progressdialog इंडेटरमिनेट %b</string>
+    <string name="bl_spec_nbPgSetCancelable" formatted="false">%m.progressdialog रद्द करण्याजोगो %b</string>
+    <string name="bl_spec_nbPgSetCanceledOnTouch" formatted="false">%m.progressdialog भायर टचवर बंद %b</string>
+    <string name="bl_spec_nbPgSetStyle" formatted="false">%m.progressdialog स्टाइल %d</string>
+    <!-- Date & Time Picker -->
+    <string name="bl_spec_nbDpShow" formatted="false">%m.datepickerdialog मधून तारीख निवडा</string>
+    <string name="bl_spec_nbDpSelected" formatted="false">%m.datepickerdialog ची निवडलेली तारीख</string>
+    <string name="bl_spec_nbTpShow" formatted="false">%m.timepickerdialog मधून वेळ निवडा</string>
+    <string name="bl_spec_nbTpSelected" formatted="false">%m.timepickerdialog ची निवडलेली वेळ</string>
+    <string name="bl_spec_nbDpSetMinDate" formatted="false">%m.datepickerdialog किमान तारीख %s</string>
+    <string name="bl_spec_nbDpDismiss" formatted="false">%m.datepickerdialog बंद कर</string>
+    <string name="bl_spec_nbTpDismiss" formatted="false">%m.timepickerdialog बंद कर</string>
+    <!-- Notification -->
+    <string name="bl_spec_nbNtShow" formatted="false">%m.activity notify %s title %s text</string>
+    <string name="bl_spec_nbNtChannel" formatted="false">%m.activity मा चॅनल %s बनवा</string>
+    <string name="bl_spec_nbNtCancel" formatted="false">%m.activity च्या सगळ्या सूचना काढ</string>
+    <string name="bl_spec_nbNtCancelOne" formatted="false">%m.activity ची सूचना %d काढ</string>
+    <!-- Fragment Adapter -->
+    <string name="bl_spec_nbFaSetAdapter" formatted="false">%m.recyclerview वर %m.fragmentAdapter लाव</string>
+    <string name="bl_spec_nbFaNotify" formatted="false">%m.fragmentAdapter रिफ्रेश कर</string>
+    <string name="bl_spec_nbFaCount" formatted="false">%m.fragmentAdapter चे आयटम</string>
+    <string name="bl_spec_nbFaItemAt" formatted="false">%m.fragmentAdapter आयटम %d</string>
+    <string name="bl_spec_nbFaClear" formatted="false">%m.fragmentAdapter रिकामं कर</string>
+    <!-- Cloud Messaging -->
+    <string name="bl_spec_nbFcToken" formatted="false">फायरबेस मेसेज टोकन</string>
+    <string name="bl_spec_nbFcSubscribe" formatted="false">टॉपिक %s सबस्क्राइब कर</string>
+    <string name="bl_spec_nbFcUnsubscribe" formatted="false">टॉपिक %s अनसबस्क्राइब कर</string>
+    <string name="bl_spec_nbFcAutoInit" formatted="false">फायरबेस मेसेज ऑटो इनिट %b</string>
+    <!-- Google Login -->
+    <string name="bl_spec_nbGlSignIn" formatted="false">%m.activity मधून गूगल साइन इन %d</string>
+    <string name="bl_spec_nbGlSignOut" formatted="false">%m.activity मधून गूगल साइन आउट</string>
+    <string name="bl_spec_nbGlRevoke" formatted="false">%m.activity मधून गूगल प्रवेश काढ</string>
+    <string name="bl_spec_nbGlLastAccount" formatted="false">%m.activity चे शेवटचं गूगल खातं</string>
+    <!-- Async Task -->
+    <string name="bl_spec_nbAtRun" formatted="false">असिंक टास्क कर</string>
+    <string name="bl_spec_nbAtResult" formatted="false">असिंक टास्क %s चो निकाल</string>
+    <string name="bl_spec_nbAtCancel" formatted="false">असिंक टास्क %s रद्द कर</string>
+    <string name="bl_spec_nbAtIsRunning" formatted="false">असिंक टास्क %s चालू हाय का</string>
+    <!-- Text tools -->
+    <string name="bl_spec_nbTxRegexMatch" formatted="false">%s पॅटर्न %s शी जुळत का</string>
+    <string name="bl_spec_nbTxRegexExtract" formatted="false">%s मा %s चो पयलो मॅच</string>
+    <string name="bl_spec_nbTxRegexAll" formatted="false">%s मा %s चे सगळं मॅच</string>
+    <string name="bl_spec_nbTxRemoveRegex" formatted="false">%s मधून पॅटर्न %s काढ</string>
+    <string name="bl_spec_nbTxEscapeRegex" formatted="false">%s ची स्पेशल अक्षरं सुरक्षित कर</string>
+    <string name="bl_spec_nbTxSnakeCase" formatted="false">%s स्नेक_केस मा</string>
+    <string name="bl_spec_nbTxCamelCase" formatted="false">%s कॅमलकेस मा</string>
+    <string name="bl_spec_nbTxKebabCase" formatted="false">%s केबाब-केस मा</string>
+    <string name="bl_spec_nbTxTitleCase" formatted="false">%s टायटल केस मा</string>
+    <string name="bl_spec_nbTxCountWords" formatted="false">%s मधली शब्द गणना</string>
+    <string name="bl_spec_nbTxCountChar" formatted="false">%s मा %s कती</string>
+    <string name="bl_spec_nbTxCountLines" formatted="false">%s मधली ओळ गणना</string>
+    <string name="bl_spec_nbTxFirstLine" formatted="false">%s ची पयली ओळ</string>
+    <string name="bl_spec_nbTxLastLine" formatted="false">%s ची शेवटची ओळ</string>
+    <string name="bl_spec_nbTxTruncate" formatted="false">%s ची पयली %s अक्षरं</string>
+    <string name="bl_spec_nbTxEllipsis" formatted="false">%s shortened to %s</string>
+    <string name="bl_spec_nbTxMaskEmail" formatted="false">ईमेल %s लपव</string>
+    <string name="bl_spec_nbTxMaskPhone" formatted="false">नंबर %s चो मधलो भाग लपव</string>
+    <string name="bl_spec_nbTxInitials" formatted="false">%s ची सुरुवातीची अक्षरं</string>
+    <string name="bl_spec_nbTxWrapText" formatted="false">%s wrapped at %s</string>
+    <string name="bl_spec_nbTxRemoveDiacritics" formatted="false">%s मात्रांशिवाय</string>
+    <string name="bl_spec_nbTxAsciiOnly" formatted="false">%s ची फक्त इंग्रजी अक्षरं</string>
+    <string name="bl_spec_nbTxNormalizeSpace" formatted="false">%s मा एक-एक स्पेस</string>
+    <string name="bl_spec_nbTxCompareNatural" formatted="false">%s ची %s शी नैसर्गिक तुलना</string>
+    <string name="bl_spec_nbTxSimilarity" formatted="false">%s आन %s कती जुळतात</string>
+    <string name="bl_spec_nbTxLevenshtein" formatted="false">%s आन %s चो फरक</string>
+    <string name="bl_spec_nbTxCommonPrefix" formatted="false">%s आन %s ची सामाईक सुरुवात</string>
+    <string name="bl_spec_nbTxContainsAny" formatted="false">%s मा %s किंवा %s हाय का</string>
+    <string name="bl_spec_nbTxStartsAny" formatted="false">does %s start with %s or %s</string>
+    <string name="bl_spec_nbTxReverseWords" formatted="false">%s चे शब्द उलटे</string>
+    <string name="bl_spec_nbTxShuffleChars" formatted="false">%s ची अक्षरं मिसळा</string>
+    <string name="bl_spec_nbTxSoundex" formatted="false">%s चो ध्वनी कोड</string>
+    <string name="bl_spec_nbTxToRoman" formatted="false">%s रोमन आंकांत</string>
+    <string name="bl_spec_nbTxFromRoman" formatted="false">रोमन %s ला नंबर</string>
+    <string name="bl_spec_nbTxBinaryToText" formatted="false">%s बायनरी ते मजकूर</string>
+    <string name="bl_spec_nbTxTextToBinary" formatted="false">%s बायनरीमा</string>
+    <string name="bl_spec_nbTxRot13" formatted="false">%s 13 नी फिरवा</string>
+    <string name="bl_spec_nbTxCharAt" formatted="false">%s चं %s अक्षर</string>
+    <string name="bl_spec_nbTxCharCode" formatted="false">%s च्या %s अक्षराचो कोड</string>
+    <string name="bl_spec_nbTxFromCharCode" formatted="false">कोड %s चं अक्षर</string>
+    <string name="bl_spec_nbTxJoinLines" formatted="false">%s मधून ओळी जोड</string>
+    <string name="bl_spec_nbTxStripHtml" formatted="false">%s मधून एचटीएमएल टॅग काढ</string>
+    <string name="bl_spec_nbTxToHtml" formatted="false">%s एचटीएमएल कर</string>
+    <string name="bl_spec_nbTxIsPalindrome" formatted="false">%s उलटं पण तेच हाय का</string>
+    <string name="bl_spec_nbTxAnagram" formatted="false">%s आन %s ची अक्षरं सारखी हायत का</string>
+    <!-- Async & Android -->
+    <string name="bl_spec_nbLxAddIfMissing" formatted="false">add %s to %s only if missing</string>
+    <string name="bl_spec_nbLxRemoveAll" formatted="false">%s मधून %s चे सगळं काढ</string>
+    <string name="bl_spec_nbLxRetainAll" formatted="false">%s आन %s चे फक्त सामाईक ठेव</string>
+    <string name="bl_spec_nbLxSwap" formatted="false">%s चे %s आन %s आयटम बदल</string>
+    <string name="bl_spec_nbLxRotate" formatted="false">rotate %s by %s</string>
+    <string name="bl_spec_nbLxFill" formatted="false">fill %s with %s</string>
+    <string name="bl_spec_nbLxIndexOfLast" formatted="false">%s ची शेवटची जागा %s मा</string>
+    <string name="bl_spec_nbLxAnyMatch" formatted="false">%s चा कोणतो आयटम %s धरतो का</string>
+    <string name="bl_spec_nbLxAllMatch" formatted="false">%s चे सगळं आयटम %s धरतात का</string>
+    <string name="bl_spec_nbLxFilter" formatted="false">%s चे आयटम ज्यात %s</string>
+    <string name="bl_spec_nbLxMapJoin" formatted="false">%s चे आयटम %s नी जोड</string>
+    <string name="bl_spec_nbLxToList" formatted="false">%s ची यादी</string>
+    <string name="bl_spec_nbLxSplitToList" formatted="false">list of %s split by %s</string>
+    <string name="bl_spec_nbLxCountIf" formatted="false">%s चे कती आयटम मा %s</string>
+    <string name="bl_spec_nbLxGroupBy" formatted="false">%s पयल्या %s अक्षरांनी गट</string>
+    <string name="bl_spec_nbLxSlice" formatted="false">%s चे %s ते %s आयटम</string>
+    <string name="bl_spec_nbLxChunk" formatted="false">%s in groups of %s</string>
+    <string name="bl_spec_nbLxRemoveDuplicates" formatted="false">%s डुप्लिकेटशिवाय</string>
+    <string name="bl_spec_nbLxSortDesc" formatted="false">%s उलट्या क्रमाने</string>
+    <string name="bl_spec_nbLxSortByLength" formatted="false">%s लांबीनुसार क्रमाने</string>
+    <string name="bl_spec_nbLxFirstN" formatted="false">%s चे पयले %s आयटम</string>
+    <string name="bl_spec_nbLxLastN" formatted="false">%s चे शेवटचे %s आयटम</string>
+    <string name="bl_spec_nbLxTotal" formatted="false">%s ची एकूण</string>
+    <string name="bl_spec_nbLxMostFrequent" formatted="false">%s चो सगळ्यात जादा आयटम</string>
+    <string name="bl_spec_nbLxLeastFrequent" formatted="false">%s चो सगळ्यात कमी आयटम</string>
+    <string name="bl_spec_nbLxMapToKeys" formatted="false">मॅप %s च्या किल्ल्यो</string>
+    <string name="bl_spec_nbLxMapToValues" formatted="false">मॅप %s च्या व्हॅल्यू</string>
+    <string name="bl_spec_nbLxMapSizeOf" formatted="false">मॅप %s चो आकार</string>
+    <string name="bl_spec_nbLxStateGet" formatted="false">%s ची स्टेट %s</string>
+    <string name="bl_spec_nbLxStateSet" formatted="false">%s ची स्टेट %s = %s कर</string>
+    <string name="bl_spec_nbLxFlagOn" formatted="false">%s चो फ्लॅग %s सुरू हाय</string>
+    <string name="bl_spec_nbLxFlagSet" formatted="false">%s चो फ्लॅग %s = %s कर</string>
+    <string name="bl_spec_nbLxTimestamp" formatted="false">आत्ताचो टाइमस्टॅम्प</string>
+    <string name="bl_spec_nbLxElapsedSince" formatted="false">%s पासून आत्तापर्यंतची वेळ</string>
+    <string name="bl_spec_nbLxStartTimer" formatted="false">टाइमर %s सुरू कर</string>
+    <string name="bl_spec_nbLxStopTimer" formatted="false">टाइमर %s थांबवून मिलिसेकंद</string>
+    <string name="bl_spec_nbLxUniqueId" formatted="false">नवीन युनिक आयडी</string>
+    <string name="bl_spec_nbLxShortId" formatted="false">छोटी युनिक आयडी</string>
+    <string name="bl_spec_nbLxRetry" formatted="false">retry %s up to %s times</string>
+    <string name="bl_spec_nbLxDebounce" formatted="false">allow %s once in %s ms</string>
+    <string name="bl_spec_nbLxThrottleReset" formatted="false">थ्रॉटल %s रीसेट कर</string>
+    <string name="bl_spec_nbLxCachePut" formatted="false">%s मेमरी %s मा ठेव</string>
+    <string name="bl_spec_nbLxCacheGet" formatted="false">कॅश व्हॅल्यू %s</string>
+    <string name="bl_spec_nbLxCacheClear" formatted="false">मेमरी कॅश रिकामो कर</string>
+    <string name="bl_spec_nbLxRunOnce" formatted="false">%s फक्त एकदाच चलवा</string>
+    <string name="bl_spec_nbLxSleep" formatted="false">%s मिलिसेकंद थांबा</string>
+    <string name="bl_spec_nbLxThread" formatted="false">%s बॅकग्राउंडमा चलवा</string>
+    <string name="bl_spec_nbLxAsyncResult" formatted="false">बॅकग्राउंड %s चो निकाल</string>
+    <string name="bl_spec_nbLxLogWarn" formatted="false">इशारा लॉग %s</string>
+    <string name="bl_spec_nbLxLogError" formatted="false">एरर लॉग %s</string>
+    <string name="bl_spec_nbLxTry" formatted="false">%s चाललं का</string>
+    <string name="bl_spec_nbLxSafeValue" formatted="false">%s क्रॅशशिवाय</string>
+    <string name="bl_spec_nbLxProgress" formatted="false">%s ची प्रोग्रेस %s टक्के</string>
+    <string name="bl_spec_nbLxProgressDone" formatted="false">प्रोग्रेस %s पूर्ण कर</string>
+    <string name="bl_spec_nbLxConfirm" formatted="false">%s मा खात्री डायलॉग</string>
+    <string name="bl_spec_nbLxInput" formatted="false">%s मा %s विचार</string>
+    <string name="bl_spec_nbLxNotify" formatted="false">notify %s activity %s title %s text</string>
+    <string name="bl_spec_nbLxPermission" formatted="false">%s कडे %s परवानगी हाय का</string>
+    <string name="bl_spec_nbLxAskPermission" formatted="false">%s कडे %s परवानगी माग %s</string>
+    <string name="bl_spec_nbLxService" formatted="false">%s ची सेवा %s</string>
+    <string name="bl_spec_nbLxStartService" formatted="false">%s मा सगळं्हिस %s सुरू कर</string>
+    <string name="bl_spec_nbLxStopService" formatted="false">%s मा सगळं्हिस %s बंद कर</string>
+    <string name="bl_spec_nbLxBroadcast" formatted="false">%s मधून ब्रॉडकास्ट %s</string>
+    <string name="bl_spec_nbLxReceiver" formatted="false">%s मा %s खातीर %s ऐका</string>
+    <string name="bl_spec_nbLxSms" formatted="false">%s ला एसएमएस %s पाठव</string>
+    <string name="bl_spec_nbLxCall" formatted="false">%s मधून %s वर कॉल कर</string>
+    <string name="bl_spec_nbLxEmail" formatted="false">%s मधून %s ला ईमेल</string>
+    <string name="bl_spec_nbLxMapOpen" formatted="false">%s नकाशावर दाखव %s मधून</string>
+    <string name="bl_spec_nbLxAppInfo" formatted="false">%s मधून ॲप सेटिंग उघडा</string>
+    <string name="bl_spec_nbLxWifiSettings" formatted="false">%s मधून वायफाय सेटिंग उघडा</string>
+    <string name="bl_spec_nbLxBluetoothSettings" formatted="false">%s मधून ब्लूटूथ सेटिंग उघडा</string>
+    <string name="bl_spec_nbLxDatePicker" formatted="false">%s मा तारीख निवडा</string>
+    <string name="bl_spec_nbLxTimePicker" formatted="false">%s मा वेळ निवडा</string>
+    <string name="bl_spec_nbLxVibratePattern" formatted="false">%s मा कंपन पॅटर्न</string>
+    <string name="bl_spec_nbLxBeep" formatted="false">%s मिलिसेकंद बीप</string>
+    <string name="bl_spec_nbLxFlashLight" formatted="false">%s चो फ्लॅश %s</string>
+    <string name="bl_spec_nbLxVolume" formatted="false">%s चो व्हॉल्यूम</string>
+    <string name="bl_spec_nbLxSetVolume" formatted="false">%s चो व्हॉल्यूम %s कर</string>
+    <string name="bl_spec_nbLxBrightness" formatted="false">%s ची चमक</string>
+    <string name="bl_spec_nbLxSetBrightness" formatted="false">%s ची चमक %s कर</string>
+    <string name="bl_spec_nbLxScreenOn" formatted="false">%s मा स्क्रीन सुरू ठेव</string>
+    <string name="bl_spec_nbLxFullScreen" formatted="false">%s मा फुल स्क्रीन</string>
+    <string name="bl_spec_nbLxStatusBar" formatted="false">%s मा स्टेटस बार दाखव</string>
+    <string name="bl_spec_nbLxExit" formatted="false">%s मधून ॲप बंद कर</string>
+    <!-- Date, File & UI+ -->
+    <string name="bl_spec_nbExDateFormatList" formatted="false">सगळं तारीख फॉरमॅट</string>
+    <string name="bl_spec_nbExDayName" formatted="false">%s चे दिवस नाव</string>
+    <string name="bl_spec_nbExMonthName" formatted="false">%s चे महिना नाव</string>
+    <string name="bl_spec_nbExIsWeekend" formatted="false">%s वीकेंड हाय का</string>
+    <string name="bl_spec_nbExStartOfDay" formatted="false">%s च्या दिवसाची सुरुवात</string>
+    <string name="bl_spec_nbExEndOfDay" formatted="false">%s च्या दिवसाचो शेवट</string>
+    <string name="bl_spec_nbExAgeFromDob" formatted="false">%s जन्म तारखेपासून वय</string>
+    <string name="bl_spec_nbExParseDate" formatted="false">%s ची वेळ %s फॉरमॅटमा</string>
+    <string name="bl_spec_nbExSameDay" formatted="false">%s आन %s एकाच दिवशी हायत का</string>
+    <string name="bl_spec_nbExNextWeekday" formatted="false">%s नंतर पुढचो कामाचो दिवस</string>
+    <string name="bl_spec_nbExMonthDays" formatted="false">%s महिन्याचे दिवस वर्ष %s मा</string>
+    <string name="bl_spec_nbExIsLeapYear" formatted="false">%s लीप वर्ष हाय का</string>
+    <string name="bl_spec_nbExWeekOfYear" formatted="false">%s चा आठवडा नंबर</string>
+    <string name="bl_spec_nbExQuarter" formatted="false">%s ची तिमाही</string>
+    <string name="bl_spec_nbExToIso" formatted="false">%s आयएसओ फॉरमॅटमा</string>
+    <string name="bl_spec_nbExTimeAgoShort" formatted="false">%s 5मि 3तास 2दि मा</string>
+    <string name="bl_spec_nbExFileReadLines" formatted="false">फाइल %s च्या ओळी</string>
+    <string name="bl_spec_nbExFileAppend" formatted="false">%s फाइल %s च्या शेवटी जोड</string>
+    <string name="bl_spec_nbExFileWriteLines" formatted="false">ओळी %s फाइल %s मा</string>
+    <string name="bl_spec_nbExFileSearch" formatted="false">फाइल %s मा %s असलेल्या ओळी</string>
+    <string name="bl_spec_nbExFileReplace" formatted="false">फाइल %s मा %s च्या जागी %s</string>
+    <string name="bl_spec_nbExFileCount" formatted="false">फोल्डर %s मा फाइल गणना</string>
+    <string name="bl_spec_nbExFileNewest" formatted="false">%s मा सगळ्यात नवीन फाइल</string>
+    <string name="bl_spec_nbExFileIsText" formatted="false">%s टेक्स्ट फाइल हाय का</string>
+    <string name="bl_spec_nbExFileZip" formatted="false">फोल्डर %s चे %s मा झिप कर</string>
+    <string name="bl_spec_nbExFileUnzip" formatted="false">unzip %s into %s</string>
+    <string name="bl_spec_nbExAssetRead" formatted="false">%s चो अ‍ॅसेट %s</string>
+    <string name="bl_spec_nbExUiSetTextColorRes" formatted="false">%s चो मजकूर रंग संसाधन %s</string>
+    <string name="bl_spec_nbExUiBgResource" formatted="false">%s चो बॅकग्राउंड संसाधन %s</string>
+    <string name="bl_spec_nbExUiRoundedBg" formatted="false">%s चो गोल बॅकग्राउंड %s</string>
+    <string name="bl_spec_nbExUiBorder" formatted="false">%s चो बॉर्डर %s</string>
+    <string name="bl_spec_nbExUiGradient" formatted="false">%s चो ग्रेडियंट %s</string>
+    <string name="bl_spec_nbExUiShadow" formatted="false">%s ची सावली %s</string>
+    <string name="bl_spec_nbExUiMinWidth" formatted="false">%s ची किमान रुंदी %s</string>
+    <string name="bl_spec_nbExUiLayoutParams" formatted="false">%s चो आकार %s</string>
+    <string name="bl_spec_nbExUiMargin" formatted="false">%s चं मार्जिन</string>
+    <string name="bl_spec_nbExUiCenterInParent" formatted="false">%s मधभागी ठेव</string>
+    <string name="bl_spec_nbExUiAddView" formatted="false">add %s inside %s</string>
+    <string name="bl_spec_nbExUiAddViewAt" formatted="false">add %s at %s inside %s</string>
+    <string name="bl_spec_nbExUiRemoveAll" formatted="false">%s चे सगळं चिल्ड्रन काढ</string>
+    <string name="bl_spec_nbExUiChildCount" formatted="false">%s च्या चिल्ड्रनची गणना</string>
+    <string name="bl_spec_nbExUiChildAt" formatted="false">%s चो %s चिल्ड</string>
+    <string name="bl_spec_nbExUiFindById" formatted="false">%s मा %s व्ह्यू</string>
+    <string name="bl_spec_nbExUiToastShort" formatted="false">%s मा छोटो टोस्ट %s</string>
+    <string name="bl_spec_nbExUiToastLong" formatted="false">%s मा लांब टोस्ट %s</string>
+    <string name="bl_spec_nbExUiCopyText" formatted="false">%s चो मजकूर निवडण्याजोगो</string>
+    <string name="bl_spec_nbExUiMarquee" formatted="false">%s मा फिरतो मजकूर</string>
+    <string name="bl_spec_nbExUiMaxLines" formatted="false">%s च्या जादाीत जादा ओळी %s</string>
+    <string name="bl_spec_nbExUiInputType" formatted="false">%s चो इनपुट टाइप %s</string>
+    <string name="bl_spec_nbExUiClearText" formatted="false">%s चो मजकूर रिकामो कर</string>
+    <string name="bl_spec_nbExUiSelectAllText" formatted="false">%s चो सगळो मजकूर निवडा</string>
+    <string name="bl_spec_nbExUiScrollBottom" formatted="false">%s खालपर्यंत स्क्रोल कर</string>
+    <string name="bl_spec_nbExUiScrollTop" formatted="false">%s वरपर्यंत स्क्रोल कर</string>
+    <string name="bl_spec_nbExUiListScrollTo" formatted="false">scroll list %s to %s</string>
+    <string name="bl_spec_nbExUiListRefresh" formatted="false">लिस्ट %s रिफ्रेश कर</string>
+    <string name="bl_spec_nbExUiPagerNext" formatted="false">%s चे पुढचे पेज</string>
+    <string name="bl_spec_nbExUiPagerPrev" formatted="false">%s चे मागलं पेज</string>
+    <string name="bl_spec_nbExUiPagerGo" formatted="false">%s चे %s पेज</string>
+    <string name="bl_spec_nbExUiTabSelect" formatted="false">%s चो %s टॅब</string>
+    <string name="bl_spec_nbExUiCheckboxSet" formatted="false">check %s as %b</string>
+    <string name="bl_spec_nbExUiCheckboxGet" formatted="false">%s चेक हाय का</string>
+    <string name="bl_spec_nbExUiProgressSet" formatted="false">%s ची प्रोग्रेस %s</string>
+    <string name="bl_spec_nbExUiProgressMax" formatted="false">%s ची कमाल प्रोग्रेस %s</string>
+    <string name="bl_spec_nbExUiImageRes" formatted="false">%s वर इमेज संसाधन %s</string>
+    <string name="bl_spec_nbExUiImageUrl" formatted="false">load image %s in %s</string>
+    <string name="bl_spec_nbExUiCircleImage" formatted="false">%s वर गोल इमेज %s</string>
+    <string name="bl_spec_nbExUiAnimate" formatted="false">fade %s to %s in %s ms</string>
+    <string name="bl_spec_nbExUiShake" formatted="false">%s हलवा</string>
+    <string name="bl_spec_nbExUiFlash" formatted="false">%s चमकवा</string>
+    <string name="bl_spec_nbExUiSlideIn" formatted="false">slide in %s from %s</string>
+    <string name="bl_spec_nbExUiSlideOut" formatted="false">slide out %s to %s</string>
+    <string name="bl_spec_nbExUiRipple" formatted="false">%s वर टच रिपल</string>
+    <!-- Final tools -->
+    <string name="bl_spec_nbNumIsDivisible" formatted="false">is %s divisible by %s</string>
+    <string name="bl_spec_nbTxtTrimAll" formatted="false">%s कोणत्याही स्पेसशिवाय</string>
+    <string name="bl_spec_nbListSizeOf" formatted="false">%s मा कती आयटम</string>
+    <string name="bl_spec_nbMapKeyAt" formatted="false">मॅप %s ची %s किल्ली</string>
+    <string name="bl_spec_nbUiTextLength" formatted="false">%s मा दिसणारी अक्षरं</string>
+    <!-- Control -->
+    <string name="bl_spec_nbCtIf" formatted="false">जर %b तर</string>
+    <string name="bl_spec_nbCtRepeat" formatted="false">%d वेळा परत</string>
+    <string name="bl_spec_nbCtWhile" formatted="false">जोपर्यंत %b</string>
+    <string name="bl_spec_nbCtTry" formatted="false">प्रयत्न कर</string>
+    <string name="bl_spec_nbCtThread" formatted="false">बॅकग्राउंडमा चालव</string>
+    <string name="bl_spec_nbCtOnUi" formatted="false">%m.activity च्या यूआय वर चालव</string>
+    <string name="bl_spec_nbCtDelay" formatted="false">%d मिलिसेकंदांनी कर</string>
+    <string name="bl_spec_nbCtIfElse" formatted="false">जर %b तर न्हायतर</string>
+    <string name="bl_spec_nbCtTryCatch" formatted="false">प्रयत्न आन एरर पकड</string>
+    <string name="bl_spec_nbCtIfNot" formatted="false">जर %b न्हाय तर</string>
+    <!-- MaterialButton -->
+    <string name="bl_spec_nbWmaterialbuttonNbWMaterialButtonText" formatted="false">%m.materialbutton setText %s</string>
+    <string name="bl_spec_nbWmaterialbuttonNbWMaterialButtonTextColor" formatted="false">%m.materialbutton setTextColor %m.color</string>
+    <string name="bl_spec_nbWmaterialbuttonNbWMaterialButtonTextSize" formatted="false">%m.materialbutton setTextSize %d sp</string>
+    <string name="bl_spec_nbWmaterialbuttonNbWMaterialButtonTextStyle" formatted="false">%m.materialbutton setTextStyle %d</string>
+    <string name="bl_spec_nbWmaterialbuttonNbWMaterialButtonMaxLines" formatted="false">%m.materialbutton setMaxLines %d</string>
+    <string name="bl_spec_nbWmaterialbuttonNbWMaterialButtonSingleLine" formatted="false">%m.materialbutton setSingleLine %s</string>
+    <string name="bl_spec_nbWmaterialbuttonNbWMaterialButtonIcon" formatted="false">%m.materialbutton setIcon %m.resource</string>
+    <string name="bl_spec_nbWmaterialbuttonNbWMaterialButtonIconTint" formatted="false">%m.materialbutton setIconTint %m.color</string>
+    <string name="bl_spec_nbWmaterialbuttonNbWMaterialButtonIconGravity" formatted="false">%m.materialbutton setIconGravity %d</string>
+    <string name="bl_spec_nbWmaterialbuttonNbWMaterialButtonCornerRadius" formatted="false">%m.materialbutton setCornerRadius %d</string>
+    <string name="bl_spec_nbWmaterialbuttonNbWMaterialButtonStrokeWidth" formatted="false">%m.materialbutton setStrokeWidth %d</string>
+    <string name="bl_spec_nbWmaterialbuttonNbWMaterialButtonStrokeColor" formatted="false">%m.materialbutton setStrokeColor %m.color</string>
+    <string name="bl_spec_nbWmaterialbuttonNbWMaterialButtonBackgroundTint" formatted="false">%m.materialbutton setBackgroundTint %m.color</string>
+    <string name="bl_spec_nbWmaterialbuttonNbWMaterialButtonRippleColor" formatted="false">%m.materialbutton setRippleColor %m.color</string>
+    <string name="bl_spec_nbWmaterialbuttonNbWMaterialButtonCheckable" formatted="false">%m.materialbutton setCheckable %s</string>
+    <string name="bl_spec_nbWmaterialbuttonNbWMaterialButtonChecked" formatted="false">%m.materialbutton setChecked %s</string>
+    <string name="bl_spec_nbWmaterialbuttonNbWMaterialButtonElevation" formatted="false">%m.materialbutton setElevation %d</string>
+    <!-- FloatingActionButton -->
+    <string name="bl_spec_nbWfloatingactionbuttonNbWFloatingActionButtonIcon" formatted="false">%m.floatingactionbutton setIcon %m.resource</string>
+    <string name="bl_spec_nbWfloatingactionbuttonNbWFloatingActionButtonIconTint" formatted="false">%m.floatingactionbutton setIconTint %m.color</string>
+    <string name="bl_spec_nbWfloatingactionbuttonNbWFloatingActionButtonBackgroundTint" formatted="false">%m.floatingactionbutton setBackgroundTint %m.color</string>
+    <string name="bl_spec_nbWfloatingactionbuttonNbWFloatingActionButtonElevation" formatted="false">%m.floatingactionbutton setElevation %d</string>
+    <string name="bl_spec_nbWfloatingactionbuttonNbWFloatingActionButtonSize" formatted="false">%m.floatingactionbutton setSize %d</string>
+    <string name="bl_spec_nbWfloatingactionbuttonNbWFloatingActionButtonCornerRadius" formatted="false">%m.floatingactionbutton setCornerRadius %d</string>
+    <string name="bl_spec_nbWfloatingactionbuttonNbWFloatingActionButtonRippleColor" formatted="false">%m.floatingactionbutton setRippleColor %m.color</string>
+    <!-- ExtendedFloatingActionButton -->
+    <string name="bl_spec_nbWextendedfloatingactionbuttonNbWExtendedFloatingActionButtonText" formatted="false">%m.extendedfloatingactionbutton setText %s</string>
+    <string name="bl_spec_nbWextendedfloatingactionbuttonNbWExtendedFloatingActionButtonTextColor" formatted="false">%m.extendedfloatingactionbutton setTextColor %m.color</string>
+    <string name="bl_spec_nbWextendedfloatingactionbuttonNbWExtendedFloatingActionButtonTextSize" formatted="false">%m.extendedfloatingactionbutton setTextSize %d sp</string>
+    <string name="bl_spec_nbWextendedfloatingactionbuttonNbWExtendedFloatingActionButtonTextStyle" formatted="false">%m.extendedfloatingactionbutton setTextStyle %d</string>
+    <string name="bl_spec_nbWextendedfloatingactionbuttonNbWExtendedFloatingActionButtonMaxLines" formatted="false">%m.extendedfloatingactionbutton setMaxLines %d</string>
+    <string name="bl_spec_nbWextendedfloatingactionbuttonNbWExtendedFloatingActionButtonSingleLine" formatted="false">%m.extendedfloatingactionbutton setSingleLine %s</string>
+    <string name="bl_spec_nbWextendedfloatingactionbuttonNbWExtendedFloatingActionButtonIcon" formatted="false">%m.extendedfloatingactionbutton setIcon %m.resource</string>
+    <string name="bl_spec_nbWextendedfloatingactionbuttonNbWExtendedFloatingActionButtonIconTint" formatted="false">%m.extendedfloatingactionbutton setIconTint %m.color</string>
+    <string name="bl_spec_nbWextendedfloatingactionbuttonNbWExtendedFloatingActionButtonBackgroundTint" formatted="false">%m.extendedfloatingactionbutton setBackgroundTint %m.color</string>
+    <string name="bl_spec_nbWextendedfloatingactionbuttonNbWExtendedFloatingActionButtonElevation" formatted="false">%m.extendedfloatingactionbutton setElevation %d</string>
+    <!-- MaterialButtonToggleGroup -->
+    <string name="bl_spec_nbWmaterialbuttontogglegroupNbWMaterialButtonToggleGroupSingleSelection" formatted="false">%m.materialbuttontogglegroup setSingleSelection %s</string>
+    <string name="bl_spec_nbWmaterialbuttontogglegroupNbWMaterialButtonToggleGroupSelectionRequired" formatted="false">%m.materialbuttontogglegroup setSelectionRequired %s</string>
+    <string name="bl_spec_nbWmaterialbuttontogglegroupNbWMaterialButtonToggleGroupCheckedButton" formatted="false">%m.materialbuttontogglegroup setCheckedButton %d</string>
+    <!-- SegmentedButton -->
+    <string name="bl_spec_nbWsegmentedbuttonNbWSegmentedButtonSingleSelection" formatted="false">%m.segmentedbutton setSingleSelection %s</string>
+    <string name="bl_spec_nbWsegmentedbuttonNbWSegmentedButtonSelectionRequired" formatted="false">%m.segmentedbutton setSelectionRequired %s</string>
+    <string name="bl_spec_nbWsegmentedbuttonNbWSegmentedButtonCheckedButton" formatted="false">%m.segmentedbutton setCheckedButton %d</string>
+    <!-- LinearProgressIndicator -->
+    <string name="bl_spec_nbWlinearprogressindicatorNbWLinearProgressIndicatorIndicatorColor" formatted="false">%m.linearprogressindicator setIndicatorColor %m.color</string>
+    <string name="bl_spec_nbWlinearprogressindicatorNbWLinearProgressIndicatorTrackColor" formatted="false">%m.linearprogressindicator setTrackColor %m.color</string>
+    <string name="bl_spec_nbWlinearprogressindicatorNbWLinearProgressIndicatorTrackThickness" formatted="false">%m.linearprogressindicator setTrackThickness %d</string>
+    <string name="bl_spec_nbWlinearprogressindicatorNbWLinearProgressIndicatorIndeterminate" formatted="false">%m.linearprogressindicator setIndeterminate %s</string>
+    <string name="bl_spec_nbWlinearprogressindicatorNbWLinearProgressIndicatorProgress" formatted="false">%m.linearprogressindicator setProgress %d</string>
+    <string name="bl_spec_nbWlinearprogressindicatorNbWLinearProgressIndicatorMax" formatted="false">%m.linearprogressindicator setMax %d</string>
+    <!-- CircularProgressIndicator -->
+    <string name="bl_spec_nbWcircularprogressindicatorNbWCircularProgressIndicatorIndicatorColor" formatted="false">%m.circularprogressindicator setIndicatorColor %m.color</string>
+    <string name="bl_spec_nbWcircularprogressindicatorNbWCircularProgressIndicatorTrackColor" formatted="false">%m.circularprogressindicator setTrackColor %m.color</string>
+    <string name="bl_spec_nbWcircularprogressindicatorNbWCircularProgressIndicatorIndicatorSize" formatted="false">%m.circularprogressindicator setIndicatorSize %d</string>
+    <string name="bl_spec_nbWcircularprogressindicatorNbWCircularProgressIndicatorIndeterminate" formatted="false">%m.circularprogressindicator setIndeterminate %s</string>
+    <string name="bl_spec_nbWcircularprogressindicatorNbWCircularProgressIndicatorProgress" formatted="false">%m.circularprogressindicator setProgress %d</string>
+    <!-- ContentLoadingProgressBar -->
+    <string name="bl_spec_nbWcontentloadingprogressbarNbWContentLoadingProgressBarIndeterminate" formatted="false">%m.contentloadingprogressbar setIndeterminate %s</string>
+    <string name="bl_spec_nbWcontentloadingprogressbarNbWContentLoadingProgressBarProgress" formatted="false">%m.contentloadingprogressbar setProgress %d</string>
+    <!-- MaterialCardView -->
+    <string name="bl_spec_nbWmaterialcardviewNbWMaterialCardViewCardBackgroundColor" formatted="false">%m.materialcardview setCardBackgroundColor %m.color</string>
+    <string name="bl_spec_nbWmaterialcardviewNbWMaterialCardViewCardElevation" formatted="false">%m.materialcardview setCardElevation %d</string>
+    <string name="bl_spec_nbWmaterialcardviewNbWMaterialCardViewCornerRadius" formatted="false">%m.materialcardview setCornerRadius %d</string>
+    <string name="bl_spec_nbWmaterialcardviewNbWMaterialCardViewStrokeColor" formatted="false">%m.materialcardview setStrokeColor %m.color</string>
+    <string name="bl_spec_nbWmaterialcardviewNbWMaterialCardViewStrokeWidth" formatted="false">%m.materialcardview setStrokeWidth %d</string>
+    <string name="bl_spec_nbWmaterialcardviewNbWMaterialCardViewCheckable" formatted="false">%m.materialcardview setCheckable %s</string>
+    <string name="bl_spec_nbWmaterialcardviewNbWMaterialCardViewChecked" formatted="false">%m.materialcardview setChecked %s</string>
+    <!-- MaterialToolbar -->
+    <string name="bl_spec_nbWmaterialtoolbarNbWMaterialToolbarTitle" formatted="false">%m.materialtoolbar setTitle %s</string>
+    <string name="bl_spec_nbWmaterialtoolbarNbWMaterialToolbarSubtitle" formatted="false">%m.materialtoolbar setSubtitle %s</string>
+    <string name="bl_spec_nbWmaterialtoolbarNbWMaterialToolbarTitleTextColor" formatted="false">%m.materialtoolbar setTextColor %m.color</string>
+    <string name="bl_spec_nbWmaterialtoolbarNbWMaterialToolbarSubtitleTextColor" formatted="false">%m.materialtoolbar setTextColor %m.color</string>
+    <string name="bl_spec_nbWmaterialtoolbarNbWMaterialToolbarNavigationIcon" formatted="false">%m.materialtoolbar setNavigationIcon %m.resource</string>
+    <string name="bl_spec_nbWmaterialtoolbarNbWMaterialToolbarLogo" formatted="false">%m.materialtoolbar setLogo %m.resource</string>
+    <string name="bl_spec_nbWmaterialtoolbarNbWMaterialToolbarMenu" formatted="false">%m.materialtoolbar setMenu %d</string>
+    <!-- AppBarLayout -->
+    <string name="bl_spec_nbWappbarlayoutNbWAppBarLayoutLiftOnScroll" formatted="false">%m.appbarlayout setLiftOnScroll %s</string>
+    <string name="bl_spec_nbWappbarlayoutNbWAppBarLayoutElevation" formatted="false">%m.appbarlayout setElevation %d</string>
+    <!-- BottomAppBar -->
+    <string name="bl_spec_nbWbottomappbarNbWBottomAppBarBackgroundTint" formatted="false">%m.bottomappbar setBackgroundTint %m.color</string>
+    <string name="bl_spec_nbWbottomappbarNbWBottomAppBarFabAlignmentMode" formatted="false">%m.bottomappbar setFabAlignmentMode %d</string>
+    <string name="bl_spec_nbWbottomappbarNbWBottomAppBarFabCradleMargin" formatted="false">%m.bottomappbar setFabCradleMargin %d</string>
+    <string name="bl_spec_nbWbottomappbarNbWBottomAppBarFabCradleRoundedCornerRadius" formatted="false">%m.bottomappbar setFabCradleRoundedCornerRadius %d</string>
+    <!-- BottomNavigationView -->
+    <string name="bl_spec_nbWbottomnavigationviewNbWBottomNavigationViewMenu" formatted="false">%m.bottomnavigationview setMenu %d</string>
+    <string name="bl_spec_nbWbottomnavigationviewNbWBottomNavigationViewItemIconTint" formatted="false">%m.bottomnavigationview setItemIconTint %m.color</string>
+    <string name="bl_spec_nbWbottomnavigationviewNbWBottomNavigationViewItemTextColor" formatted="false">%m.bottomnavigationview setTextColor %m.color</string>
+    <string name="bl_spec_nbWbottomnavigationviewNbWBottomNavigationViewLabelVisibilityMode" formatted="false">%m.bottomnavigationview setLabelVisibilityMode %d</string>
+    <string name="bl_spec_nbWbottomnavigationviewNbWBottomNavigationViewItemRippleColor" formatted="false">%m.bottomnavigationview setItemRippleColor %m.color</string>
+    <!-- NavigationView -->
+    <string name="bl_spec_nbWnavigationviewNbWNavigationViewMenu" formatted="false">%m.navigationview setMenu %d</string>
+    <string name="bl_spec_nbWnavigationviewNbWNavigationViewHeaderLayout" formatted="false">%m.navigationview setHeaderLayout %d</string>
+    <string name="bl_spec_nbWnavigationviewNbWNavigationViewItemIconTint" formatted="false">%m.navigationview setItemIconTint %m.color</string>
+    <string name="bl_spec_nbWnavigationviewNbWNavigationViewItemTextColor" formatted="false">%m.navigationview setTextColor %m.color</string>
+    <string name="bl_spec_nbWnavigationviewNbWNavigationViewItemBackground" formatted="false">%m.navigationview setItemBackground %m.color</string>
+    <!-- DrawerLayout -->
+    <string name="bl_spec_nbWdrawerlayoutNbWDrawerLayoutDrawerElevation" formatted="false">%m.drawerlayout setDrawerElevation %d</string>
+    <string name="bl_spec_nbWdrawerlayoutNbWDrawerLayoutScrimColor" formatted="false">%m.drawerlayout setScrimColor %m.color</string>
+    <!-- TabLayout -->
+    <string name="bl_spec_nbWtablayoutNbWTabLayoutTabMode" formatted="false">%m.tablayout setTabMode %d</string>
+    <string name="bl_spec_nbWtablayoutNbWTabLayoutTabGravity" formatted="false">%m.tablayout setTabGravity %d</string>
+    <string name="bl_spec_nbWtablayoutNbWTabLayoutTabIndicatorColor" formatted="false">%m.tablayout setTabIndicatorColor %m.color</string>
+    <string name="bl_spec_nbWtablayoutNbWTabLayoutTabIndicatorHeight" formatted="false">%m.tablayout setTabIndicatorHeight %d</string>
+    <string name="bl_spec_nbWtablayoutNbWTabLayoutTabTextColor" formatted="false">%m.tablayout setTextColor %m.color</string>
+    <string name="bl_spec_nbWtablayoutNbWTabLayoutTabSelectedTextColor" formatted="false">%m.tablayout setTextColor %m.color</string>
+    <string name="bl_spec_nbWtablayoutNbWTabLayoutTabIndicatorFullWidth" formatted="false">%m.tablayout setTabIndicatorFullWidth %s</string>
+    <!-- NavigationRailView -->
+    <string name="bl_spec_nbWnavigationrailviewNbWNavigationRailViewMenu" formatted="false">%m.navigationrailview setMenu %d</string>
+    <string name="bl_spec_nbWnavigationrailviewNbWNavigationRailViewItemIconTint" formatted="false">%m.navigationrailview setItemIconTint %m.color</string>
+    <string name="bl_spec_nbWnavigationrailviewNbWNavigationRailViewItemTextColor" formatted="false">%m.navigationrailview setTextColor %m.color</string>
+    <string name="bl_spec_nbWnavigationrailviewNbWNavigationRailViewHeaderLayout" formatted="false">%m.navigationrailview setHeaderLayout %d</string>
+    <!-- MaterialCheckBox -->
+    <string name="bl_spec_nbWmaterialcheckboxNbWMaterialCheckBoxText" formatted="false">%m.materialcheckbox setText %s</string>
+    <string name="bl_spec_nbWmaterialcheckboxNbWMaterialCheckBoxTextColor" formatted="false">%m.materialcheckbox setTextColor %m.color</string>
+    <string name="bl_spec_nbWmaterialcheckboxNbWMaterialCheckBoxTextSize" formatted="false">%m.materialcheckbox setTextSize %d sp</string>
+    <string name="bl_spec_nbWmaterialcheckboxNbWMaterialCheckBoxTextStyle" formatted="false">%m.materialcheckbox setTextStyle %d</string>
+    <string name="bl_spec_nbWmaterialcheckboxNbWMaterialCheckBoxMaxLines" formatted="false">%m.materialcheckbox setMaxLines %d</string>
+    <string name="bl_spec_nbWmaterialcheckboxNbWMaterialCheckBoxSingleLine" formatted="false">%m.materialcheckbox setSingleLine %s</string>
+    <string name="bl_spec_nbWmaterialcheckboxNbWMaterialCheckBoxChecked" formatted="false">%m.materialcheckbox setChecked %s</string>
+    <string name="bl_spec_nbWmaterialcheckboxNbWMaterialCheckBoxButtonTint" formatted="false">%m.materialcheckbox setButtonTint %m.color</string>
+    <!-- MaterialRadioButton -->
+    <string name="bl_spec_nbWmaterialradiobuttonNbWMaterialRadioButtonText" formatted="false">%m.materialradiobutton setText %s</string>
+    <string name="bl_spec_nbWmaterialradiobuttonNbWMaterialRadioButtonTextColor" formatted="false">%m.materialradiobutton setTextColor %m.color</string>
+    <string name="bl_spec_nbWmaterialradiobuttonNbWMaterialRadioButtonTextSize" formatted="false">%m.materialradiobutton setTextSize %d sp</string>
+    <string name="bl_spec_nbWmaterialradiobuttonNbWMaterialRadioButtonTextStyle" formatted="false">%m.materialradiobutton setTextStyle %d</string>
+    <string name="bl_spec_nbWmaterialradiobuttonNbWMaterialRadioButtonMaxLines" formatted="false">%m.materialradiobutton setMaxLines %d</string>
+    <string name="bl_spec_nbWmaterialradiobuttonNbWMaterialRadioButtonSingleLine" formatted="false">%m.materialradiobutton setSingleLine %s</string>
+    <string name="bl_spec_nbWmaterialradiobuttonNbWMaterialRadioButtonChecked" formatted="false">%m.materialradiobutton setChecked %s</string>
+    <string name="bl_spec_nbWmaterialradiobuttonNbWMaterialRadioButtonButtonTint" formatted="false">%m.materialradiobutton setButtonTint %m.color</string>
+    <!-- MaterialSwitch -->
+    <string name="bl_spec_nbWmaterialswitchNbWMaterialSwitchText" formatted="false">%m.materialswitch setText %s</string>
+    <string name="bl_spec_nbWmaterialswitchNbWMaterialSwitchTextColor" formatted="false">%m.materialswitch setTextColor %m.color</string>
+    <string name="bl_spec_nbWmaterialswitchNbWMaterialSwitchTextSize" formatted="false">%m.materialswitch setTextSize %d sp</string>
+    <string name="bl_spec_nbWmaterialswitchNbWMaterialSwitchTextStyle" formatted="false">%m.materialswitch setTextStyle %d</string>
+    <string name="bl_spec_nbWmaterialswitchNbWMaterialSwitchMaxLines" formatted="false">%m.materialswitch setMaxLines %d</string>
+    <string name="bl_spec_nbWmaterialswitchNbWMaterialSwitchSingleLine" formatted="false">%m.materialswitch setSingleLine %s</string>
+    <string name="bl_spec_nbWmaterialswitchNbWMaterialSwitchChecked" formatted="false">%m.materialswitch setChecked %s</string>
+    <string name="bl_spec_nbWmaterialswitchNbWMaterialSwitchThumbTint" formatted="false">%m.materialswitch setThumbTint %m.color</string>
+    <string name="bl_spec_nbWmaterialswitchNbWMaterialSwitchTrackTint" formatted="false">%m.materialswitch setTrackTint %m.color</string>
+    <string name="bl_spec_nbWmaterialswitchNbWMaterialSwitchThumbIcon" formatted="false">%m.materialswitch setThumbIcon %m.resource</string>
+    <!-- SwitchMaterial -->
+    <string name="bl_spec_nbWswitchmaterialNbWSwitchMaterialText" formatted="false">%m.switchmaterial setText %s</string>
+    <string name="bl_spec_nbWswitchmaterialNbWSwitchMaterialTextColor" formatted="false">%m.switchmaterial setTextColor %m.color</string>
+    <string name="bl_spec_nbWswitchmaterialNbWSwitchMaterialTextSize" formatted="false">%m.switchmaterial setTextSize %d sp</string>
+    <string name="bl_spec_nbWswitchmaterialNbWSwitchMaterialTextStyle" formatted="false">%m.switchmaterial setTextStyle %d</string>
+    <string name="bl_spec_nbWswitchmaterialNbWSwitchMaterialMaxLines" formatted="false">%m.switchmaterial setMaxLines %d</string>
+    <string name="bl_spec_nbWswitchmaterialNbWSwitchMaterialSingleLine" formatted="false">%m.switchmaterial setSingleLine %s</string>
+    <string name="bl_spec_nbWswitchmaterialNbWSwitchMaterialChecked" formatted="false">%m.switchmaterial setChecked %s</string>
+    <string name="bl_spec_nbWswitchmaterialNbWSwitchMaterialThumbTint" formatted="false">%m.switchmaterial setThumbTint %m.color</string>
+    <string name="bl_spec_nbWswitchmaterialNbWSwitchMaterialTrackTint" formatted="false">%m.switchmaterial setTrackTint %m.color</string>
+    <!-- Chip -->
+    <string name="bl_spec_nbWchipNbWChipText" formatted="false">%m.chip setText %s</string>
+    <string name="bl_spec_nbWchipNbWChipTextColor" formatted="false">%m.chip setTextColor %m.color</string>
+    <string name="bl_spec_nbWchipNbWChipTextSize" formatted="false">%m.chip setTextSize %d sp</string>
+    <string name="bl_spec_nbWchipNbWChipTextStyle" formatted="false">%m.chip setTextStyle %d</string>
+    <string name="bl_spec_nbWchipNbWChipMaxLines" formatted="false">%m.chip setMaxLines %d</string>
+    <string name="bl_spec_nbWchipNbWChipSingleLine" formatted="false">%m.chip setSingleLine %s</string>
+    <string name="bl_spec_nbWchipNbWChipChipIcon" formatted="false">%m.chip setChipIcon %m.resource</string>
+    <string name="bl_spec_nbWchipNbWChipChipIconTint" formatted="false">%m.chip setChipIconTint %m.color</string>
+    <string name="bl_spec_nbWchipNbWChipCloseIcon" formatted="false">%m.chip setCloseIcon %m.resource</string>
+    <string name="bl_spec_nbWchipNbWChipCheckable" formatted="false">%m.chip setCheckable %s</string>
+    <string name="bl_spec_nbWchipNbWChipChecked" formatted="false">%m.chip setChecked %s</string>
+    <string name="bl_spec_nbWchipNbWChipChipBackgroundColor" formatted="false">%m.chip setChipBackgroundColor %m.color</string>
+    <string name="bl_spec_nbWchipNbWChipChipStrokeColor" formatted="false">%m.chip setChipStrokeColor %m.color</string>
+    <string name="bl_spec_nbWchipNbWChipChipStrokeWidth" formatted="false">%m.chip setChipStrokeWidth %d</string>
+    <string name="bl_spec_nbWchipNbWChipChipCornerRadius" formatted="false">%m.chip setChipCornerRadius %d</string>
+    <!-- ChipGroup -->
+    <string name="bl_spec_nbWchipgroupNbWChipGroupSingleSelection" formatted="false">%m.chipgroup setSingleSelection %s</string>
+    <string name="bl_spec_nbWchipgroupNbWChipGroupSingleLine" formatted="false">%m.chipgroup setSingleLine %s</string>
+    <string name="bl_spec_nbWchipgroupNbWChipGroupChipSpacingHorizontal" formatted="false">%m.chipgroup setChipSpacingHorizontal %d</string>
+    <string name="bl_spec_nbWchipgroupNbWChipGroupChipSpacingVertical" formatted="false">%m.chipgroup setChipSpacingVertical %d</string>
+    <string name="bl_spec_nbWchipgroupNbWChipGroupSelectionRequired" formatted="false">%m.chipgroup setSelectionRequired %s</string>
+    <!-- Slider -->
+    <string name="bl_spec_nbWsliderNbWSliderValue" formatted="false">%m.slider setValue %d</string>
+    <string name="bl_spec_nbWsliderNbWSliderValueFrom" formatted="false">%m.slider setValueFrom %d</string>
+    <string name="bl_spec_nbWsliderNbWSliderValueTo" formatted="false">%m.slider setValueTo %d</string>
+    <string name="bl_spec_nbWsliderNbWSliderStepSize" formatted="false">%m.slider setStepSize %d</string>
+    <string name="bl_spec_nbWsliderNbWSliderThumbColor" formatted="false">%m.slider setThumbColor %m.color</string>
+    <string name="bl_spec_nbWsliderNbWSliderTrackColorActive" formatted="false">%m.slider setTrackColorActive %m.color</string>
+    <string name="bl_spec_nbWsliderNbWSliderTrackColorInactive" formatted="false">%m.slider setTrackColorInactive %m.color</string>
+    <string name="bl_spec_nbWsliderNbWSliderHaloColor" formatted="false">%m.slider setHaloColor %m.color</string>
+    <!-- RangeSlider -->
+    <string name="bl_spec_nbWrangesliderNbWRangeSliderValues" formatted="false">%m.rangeslider getValues</string>
+    <string name="bl_spec_nbWrangesliderNbWRangeSliderValueFrom" formatted="false">%m.rangeslider setValueFrom %d</string>
+    <string name="bl_spec_nbWrangesliderNbWRangeSliderValueTo" formatted="false">%m.rangeslider setValueTo %d</string>
+    <string name="bl_spec_nbWrangesliderNbWRangeSliderStepSize" formatted="false">%m.rangeslider setStepSize %d</string>
+    <string name="bl_spec_nbWrangesliderNbWRangeSliderThumbColor" formatted="false">%m.rangeslider setThumbColor %m.color</string>
+    <string name="bl_spec_nbWrangesliderNbWRangeSliderTrackColorActive" formatted="false">%m.rangeslider setTrackColorActive %m.color</string>
+    <!-- TextInputLayout -->
+    <string name="bl_spec_nbWtextinputlayoutNbWTextInputLayoutHint" formatted="false">%m.textinputlayout setHint %s</string>
+    <string name="bl_spec_nbWtextinputlayoutNbWTextInputLayoutHintEnabled" formatted="false">%m.textinputlayout setHintEnabled %s</string>
+    <string name="bl_spec_nbWtextinputlayoutNbWTextInputLayoutBoxBackgroundMode" formatted="false">%m.textinputlayout setBoxBackgroundMode %d</string>
+    <string name="bl_spec_nbWtextinputlayoutNbWTextInputLayoutBoxStrokeColor" formatted="false">%m.textinputlayout setBoxStrokeColor %m.color</string>
+    <string name="bl_spec_nbWtextinputlayoutNbWTextInputLayoutBoxStrokeWidth" formatted="false">%m.textinputlayout setBoxStrokeWidth %d</string>
+    <string name="bl_spec_nbWtextinputlayoutNbWTextInputLayoutBoxCornerRadiusTopStart" formatted="false">%m.textinputlayout setBoxCornerRadiusTopStart %d</string>
+    <string name="bl_spec_nbWtextinputlayoutNbWTextInputLayoutBoxCornerRadiusTopEnd" formatted="false">%m.textinputlayout setBoxCornerRadiusTopEnd %d</string>
+    <string name="bl_spec_nbWtextinputlayoutNbWTextInputLayoutBoxCornerRadiusBottomStart" formatted="false">%m.textinputlayout setBoxCornerRadiusBottomStart %d</string>
+    <string name="bl_spec_nbWtextinputlayoutNbWTextInputLayoutBoxCornerRadiusBottomEnd" formatted="false">%m.textinputlayout setBoxCornerRadiusBottomEnd %d</string>
+    <string name="bl_spec_nbWtextinputlayoutNbWTextInputLayoutStartIconDrawable" formatted="false">%m.textinputlayout setStartIconDrawable %m.resource</string>
+    <string name="bl_spec_nbWtextinputlayoutNbWTextInputLayoutEndIconDrawable" formatted="false">%m.textinputlayout setEndIconDrawable %m.resource</string>
+    <string name="bl_spec_nbWtextinputlayoutNbWTextInputLayoutErrorEnabled" formatted="false">%m.textinputlayout setErrorEnabled %s</string>
+    <string name="bl_spec_nbWtextinputlayoutNbWTextInputLayoutErrorText" formatted="false">%m.textinputlayout setError %s</string>
+    <string name="bl_spec_nbWtextinputlayoutNbWTextInputLayoutCounterEnabled" formatted="false">%m.textinputlayout setCounterEnabled %s</string>
+    <string name="bl_spec_nbWtextinputlayoutNbWTextInputLayoutHelperText" formatted="false">%m.textinputlayout setHelperText %s</string>
+    <!-- TextInputEditText -->
+    <string name="bl_spec_nbWtextinputedittextNbWTextInputEditTextText" formatted="false">%m.textinputedittext setText %s</string>
+    <string name="bl_spec_nbWtextinputedittextNbWTextInputEditTextTextColor" formatted="false">%m.textinputedittext setTextColor %m.color</string>
+    <string name="bl_spec_nbWtextinputedittextNbWTextInputEditTextTextSize" formatted="false">%m.textinputedittext setTextSize %d sp</string>
+    <string name="bl_spec_nbWtextinputedittextNbWTextInputEditTextTextStyle" formatted="false">%m.textinputedittext setTextStyle %d</string>
+    <string name="bl_spec_nbWtextinputedittextNbWTextInputEditTextMaxLines" formatted="false">%m.textinputedittext setMaxLines %d</string>
+    <string name="bl_spec_nbWtextinputedittextNbWTextInputEditTextSingleLine" formatted="false">%m.textinputedittext setSingleLine %s</string>
+    <string name="bl_spec_nbWtextinputedittextNbWTextInputEditTextHint" formatted="false">%m.textinputedittext setHint %s</string>
+    <string name="bl_spec_nbWtextinputedittextNbWTextInputEditTextInputType" formatted="false">%m.textinputedittext setInputType %d</string>
+    <string name="bl_spec_nbWtextinputedittextNbWTextInputEditTextError" formatted="false">%m.textinputedittext setError %s</string>
+    <string name="bl_spec_nbWtextinputedittextNbWTextInputEditTextImeOptions" formatted="false">%m.textinputedittext setImeOptions %d</string>
+    <!-- MaterialAutoCompleteTextView -->
+    <string name="bl_spec_nbWmaterialautocompletetextviewNbWMaterialAutoCompleteTextViewText" formatted="false">%m.materialautocompletetextview setText %s</string>
+    <string name="bl_spec_nbWmaterialautocompletetextviewNbWMaterialAutoCompleteTextViewTextColor" formatted="false">%m.materialautocompletetextview setTextColor %m.color</string>
+    <string name="bl_spec_nbWmaterialautocompletetextviewNbWMaterialAutoCompleteTextViewTextSize" formatted="false">%m.materialautocompletetextview setTextSize %d sp</string>
+    <string name="bl_spec_nbWmaterialautocompletetextviewNbWMaterialAutoCompleteTextViewTextStyle" formatted="false">%m.materialautocompletetextview setTextStyle %d</string>
+    <string name="bl_spec_nbWmaterialautocompletetextviewNbWMaterialAutoCompleteTextViewMaxLines" formatted="false">%m.materialautocompletetextview setMaxLines %d</string>
+    <string name="bl_spec_nbWmaterialautocompletetextviewNbWMaterialAutoCompleteTextViewSingleLine" formatted="false">%m.materialautocompletetextview setSingleLine %s</string>
+    <string name="bl_spec_nbWmaterialautocompletetextviewNbWMaterialAutoCompleteTextViewHint" formatted="false">%m.materialautocompletetextview setHint %s</string>
+    <string name="bl_spec_nbWmaterialautocompletetextviewNbWMaterialAutoCompleteTextViewInputType" formatted="false">%m.materialautocompletetextview setInputType %d</string>
+    <string name="bl_spec_nbWmaterialautocompletetextviewNbWMaterialAutoCompleteTextViewSimpleItems" formatted="false">%m.materialautocompletetextview getSimpleItems</string>
+    <string name="bl_spec_nbWmaterialautocompletetextviewNbWMaterialAutoCompleteTextViewThreshold" formatted="false">%m.materialautocompletetextview setThreshold %d</string>
+    <!-- SearchView -->
+    <string name="bl_spec_nbWsearchviewNbWSearchViewQuery" formatted="false">%m.searchview setQuery %s</string>
+    <string name="bl_spec_nbWsearchviewNbWSearchViewQueryHint" formatted="false">%m.searchview setHint %s</string>
+    <string name="bl_spec_nbWsearchviewNbWSearchViewIconified" formatted="false">%m.searchview setIconified %s</string>
+    <string name="bl_spec_nbWsearchviewNbWSearchViewIconifiedByDefault" formatted="false">%m.searchview setIconifiedByDefault %s</string>
+    <!-- ShapeableImageView -->
+    <string name="bl_spec_nbWshapeableimageviewNbWShapeableImageViewSrc" formatted="false">%m.shapeableimageview setSrc %m.resource</string>
+    <string name="bl_spec_nbWshapeableimageviewNbWShapeableImageViewScaleType" formatted="false">%m.shapeableimageview setScaleType %d</string>
+    <string name="bl_spec_nbWshapeableimageviewNbWShapeableImageViewStrokeWidth" formatted="false">%m.shapeableimageview setStrokeWidth %d</string>
+    <string name="bl_spec_nbWshapeableimageviewNbWShapeableImageViewStrokeColor" formatted="false">%m.shapeableimageview setStrokeColor %m.color</string>
+    <string name="bl_spec_nbWshapeableimageviewNbWShapeableImageViewShapeAppearance" formatted="false">%m.shapeableimageview setShapeAppearance %d</string>
+    <!-- MaterialDivider -->
+    <string name="bl_spec_nbWmaterialdividerNbWMaterialDividerDividerColor" formatted="false">%m.materialdivider setDividerColor %m.color</string>
+    <string name="bl_spec_nbWmaterialdividerNbWMaterialDividerDividerThickness" formatted="false">%m.materialdivider setDividerThickness %d</string>
+    <string name="bl_spec_nbWmaterialdividerNbWMaterialDividerDividerInsetStart" formatted="false">%m.materialdivider setDividerInsetStart %d</string>
+    <string name="bl_spec_nbWmaterialdividerNbWMaterialDividerDividerInsetEnd" formatted="false">%m.materialdivider setDividerInsetEnd %d</string>
+    <!-- AppCompatButton -->
+    <string name="bl_spec_nbWappcompatbuttonNbWAppCompatButtonText" formatted="false">%m.appcompatbutton setText %s</string>
+    <string name="bl_spec_nbWappcompatbuttonNbWAppCompatButtonTextColor" formatted="false">%m.appcompatbutton setTextColor %m.color</string>
+    <string name="bl_spec_nbWappcompatbuttonNbWAppCompatButtonTextSize" formatted="false">%m.appcompatbutton setTextSize %d sp</string>
+    <string name="bl_spec_nbWappcompatbuttonNbWAppCompatButtonTextStyle" formatted="false">%m.appcompatbutton setTextStyle %d</string>
+    <string name="bl_spec_nbWappcompatbuttonNbWAppCompatButtonMaxLines" formatted="false">%m.appcompatbutton setMaxLines %d</string>
+    <string name="bl_spec_nbWappcompatbuttonNbWAppCompatButtonSingleLine" formatted="false">%m.appcompatbutton setSingleLine %s</string>
+    <string name="bl_spec_nbWappcompatbuttonNbWAppCompatButtonBackgroundTint" formatted="false">%m.appcompatbutton setBackgroundTint %m.color</string>
+    <!-- AppCompatTextView -->
+    <string name="bl_spec_nbWappcompattextviewNbWAppCompatTextViewText" formatted="false">%m.appcompattextview setText %s</string>
+    <string name="bl_spec_nbWappcompattextviewNbWAppCompatTextViewTextColor" formatted="false">%m.appcompattextview setTextColor %m.color</string>
+    <string name="bl_spec_nbWappcompattextviewNbWAppCompatTextViewTextSize" formatted="false">%m.appcompattextview setTextSize %d sp</string>
+    <string name="bl_spec_nbWappcompattextviewNbWAppCompatTextViewTextStyle" formatted="false">%m.appcompattextview setTextStyle %d</string>
+    <string name="bl_spec_nbWappcompattextviewNbWAppCompatTextViewMaxLines" formatted="false">%m.appcompattextview setMaxLines %d</string>
+    <string name="bl_spec_nbWappcompattextviewNbWAppCompatTextViewSingleLine" formatted="false">%m.appcompattextview setSingleLine %s</string>
+    <!-- AppCompatEditText -->
+    <string name="bl_spec_nbWappcompatedittextNbWAppCompatEditTextText" formatted="false">%m.appcompatedittext setText %s</string>
+    <string name="bl_spec_nbWappcompatedittextNbWAppCompatEditTextTextColor" formatted="false">%m.appcompatedittext setTextColor %m.color</string>
+    <string name="bl_spec_nbWappcompatedittextNbWAppCompatEditTextTextSize" formatted="false">%m.appcompatedittext setTextSize %d sp</string>
+    <string name="bl_spec_nbWappcompatedittextNbWAppCompatEditTextTextStyle" formatted="false">%m.appcompatedittext setTextStyle %d</string>
+    <string name="bl_spec_nbWappcompatedittextNbWAppCompatEditTextMaxLines" formatted="false">%m.appcompatedittext setMaxLines %d</string>
+    <string name="bl_spec_nbWappcompatedittextNbWAppCompatEditTextSingleLine" formatted="false">%m.appcompatedittext setSingleLine %s</string>
+    <string name="bl_spec_nbWappcompatedittextNbWAppCompatEditTextHint" formatted="false">%m.appcompatedittext setHint %s</string>
+    <string name="bl_spec_nbWappcompatedittextNbWAppCompatEditTextInputType" formatted="false">%m.appcompatedittext setInputType %d</string>
+    <!-- AppCompatImageView -->
+    <string name="bl_spec_nbWappcompatimageviewNbWAppCompatImageViewSrc" formatted="false">%m.appcompatimageview setSrc %m.resource</string>
+    <string name="bl_spec_nbWappcompatimageviewNbWAppCompatImageViewScaleType" formatted="false">%m.appcompatimageview setScaleType %d</string>
+    <string name="bl_spec_nbWappcompatimageviewNbWAppCompatImageViewTint" formatted="false">%m.appcompatimageview setTint %m.color</string>
+    <!-- AppCompatImageButton -->
+    <string name="bl_spec_nbWappcompatimagebuttonNbWAppCompatImageButtonSrc" formatted="false">%m.appcompatimagebutton setSrc %m.resource</string>
+    <string name="bl_spec_nbWappcompatimagebuttonNbWAppCompatImageButtonScaleType" formatted="false">%m.appcompatimagebutton setScaleType %d</string>
+    <string name="bl_spec_nbWappcompatimagebuttonNbWAppCompatImageButtonBackgroundTint" formatted="false">%m.appcompatimagebutton setBackgroundTint %m.color</string>
+    <!-- AppCompatCheckBox -->
+    <string name="bl_spec_nbWappcompatcheckboxNbWAppCompatCheckBoxText" formatted="false">%m.appcompatcheckbox setText %s</string>
+    <string name="bl_spec_nbWappcompatcheckboxNbWAppCompatCheckBoxTextColor" formatted="false">%m.appcompatcheckbox setTextColor %m.color</string>
+    <string name="bl_spec_nbWappcompatcheckboxNbWAppCompatCheckBoxTextSize" formatted="false">%m.appcompatcheckbox setTextSize %d sp</string>
+    <string name="bl_spec_nbWappcompatcheckboxNbWAppCompatCheckBoxTextStyle" formatted="false">%m.appcompatcheckbox setTextStyle %d</string>
+    <string name="bl_spec_nbWappcompatcheckboxNbWAppCompatCheckBoxMaxLines" formatted="false">%m.appcompatcheckbox setMaxLines %d</string>
+    <string name="bl_spec_nbWappcompatcheckboxNbWAppCompatCheckBoxSingleLine" formatted="false">%m.appcompatcheckbox setSingleLine %s</string>
+    <string name="bl_spec_nbWappcompatcheckboxNbWAppCompatCheckBoxChecked" formatted="false">%m.appcompatcheckbox setChecked %s</string>
+    <string name="bl_spec_nbWappcompatcheckboxNbWAppCompatCheckBoxButtonTint" formatted="false">%m.appcompatcheckbox setButtonTint %m.color</string>
+    <!-- AppCompatRadioButton -->
+    <string name="bl_spec_nbWappcompatradiobuttonNbWAppCompatRadioButtonText" formatted="false">%m.appcompatradiobutton setText %s</string>
+    <string name="bl_spec_nbWappcompatradiobuttonNbWAppCompatRadioButtonTextColor" formatted="false">%m.appcompatradiobutton setTextColor %m.color</string>
+    <string name="bl_spec_nbWappcompatradiobuttonNbWAppCompatRadioButtonTextSize" formatted="false">%m.appcompatradiobutton setTextSize %d sp</string>
+    <string name="bl_spec_nbWappcompatradiobuttonNbWAppCompatRadioButtonTextStyle" formatted="false">%m.appcompatradiobutton setTextStyle %d</string>
+    <string name="bl_spec_nbWappcompatradiobuttonNbWAppCompatRadioButtonMaxLines" formatted="false">%m.appcompatradiobutton setMaxLines %d</string>
+    <string name="bl_spec_nbWappcompatradiobuttonNbWAppCompatRadioButtonSingleLine" formatted="false">%m.appcompatradiobutton setSingleLine %s</string>
+    <string name="bl_spec_nbWappcompatradiobuttonNbWAppCompatRadioButtonChecked" formatted="false">%m.appcompatradiobutton setChecked %s</string>
+    <string name="bl_spec_nbWappcompatradiobuttonNbWAppCompatRadioButtonButtonTint" formatted="false">%m.appcompatradiobutton setButtonTint %m.color</string>
+    <!-- AppCompatAutoCompleteTextView -->
+    <string name="bl_spec_nbWappcompatautocompletetextviewNbWAppCompatAutoCompleteTextViewText" formatted="false">%m.appcompatautocompletetextview setText %s</string>
+    <string name="bl_spec_nbWappcompatautocompletetextviewNbWAppCompatAutoCompleteTextViewTextColor" formatted="false">%m.appcompatautocompletetextview setTextColor %m.color</string>
+    <string name="bl_spec_nbWappcompatautocompletetextviewNbWAppCompatAutoCompleteTextViewTextSize" formatted="false">%m.appcompatautocompletetextview setTextSize %d sp</string>
+    <string name="bl_spec_nbWappcompatautocompletetextviewNbWAppCompatAutoCompleteTextViewTextStyle" formatted="false">%m.appcompatautocompletetextview setTextStyle %d</string>
+    <string name="bl_spec_nbWappcompatautocompletetextviewNbWAppCompatAutoCompleteTextViewMaxLines" formatted="false">%m.appcompatautocompletetextview setMaxLines %d</string>
+    <string name="bl_spec_nbWappcompatautocompletetextviewNbWAppCompatAutoCompleteTextViewSingleLine" formatted="false">%m.appcompatautocompletetextview setSingleLine %s</string>
+    <string name="bl_spec_nbWappcompatautocompletetextviewNbWAppCompatAutoCompleteTextViewHint" formatted="false">%m.appcompatautocompletetextview setHint %s</string>
+    <string name="bl_spec_nbWappcompatautocompletetextviewNbWAppCompatAutoCompleteTextViewInputType" formatted="false">%m.appcompatautocompletetextview setInputType %d</string>
+    <!-- AppCompatMultiAutoCompleteTextView -->
+    <string name="bl_spec_nbWappcompatmultiautocompletetextviewNbWAppCompatMultiAutoCompleteTextViewText" formatted="false">%m.appcompatmultiautocompletetextview setText %s</string>
+    <string name="bl_spec_nbWappcompatmultiautocompletetextviewNbWAppCompatMultiAutoCompleteTextViewTextColor" formatted="false">%m.appcompatmultiautocompletetextview setTextColor %m.color</string>
+    <string name="bl_spec_nbWappcompatmultiautocompletetextviewNbWAppCompatMultiAutoCompleteTextViewTextSize" formatted="false">%m.appcompatmultiautocompletetextview setTextSize %d sp</string>
+    <string name="bl_spec_nbWappcompatmultiautocompletetextviewNbWAppCompatMultiAutoCompleteTextViewTextStyle" formatted="false">%m.appcompatmultiautocompletetextview setTextStyle %d</string>
+    <string name="bl_spec_nbWappcompatmultiautocompletetextviewNbWAppCompatMultiAutoCompleteTextViewMaxLines" formatted="false">%m.appcompatmultiautocompletetextview setMaxLines %d</string>
+    <string name="bl_spec_nbWappcompatmultiautocompletetextviewNbWAppCompatMultiAutoCompleteTextViewSingleLine" formatted="false">%m.appcompatmultiautocompletetextview setSingleLine %s</string>
+    <string name="bl_spec_nbWappcompatmultiautocompletetextviewNbWAppCompatMultiAutoCompleteTextViewHint" formatted="false">%m.appcompatmultiautocompletetextview setHint %s</string>
+    <string name="bl_spec_nbWappcompatmultiautocompletetextviewNbWAppCompatMultiAutoCompleteTextViewTokenizer" formatted="false">%m.appcompatmultiautocompletetextview setTokenizer %d</string>
+    <!-- AppCompatSpinner -->
+    <string name="bl_spec_nbWappcompatspinnerNbWAppCompatSpinnerEntries" formatted="false">%m.appcompatspinner getEntries</string>
+    <string name="bl_spec_nbWappcompatspinnerNbWAppCompatSpinnerSelection" formatted="false">%m.appcompatspinner setSelection %d</string>
+    <string name="bl_spec_nbWappcompatspinnerNbWAppCompatSpinnerSpinnerMode" formatted="false">%m.appcompatspinner setSpinnerMode %d</string>
+    <!-- AppCompatSeekBar -->
+    <string name="bl_spec_nbWappcompatseekbarNbWAppCompatSeekBarProgress" formatted="false">%m.appcompatseekbar setProgress %d</string>
+    <string name="bl_spec_nbWappcompatseekbarNbWAppCompatSeekBarMax" formatted="false">%m.appcompatseekbar setMax %d</string>
+    <string name="bl_spec_nbWappcompatseekbarNbWAppCompatSeekBarThumbTint" formatted="false">%m.appcompatseekbar setThumbTint %m.color</string>
+    <string name="bl_spec_nbWappcompatseekbarNbWAppCompatSeekBarProgressTint" formatted="false">%m.appcompatseekbar setProgressTint %m.color</string>
+    <!-- AppCompatRatingBar -->
+    <string name="bl_spec_nbWappcompatratingbarNbWAppCompatRatingBarRating" formatted="false">%m.appcompatratingbar setRating %d</string>
+    <string name="bl_spec_nbWappcompatratingbarNbWAppCompatRatingBarNumStars" formatted="false">%m.appcompatratingbar setNumStars %d</string>
+    <string name="bl_spec_nbWappcompatratingbarNbWAppCompatRatingBarStepSize" formatted="false">%m.appcompatratingbar setStepSize %d</string>
+    <string name="bl_spec_nbWappcompatratingbarNbWAppCompatRatingBarIsIndicator" formatted="false">%m.appcompatratingbar setIsIndicator %s</string>
+    <!-- AppCompatToggleButton -->
+    <string name="bl_spec_nbWappcompattogglebuttonNbWAppCompatToggleButtonText" formatted="false">%m.appcompattogglebutton setText %s</string>
+    <string name="bl_spec_nbWappcompattogglebuttonNbWAppCompatToggleButtonTextColor" formatted="false">%m.appcompattogglebutton setTextColor %m.color</string>
+    <string name="bl_spec_nbWappcompattogglebuttonNbWAppCompatToggleButtonTextSize" formatted="false">%m.appcompattogglebutton setTextSize %d sp</string>
+    <string name="bl_spec_nbWappcompattogglebuttonNbWAppCompatToggleButtonTextStyle" formatted="false">%m.appcompattogglebutton setTextStyle %d</string>
+    <string name="bl_spec_nbWappcompattogglebuttonNbWAppCompatToggleButtonMaxLines" formatted="false">%m.appcompattogglebutton setMaxLines %d</string>
+    <string name="bl_spec_nbWappcompattogglebuttonNbWAppCompatToggleButtonSingleLine" formatted="false">%m.appcompattogglebutton setSingleLine %s</string>
+    <string name="bl_spec_nbWappcompattogglebuttonNbWAppCompatToggleButtonChecked" formatted="false">%m.appcompattogglebutton setChecked %s</string>
+    <string name="bl_spec_nbWappcompattogglebuttonNbWAppCompatToggleButtonTextOn" formatted="false">%m.appcompattogglebutton setTextOn %s</string>
+    <string name="bl_spec_nbWappcompattogglebuttonNbWAppCompatToggleButtonTextOff" formatted="false">%m.appcompattogglebutton setTextOff %s</string>
+    <!-- AppCompatCheckedTextView -->
+    <string name="bl_spec_nbWappcompatcheckedtextviewNbWAppCompatCheckedTextViewText" formatted="false">%m.appcompatcheckedtextview setText %s</string>
+    <string name="bl_spec_nbWappcompatcheckedtextviewNbWAppCompatCheckedTextViewTextColor" formatted="false">%m.appcompatcheckedtextview setTextColor %m.color</string>
+    <string name="bl_spec_nbWappcompatcheckedtextviewNbWAppCompatCheckedTextViewTextSize" formatted="false">%m.appcompatcheckedtextview setTextSize %d sp</string>
+    <string name="bl_spec_nbWappcompatcheckedtextviewNbWAppCompatCheckedTextViewTextStyle" formatted="false">%m.appcompatcheckedtextview setTextStyle %d</string>
+    <string name="bl_spec_nbWappcompatcheckedtextviewNbWAppCompatCheckedTextViewMaxLines" formatted="false">%m.appcompatcheckedtextview setMaxLines %d</string>
+    <string name="bl_spec_nbWappcompatcheckedtextviewNbWAppCompatCheckedTextViewSingleLine" formatted="false">%m.appcompatcheckedtextview setSingleLine %s</string>
+    <string name="bl_spec_nbWappcompatcheckedtextviewNbWAppCompatCheckedTextViewChecked" formatted="false">%m.appcompatcheckedtextview setChecked %s</string>
+    <string name="bl_spec_nbWappcompatcheckedtextviewNbWAppCompatCheckedTextViewCheckMarkTint" formatted="false">%m.appcompatcheckedtextview setCheckMarkTint %m.color</string>
+    <!-- SwitchCompat -->
+    <string name="bl_spec_nbWswitchcompatNbWSwitchCompatText" formatted="false">%m.switchcompat setText %s</string>
+    <string name="bl_spec_nbWswitchcompatNbWSwitchCompatTextColor" formatted="false">%m.switchcompat setTextColor %m.color</string>
+    <string name="bl_spec_nbWswitchcompatNbWSwitchCompatTextSize" formatted="false">%m.switchcompat setTextSize %d sp</string>
+    <string name="bl_spec_nbWswitchcompatNbWSwitchCompatTextStyle" formatted="false">%m.switchcompat setTextStyle %d</string>
+    <string name="bl_spec_nbWswitchcompatNbWSwitchCompatMaxLines" formatted="false">%m.switchcompat setMaxLines %d</string>
+    <string name="bl_spec_nbWswitchcompatNbWSwitchCompatSingleLine" formatted="false">%m.switchcompat setSingleLine %s</string>
+    <string name="bl_spec_nbWswitchcompatNbWSwitchCompatChecked" formatted="false">%m.switchcompat setChecked %s</string>
+    <string name="bl_spec_nbWswitchcompatNbWSwitchCompatThumbTint" formatted="false">%m.switchcompat setThumbTint %m.color</string>
+    <string name="bl_spec_nbWswitchcompatNbWSwitchCompatTrackTint" formatted="false">%m.switchcompat setTrackTint %m.color</string>
+    <string name="bl_spec_nbWswitchcompatNbWSwitchCompatShowText" formatted="false">%m.switchcompat setShowText %s</string>
+    <!-- Toolbar -->
+    <string name="bl_spec_nbWtoolbarNbWToolbarTitle" formatted="false">%m.toolbar setTitle %s</string>
+    <string name="bl_spec_nbWtoolbarNbWToolbarSubtitle" formatted="false">%m.toolbar setSubtitle %s</string>
+    <string name="bl_spec_nbWtoolbarNbWToolbarTitleTextColor" formatted="false">%m.toolbar setTextColor %m.color</string>
+    <string name="bl_spec_nbWtoolbarNbWToolbarNavigationIcon" formatted="false">%m.toolbar setNavigationIcon %m.resource</string>
+    <string name="bl_spec_nbWtoolbarNbWToolbarLogo" formatted="false">%m.toolbar setLogo %m.resource</string>
+    <string name="bl_spec_nbWtoolbarNbWToolbarMenu" formatted="false">%m.toolbar setMenu %d</string>
+    <!-- LinearLayoutCompat -->
+    <string name="bl_spec_nbWlinearlayoutcompatNbWLinearLayoutCompatOrientation" formatted="false">%m.linearlayoutcompat setOrientation %d</string>
+    <string name="bl_spec_nbWlinearlayoutcompatNbWLinearLayoutCompatGravity" formatted="false">%m.linearlayoutcompat setGravity %d</string>
+    <string name="bl_spec_nbWlinearlayoutcompatNbWLinearLayoutCompatBaselineAligned" formatted="false">%m.linearlayoutcompat setBaselineAligned %s</string>
+    <string name="bl_spec_nbWlinearlayoutcompatNbWLinearLayoutCompatDivider" formatted="false">%m.linearlayoutcompat setDivider %m.resource</string>
+    <!-- NestedScrollView -->
+    <string name="bl_spec_nbWnestedscrollviewNbWNestedScrollViewFillViewport" formatted="false">%m.nestedscrollview setFillViewport %s</string>
+    <string name="bl_spec_nbWnestedscrollviewNbWNestedScrollViewSmoothScrollingEnabled" formatted="false">%m.nestedscrollview setSmoothScrollingEnabled %s</string>
+    <!-- CoordinatorLayout -->
+    <string name="bl_spec_nbWcoordinatorlayoutNbWCoordinatorLayoutLayout_behavior" formatted="false">%m.coordinatorlayout setBehaviour %s</string>
+    <string name="bl_spec_nbWcoordinatorlayoutNbWCoordinatorLayoutFitSystemWindows" formatted="false">%m.coordinatorlayout setFitSystemWindows %s</string>
+    <!-- ViewPager2 -->
+    <string name="bl_spec_nbWviewpager2NbWViewPager2Orientation" formatted="false">%m.viewpager2 setOrientation %d</string>
+    <string name="bl_spec_nbWviewpager2NbWViewPager2CurrentItem" formatted="false">%m.viewpager2 setCurrentItem %d</string>
+    <string name="bl_spec_nbWviewpager2NbWViewPager2UserInputEnabled" formatted="false">%m.viewpager2 setUserInputEnabled %s</string>
+    <!-- MaterialTextView -->
+    <string name="bl_spec_nbWmaterialtextviewNbWMaterialTextViewText" formatted="false">%m.materialtextview setText %s</string>
+    <string name="bl_spec_nbWmaterialtextviewNbWMaterialTextViewTextColor" formatted="false">%m.materialtextview setTextColor %m.color</string>
+    <string name="bl_spec_nbWmaterialtextviewNbWMaterialTextViewTextSize" formatted="false">%m.materialtextview setTextSize %d sp</string>
+    <string name="bl_spec_nbWmaterialtextviewNbWMaterialTextViewTextStyle" formatted="false">%m.materialtextview setTextStyle %d</string>
+    <string name="bl_spec_nbWmaterialtextviewNbWMaterialTextViewMaxLines" formatted="false">%m.materialtextview setMaxLines %d</string>
+    <string name="bl_spec_nbWmaterialtextviewNbWMaterialTextViewSingleLine" formatted="false">%m.materialtextview setSingleLine %s</string>
+    <!-- SearchBar -->
+    <string name="bl_spec_nbWsearchbarNbWSearchBarHint" formatted="false">%m.searchbar setHint %s</string>
+    <string name="bl_spec_nbWsearchbarNbWSearchBarText" formatted="false">%m.searchbar setText %s</string>
+    <string name="bl_spec_nbWsearchbarNbWSearchBarIcon" formatted="false">%m.searchbar setIcon %m.resource</string>
+    <!-- TabItem -->
+    <string name="bl_spec_nbWtabitemNbWTabItemText" formatted="false">%m.tabitem setText %s</string>
+    <string name="bl_spec_nbWtabitemNbWTabItemIcon" formatted="false">%m.tabitem setIcon %m.resource</string>
+    <string name="bl_spec_nbWtabitemNbWTabItemLayout" formatted="false">%m.tabitem setLayout %d</string>
+</resources>

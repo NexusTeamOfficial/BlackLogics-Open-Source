@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ve_edit_properties">All properties of this widget</string>
+    <string name="ve_select_widget">Tap a widget to edit it</string>
+    <string name="ve_save_to_favorite">Save to favorites</string>
+</resources>

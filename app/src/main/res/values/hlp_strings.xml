@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hlp_cd_back">Back</string>
+    <string name="hlp_cd_next">Open</string>
+    <string name="hlp_cd_reset">Reset system</string>
+    <string name="hlp_cd_update">Check for update</string>
+</resources>

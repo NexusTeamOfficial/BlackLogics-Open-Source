@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sn_add">जोडा</string>
+    <string name="sn_delete">काढून टाका</string>
+    <string name="sn_cd_back">मागे</string>
+    <string name="sn_cd_play">प्ले किंवा पॉज करा</string>
+    <string name="sn_cd_album">अल्बम आर्ट</string>
+</resources>

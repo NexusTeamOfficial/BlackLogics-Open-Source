@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nl_cd_back">પાછળ</string>
+    <string name="nl_cd_more">વધુ વિકલ્પો</string>
+    <string name="nl_new_folder">નવું ફોલ્ડર</string>
+    <string name="nl_import_fab">આયાત કરો</string>
+    <string name="nl_cancel">રદ કરો</string>
+    <string name="nl_create">બનાવો</string>
+    <string name="nl_save">સેવ કરો</string>
+    <string name="nl_error">ભૂલ: %1$s</string>
+    <string name="nl_selected">%1$d પસંદ કરેલ</string>
+    <plurals name="nl_items">
+        <item quantity="one">%1$d આઇટમ</item>
+        <item quantity="other">%1$d આઇટમ્સ</item>
+    </plurals>
+    <plurals name="nl_libs">
+        <item quantity="one">%1$d લાઇબ્રેરી</item>
+        <item quantity="other">%1$d લાઇબ્રેરીઓ</item>
+    </plurals>
+
+    <string name="nl_search">સર્ચ</string>
+    <string name="nl_search_hint">લાઇબ્રેરીઓ શોધો</string>
+    <string name="nl_import">.so ફાઇલો ઇમ્પોર્ટ કરો</string>
+    <string name="nl_sort_by">આના દ્વારા ગોઠવો</string>
+    <string name="nl_sort_name">નામ</string>
+    <string name="nl_sort_date">ફેરફાર તારીખ</string>
+    <string name="nl_sort_size">કદ</string>
+    <string name="nl_sort_arch">આર્કિટેક્ચર</string>
+    <string name="nl_sort_desc">ઉતરતો ક્રમ</string>
+    <string name="nl_folders_first">ફોલ્ડર્સ પહેલા</string>
+    <string name="nl_search_subfolders">સબફોલ્ડર્સમાં શોધો</string>
+    <string name="nl_refresh">રિફ્રેશ</string>
+    <string name="nl_select_all">બધા પસંદ કરો</string>
+    <string name="nl_copied">કોપી થઈ ગયું</string>
+
+    <string name="nl_filter_all">બધા</string>
+    <string name="nl_filter_arm">ARM</string>
+    <string name="nl_filter_x86">x86</string>
+    <string name="nl_filter_issues">સમસ્યાઓ</string>
+
+    <string name="nl_empty_root_title">કોઈ ABI ફોલ્ડર્સ નથી</string>
+    <string name="nl_empty_root_msg">arm64-v8a અથવા armeabi-v7a જેવા ફોલ્ડર્સ બનાવો, પછી તમારી .so ફાઇલો ઇમ્પોર્ટ કરો.</string>
+    <string name="nl_empty_title">હજુ સુધી કોઈ લાઇબ્રેરીઓ નથી</string>
+    <string name="nl_empty_msg">આ ABI માટે બનાવેલી .so ફાઇલો ઇમ્પોર્ટ કરો.</string>
+    <string name="nl_no_results_title">કોઈ મેચ નથી</string>
+    <string name="nl_no_results_msg">અલગ શોધ અથવા ફિલ્ટર અજમાવો.</string>
+    <string name="nl_clear_filters">ફિલ્ટર્સ સાફ કરો</string>
+
+    <string name="nl_rename">નામ બદલો</string>
+    <string name="nl_copy_to">ABI માં કોપી કરો…</string>
+    <string name="nl_move">ABI માં ખસેડો…</string>
+    <string name="nl_copy_path">પાથ કૉપિ કરો</string>
+    <string name="nl_share">શેર કરો</string>
+    <string name="nl_properties">ગુણધર્મો</string>
+    <string name="nl_delete">ડિલીટ કરો</string>
+    <string name="nl_no_app">આ ફાઇલ શેર કરવા માટે કોઈ એપ મળી નથી</string>
+
+    <string name="nl_create_folder_title">નવી ABI ફોલ્ડર</string>
+    <string name="nl_folder_name">ફોલ્ડરનું નામ</string>
+    <string name="nl_folder_helper">કોઈ ABI પસંદ કરો અથવા કસ્ટમ નામ ટાઇપ કરો</string>
+    <string name="nl_err_empty">નામ દાખલ કરો</string>
+    <string name="nl_err_folder_name">ફક્ત અક્ષરો, અંકો, - અને _ નો ઉપયોગ કરો</string>
+    <string name="nl_err_file_name">નામાં / હોઈ શકે નહીં</string>
+    <string name="nl_err_need_so">લાઇબ્રેરીના નામ .so થી પૂરા થવા જોઈએ</string>
+    <string name="nl_err_exists">%1$s પહેલેથી અસ્તિત્વમાં છે</string>
+    <string name="nl_created">%1$s બનાવવામાં આવ્યું</string>
+    <string name="nl_create_failed">%1$s બનાવી શકાયું નથી</string>
+
+    <string name="nl_import_title">નેટિવ લાઇબ્રેરી (.so) પસંદ કરો</string>
+    <string name="nl_conflict_title">લાઇબ્રેરીઓ પહેલેથી જ અસ્તિત્વમાં છે</string>
+    <string name="nl_conflict_msg">આ ફોલ્ડરમાં %1$d ફાઇલ(ઓ) પહેલેથી અસ્તિત્વમાં છે.</string>
+    <string name="nl_overwrite">ઓવરરાઇટ કરો</string>
+    <string name="nl_skip_existing">અસ્તિત્વમાં હોય તેને સ્કીપ કરો</string>
+    <string name="nl_imported">%1$d ફાઇલ(ઓ) ઇમ્પોર્ટ કરવામાં આવી</string>
+    <string name="nl_skipped">%1$d સ્કીપ કરવામાં આવી</string>
+    <string name="nl_import_warn">%1$d લાઇબ્રેરી આ ABI ફોલ્ડર સાથે મેચ થતી નથી</string>
+
+    <string name="nl_rename_title">નામ બદલો</string>
+    <string name="nl_renamed">નામ બદલીને %1$s કરવામાં આવ્યું</string>
+
+    <string name="nl_delete_title">ડિલીટ કરવું?</string>
+    <string name="nl_delete_msg_file">%1$s ડિલીટ કરવામાં આવશે.</string>
+    <string name="nl_delete_msg_folder">%1$s અને તેની અંદરની દરેક લાઇબ્રેરી ડિલીટ થઈ જશે.</string>
+    <string name="nl_delete_msg_multi">%1$d વસ્તુઓ ડિલીટ કરવામાં આવશે.</string>
+    <string name="nl_deleted_n">%1$d વસ્તુ(ઓ) ડિલીટ કરવામાં આવી</string>
+    <string name="nl_delete_failed">%1$d વસ્તુ(ઓ) ડિલીટ કરી શકાઈ નથી</string>
+    <string name="nl_undo">અનડૂ કરો</string>
+    <string name="nl_restored">પુનઃસ્થાપિત</string>
+
+    <string name="nl_pick_abi_copy">ABI ફોલ્ડરમાં કોપી કરો</string>
+    <string name="nl_pick_abi_move">ABI ફોલ્ડરમાં મૂકો</string>
+    <string name="nl_copied_n">%1$d ફાઇલ(ઓ) કોપી થઈ ગઈ</string>
+    <string name="nl_moved_n">ખસેલ %1$d ફાઇલ(ઓ)</string>
+
+    <string name="nl_badge_not_elf">ELF નથી</string>
+    <string name="nl_badge_mismatch">%1$s ≠ ફોલ્ડર</string>
+
+    <string name="nl_prop_name">નામ</string>
+    <string name="nl_prop_type">પ્રકાર</string>
+    <string name="nl_prop_path">પાથ</string>
+    <string name="nl_prop_size">કદ</string>
+    <string name="nl_prop_modified">સુધારેલ</string>
+    <string name="nl_prop_arch">આર્કિટેક્ચર</string>
+    <string name="nl_prop_bits">વર્ડ સાઇઝ</string>
+    <string name="nl_prop_expected">ફોલ્ડર ABI</string>
+    <string name="nl_prop_contents">સામગ્રી</string>
+    <string name="nl_prop_folder">ફોલ્ડર</string>
+    <string name="nl_prop_library">નેટિવ લાઇબ્રેરી</string>
+    <string name="nl_prop_file">ફાઇલ</string>
+    <string name="nl_prop_not_elf">માન્ય ELF ફાઇલ નથી</string>
+    <string name="nl_prop_mismatch">લાઇબ્રેરીનું આર્કિટેક્ચર તેના ફોલ્ડર સાથે મેચ થતું નથી</string>
+    <string name="nl_prop_computing">ગણતરી થઈ રહી છે…</string>
+    <string name="nl_prop_bits_value">%1$d-bit</string>
+</resources>

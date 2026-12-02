@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ii_title">Import icon</string>
+    <string name="ii_cd_back">Back</string>
+    <string name="ii_search_hint">Search icons</string>
+
+    <string name="ii_style_outlined">Outlined</string>
+    <string name="ii_style_filled">Filled</string>
+    <string name="ii_style_rounded">Rounded</string>
+    <string name="ii_style_sharp">Sharp</string>
+    <string-array name="ii_style_labels">
+        <item>Outlined</item>
+        <item>Filled</item>
+        <item>Rounded</item>
+        <item>Sharp</item>
+    </string-array>
+
+    <string name="ii_count_all">%1$d icons</string>
+    <string name="ii_count_filtered">%1$d of %2$d icons</string>
+
+    <string name="ii_empty_pack_title">Icon pack not found</string>
+    <string name="ii_empty_pack_msg">Close this screen and open it again to re-extract the icons.</string>
+    <string name="ii_empty_search_title">No icons found</string>
+    <string name="ii_empty_search_msg">Nothing matches \"%1$s\". Try a shorter word.</string>
+
+    <string name="ii_sheet_title">Import icon</string>
+    <string name="ii_name_hint">Icon name</string>
+    <string name="ii_name_helper">Letters, numbers and underscore only</string>
+    <string name="ii_color_label">Color</string>
+    <string name="ii_custom_color">Custom color</string>
+    <string name="ii_license">Material Symbols \u00B7 Apache 2.0</string>
+    <string name="ii_cancel">Cancel</string>
+    <string name="ii_import">Import</string>
+
+    <string name="ii_err_empty">Enter icon name</string>
+    <string name="ii_err_digit">Name cannot start with a number</string>
+    <string name="ii_err_chars">Only letters, numbers, underscore</string>
+    <string name="ii_err_exists">Name already exists</string>
+
+    <string name="ii_select_first">Select an icon first</string>
+    <string name="ii_validator_warning">Validator warning, importing anyway</string>
+    <string name="ii_convert_failed">Failed to convert icon</string>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings for the Material 3 source viewer.
+     Merge into res/values/strings.xml (mirror in res/values-*/ if you localise). -->
+<resources>
+    <string name="src_title">Source code</string>
+    <string name="src_cd_back">Back</string>
+    <string name="src_cd_close">Close search</string>
+    <string name="src_cd_prev">Previous match</string>
+    <string name="src_cd_next">Next match</string>
+
+    <string name="src_status">Ln %1$d:%2$d · %3$d lines</string>
+    <string name="src_generating">// Generating source…</string>
+    <string name="src_no_file">// No file selected.</string>
+
+    <string name="src_hint_search">Find in file</string>
+    <string name="src_matches">%1$d/%2$d</string>
+    <string name="src_no_matches">0</string>
+
+    <string name="src_find">Find in file</string>
+    <string name="src_word_wrap">Word wrap</string>
+    <string name="src_copy">Copy code</string>
+    <string name="src_share">Share file</string>
+    <string name="src_text_size">Text size</string>
+    <string name="src_theme">Editor theme</string>
+    <string name="src_theme_auto">Auto (follow app)</string>
+    <string name="src_theme_darcula">Darcula (dark)</string>
+    <string name="src_theme_eclipse">Eclipse (light)</string>
+    <string name="src_theme_github">GitHub (light)</string>
+    <string name="src_theme_vs2019">VS2019 (dark)</string>
+    <string name="src_cancel">Cancel</string>
+    <string name="src_font_value">%1$d sp</string>
+    <string name="src_font_minus">A−</string>
+    <string name="src_font_plus">A+</string>
+    <string name="src_done">Done</string>
+
+    <string name="src_empty_title">No source files yet</string>
+    <string name="src_empty_desc">Generate the project, then the Java and XML files show up here.</string>
+    <string name="src_retry">Try again</string>
+    <string name="src_lang_java">Java</string>
+    <string name="src_lang_xml">XML</string>
+    <string name="src_lang_text">Text</string>
+
+    <string name="src_copied">Code copied to clipboard</string>
+    <string name="src_copy_failed">Could not copy code</string>
+    <string name="src_share_title">Share source file</string>
+    <string name="src_share_failed">No app available to share</string>
+</resources>

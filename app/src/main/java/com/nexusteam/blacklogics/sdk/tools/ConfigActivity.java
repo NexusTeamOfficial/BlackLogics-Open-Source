@@ -1,7 +1,9 @@
 package com.nexusteam.sdk.activities.tools;
+import com.nexusteam.internal.StringResourceManager;
+import android.content.Context;
 
-import static mod.SketchwareUtil.dpToPx;
-import static mod.SketchwareUtil.getDip;
+import static com.nexusteam.blacklogics.utils.BlackLogicsUtil.dpToPx;
+import static com.nexusteam.blacklogics.utils.BlackLogicsUtil.getDip;
 
 import android.app.Activity;
 import android.app.AlertDialog;
@@ -21,8 +23,8 @@ import android.widget.Toast;
 import com.google.android.material.textfield.TextInputLayout;
 import com.google.gson.Gson;
 import com.nexusteam.blacklogics.R;
-import mod.SketchwareUtil;
-import com.nexusteam.sdk.lib.FileUtil;
+import com.nexusteam.blacklogics.utils.BlackLogicsUtil;
+import com.nexusteam.blacklogics.utils.FileUtil;
 import com.nexusteam.sdk.util.Helper;
 import java.io.File;
 import java.util.HashMap;
@@ -48,7 +50,7 @@ public class ConfigActivity extends Activity {
                 if (value instanceof String) {
                     return (String) value;
                 } else {
-                    SketchwareUtil.toastError("Detected invalid preference "
+                    BlackLogicsUtil.toastError("Detected invalid preference "
                                     + "for backup directory. Restoring defaults",
                             Toast.LENGTH_LONG);
                     settings.remove(SETTING_BACKUP_DIRECTORY);
@@ -72,7 +74,7 @@ public class ConfigActivity extends Activity {
             if (value instanceof Boolean) {
                 return (Boolean) value;
             } else {
-                SketchwareUtil.toastError("Detected invalid preference for legacy "
+                BlackLogicsUtil.toastError("Detected invalid preference for legacy "
                                 + " Code Editor. Restoring defaults",
                         Toast.LENGTH_LONG);
                 settings.remove(SETTING_LEGACY_CODE_EDITOR);
@@ -95,7 +97,7 @@ public class ConfigActivity extends Activity {
             if (value instanceof Boolean) {
                 return (Boolean) value;
             } else {
-                SketchwareUtil.toastError("Detected invalid preference. Restoring defaults",
+                BlackLogicsUtil.toastError("Detected invalid preference. Restoring defaults",
                         Toast.LENGTH_LONG);
                 settings.remove(keyName);
                 FileUtil.writeFile(SETTINGS_FILE.getAbsolutePath(), new Gson().toJson(settings));
@@ -132,7 +134,7 @@ public class ConfigActivity extends Activity {
         toolbar_back.setFocusable(true);
         Helper.applyRippleToToolbarView(toolbar_back);
         toolbar_back.setOnClickListener(Helper.getBackPressedClickListener(this));
-        toolbar_title.setText("Mod settings");
+        toolbar_title.setText(StringResourceManager.a().a((Context) this, R.string.ui_mod_settings));
 
         addSwitchPreference("Built-in blocks",
                 "May slow down loading blocks in Logic Editor.",
@@ -161,8 +163,8 @@ public class ConfigActivity extends Activity {
                         tilBackupDirectory.setLayoutParams(new LinearLayout.LayoutParams(
                                 ViewGroup.LayoutParams.MATCH_PARENT,
                                 ViewGroup.LayoutParams.WRAP_CONTENT));
-                        tilBackupDirectory.setHint("Backup directory");
-                        tilBackupDirectory.setHelperText("Directory inside /Internal storage/, e.g. sketchware/backups");
+                        tilBackupDirectory.setHint(StringResourceManager.a().a(ConfigActivity.this, R.string.ui_backup_directory));
+                        tilBackupDirectory.setHelperText(StringResourceManager.a().a(ConfigActivity.this, R.string.ui_directory_inside_internal_storage_e_g));
                         container.addView(tilBackupDirectory);
 
                         final EditText backupDirectory = new EditText(ConfigActivity.this);
@@ -174,14 +176,14 @@ public class ConfigActivity extends Activity {
                         tilBackupDirectory.addView(backupDirectory);
 
                         new AlertDialog.Builder(ConfigActivity.this)
-                                .setTitle("Backup directory")
+                                .setTitle(StringResourceManager.a().a(ConfigActivity.this, R.string.ui_backup_directory))
                                 .setView(container)
                                 .setPositiveButton(R.string.common_word_save, new DialogInterface.OnClickListener() {
                                     @Override
                                     public void onClick(DialogInterface dialogInterface, int which) {
                                         setting_map.put(SETTING_BACKUP_DIRECTORY, backupDirectory.getText().toString());
                                         FileUtil.writeFile(SETTINGS_FILE.getAbsolutePath(), new Gson().toJson(setting_map));
-                                        SketchwareUtil.toast("Saved");
+                                        BlackLogicsUtil.toast(StringResourceManager.a().a(ConfigActivity.this, R.string.ui_saved));
                                     }
                                 })
                                 .show();
@@ -320,7 +322,7 @@ public class ConfigActivity extends Activity {
                 if (value instanceof Boolean) {
                     switchView.setChecked((boolean) value);
                 } else {
-                    SketchwareUtil.toastError("Detected invalid value for preference \""
+                    BlackLogicsUtil.toastError("Detected invalid value for preference \""
                             + title + "\". Restoring defaults");
                     setting_map.remove(keyName);
                     FileUtil.writeFile(SETTINGS_FILE.getAbsolutePath(), new Gson().toJson(setting_map));

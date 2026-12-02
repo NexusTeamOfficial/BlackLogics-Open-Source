@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nl_cd_back">Back</string>
+    <string name="nl_cd_more">More options</string>
+    <string name="nl_new_folder">New folder</string>
+    <string name="nl_import_fab">Import</string>
+    <string name="nl_cancel">Cancel</string>
+    <string name="nl_create">Create</string>
+    <string name="nl_save">Save</string>
+    <string name="nl_error">Error: %1$s</string>
+    <string name="nl_selected">%1$d selected</string>
+    <plurals name="nl_items">
+        <item quantity="one">%1$d item</item>
+        <item quantity="other">%1$d items</item>
+    </plurals>
+    <plurals name="nl_libs">
+        <item quantity="one">%1$d library</item>
+        <item quantity="other">%1$d libraries</item>
+    </plurals>
+
+    <string name="nl_search">Search</string>
+    <string name="nl_search_hint">Search libraries</string>
+    <string name="nl_import">Import .so files</string>
+    <string name="nl_sort_by">Sort by</string>
+    <string name="nl_sort_name">Name</string>
+    <string name="nl_sort_date">Date modified</string>
+    <string name="nl_sort_size">Size</string>
+    <string name="nl_sort_arch">Architecture</string>
+    <string name="nl_sort_desc">Descending</string>
+    <string name="nl_folders_first">Folders first</string>
+    <string name="nl_search_subfolders">Search in subfolders</string>
+    <string name="nl_refresh">Refresh</string>
+    <string name="nl_select_all">Select all</string>
+    <string name="nl_copied">Copied</string>
+
+    <string name="nl_filter_all">All</string>
+    <string name="nl_filter_arm">ARM</string>
+    <string name="nl_filter_x86">x86</string>
+    <string name="nl_filter_issues">Issues</string>
+
+    <string name="nl_empty_root_title">No ABI folders</string>
+    <string name="nl_empty_root_msg">Create folders such as arm64-v8a or armeabi-v7a, then import your .so files.</string>
+    <string name="nl_empty_title">No libraries yet</string>
+    <string name="nl_empty_msg">Import .so files built for this ABI.</string>
+    <string name="nl_no_results_title">No matches</string>
+    <string name="nl_no_results_msg">Try a different search or filter.</string>
+    <string name="nl_clear_filters">Clear filters</string>
+
+    <string name="nl_rename">Rename</string>
+    <string name="nl_copy_to">Copy to ABI…</string>
+    <string name="nl_move">Move to ABI…</string>
+    <string name="nl_copy_path">Copy path</string>
+    <string name="nl_share">Share</string>
+    <string name="nl_properties">Properties</string>
+    <string name="nl_delete">Delete</string>
+    <string name="nl_no_app">No app found to share this file</string>
+
+    <string name="nl_create_folder_title">New ABI folder</string>
+    <string name="nl_folder_name">Folder name</string>
+    <string name="nl_folder_helper">Pick an ABI or type a custom name</string>
+    <string name="nl_err_empty">Enter a name</string>
+    <string name="nl_err_folder_name">Use letters, digits, - and _ only</string>
+    <string name="nl_err_file_name">Name cannot contain /</string>
+    <string name="nl_err_need_so">Library names must end with .so</string>
+    <string name="nl_err_exists">%1$s already exists</string>
+    <string name="nl_created">Created %1$s</string>
+    <string name="nl_create_failed">Could not create %1$s</string>
+
+    <string name="nl_import_title">Select native library (.so)</string>
+    <string name="nl_conflict_title">Libraries already exist</string>
+    <string name="nl_conflict_msg">%1$d file(s) already exist in this folder.</string>
+    <string name="nl_overwrite">Overwrite</string>
+    <string name="nl_skip_existing">Skip existing</string>
+    <string name="nl_imported">Imported %1$d file(s)</string>
+    <string name="nl_skipped">%1$d skipped</string>
+    <string name="nl_import_warn">%1$d library does not match this ABI folder</string>
+
+    <string name="nl_rename_title">Rename</string>
+    <string name="nl_renamed">Renamed to %1$s</string>
+
+    <string name="nl_delete_title">Delete?</string>
+    <string name="nl_delete_msg_file">%1$s will be deleted.</string>
+    <string name="nl_delete_msg_folder">%1$s and every library inside it will be deleted.</string>
+    <string name="nl_delete_msg_multi">%1$d items will be deleted.</string>
+    <string name="nl_deleted_n">Deleted %1$d item(s)</string>
+    <string name="nl_delete_failed">%1$d item(s) could not be deleted</string>
+    <string name="nl_undo">Undo</string>
+    <string name="nl_restored">Restored</string>
+
+    <string name="nl_pick_abi_copy">Copy to ABI folder</string>
+    <string name="nl_pick_abi_move">Move to ABI folder</string>
+    <string name="nl_copied_n">Copied %1$d file(s)</string>
+    <string name="nl_moved_n">Moved %1$d file(s)</string>
+
+    <string name="nl_badge_not_elf">Not ELF</string>
+    <string name="nl_badge_mismatch">%1$s ≠ folder</string>
+
+    <string name="nl_prop_name">Name</string>
+    <string name="nl_prop_type">Type</string>
+    <string name="nl_prop_path">Path</string>
+    <string name="nl_prop_size">Size</string>
+    <string name="nl_prop_modified">Modified</string>
+    <string name="nl_prop_arch">Architecture</string>
+    <string name="nl_prop_bits">Word size</string>
+    <string name="nl_prop_expected">Folder ABI</string>
+    <string name="nl_prop_contents">Contents</string>
+    <string name="nl_prop_folder">Folder</string>
+    <string name="nl_prop_library">Native library</string>
+    <string name="nl_prop_file">File</string>
+    <string name="nl_prop_not_elf">Not a valid ELF file</string>
+    <string name="nl_prop_mismatch">The library architecture does not match its folder</string>
+    <string name="nl_prop_computing">calculating…</string>
+    <string name="nl_prop_bits_value">%1$d-bit</string>
+</resources>

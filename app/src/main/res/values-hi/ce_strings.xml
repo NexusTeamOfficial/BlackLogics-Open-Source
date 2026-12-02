@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ce_cd_back">वापस</string>
+    <string name="ce_undo">पूर्ववत करें</string>
+    <string name="ce_redo">फिर से करें</string>
+    <string name="ce_save">सहेजें</string>
+    <string name="ce_save_keep">सहेजें और संपादन जारी रखें</string>
+    <string name="ce_saved">सहेजा गया</string>
+    <string name="ce_find_replace">खोजें और बदलें</string>
+    <string name="ce_goto_line">पंक्ति पर जाएँ</string>
+    <string name="ce_format">कोड फ़ॉर्मेट करें</string>
+    <string name="ce_readonly">केवल पढ़ने योग्य</string>
+    <string name="ce_settings">एडिटर सेटिंग्स</string>
+    <string name="ce_cancel">रद्द करें</string>
+    <string name="ce_close">बंद करें</string>
+
+    <string name="ce_lang_java">Java</string>
+    <string name="ce_lang_kotlin">Kotlin</string>
+    <string name="ce_lang_xml">XML</string>
+    <string name="ce_lang_text">सादा टेक्स्ट</string>
+
+    <string name="ce_find">खोजें</string>
+    <string name="ce_replace_with">इससे बदलें</string>
+    <string name="ce_replace">बदलें</string>
+    <string name="ce_replace_all">सभी</string>
+    <string name="ce_toggle_replace">बदलें विकल्प दिखाएँ या छिपाएँ</string>
+    <string name="ce_prev">पिछला मेल</string>
+    <string name="ce_next">अगला मेल</string>
+    <string name="ce_opt_case">Aa</string>
+    <string name="ce_opt_word">शब्द</string>
+    <string name="ce_opt_regex">.*</string>
+    <string name="ce_no_results">कोई परिणाम नहीं</string>
+    <string name="ce_match_of">%1$d / %2$d</string>
+    <string name="ce_match_total">%1$d मिले</string>
+    <string name="ce_invalid_regex">अमान्य रेगुलर एक्सप्रेशन</string>
+    <string name="ce_replaced_all">सभी मेल बदल दिए गए</string>
+
+    <string name="ce_goto_title">पंक्ति पर जाएँ</string>
+    <string name="ce_goto_hint">पंक्ति संख्या (1 - %1$d)</string>
+    <string name="ce_goto_invalid">1 और %1$d के बीच कोई संख्या दर्ज करें</string>
+    <string name="ce_go">जाएँ</string>
+
+    <string name="ce_format_done">फ़ॉर्मेट हो गया</string>
+    <string name="ce_format_nothing">पहले से फ़ॉर्मेटेड है</string>
+    <string name="ce_format_failed_xml">फ़ॉर्मेट नहीं हो सका: XML सही रूप में नहीं है</string>
+    <string name="ce_format_unsupported">फ़ॉर्मेटिंग Java, Kotlin और XML फ़ाइलों के लिए उपलब्ध है</string>
+    <string name="ce_readonly_on">केवल पढ़ने का मोड चालू</string>
+    <string name="ce_readonly_off">संपादन सक्षम</string>
+
+    <string name="ce_unsaved_title">बिना सहेजे बदलाव</string>
+    <string name="ce_unsaved_msg">जाने से पहले अपने बदलाव सहेजें?</string>
+    <string name="ce_discard">छोड़ दें</string>
+
+    <string name="ce_set_title">एडिटर सेटिंग्स</string>
+    <string name="ce_set_size">टेक्स्ट आकार: %1$d sp</string>
+    <string name="ce_set_theme">रंग योजना</string>
+    <string name="ce_set_wrap">वर्ड रैप</string>
+    <string name="ce_set_autocomplete">ऑटो कंप्लीट</string>
+    <string name="ce_set_pairs">ब्रैकेट और कोट्स अपने आप बंद करें</string>
+    <string name="ce_set_linenumbers">पंक्ति संख्याएँ</string>
+    <string name="ce_set_whitespace">खाली जगह दिखाएँ</string>
+    <string name="ce_set_symbolbar">सिंबल बार</string>
+    <string name="ce_theme_default">डिफ़ॉल्ट</string>
+    <string name="ce_theme_github">GitHub</string>
+    <string name="ce_theme_eclipse">Eclipse</string>
+    <string name="ce_theme_dracula">Dracula</string>
+    <string name="ce_theme_vs2019">VS2019</string>
+    <string name="ce_theme_notepad">NotepadXX</string>
+    <string name="ce_theme_auto">ऑटो (सिस्टम के अनुसार)</string>
+    <string name="ce_done">हो गया</string>
+
+    <string name="ce_status_pos">पंक्ति %1$d, कॉलम %2$d</string>
+    <string name="ce_status_selected">%1$d चयनित</string>
+    <string name="ce_status_lines">%1$d पंक्तियाँ</string>
+</resources>

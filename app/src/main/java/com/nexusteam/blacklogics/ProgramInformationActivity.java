@@ -19,12 +19,12 @@ import android.view.*;
 import android.view.View;
 import android.view.View.*;
 import android.view.animation.*;
-import android.webkit.*;
 import android.widget.*;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.ScrollView;
 import android.widget.TextView;
+import androidx.activity.EdgeToEdge;
 import androidx.annotation.*;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.constraintlayout.solver.*;
@@ -32,7 +32,6 @@ import androidx.constraintlayout.widget.*;
 import androidx.core.*;
 import androidx.core.splashscreen.*;
 import androidx.customview.*;
-import androidx.draganddrop.*;
 import androidx.dynamicanimation.*;
 import androidx.fragment.app.DialogFragment;
 import androidx.fragment.app.Fragment;
@@ -41,13 +40,16 @@ import androidx.multidex.*;
 import com.airbnb.viewmodeladapter.*;
 import com.bumptech.glide.*;
 import com.bumptech.glide.gifdecoder.*;
+import com.developer.filepicker.*;
 import com.example.myapp.*;
 import com.github.angads25.filepicker.*;
 import com.google.android.flexbox.*;
 import com.google.android.gms.ads.MobileAds;
+import com.google.android.gms.auth.api.*;
 import com.google.android.material.*;
 import com.google.android.material.button.*;
 import com.google.android.material.card.*;
+import com.google.firebase.auth.*;
 import com.google.gson.*;
 import com.googlecode.d2j.*;
 import com.larswerkman.holocolorpicker.*;
@@ -67,6 +69,7 @@ import java.util.regex.*;
 import org.antlr.v4.runtime.*;
 import org.benf.cfr.reader.*;
 import org.json.*;
+import q.rorbin.badgeview.*;
 import com.nexusteam.blacklogics.utils.Helper;
 import androidx.appcompat.app.AlertDialog;
 import android.content.pm.PackageInfo;
@@ -116,9 +119,11 @@ public class ProgramInformationActivity extends com.nexusteam.blacklogics.lib.ba
 	@Override
 	protected void onCreate(Bundle _savedInstanceState) {
 		super.onCreate(_savedInstanceState);
+		EdgeToEdge.enable(this);
 		setContentView(R.layout.program_information);
 		initialize(_savedInstanceState);
 		
+		// It is causing a noticeable decrease in performance! We recommend you do this in the Application instead here if you know how.
 		MobileAds.initialize(this);
 		
 		initializeLogic();
@@ -169,13 +174,6 @@ public class ProgramInformationActivity extends com.nexusteam.blacklogics.lib.ba
 			}
 		});
 		
-		materialbutton1.setOnClickListener(new View.OnClickListener() {
-			@Override
-			public void onClick(View _view) {
-				showResetDialog();
-			}
-		});
-		
 		materialbutton2.setOnClickListener(new View.OnClickListener() {
 			@Override
 			public void onClick(View _view) {
@@ -199,49 +197,6 @@ public class ProgramInformationActivity extends com.nexusteam.blacklogics.lib.ba
 		Helper.applyRippleToToolbarView(loadFile);
 		_checkVer();
 	}
-	
-	public void _a() {
-	}
-	private void showResetDialog() {
-		LayoutInflater inflater = getLayoutInflater();
-		View dialogView = inflater.inflate(R.layout.dialog_reset, null);
-		
-		AlertDialog.Builder builder = new AlertDialog.Builder(this);
-		builder.setView(dialogView);
-		final AlertDialog dialog = builder.create();
-		
-		final RadioGroup radioGroup = dialogView.findViewById(R.id.reset_radio_group);
-		Button cancelButton = dialogView.findViewById(R.id.cancel_button);
-		Button yesButton = dialogView.findViewById(R.id.yes_button);
-		
-		cancelButton.setOnClickListener(new View.OnClickListener() {
-			@Override
-			public void onClick(View v) {
-				dialog.dismiss();
-			}
-		});
-		
-		yesButton.setOnClickListener(new View.OnClickListener() {
-			@Override
-			public void onClick(View v) {
-				int selectedId = radioGroup.getCheckedRadioButtonId();
-				if (selectedId == R.id.radio_reset_all_data) {
-					if (FileUtil.isExistFile(FileUtil.getExternalStorageDir() + "/.blacklogics/")) {
-						FileUtil.deleteFile(FileUtil.getExternalStorageDir() + "/.blacklogics/");
-					}
-				} else if (selectedId == R.id.radio_reset_settings) {
-					// reset settings only
-				}
-				dialog.dismiss();
-			}
-		});
-		
-		dialog.show();
-	}
-	
-	{
-	}
-	
 	
 	public void _checkVer() {
 		try {
@@ -311,8 +266,7 @@ public class ProgramInformationActivity extends com.nexusteam.blacklogics.lib.ba
 		ArrayList<Double> _result = new ArrayList<Double>();
 		SparseBooleanArray _arr = _list.getCheckedItemPositions();
 		for (int _iIdx = 0; _iIdx < _arr.size(); _iIdx++) {
-			if (_arr.valueAt(_iIdx))
-			_result.add((double)_arr.keyAt(_iIdx));
+			if (_arr.valueAt(_iIdx)) _result.add((double)_arr.keyAt(_iIdx));
 		}
 		return _result;
 	}

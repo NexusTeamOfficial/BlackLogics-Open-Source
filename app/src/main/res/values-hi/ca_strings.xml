@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Component Add (Material 3) -->
+    <string name="ca_title_add_component">कंपोनेंट जोड़ें</string>
+    <string name="ca_hint_component_name">कंपोनेंट नाम</string>
+    <string name="ca_hint_file_name">फ़ाइल नाम</string>
+    <string name="ca_hint_firebase_path">डेटा स्थान / पथ</string>
+    <string name="ca_hint_mime_type">MIME प्रकार</string>
+    <string name="ca_btn_add">जोड़ें</string>
+    <string name="ca_btn_docs">दस्तावेज़</string>
+    <string name="ca_btn_back">वापस</string>
+    <string name="ca_msg_component_added">कंपोनेंट ब्लॉक जोड़ा गया</string>
+    <string name="ca_msg_docs_soon">दस्तावेज़ जल्द अपडेट किए जाएँगे</string>
+    <string name="ca_msg_setup_library_first">कृपया पहले लाइब्रेरी सेट करें</string>
+    <string name="ca_msg_device_not_support">यह डिवाइस इस कंपोनेंट को सपोर्ट नहीं करता</string>
+    <string name="ca_msg_chrome_title">Chrome की सलाह</string>
+    <string name="ca_msg_chrome_body">सबसे अच्छी संगतता के लिए कृपया Google Chrome इंस्टॉल करें या खोलें।</string>
+    <string name="ca_msg_ok">ठीक है</string>
+    <string name="ca_msg_cancel">रद्द करें</string>
+    <string name="ca_desc_firebase_path_example">उदाहरण: /users/uid या projects/demo</string>
+    <string name="ca_desc_file_picker_mime_example">उदाहरण: image/* या application/pdf</string>
+    <string name="ca_search_hint">कंपोनेंट खोजें</string>
+    <string name="ca_empty_no_components">कोई कंपोनेंट उपलब्ध नहीं</string>
+    <string name="ca_empty_no_results">कोई मेल खाता कंपोनेंट नहीं</string>
+    <string name="ca_custom_component">कस्टम कंपोनेंट</string>
+</resources>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cus_events_title">कस्टम इवेंट</string>
+    <string name="cus_listeners_title">कस्टम लिसनर</string>
+    <string name="cus_cd_back">वापस</string>
+    <string name="cus_cd_next">खोलें</string>
+    <string name="cus_cd_icon">इवेंट आइकन</string>
+    <string name="cus_new">नया</string>
+    <string name="cus_saved">सहेजा गया</string>
+    <string name="cus_save_fail">सहेजा नहीं जा सका</string>
+    <string name="cus_delete_title">एंट्री हटाएँ?</string>
+    <string name="cus_delete_msg">%1$s हट जाएगा।</string>
+    <string name="cus_deleted">हटाया गया</string>
+    <string name="cus_empty">अभी कुछ नहीं</string>
+    <string name="cus_empty_msg">जोड़ने के लिए + दबाएँ</string>
+    <string name="cus_head_basic">बुनियादी</string>
+    <string name="cus_head_code">कोड</string>
+    <string name="cus_head_meta">विवरण</string>
+    <string name="cus_hint_name">नाम</string>
+    <string name="cus_hint_spec">हेडर स्पेक</string>
+    <string name="cus_hint_var">टारगेट वेरिएबल</string>
+    <string name="cus_hint_listener">लिसनर</string>
+    <string name="cus_hint_desc">विवरण</string>
+    <string name="cus_hint_params">पैरामीटर</string>
+    <string name="cus_hint_code">कोड टेम्पलेट</string>
+    <string name="cus_hint_imports">इम्पोर्ट</string>
+    <string name="cus_icon_title">आइकन</string>
+    <string name="cus_icon_none">कोई आइकन नहीं चुना</string>
+    <string name="cus_enabled">सक्षम</string>
+    <string name="cus_error_name">नाम जरूरी है</string>
+    <string name="cus_error_code">कोड जरूरी है</string>
+    <string name="cus_dup_name">यह नाम पहले से है</string>
+    <string name="cus_edit_title">एंट्री संपादित करें</string>
+    <string name="cus_note_code">%s की जगह ब्लॉक बॉडी आती है</string>
+    <string name="cus_discard_title">बिना सहेजे बदलाव</string>
+    <string name="cus_discard_msg">यह एंट्री छोड़ दें?</string>
+    <string name="cus_discard">छोड़ें</string>
+</resources>

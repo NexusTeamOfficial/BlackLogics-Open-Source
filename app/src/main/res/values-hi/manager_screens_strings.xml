@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- permission manager -->
+    <string name="mp_cd_back">वापस</string>
+    <string name="mp_search_hint">अनुमतियाँ खोजें</string>
+    <string name="mp_chip_all">सभी</string>
+    <string name="mp_chip_on">चयनित (%1$d)</string>
+    <string name="mp_chip_off">चयनित नहीं</string>
+    <string name="mp_subtitle">%1$d चयनित \u00B7 कुल %2$d</string>
+    <string name="mp_reset">रीसेट करें</string>
+    <string name="mp_selected_first">चयनित पहले</string>
+    <string name="mp_empty_title">कोई अनुमति नहीं मिली</string>
+    <string name="mp_empty_search">\"%1$s\" से कुछ मेल नहीं खाता।</string>
+    <string name="mp_empty_filter">इस फ़िल्टर में कोई अनुमति नहीं।</string>
+    <string name="mp_copied">कॉपी हो गया</string>
+
+    <!-- local library manager -->
+    <string name="ml_cd_back">वापस</string>
+    <string name="ml_search_hint">लाइब्रेरी खोजें</string>
+    <string name="ml_chip_all">सभी</string>
+    <string name="ml_chip_on">सक्षम (%1$d)</string>
+    <string name="ml_chip_off">अक्षम</string>
+    <plurals name="ml_libraries">
+        <item quantity="one">%1$d लाइब्रेरी</item>
+        <item quantity="other">%1$d लाइब्रेरियाँ</item>
+    </plurals>
+    <string name="ml_enabled_count">%1$d सक्षम</string>
+    <string name="ml_import">आयात करें</string>
+    <string name="ml_menu_import">लाइब्रेरी आयात करें</string>
+    <string name="ml_enabled_first">सक्षम पहले</string>
+    <string name="ml_more">और विकल्प</string>
+    <string name="ml_delete">हटाएँ</string>
+    <string name="ml_delete_title">लाइब्रेरी हटाएँ?</string>
+    <string name="ml_delete_msg">\"%1$s\" स्टोरेज से और इस प्रोजेक्ट से हटा दी जाएगी।</string>
+    <string name="ml_deleted">सफलतापूर्वक हटाया गया</string>
+    <string name="ml_empty_title">कोई स्थानीय लाइब्रेरी नहीं</string>
+    <string name="ml_empty_msg">अपने प्रोजेक्ट में इस्तेमाल करने के लिए लाइब्रेरी आयात करें।</string>
+    <string name="ml_empty_search_title">कुछ मेल नहीं खाता</string>
+    <string name="ml_empty_search_msg">\"%1$s\" से कोई लाइब्रेरी मेल नहीं खाती।</string>
+    <string name="ml_empty_filter_title">यहाँ कुछ नहीं है</string>
+    <string name="ml_empty_filter_msg">इस फ़िल्टर में कोई लाइब्रेरी नहीं।</string>
+    <string name="ml_dexer_title">Dexer</string>
+    <string name="ml_dexer_d8">D8</string>
+    <string name="ml_dexer_dx">Dx</string>
+</resources>

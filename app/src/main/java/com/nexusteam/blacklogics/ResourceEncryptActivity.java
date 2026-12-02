@@ -15,13 +15,13 @@ import android.util.*;
 import android.view.*;
 import android.view.View.*;
 import android.view.animation.*;
-import android.webkit.*;
 import android.widget.*;
 import android.widget.CompoundButton;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.ScrollView;
 import android.widget.TextView;
+import androidx.activity.EdgeToEdge;
 import androidx.annotation.*;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.constraintlayout.solver.*;
@@ -29,7 +29,6 @@ import androidx.constraintlayout.widget.*;
 import androidx.core.*;
 import androidx.core.splashscreen.*;
 import androidx.customview.*;
-import androidx.draganddrop.*;
 import androidx.dynamicanimation.*;
 import androidx.fragment.app.DialogFragment;
 import androidx.fragment.app.Fragment;
@@ -38,13 +37,16 @@ import androidx.multidex.*;
 import com.airbnb.viewmodeladapter.*;
 import com.bumptech.glide.*;
 import com.bumptech.glide.gifdecoder.*;
+import com.developer.filepicker.*;
 import com.example.myapp.*;
 import com.github.angads25.filepicker.*;
 import com.google.android.flexbox.*;
 import com.google.android.gms.ads.MobileAds;
+import com.google.android.gms.auth.api.*;
 import com.google.android.material.*;
 import com.google.android.material.card.*;
 import com.google.android.material.materialswitch.MaterialSwitch;
+import com.google.firebase.auth.*;
 import com.google.gson.*;
 import com.googlecode.d2j.*;
 import com.larswerkman.holocolorpicker.*;
@@ -64,6 +66,7 @@ import java.util.regex.*;
 import org.antlr.v4.runtime.*;
 import org.benf.cfr.reader.*;
 import org.json.*;
+import q.rorbin.badgeview.*;
 import com.nexusteam.blacklogics.manager.ProjectSettingsManager;
 import com.nexusteam.blacklogics.utils.Helper;
 
@@ -100,9 +103,11 @@ public class ResourceEncryptActivity extends com.nexusteam.blacklogics.lib.base.
 	@Override
 	protected void onCreate(Bundle _savedInstanceState) {
 		super.onCreate(_savedInstanceState);
+		EdgeToEdge.enable(this);
 		setContentView(R.layout.resource_encrypt);
 		initialize(_savedInstanceState);
 		
+		// It is causing a noticeable decrease in performance! We recommend you do this in the Application instead here if you know how.
 		MobileAds.initialize(this);
 		
 		initializeLogic();
@@ -194,8 +199,7 @@ public class ResourceEncryptActivity extends com.nexusteam.blacklogics.lib.base.
 		ArrayList<Double> _result = new ArrayList<Double>();
 		SparseBooleanArray _arr = _list.getCheckedItemPositions();
 		for (int _iIdx = 0; _iIdx < _arr.size(); _iIdx++) {
-			if (_arr.valueAt(_iIdx))
-			_result.add((double)_arr.keyAt(_iIdx));
+			if (_arr.valueAt(_iIdx)) _result.add((double)_arr.keyAt(_iIdx));
 		}
 		return _result;
 	}

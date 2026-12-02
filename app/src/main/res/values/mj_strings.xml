@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- general -->
+    <string name="mj_cd_back">Back</string>
+    <string name="mj_cd_more">More options</string>
+    <string name="mj_root">java</string>
+    <string name="mj_new">New</string>
+    <string name="mj_cancel">Cancel</string>
+    <string name="mj_create">Create</string>
+    <string name="mj_save">Save</string>
+    <string name="mj_loading">Loading…</string>
+    <string name="mj_error">Error: %1$s</string>
+    <string name="mj_selected">%1$d selected</string>
+    <plurals name="mj_items">
+        <item quantity="one">%1$d item</item>
+        <item quantity="other">%1$d items</item>
+    </plurals>
+
+    <!-- toolbar / menu -->
+    <string name="mj_search">Search</string>
+    <string name="mj_search_hint">Search files</string>
+    <string name="mj_import">Import files</string>
+    <string name="mj_refactor">Refactor package</string>
+    <string name="mj_sort_by">Sort by</string>
+    <string name="mj_sort_name">Name</string>
+    <string name="mj_sort_date">Date modified</string>
+    <string name="mj_sort_size">Size</string>
+    <string name="mj_sort_type">Type</string>
+    <string name="mj_sort_desc">Descending</string>
+    <string name="mj_folders_first">Folders first</string>
+    <string name="mj_search_subfolders">Search in subfolders</string>
+    <string name="mj_copy_package">Copy current package</string>
+    <string name="mj_refresh">Refresh</string>
+    <string name="mj_select_all">Select all</string>
+    <string name="mj_package_copied">Copied: %1$s</string>
+    <string name="mj_copied">Copied</string>
+
+    <!-- filters / badges -->
+    <string name="mj_filter_all">All</string>
+    <string name="mj_filter_java">Java</string>
+    <string name="mj_filter_kotlin">Kotlin</string>
+    <string name="mj_filter_activities">Activities</string>
+    <string name="mj_filter_services">Services</string>
+    <string name="mj_badge_activity">Activity</string>
+    <string name="mj_badge_service">Service</string>
+
+    <!-- empty states -->
+    <string name="mj_empty_title">No source files yet</string>
+    <string name="mj_empty_msg">Create a class or import existing .java and .kt files.</string>
+    <string name="mj_empty_action">New file</string>
+    <string name="mj_no_results_title">No matches</string>
+    <string name="mj_no_results_msg">Try a different search or filter.</string>
+    <string name="mj_clear_filters">Clear filters</string>
+
+    <!-- item menu -->
+    <string name="mj_open">Open</string>
+    <string name="mj_open_with">Open with…</string>
+    <string name="mj_add_activity_manifest">Add to manifest as Activity</string>
+    <string name="mj_remove_activity_manifest">Remove Activity from manifest</string>
+    <string name="mj_add_service_manifest">Add to manifest as Service</string>
+    <string name="mj_remove_service_manifest">Remove Service from manifest</string>
+    <string name="mj_rename">Rename</string>
+    <string name="mj_duplicate">Duplicate</string>
+    <string name="mj_move">Move to…</string>
+    <string name="mj_copy_class_name">Copy class name</string>
+    <string name="mj_copy_path">Copy path</string>
+    <string name="mj_share">Share</string>
+    <string name="mj_properties">Properties</string>
+    <string name="mj_delete">Delete</string>
+    <string name="mj_no_app">No app found to open this file</string>
+    <string name="mj_manifest_added">%1$s added to manifest</string>
+    <string name="mj_manifest_removed">%1$s removed from manifest</string>
+
+    <!-- create -->
+    <string name="mj_create_title">New</string>
+    <string name="mj_lang_java">Java</string>
+    <string name="mj_lang_kotlin">Kotlin</string>
+    <string name="mj_type">Type</string>
+    <string name="mj_name">Name</string>
+    <string name="mj_folder_name">Folder name (a.b.c makes nested folders)</string>
+    <string name="mj_type_class">Class</string>
+    <string name="mj_type_activity">Activity</string>
+    <string name="mj_type_service">Service</string>
+    <string name="mj_type_interface">Interface</string>
+    <string name="mj_type_enum">Enum</string>
+    <string name="mj_type_object">Object</string>
+    <string name="mj_type_folder">Folder</string>
+    <string name="mj_package_in">Package: %1$s</string>
+    <string name="mj_default_package">(default package)</string>
+    <string name="mj_open_after">Open in editor after creating</string>
+    <string name="mj_err_empty">Enter a name</string>
+    <string name="mj_err_invalid">Not a valid Java identifier</string>
+    <string name="mj_err_invalid_pkg">Folder names must be valid package segments</string>
+    <string name="mj_err_exists">%1$s already exists</string>
+    <string name="mj_created">Created %1$s</string>
+    <string name="mj_create_failed">Could not create %1$s</string>
+    <string name="mj_kotlin_unsupported">Kotlin needs Android 8.0 or newer</string>
+
+    <!-- import -->
+    <string name="mj_import_title">Select source files</string>
+    <string name="mj_conflict_title">Files already exist</string>
+    <string name="mj_conflict_msg">%1$d file(s) already exist in this folder.</string>
+    <string name="mj_overwrite">Overwrite</string>
+    <string name="mj_skip_existing">Skip existing</string>
+    <string name="mj_imported">Imported %1$d file(s)</string>
+    <string name="mj_skipped">%1$d skipped</string>
+
+    <!-- rename / duplicate -->
+    <string name="mj_rename_title">Rename</string>
+    <string name="mj_duplicate_title">Duplicate</string>
+    <string name="mj_rename_refs">Rename class references inside the file</string>
+    <string name="mj_rename_folder_pkgs">Update package declarations inside</string>
+    <string name="mj_renamed">Renamed to %1$s</string>
+    <string name="mj_renamed_manifest_dropped">Renamed. Manifest entry removed because the class name changed.</string>
+    <string name="mj_duplicated">Duplicated as %1$s</string>
+
+    <!-- delete / undo -->
+    <string name="mj_delete_title">Delete?</string>
+    <string name="mj_delete_msg_file">%1$s will be deleted.</string>
+    <string name="mj_delete_msg_folder">%1$s and everything inside it will be deleted.</string>
+    <string name="mj_delete_msg_multi">%1$d items will be deleted.</string>
+    <string name="mj_delete_manifest_note">Manifest entries for deleted classes are removed too.</string>
+    <string name="mj_deleted_n">Deleted %1$d item(s)</string>
+    <string name="mj_delete_failed">%1$d item(s) could not be deleted</string>
+    <string name="mj_undo">Undo</string>
+    <string name="mj_restored">Restored</string>
+
+    <!-- move -->
+    <string name="mj_move_to">Move to package</string>
+    <string name="mj_root_suffix">%1$s (root)</string>
+    <string name="mj_moved">Moved %1$d item(s)</string>
+    <string name="mj_move_note">Package declarations updated. Imports in other files are not changed; use Refactor if needed.</string>
+
+    <!-- properties -->
+    <string name="mj_prop_name">Name</string>
+    <string name="mj_prop_type">Type</string>
+    <string name="mj_prop_path">Path</string>
+    <string name="mj_prop_class">Class</string>
+    <string name="mj_prop_size">Size</string>
+    <string name="mj_prop_modified">Modified</string>
+    <string name="mj_prop_lines">Lines</string>
+    <string name="mj_prop_contents">Contents</string>
+    <string name="mj_prop_manifest">Manifest</string>
+    <string name="mj_prop_folder">Folder</string>
+    <string name="mj_prop_file">File</string>
+    <string name="mj_prop_none">Not registered</string>
+    <string name="mj_prop_contents_value">%1$d files, %2$d folders</string>
+
+    <!-- refactor -->
+    <string name="mj_refactor_title">Refactor package</string>
+    <string name="mj_refactor_hint">Renames a package across the whole project. Use Preview first.</string>
+    <string name="mj_old_package">Old package</string>
+    <string name="mj_new_package">New package</string>
+    <string name="mj_dry_run">Dry run (change nothing)</string>
+    <string name="mj_preview">Preview</string>
+    <string name="mj_run">Run</string>
+    <string name="mj_refactor_invalid">Enter a valid package name</string>
+    <string name="mj_refactor_same">Old and new package are the same</string>
+    <string name="mj_refactor_confirm">This rewrites package declarations in your project. Continue?</string>
+    <string name="mj_refactor_preview_header">%1$d file(s) declare the package, %2$d reference it.</string>
+    <string name="mj_refactor_nothing">No files use this package.</string>
+    <string name="mj_refactor_declares">declares</string>
+    <string name="mj_refactor_imports">imports</string>
+    <string name="mj_refactor_dry_results">Dry run results</string>
+    <string name="mj_refactor_done">Refactor completed</string>
+    <string name="mj_refactor_manifest_fixed">Manifest entries updated: %1$d</string>
+</resources>

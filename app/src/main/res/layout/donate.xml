@@ -2,11 +2,11 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
-	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="match_parent"
 	android:background="@color/md_theme_light_background"
-	android:fillViewport="true">
+	android:fillViewport="true"
+	android:id="@+id/_main">
 	<LinearLayout
 		android:id="@+id/linear7"
 		android:layout_width="match_parent"
@@ -159,6 +159,7 @@
 					android:text="Choose Amount"
 					android:textSize="15sp"
 					android:textStyle="bold"
+					android:textColor="@color/md_theme_light_onSurfaceVariant"
 					android:fontFamily="sans-serif-medium" />
 				<com.google.android.material.chip.ChipGroup
 					android:id="@+id/chip_group_amounts"
@@ -211,6 +212,7 @@
 						android:layout_width="match_parent"
 						android:layout_height="wrap_content"
 						android:textSize="12sp"
+						android:textColor="@color/md_theme_light_onSurface"
 						android:inputType="numberDecimal" />
 				</com.google.android.material.textfield.TextInputLayout>
 			</LinearLayout>

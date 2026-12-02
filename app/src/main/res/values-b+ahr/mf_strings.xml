@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<resources>
+    <string name="mf_title_manager">फॉन्ट मॅनेजर</string>
+    <string name="mf_tab_project">हा प्रकल्प</string>
+    <string name="mf_tab_collection">माझे कलेक्शन</string>
+    <string name="mf_title_add">फॉन्ट जोडा</string>
+    <string name="mf_title_edit">फॉन्ट संपादित करा</string>
+    <string name="mf_title_edit_name">फॉन्टचे नाव संपादित करा</string>
+    <string name="mf_hint_name">फॉन्टचे नाव</string>
+    <string name="mf_add_to_collection">कलेक्शनमध्ये जोडा</string>
+    <string name="mf_preview_sample">द क्विक ब्राऊन फॉक्स जम्प्स ओव्हर द लेझी डॉग</string>
+    <string name="mf_empty_project_title">अद्याप कोणतेही फॉन्ट्स नाहीत</string>
+    <string name="mf_empty_project_msg">या प्रकल्पात .ttf किंवा .otf फॉन्ट जोडा</string>
+    <string name="mf_empty_collection_title">कलेक्शन रिकामे आहे</string>
+    <string name="mf_empty_collection_msg">तुम्ही कलेक्शनमध्ये सेव्ह केलेले फॉन्ट्स येथे दिसतील</string>
+    <string name="mf_empty_search_title">कोणतेही मॅनेस नाहीत</string>
+    <string name="mf_empty_search_msg">वेगळे नाव वापरून पाहा</string>
+    <string name="mf_import">इम्पोर्ट</string>
+    <string name="mf_import_count">इम्पोर्ट (%d)</string>
+    <string name="mf_change_name">नाव बदला</string>
+    <string name="mf_same_naming">सर्वना समान नामकरण लागू करा</string>
+    <string name="mf_search_hint">फॉन्ट्स शोधा</string>
+    <string name="mf_selected_count">%d निवडले</string>
+    <string name="mf_add_fab">जोडा</string>
+</resources>

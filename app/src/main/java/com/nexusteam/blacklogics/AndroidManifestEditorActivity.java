@@ -1,344 +1,626 @@
 package com.nexusteam.blacklogics;
 
-import android.animation.*;
-import android.app.*;
-import android.content.*;
-import android.content.res.*;
-import android.graphics.*;
-import android.graphics.drawable.*;
-import android.media.*;
-import android.net.*;
-import android.os.*;
-import android.text.*;
-import android.text.style.*;
-import android.util.*;
-import android.view.*;
+import android.content.Context;
+import android.content.DialogInterface;
+import android.content.Intent;
+import android.content.res.Configuration;
+import android.graphics.drawable.Drawable;
+import android.os.Bundle;
+import android.os.Handler;
+import android.os.Looper;
+import android.view.Gravity;
+import android.view.LayoutInflater;
+import android.view.Menu;
+import android.view.MenuItem;
 import android.view.View;
-import android.view.View.*;
-import android.view.animation.*;
-import android.webkit.*;
-import android.widget.*;
-import android.widget.ImageView;
+import android.view.ViewGroup;
+import android.widget.ImageButton;
 import android.widget.LinearLayout;
 import android.widget.TextView;
-import androidx.annotation.*;
-import androidx.appcompat.app.AppCompatActivity;
-import androidx.constraintlayout.solver.*;
-import androidx.constraintlayout.widget.*;
-import androidx.core.*;
-import androidx.core.splashscreen.*;
-import androidx.customview.*;
-import androidx.draganddrop.*;
-import androidx.dynamicanimation.*;
-import androidx.fragment.app.DialogFragment;
-import androidx.fragment.app.Fragment;
-import androidx.fragment.app.FragmentManager;
-import androidx.multidex.*;
-import com.airbnb.viewmodeladapter.*;
-import com.bumptech.glide.*;
-import com.bumptech.glide.gifdecoder.*;
-import com.example.myapp.*;
-import com.github.angads25.filepicker.*;
-import com.google.android.flexbox.*;
-import com.google.android.gms.ads.MobileAds;
-import com.google.android.material.*;
-import com.google.android.material.button.*;
-import com.google.android.material.card.*;
-import com.google.gson.*;
-import com.googlecode.d2j.*;
-import com.larswerkman.holocolorpicker.*;
-import com.nexusteam.filepicker.elitefileselector.*;
-import com.nexusteam.nexatask.*;
-import com.squareup.leakcanary.*;
-import de.hdodenhof.circleimageview.*;
-import io.github.rosemoe.editor.*;
-import io.github.rosemoe.sora.*;
-import io.github.rosemoe.sora.langs.java.*;
-import io.github.rosemoe.sora.langs.textmate.*;
-import java.io.*;
-import java.text.*;
-import java.util.*;
-import java.util.regex.*;
-import org.antlr.v4.runtime.*;
-import org.benf.cfr.reader.*;
-import org.json.*;
-import com.nexusteam.blacklogics.generator.source.AndroidManifestGenerator;
-import com.nexusteam.blacklogics.ui.SourceCodeDialog;
-import com.google.android.material.dialog.MaterialAlertDialogBuilder;
-import com.google.android.material.textfield.TextInputLayout;
-import com.google.android.material.textfield.TextInputEditText;
+import android.widget.Toast;
 
-public class AndroidManifestEditorActivity extends com.nexusteam.blacklogics.lib.base.LocaleBaseActivity {
-	
+import androidx.activity.OnBackPressedCallback;
+import androidx.annotation.NonNull;
+import androidx.appcompat.app.AppCompatActivity;
+import androidx.coordinatorlayout.widget.CoordinatorLayout;
+import androidx.core.graphics.Insets;
+import androidx.core.view.OnApplyWindowInsetsListener;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowCompat;
+import androidx.core.view.WindowInsetsCompat;
+import androidx.core.view.WindowInsetsControllerCompat;
+import androidx.core.widget.NestedScrollView;
+import androidx.recyclerview.widget.LinearLayoutManager;
+import androidx.recyclerview.widget.RecyclerView;
+
+import com.google.android.gms.ads.MobileAds;
+import com.google.android.material.appbar.AppBarLayout;
+import com.google.android.material.appbar.MaterialToolbar;
+import com.google.android.material.color.DynamicColors;
+import com.google.android.material.color.MaterialColors;
+import com.google.android.material.dialog.MaterialAlertDialogBuilder;
+import com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton;
+import com.google.android.material.progressindicator.CircularProgressIndicator;
+import com.google.android.material.snackbar.Snackbar;
+import com.google.android.material.textfield.TextInputEditText;
+import com.google.android.material.textfield.TextInputLayout;
+
+import com.nexusteam.blacklogics.design.ManifestActivityAttrsActivity;
+import com.nexusteam.blacklogics.design.ManifestApplicationActivity;
+import com.nexusteam.blacklogics.design.ManifestPermissionsActivity;
+import com.nexusteam.blacklogics.design.ManifestStore;
+import com.nexusteam.blacklogics.generator.source.AndroidManifestGenerator;
+import com.nexusteam.blacklogics.lib.language.LanguageManager;
+import com.nexusteam.blacklogics.ui.SourceCodeDialog;
+
+import java.io.File;
+import java.io.IOException;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Map;
+
+/**
+ * AndroidManifest manager (Material 3, dynamic colors, edge-to-edge).
+ *
+ * Intent extra: "sc_id"
+ * Theme: @style/Theme.AppCompatManager (shared M3 DayNight, NoActionBar)
+ * Pure Java 7: no lambdas, no AsyncTask.
+ *
+ * Rows:
+ *   Application  -> ManifestApplicationActivity (application attributes)
+ *   Permissions  -> ManifestPermissionsActivity (uses-permission list)
+ *   Launcher     -> dialog
+ *   Components   -> CustomAttributesEditorActivity
+ * FAB:
+ *   Add activity -> dialog + list in activities_recycler
+ * Activity row:
+ *   opens ManifestActivityAttrsActivity for advanced attributes
+ */
+public class AndroidManifestEditorActivity extends AppCompatActivity {
+
+	/** Set false to always use the static palette. */
+	private static final boolean USE_DYNAMIC_COLORS = true;
+
+	private static final int MENU_SOURCE = 1;
+
 	private AndroidManifestGenerator androidManifestGenerator;
 	private String sc_id = "";
-	private String path = "";
-	private String prefix = "";
 	private String launcherPath = "";
-	
-	private LinearLayout mainBg;
-	private LinearLayout linear1;
-	private LinearLayout linear2;
-	private ImageView imageview1;
-	private TextView textview8;
-	private ImageView imageview2;
-	private MaterialCardView cardview1;
-	private TextView textview19;
-	private LinearLayout linear20;
-	private View view8;
-	private MaterialButton button1;
-	private LinearLayout linear3;
-	private LinearLayout linear4;
-	private View div1;
-	private LinearLayout linear9;
-	private View div2;
-	private LinearLayout change_launcher;
-	private View div3;
-	private LinearLayout linear15;
-	private View div4;
-	private LinearLayout linear18;
-	private ImageView imageview3;
-	private LinearLayout linear5;
-	private TextView textview9;
-	private TextView textview10;
-	private ImageView imageview4;
-	private LinearLayout linear10;
-	private TextView textview11;
-	private TextView textview12;
-	private ImageView imageview5;
-	private LinearLayout linear13;
-	private TextView textview13;
-	private TextView textview14;
-	private ImageView imageview6;
-	private LinearLayout linear16;
-	private TextView textview15;
-	private TextView textview16;
-	private ImageView imageview7;
-	private LinearLayout linear19;
-	private TextView textview17;
-	private TextView textview18;
-	
+
+	private final Handler uiHandler = new Handler(Looper.getMainLooper());
+
+	private View root;
+	private AppBarLayout appBar;
+	private MaterialToolbar toolbar;
+	private NestedScrollView scroll;
+	private ExtendedFloatingActionButton fab;
+	private TextView launcherValue;
+	private TextView applicationValue;
+	private TextView permissionsValue;
+	private TextView activitiesHeader;
+	private RecyclerView activitiesRecycler;
+	private View activitiesEmpty;
+
+	private final List<String> activities = new ArrayList<String>();
+	private ActivitiesAdapter activitiesAdapter;
+
+	private androidx.appcompat.app.AlertDialog progressDialog;
+
+	// ------------------------------------------------------------------ lifecycle
+
 	@Override
-	protected void onCreate(Bundle _savedInstanceState) {
-		super.onCreate(_savedInstanceState);
+	protected void attachBaseContext(Context newBase) {
+		super.attachBaseContext(LanguageManager.apply(newBase));
+	}
+
+	@Override
+	public void applyOverrideConfiguration(Configuration overrideConfiguration) {
+		if (overrideConfiguration != null) {
+			int uiMode = overrideConfiguration.uiMode;
+			overrideConfiguration.setTo(getBaseContext().getResources().getConfiguration());
+			overrideConfiguration.uiMode = uiMode;
+		}
+		super.applyOverrideConfiguration(overrideConfiguration);
+	}
+
+	@Override
+	protected void onCreate(Bundle savedInstanceState) {
+		if (USE_DYNAMIC_COLORS) DynamicColors.applyToActivityIfAvailable(this);
+		super.onCreate(savedInstanceState);
+
+		sc_id = getIntent().getStringExtra("sc_id");
+		if (sc_id == null) sc_id = "";
+
+		WindowCompat.setDecorFitsSystemWindows(getWindow(), false);
+		boolean night = (getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK)
+				== Configuration.UI_MODE_NIGHT_YES;
+		WindowInsetsControllerCompat bars = WindowCompat.getInsetsController(getWindow(), getWindow().getDecorView());
+		bars.setAppearanceLightStatusBars(!night);
+		bars.setAppearanceLightNavigationBars(!night);
+
 		setContentView(R.layout.android_manifest_editor);
-		initialize(_savedInstanceState);
-		
+
 		MobileAds.initialize(this);
-		
+
+		root = findViewById(R.id.root);
+		appBar = findViewById(R.id.app_bar);
+		toolbar = findViewById(R.id.toolbar);
+		scroll = findViewById(R.id.scroll);
+		fab = findViewById(R.id.button1);
+		launcherValue = findViewById(R.id.launcher_value);
+		applicationValue = findViewById(R.id.application_value);
+		permissionsValue = findViewById(R.id.permissions_value);
+		activitiesHeader = findViewById(R.id.textview19);
+		activitiesRecycler = findViewById(R.id.activities_recycler);
+		activitiesEmpty = findViewById(R.id.activities_empty);
+
+		setSupportActionBar(toolbar);
+		toolbar.setNavigationOnClickListener(new View.OnClickListener() {
+			@Override public void onClick(View v) { finish(); }
+		});
+
+		// edge-to-edge insets
+		ViewCompat.setOnApplyWindowInsetsListener(root, new OnApplyWindowInsetsListener() {
+			@NonNull
+			@Override
+			public WindowInsetsCompat onApplyWindowInsets(@NonNull View v, @NonNull WindowInsetsCompat insets) {
+				Insets sb = insets.getInsets(WindowInsetsCompat.Type.systemBars()
+						| WindowInsetsCompat.Type.displayCutout());
+				appBar.setPadding(sb.left, sb.top, sb.right, 0);
+				scroll.setPadding(dp(16) + sb.left, dp(8), dp(16) + sb.right, dp(96) + sb.bottom);
+				CoordinatorLayout.LayoutParams lp = (CoordinatorLayout.LayoutParams) fab.getLayoutParams();
+				lp.bottomMargin = dp(16) + sb.bottom;
+				lp.rightMargin = dp(16) + sb.right;
+				lp.leftMargin = dp(16) + sb.left;
+				fab.setLayoutParams(lp);
+				return insets;
+			}
+		});
+
+		scroll.setOnScrollChangeListener(new NestedScrollView.OnScrollChangeListener() {
+			@Override
+			public void onScrollChange(NestedScrollView v, int x, int y, int oldX, int oldY) {
+				if (y - oldY > 4) fab.shrink();
+				else if (y - oldY < -4) fab.extend();
+			}
+		});
+
+		findViewById(R.id.row_application).setOnClickListener(new View.OnClickListener() {
+			@Override public void onClick(View v) { open(ManifestApplicationActivity.class); }
+		});
+
+		findViewById(R.id.row_permissions).setOnClickListener(new View.OnClickListener() {
+			@Override public void onClick(View v) { open(ManifestPermissionsActivity.class); }
+		});
+
+		findViewById(R.id.change_launcher).setOnClickListener(new View.OnClickListener() {
+			@Override public void onClick(View v) { showLauncherDialog(); }
+		});
+
+		findViewById(R.id.linear18).setOnClickListener(new View.OnClickListener() {
+			@Override public void onClick(View v) { open(CustomAttributesEditorActivity.class); }
+		});
+
+		// All activities row — scroll to the list
+		View rowAll = findViewById(R.id.row_all_activities);
+		if (rowAll != null) {
+			rowAll.setOnClickListener(new View.OnClickListener() {
+				@Override
+				public void onClick(View v) {
+					if (activitiesHeader != null) {
+						scroll.smoothScrollTo(0, activitiesHeader.getTop());
+					}
+				}
+			});
+		}
+
+		// FAB — Add activity
+		fab.setOnClickListener(new View.OnClickListener() {
+			@Override public void onClick(View v) { showAddActivityDialog(); }
+		});
+
+		activitiesAdapter = new ActivitiesAdapter();
+		if (activitiesRecycler != null) {
+			activitiesRecycler.setLayoutManager(new LinearLayoutManager(this) {
+				@Override
+				public boolean canScrollVertically() {
+					return false;
+				}
+			});
+			activitiesRecycler.setNestedScrollingEnabled(false);
+			activitiesRecycler.setAdapter(activitiesAdapter);
+		}
+
+		getOnBackPressedDispatcher().addCallback(this, new OnBackPressedCallback(true) {
+			@Override public void handleOnBackPressed() { finish(); }
+		});
+
 		initializeLogic();
 	}
-	
-	private void initialize(Bundle _savedInstanceState) {
-		sc_id = getIntent().getStringExtra("sc_id");
-		mainBg = findViewById(R.id.mainBg);
-		linear1 = findViewById(R.id.linear1);
-		linear2 = findViewById(R.id.linear2);
-		imageview1 = findViewById(R.id.imageview1);
-		textview8 = findViewById(R.id.textview8);
-		imageview2 = findViewById(R.id.imageview2);
-		cardview1 = findViewById(R.id.cardview1);
-		textview19 = findViewById(R.id.textview19);
-		linear20 = findViewById(R.id.linear20);
-		view8 = findViewById(R.id.view8);
-		button1 = findViewById(R.id.button1);
-		linear3 = findViewById(R.id.linear3);
-		linear4 = findViewById(R.id.linear4);
-		div1 = findViewById(R.id.div1);
-		linear9 = findViewById(R.id.linear9);
-		div2 = findViewById(R.id.div2);
-		change_launcher = findViewById(R.id.change_launcher);
-		div3 = findViewById(R.id.div3);
-		linear15 = findViewById(R.id.linear15);
-		div4 = findViewById(R.id.div4);
-		linear18 = findViewById(R.id.linear18);
-		imageview3 = findViewById(R.id.imageview3);
-		linear5 = findViewById(R.id.linear5);
-		textview9 = findViewById(R.id.textview9);
-		textview10 = findViewById(R.id.textview10);
-		imageview4 = findViewById(R.id.imageview4);
-		linear10 = findViewById(R.id.linear10);
-		textview11 = findViewById(R.id.textview11);
-		textview12 = findViewById(R.id.textview12);
-		imageview5 = findViewById(R.id.imageview5);
-		linear13 = findViewById(R.id.linear13);
-		textview13 = findViewById(R.id.textview13);
-		textview14 = findViewById(R.id.textview14);
-		imageview6 = findViewById(R.id.imageview6);
-		linear16 = findViewById(R.id.linear16);
-		textview15 = findViewById(R.id.textview15);
-		textview16 = findViewById(R.id.textview16);
-		imageview7 = findViewById(R.id.imageview7);
-		linear19 = findViewById(R.id.linear19);
-		textview17 = findViewById(R.id.textview17);
-		textview18 = findViewById(R.id.textview18);
-		
-		imageview1.setOnClickListener(new View.OnClickListener() {
-			@Override
-			public void onClick(View _view) {
-				finish();
-			}
-		});
-		
-		imageview2.setOnClickListener(new View.OnClickListener() {
-			@Override
-			public void onClick(View _view) {
-				androidManifestGenerator.setLauncherActivityPath(launcherPath);
-				new GenerateManifestTask().execute();
-			}
-		});
-		
-		change_launcher.setOnClickListener(new View.OnClickListener() {
-			@Override
-			public void onClick(View _view) {
-				TextInputLayout layout = new TextInputLayout(AndroidManifestEditorActivity.this);
-				layout.setLayoutParams(new LinearLayout.LayoutParams(
-				ViewGroup.LayoutParams.MATCH_PARENT,
-				ViewGroup.LayoutParams.WRAP_CONTENT
-				));
-				layout.setPadding(40, 20, 40, 0);
-				
-				final TextInputEditText edit = new TextInputEditText(AndroidManifestEditorActivity.this);
-				edit.setHint("Enter launcher activity");
-				edit.setText(androidManifestGenerator.getLauncherActivity());
-				
-				layout.addView(edit);
-				
-				new MaterialAlertDialogBuilder(AndroidManifestEditorActivity.this)
-				.setTitle("Set Launcher Activity")
-				.setView(layout)
-				.setPositiveButton("Save", new DialogInterface.OnClickListener() {
-					@Override
-					public void onClick(DialogInterface dialog, int which) {
-						String launcher = edit.getText().toString().trim();
-						
-						if(!launcher.isEmpty()){
-							_setLauncher(launcher);
-						}
-					}
-				})
-				.setNegativeButton("Cancel", null)
-				.show();
-				
-			}
-		});
-		
-		linear18.setOnClickListener(new View.OnClickListener() {
-			@Override
-			public void onClick(View _view) {
-				Intent intent = new Intent(AndroidManifestEditorActivity.this, CustomAttributesEditorActivity.class);
-				intent.putExtra("sc_id", sc_id);
-				startActivity(intent);
-			}
-		});
+
+	@Override
+	protected void onResume() {
+		super.onResume();
+		refreshSummaries();
+		refreshActivitiesList();
 	}
-	
+
+	@Override
+	protected void onDestroy() {
+		dismissProgress();
+		uiHandler.removeCallbacksAndMessages(null);
+		super.onDestroy();
+	}
+
 	private void initializeLogic() {
 		androidManifestGenerator = new AndroidManifestGenerator();
 		androidManifestGenerator.load(this, sc_id);
-		launcherPath = FileUtil.getExternalStorageDir().concat("/.blacklogics/data/".concat(sc_id.concat("/Injection/androidmanifest/activity_launcher.txt")));
+		launcherPath = FileUtil.getExternalStorageDir()
+				.concat("/.blacklogics/data/".concat(sc_id.concat("/Injection/androidmanifest/activity_launcher.txt")));
 		androidManifestGenerator.setLauncherActivityPath(launcherPath);
+		refreshLauncherValue();
+		refreshSummaries();
+		refreshActivitiesList();
 	}
-	
-	public void _task() {
+
+	private void open(Class<?> target) {
+		Intent intent = new Intent(this, target);
+		intent.putExtra("sc_id", sc_id);
+		startActivity(intent);
 	}
-	private class GenerateManifestTask extends AsyncTask<Void, Void, String> {
-		
-		ProgressDialog progressDialog;
-		
-		@Override
-		protected void onPreExecute() {
-			super.onPreExecute();
-			progressDialog = new ProgressDialog(AndroidManifestEditorActivity.this);
-			progressDialog.setMessage("Generating Manifest...");
-			progressDialog.setCancelable(false);
-			progressDialog.show();
+
+	private void openActivityAttrs(String activityName) {
+		Intent intent = new Intent(this, ManifestActivityAttrsActivity.class);
+		intent.putExtra("sc_id", sc_id);
+		intent.putExtra(ManifestActivityAttrsActivity.EXTRA_ACTIVITY_NAME, activityName);
+		startActivity(intent);
+	}
+
+	/** Live counts under "Application" and "Permissions". */
+	private void refreshSummaries() {
+		int perms = ManifestStore.loadPermissions(sc_id).size();
+		permissionsValue.setText(perms > 0
+				? getString(R.string.mf_perm_summary, perms)
+				: getString(R.string.permissions_desc));
+
+		int attrs = ManifestStore.loadAttrs(sc_id).size();
+		applicationValue.setText(attrs > 0
+				? getString(R.string.mf_attr_summary, attrs)
+				: getString(R.string.application_desc));
+	}
+
+	// ------------------------------------------------------------------ activities list
+
+	private void refreshActivitiesList() {
+		activities.clear();
+		List<String> stored = ManifestStore.loadActivities(sc_id);
+		for (int i = 0; i < stored.size(); i++) {
+			String n = stored.get(i);
+			if (n != null && !activities.contains(n)) activities.add(n);
 		}
-		
-		@Override
-		protected String doInBackground(Void... params) {
-			androidManifestGenerator.setLauncherActivityPath(launcherPath);
-			return androidManifestGenerator.generateFull(sc_id);
-		}
-		
-		@Override
-		protected void onPostExecute(String result) {
-			super.onPostExecute(result);
-			
-			if(progressDialog != null && progressDialog.isShowing()){
-				progressDialog.dismiss();
+		// Also surface any activities already known to the generator (legacy project_data)
+		try {
+			if (androidManifestGenerator != null) {
+				// generator keeps internal list after load/generate; force a light sync
+				androidManifestGenerator.autoRegisterActivities(sc_id);
 			}
-			
-			SourceCodeDialog.show(AndroidManifestEditorActivity.this, result);
+		} catch (Throwable ignored) {
+		}
+		if (activitiesAdapter != null) activitiesAdapter.notifyDataSetChanged();
+		updateActivitiesEmpty();
+		if (activitiesHeader != null) {
+			if (activities.isEmpty()) {
+				activitiesHeader.setText(R.string.activities);
+			} else {
+				activitiesHeader.setText(getString(R.string.mf_act_summary, activities.size())
+						+ " · " + getString(R.string.activities));
+			}
 		}
 	}
-	{
+
+	private void updateActivitiesEmpty() {
+		boolean empty = activities.isEmpty();
+		if (activitiesEmpty != null) {
+			activitiesEmpty.setVisibility(empty ? View.VISIBLE : View.GONE);
+		}
+		if (activitiesRecycler != null) {
+			activitiesRecycler.setVisibility(empty ? View.GONE : View.VISIBLE);
+		}
 	}
-	
-	
-	public void _a() {
+
+	private void persistActivities() {
+		try {
+			ManifestStore.saveActivities(sc_id, activities);
+		} catch (IOException e) {
+			showMessage(getString(R.string.mf_save_failed, e.getMessage()));
+		}
 	}
-	// ============ SET LAUNCHER ACTIVITY ============
+
+	private void showAddActivityDialog() {
+		View body = getLayoutInflater().inflate(R.layout.appcompat_manager_dialog_input, null);
+		final TextInputLayout til = body.findViewById(R.id.til);
+		final TextInputEditText edit = body.findViewById(R.id.et);
+		til.setHint(R.string.mf_hint_activity);
+		til.setHelperText(getString(R.string.mf_helper_activity));
+		edit.setText("");
+
+		final androidx.appcompat.app.AlertDialog dialog = new MaterialAlertDialogBuilder(this)
+				.setTitle(R.string.mf_dialog_add_activity)
+				.setView(body)
+				.setNegativeButton(R.string.mf_cancel, null)
+				.setPositiveButton(R.string.mf_add, null)
+				.create();
+		dialog.show();
+		dialog.getButton(DialogInterface.BUTTON_POSITIVE).setOnClickListener(new View.OnClickListener() {
+			@Override
+			public void onClick(View v) {
+				String raw = edit.getText() == null ? "" : edit.getText().toString().trim();
+				String name = ManifestStore.normalizeActivityName(raw);
+				if (name == null) {
+					til.setError(getString(R.string.mf_error_activity));
+					return;
+				}
+				if (activities.contains(name)) {
+					til.setError(getString(R.string.mf_error_duplicate));
+					return;
+				}
+				activities.add(name);
+				persistActivities();
+				// Also register in generator so generate() includes it immediately
+				try {
+					androidManifestGenerator.addActivity(name, null);
+					androidManifestGenerator.save(AndroidManifestEditorActivity.this, sc_id);
+				} catch (Throwable ignored) {
+				}
+				if (activitiesAdapter != null) activitiesAdapter.notifyDataSetChanged();
+				updateActivitiesEmpty();
+				dialog.dismiss();
+				showMessage(getString(R.string.mf_activity_added, name));
+			}
+		});
+	}
+
+	private void removeActivityAt(final int index) {
+		if (index < 0 || index >= activities.size()) return;
+		final String removed = activities.remove(index);
+		persistActivities();
+		try {
+			androidManifestGenerator.removeActivity(removed);
+			androidManifestGenerator.save(this, sc_id);
+		} catch (Throwable ignored) {
+		}
+		if (activitiesAdapter != null) activitiesAdapter.notifyDataSetChanged();
+		updateActivitiesEmpty();
+		Snackbar.make(root, getString(R.string.mf_removed, removed), Snackbar.LENGTH_LONG)
+				.setAction(R.string.mf_undo, new View.OnClickListener() {
+					@Override
+					public void onClick(View v) {
+						if (index <= activities.size()) activities.add(index, removed);
+						else activities.add(removed);
+						persistActivities();
+						try {
+							androidManifestGenerator.addActivity(removed, null);
+							androidManifestGenerator.save(AndroidManifestEditorActivity.this, sc_id);
+						} catch (Throwable ignored) {
+						}
+						if (activitiesAdapter != null) activitiesAdapter.notifyDataSetChanged();
+						updateActivitiesEmpty();
+					}
+				})
+				.show();
+	}
+
+	private class ActivitiesAdapter extends RecyclerView.Adapter<ActivitiesAdapter.VH> {
+
+		@NonNull
+		@Override
+		public VH onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
+			View v = LayoutInflater.from(parent.getContext())
+					.inflate(R.layout.manifest_item_activity, parent, false);
+			return new VH(v);
+		}
+
+		@Override
+		public void onBindViewHolder(@NonNull final VH h, int position) {
+			final String name = activities.get(position);
+			h.title.setText(ManifestStore.simpleActivityName(name));
+
+			int attrCount = ManifestStore.loadActivityAttrs(sc_id, name).size();
+			if (attrCount > 0) {
+				h.subtitle.setText(getString(R.string.mf_act_attr_summary, attrCount)
+						+ " · " + name);
+			} else {
+				h.subtitle.setText(getString(R.string.mf_act_no_attrs) + " · " + name);
+			}
+
+			h.itemView.setOnClickListener(new View.OnClickListener() {
+				@Override
+				public void onClick(View v) {
+					openActivityAttrs(name);
+				}
+			});
+			h.btnDelete.setOnClickListener(new View.OnClickListener() {
+				@Override
+				public void onClick(View v) {
+					int pos = h.getBindingAdapterPosition();
+					if (pos != RecyclerView.NO_POSITION) removeActivityAt(pos);
+				}
+			});
+		}
+
+		@Override
+		public int getItemCount() {
+			return activities.size();
+		}
+
+		class VH extends RecyclerView.ViewHolder {
+			final TextView title;
+			final TextView subtitle;
+			final ImageButton btnDelete;
+
+			VH(View itemView) {
+				super(itemView);
+				title = itemView.findViewById(R.id.title);
+				subtitle = itemView.findViewById(R.id.subtitle);
+				btnDelete = itemView.findViewById(R.id.btn_delete);
+			}
+		}
+	}
+
+	// ------------------------------------------------------------------ menu
+
+	@Override
+	public boolean onCreateOptionsMenu(Menu menu) {
+		MenuItem item = menu.add(Menu.NONE, MENU_SOURCE, Menu.NONE, R.string.mf_source_code);
+		Drawable icon = getResources().getDrawable(R.drawable.icon_code_round).mutate();
+		icon.setTint(MaterialColors.getColor(toolbar,
+				com.google.android.material.R.attr.colorOnSurface));
+		item.setIcon(icon);
+		item.setShowAsAction(MenuItem.SHOW_AS_ACTION_ALWAYS);
+		return true;
+	}
+
+	@Override
+	public boolean onOptionsItemSelected(@NonNull MenuItem item) {
+		if (item.getItemId() == MENU_SOURCE) {
+			generateManifest();
+			return true;
+		}
+		return super.onOptionsItemSelected(item);
+	}
+
+	// ------------------------------------------------------------------ generate manifest
+
+	private void generateManifest() {
+		showProgress(getString(R.string.mf_generating));
+		new Thread(new Runnable() {
+			@Override
+			public void run() {
+				String out;
+				try {
+					androidManifestGenerator.setLauncherActivityPath(launcherPath);
+					out = androidManifestGenerator.generateFull(sc_id);
+				} catch (Exception e) {
+					out = "// Error: " + e;
+				}
+				final String result = out;
+				uiHandler.post(new Runnable() {
+					@Override
+					public void run() {
+						dismissProgress();
+						if (isFinishing() || isDestroyed()) return;
+						SourceCodeDialog.show(AndroidManifestEditorActivity.this, result);
+					}
+				});
+			}
+		}).start();
+	}
+
+	private void showProgress(String message) {
+		dismissProgress();
+		LinearLayout box = new LinearLayout(this);
+		box.setOrientation(LinearLayout.HORIZONTAL);
+		box.setGravity(Gravity.CENTER_VERTICAL);
+		box.setPadding(dp(24), dp(16), dp(24), dp(8));
+
+		CircularProgressIndicator indicator = new CircularProgressIndicator(this);
+		indicator.setIndeterminate(true);
+		box.addView(indicator, new LinearLayout.LayoutParams(
+				ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+
+		TextView tv = new TextView(this);
+		tv.setText(message);
+		tv.setTextAppearance(this, com.google.android.material.R.style.TextAppearance_Material3_BodyLarge);
+		LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
+				ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+		lp.setMargins(dp(20), 0, 0, 0);
+		box.addView(tv, lp);
+
+		progressDialog = new MaterialAlertDialogBuilder(this)
+				.setView(box)
+				.setCancelable(false)
+				.show();
+	}
+
+	private void dismissProgress() {
+		if (progressDialog != null && progressDialog.isShowing()) {
+			try {
+				progressDialog.dismiss();
+			} catch (IllegalArgumentException ignored) {
+			}
+		}
+		progressDialog = null;
+	}
+
+	// ------------------------------------------------------------------ launcher activity
+
+	private void refreshLauncherValue() {
+		String cur = androidManifestGenerator.getLauncherActivity();
+		if (cur != null && cur.length() > 0) launcherValue.setText(cur);
+	}
+
+	private void showLauncherDialog() {
+		View body = getLayoutInflater().inflate(R.layout.appcompat_manager_dialog_input, null);
+		final TextInputLayout til = body.findViewById(R.id.til);
+		final TextInputEditText edit = body.findViewById(R.id.et);
+		til.setHint(R.string.mf_launcher_hint);
+		edit.setText(androidManifestGenerator.getLauncherActivity());
+		if (edit.getText() != null) edit.setSelection(edit.getText().length());
+
+		new MaterialAlertDialogBuilder(this)
+				.setTitle(R.string.mf_launcher_title)
+				.setView(body)
+				.setNegativeButton(R.string.mf_cancel, null)
+				.setPositiveButton(R.string.mf_save, new DialogInterface.OnClickListener() {
+					@Override
+					public void onClick(DialogInterface dialog, int which) {
+						String launcher = edit.getText() == null ? "" : edit.getText().toString().trim();
+						if (!launcher.isEmpty()) _setLauncher(launcher);
+					}
+				})
+				.show();
+	}
+
 	public void _setLauncher(final String _activityName) {
 		if (_activityName == null || _activityName.trim().isEmpty()) {
-			showMessage("Please enter activity name");
+			showMessage(getString(R.string.mf_launcher_enter));
 			return;
 		}
-		
+
 		String trimmed = _activityName.trim();
-		
-		// ============ MAIN ACTIVITY CHECK ============
-		// Agar MainActivity hai toh file delete karo
+
 		if (trimmed.equals("MainActivity") || trimmed.equals(".MainActivity") || trimmed.equals("main")) {
 			File file = new File(launcherPath);
 			if (file.exists()) {
+				//noinspection ResultOfMethodCallIgnored
 				file.delete();
-				//	showMessage("Launcher set to MainActivity (File removed)");
-			} else {
-				//	showMessage("Launcher already set to MainActivity");
 			}
-			
-			// Generator mein bhi set karo
 			androidManifestGenerator.setLauncherActivity(".MainActivity");
 			androidManifestGenerator.save(this, sc_id);
+			launcherValue.setText(".MainActivity");
 			return;
 		}
-		
-		// ============ CONVERT ACTIVITY NAME ============
+
 		String converted = convertToValidActivityName(trimmed);
-		
-		// ============ FILE MEIN WRITE KARO ============
 		FileUtil.writeFile(launcherPath, converted);
-		
-		// ============ GENERATOR MEIN SET KARO ============
 		androidManifestGenerator.setLauncherActivity(converted);
 		androidManifestGenerator.save(this, sc_id);
-		
-		showMessage("Launcher activity updated: " + converted);
+		launcherValue.setText(converted);
+		showMessage(getString(R.string.mf_launcher_updated, converted));
 	}
-	
-	// ============ CONVERT ACTIVITY NAME ============
+
 	private String convertToValidActivityName(String input) {
 		if (input == null || input.trim().isEmpty()) {
 			return ".MainActivity";
 		}
-		
+
 		String trimmed = input.trim();
-		
-		// Agar "." se start hai toh waisa hi rakho
-		if (trimmed.startsWith(".")) {
-			return trimmed;
-		}
-		
-		// Agar full package name hai
-		if (trimmed.contains(".")) {
-			return trimmed;
-		}
-		
-		// Snake case to CamelCase
+
+		if (trimmed.startsWith(".")) return trimmed;
+		if (trimmed.contains(".")) return trimmed;
+
 		StringBuilder sb = new StringBuilder();
 		boolean capitalizeNext = true;
-		
 		for (char c : trimmed.toCharArray()) {
 			if (c == '_') {
 				capitalizeNext = true;
@@ -349,69 +631,19 @@ public class AndroidManifestEditorActivity extends com.nexusteam.blacklogics.lib
 				sb.append(c);
 			}
 		}
-		
+
 		String camel = sb.toString();
-		
-		// "Activity" suffix add karo agar nahi hai toh
-		if (!camel.endsWith("Activity")) {
-			camel = camel + "Activity";
-		}
-		
+		if (!camel.endsWith("Activity")) camel = camel + "Activity";
 		return "." + camel;
 	}
-	{
-		
+
+	// ------------------------------------------------------------------ helpers
+
+	public void showMessage(String s) {
+		Toast.makeText(getApplicationContext(), s, Toast.LENGTH_SHORT).show();
 	}
-	
-	
-	@Deprecated
-	public void showMessage(String _s) {
-		Toast.makeText(getApplicationContext(), _s, Toast.LENGTH_SHORT).show();
+
+	private int dp(int v) {
+		return Math.round(v * getResources().getDisplayMetrics().density);
 	}
-	
-	@Deprecated
-	public int getLocationX(View _v) {
-		int _location[] = new int[2];
-		_v.getLocationInWindow(_location);
-		return _location[0];
-	}
-	
-	@Deprecated
-	public int getLocationY(View _v) {
-		int _location[] = new int[2];
-		_v.getLocationInWindow(_location);
-		return _location[1];
-	}
-	
-	@Deprecated
-	public int getRandom(int _min, int _max) {
-		Random random = new Random();
-		return random.nextInt(_max - _min + 1) + _min;
-	}
-	
-	@Deprecated
-	public ArrayList<Double> getCheckedItemPositionsToArray(ListView _list) {
-		ArrayList<Double> _result = new ArrayList<Double>();
-		SparseBooleanArray _arr = _list.getCheckedItemPositions();
-		for (int _iIdx = 0; _iIdx < _arr.size(); _iIdx++) {
-			if (_arr.valueAt(_iIdx))
-			_result.add((double)_arr.keyAt(_iIdx));
-		}
-		return _result;
-	}
-	
-	@Deprecated
-	public float getDip(int _input) {
-		return TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_DIP, _input, getResources().getDisplayMetrics());
-	}
-	
-	@Deprecated
-	public int getDisplayWidthPixels() {
-		return getResources().getDisplayMetrics().widthPixels;
-	}
-	
-	@Deprecated
-	public int getDisplayHeightPixels() {
-		return getResources().getDisplayMetrics().heightPixels;
-	}
-}
+}

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cl_cd_back">वापस</string>
+    <string name="cl_search_hint">लॉग में खोजें</string>
+    <string name="cl_cd_prev_match">पिछला मेल</string>
+    <string name="cl_cd_next_match">अगला मेल</string>
+    <string name="cl_cd_next_error">अगली त्रुटि पर जाएँ</string>
+
+    <string name="cl_chip_all">सभी</string>
+    <string name="cl_chip_errors">त्रुटियाँ (%1$d)</string>
+    <string name="cl_chip_warnings">चेतावनियाँ (%1$d)</string>
+    <string name="cl_next_error">अगली त्रुटि</string>
+    <string name="cl_error_position">त्रुटि %1$d/%2$d</string>
+
+    <plurals name="cl_errors">
+        <item quantity="one">%1$d त्रुटि</item>
+        <item quantity="other">%1$d त्रुटियाँ</item>
+    </plurals>
+    <plurals name="cl_warnings">
+        <item quantity="one">%1$d चेतावनी</item>
+        <item quantity="other">%1$d चेतावनियाँ</item>
+    </plurals>
+    <plurals name="cl_lines">
+        <item quantity="one">%1$d पंक्ति</item>
+        <item quantity="other">%1$d पंक्तियाँ</item>
+    </plurals>
+
+    <string name="cl_search">खोजें</string>
+    <string name="cl_clear">लॉग साफ़ करें</string>
+    <string name="cl_copy">लॉग कॉपी करें</string>
+    <string name="cl_copy_errors">केवल त्रुटियाँ कॉपी करें</string>
+    <string name="cl_share">शेयर करें</string>
+    <string name="cl_save">फ़ाइल में सहेजें</string>
+    <string name="cl_jump_top">सबसे ऊपर जाएँ</string>
+    <string name="cl_jump_bottom">सबसे नीचे जाएँ</string>
+    <string name="cl_display">डिस्प्ले सेटिंग्स</string>
+
+    <string name="cl_display_title">डिस्प्ले</string>
+    <string name="cl_wrap_text">टेक्स्ट रैप करें</string>
+    <string name="cl_monospaced">मोनोस्पेस फ़ॉन्ट</string>
+    <string name="cl_text_size">टेक्स्ट आकार: %1$d sp</string>
+    <string name="cl_reset">रीसेट करें</string>
+
+    <string name="cl_empty_title">कोई कंपाइल लॉग नहीं</string>
+    <string name="cl_empty_msg">बिल्ड त्रुटियाँ और चेतावनियाँ यहाँ दिखेंगी।</string>
+
+    <string name="cl_count_none">कोई परिणाम नहीं</string>
+    <string name="cl_count_pos">%1$d/%2$d</string>
+
+    <string name="cl_clear_title">कंपाइल लॉग साफ़ करें?</string>
+    <string name="cl_clear_msg">इस प्रोजेक्ट का सहेजा गया लॉग हटा दिया जाएगा।</string>
+    <string name="cl_cancel">रद्द करें</string>
+    <string name="cl_clear_confirm">साफ़ करें</string>
+
+    <string name="cl_copied">कॉपी हो गया</string>
+    <string name="cl_nothing_to_copy">कॉपी करने के लिए कुछ नहीं है</string>
+    <string name="cl_no_errors">इस लॉग में कोई त्रुटि नहीं मिली</string>
+    <string name="cl_saved">सहेजा गया: %1$s</string>
+    <string name="cl_save_failed">सहेजना विफल: %1$s</string>
+    <string name="cl_share_title">लॉग शेयर करें</string>
+</resources>

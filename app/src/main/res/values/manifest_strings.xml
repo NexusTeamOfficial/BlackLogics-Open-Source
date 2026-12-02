@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<!-- titles -->
+	<string name="mf_permissions_title">Permissions</string>
+	<string name="mf_application_title">Application</string>
+	<string name="mf_activity_attrs_title">%1$s attributes</string>
+	<string name="mf_source_code">View manifest source</string>
+
+	<!-- counts / summaries -->
+	<string name="mf_perm_count">%1$d permissions</string>
+	<string name="mf_attr_count">%1$d attributes</string>
+	<string name="mf_perm_summary">%1$d permissions added</string>
+	<string name="mf_attr_summary">%1$d custom attributes</string>
+	<string name="mf_act_attr_summary">%1$d attributes</string>
+	<string name="mf_act_no_attrs">Tap to edit attributes</string>
+	<string name="mf_act_summary">%1$d activities</string>
+
+	<!-- actions -->
+	<string name="mf_add_permission">Add permission</string>
+	<string name="mf_add_attribute">Add attribute</string>
+	<string name="mf_add_activity">Add activity</string>
+	<string name="mf_cancel">Cancel</string>
+	<string name="mf_save">Save</string>
+	<string name="mf_add">Add</string>
+	<string name="mf_delete">Delete</string>
+	<string name="mf_undo">Undo</string>
+	<string name="mf_removed">Removed %1$s</string>
+	<string name="mf_save_failed">Save failed: %1$s</string>
+
+	<!-- dialogs -->
+	<string name="mf_dialog_add_permission">Add permission</string>
+	<string name="mf_dialog_edit_permission">Edit permission</string>
+	<string name="mf_dialog_add_attr">Add application attribute</string>
+	<string name="mf_dialog_edit_attr">Edit application attribute</string>
+	<string name="mf_dialog_add_activity">Add activity</string>
+	<string name="mf_hint_permission">Permission</string>
+	<string name="mf_hint_activity">Activity name</string>
+	<string name="mf_helper_permission">Pick one or type a name (INTERNET or a full name)</string>
+	<string name="mf_helper_activity">e.g. Second, SecondActivity or .SecondActivity</string>
+	<string name="mf_error_permission">Invalid permission name</string>
+	<string name="mf_error_activity">Enter a valid activity name</string>
+	<string name="mf_error_duplicate">Already added</string>
+	<string name="mf_error_attr_name">Enter a name without spaces, e.g. android:allowBackup</string>
+
+	<!-- empty states -->
+	<string name="mf_empty_perm_title">No permissions yet</string>
+	<string name="mf_empty_perm_msg">Tap Add permission to declare one</string>
+	<string name="mf_empty_attr_title">No custom attributes</string>
+	<string name="mf_empty_attr_msg">Tap Add attribute to set allowBackup, largeHeap, theme and more</string>
+	<string name="mf_empty_act_title">No activities listed</string>
+	<string name="mf_empty_act_msg">Tap Add activity to declare one and set attributes</string>
+	<string name="mf_empty_act_attr_title">No attributes yet</string>
+	<string name="mf_empty_act_attr_msg">Tap Add attribute for exported, theme, launchMode, orientation and more</string>
+
+	<!-- launcher / generate -->
+	<string name="mf_launcher_title">Set launcher activity</string>
+	<string name="mf_launcher_hint">Launcher activity</string>
+	<string name="mf_launcher_enter">Please enter activity name</string>
+	<string name="mf_launcher_updated">Launcher activity updated: %1$s</string>
+	<string name="mf_generating">Generating manifest…</string>
+	<string name="mf_activity_added">Activity added: %1$s</string>
+</resources>

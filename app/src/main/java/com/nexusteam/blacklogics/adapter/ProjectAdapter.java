@@ -57,7 +57,6 @@ public class ProjectAdapter extends RecyclerView.Adapter<ProjectAdapter.ProjectV
 			this.context = context;
 			
 			try {
-				
 				String dirName = projectDir.getName();
 				if (dirName.matches("\\d+")) {
 					this.projectId = Integer.parseInt(dirName);
@@ -65,44 +64,36 @@ public class ProjectAdapter extends RecyclerView.Adapter<ProjectAdapter.ProjectV
 					this.projectId = Integer.parseInt(dirName.substring(7));
 				}
 				
+				// 1. Config load karo (terah tarika sahi hai)
 				JSONObject config = null;
-				
-				
 				try {
-					CreateProjectManager manager =
-					new CreateProjectManager(
-					context,
-					"blacklogics@2026".toCharArray()
-					);
-					
+					CreateProjectManager manager = new CreateProjectManager(context, "blacklogics@2026".toCharArray());
 					config = manager.loadEncryptedConfig(projectDir);
-					
 				} catch (Exception ignore) {
-					
 					File oldConfig = new File(projectDir, "config");
 					if (oldConfig.exists()) {
 						config = TheBlockLogicsUtil.getProjectConfig(oldConfig);
 					}
 				}
 				
-				
 				if (config != null) {
-					this.projectName =
-					config.optString("projectName", "Untitled");
-					
-					this.packageName =
-					config.optString("packageName", "com.example.unknown");
-					
-					this.versionName =
-					config.optString("versionName", "1.0");
-					
-					this.versionCode =
-					config.optString("versionCode", "1");
+					this.projectName = config.optString("projectName", "Untitled");
+					this.packageName = config.optString("packageName", "com.example.unknown");
+					this.versionName = config.optString("versionName", "1.0");
+					this.versionCode = config.optString("versionCode", "1");
 				}
 				
+				// 2. ICON LOAD KARNE KA SAHI TARIKA 👇
+				// Pehle resources folder se check karo
+				File iconFile = new File("/storage/emulated/0/.blacklogics/resources/icons/" + scId + "/icon.png");
 				
-				File iconFile = new File(projectDir, "icon.png");
-				if (iconFile.exists()) {
+				// Agar wahan nahi hai, toh project folder mein check karo (backup ke liye)
+				if (!iconFile.exists() || iconFile.length() == 0) {
+					iconFile = new File(projectDir, "icon.png");
+				}
+				
+				// Agar valid file mil gayi toh load karo
+				if (iconFile.exists() && iconFile.length() > 0) {
 					this.icon = Drawable.createFromPath(iconFile.getAbsolutePath());
 				}
 				

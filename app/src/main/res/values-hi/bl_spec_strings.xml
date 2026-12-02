@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bl_spec_rewardedVideoAdIsLoaded" formatted="false">%m.rewardedvideoad isLoaded</string>
+    <string name="bl_spec_downloadManagerEnqueue" formatted="false">%m.downloadmanager डाउनलोड url %s.url फ़ाइलनाम %s.fileName</string>
+    <string name="bl_spec_downloadManagerEnqueueGetId" formatted="false">%m.downloadmanager डाउनलोड url %s.url फ़ाइलनाम %s.fileName getId</string>
+    <string name="bl_spec_downloadManagerRemove" formatted="false">%m.downloadmanager downloadId हटाएँ %d.id</string>
+    <string name="bl_spec_torchSetEnabled" formatted="false">%m.torch टॉर्च सेट %b.enabled</string>
+    <string name="bl_spec_torchIsAvailable" formatted="false">%m.torch उपलब्ध है</string>
+    <string name="bl_spec_batteryGetLevel" formatted="false">%m.batterymanager स्तर लें</string>
+    <string name="bl_spec_batteryIsCharging" formatted="false">%m.batterymanager चार्ज हो रहा है</string>
+    <string name="bl_spec_progressdialogSetCanceled" formatted="false">%m.progressdialog setCanceledOnTouchOutside %b</string>
+    <string name="bl_spec_forLoopIncrease" formatted="false">for %m.varInt = %d; %b; %m.varInt++</string>
+    <string name="bl_spec_notifyDataSetChanged" formatted="false">डेटा रीफ़्रेश</string>
+    <string name="bl_spec_listscrollparam" formatted="false">%m.listscrollparam</string>
+    <string name="bl_spec_recyclerscrollparam" formatted="false">%m.recyclerscrollparam</string>
+    <string name="bl_spec_pagerscrollparam" formatted="false">%m.pagerscrollparam</string>
+    <string name="bl_spec_menuInflater" formatted="false">मेनू फ़ाइल से मेनू लें %m.menu</string>
+    <string name="bl_spec_menuAddItem" formatted="false">मेनू जोड़ें id %d title %s</string>
+    <string name="bl_spec_menuAddMenuItem" formatted="false">%m.menuitem add id %d title %s icon %m.resource showAsAction %m.menuaction</string>
+    <string name="bl_spec_menuAddSubmenu" formatted="false">मेनू जोड़ें %m.submenu title %s;</string>
+    <string name="bl_spec_submenuAddItem" formatted="false">%m.submenu add id %d title %s</string>
+    <string name="bl_spec_returnTitle" formatted="false">Title वापस करें %s</string>
+    <string name="bl_spec_returnFragment" formatted="false">Fragment वापस करें %m.activity</string>
+    <string name="bl_spec_checkboxOnChecked" formatted="false">जब %m.checkbox चुना गया</string>
+    <string name="bl_spec_checkboxIsChecked" formatted="false">isChecked</string>
+    <string name="bl_spec_AsyncTaskPublishProgress" formatted="false">प्रगति प्रकाशित करें %d</string>
+    <string name="bl_spec_LightStatusBar" formatted="false">लाइट स्टेटसबार</string>
+    <string name="bl_spec_ListViewAddFooter" formatted="false">%m.listview फ़ुटर जोड़ें view %m.view data %s selectable? %b</string>
+    <string name="bl_spec_ListViewAddHeader" formatted="false">%m.listview हेडर जोड़ें view %m.view data %s selectable? %b</string>
+    <string name="bl_spec_addViews" formatted="false">%m.view addView %m.view index %d</string>
+    <string name="bl_spec_changeStatebarColour" formatted="false">%m.activity set statebar color %m.color</string>
+    <string name="bl_spec_datePickerDialogShow" formatted="false">DatePickerDialog show</string>
+    <string name="bl_spec_imageCrop" formatted="false">CropImageView fromFilePath %s RequestCode %d</string>
+    <string name="bl_spec_launchApp" formatted="false">%m.intent set app package %s</string>
+    <string name="bl_spec_listViewRemoveFooter" formatted="false">%m.listview remove Footer %m.view</string>
+    <string name="bl_spec_listViewRemoveHeader" formatted="false">%m.listview remove Header %m.view</string>
+    <string name="bl_spec_progressdialogCreate" formatted="false">%m.progressdialog Create in %m.activity</string>
+    <string name="bl_spec_sendBroadcast" formatted="false">sendBroadcast %s</string>
+    <string name="bl_spec_setCornerRadiusView" formatted="false">%m.view setCornerRadius %d color %m.color</string>
+    <string name="bl_spec_setRadiusAndStrokeView" formatted="false">%m.view setCornerRadius %d stroke %d strokeColor %m.color bgColor %m.color</string>
+    <string name="bl_spec_setStrokeView" formatted="false">%m.view setStroke %d strokeColor %m.color bgColor %m.color</string>
+    <string name="bl_spec_showKeyboard" formatted="false">Show keyboard</string>
+    <string name="bl_spec_showSnackbar" formatted="false">%m.view showSnackbar text %s actionText %s onClick</string>
+    <string name="bl_spec_fileCanExecute" formatted="false">%m.File canExecute</string>
+    <string name="bl_spec_fileCanRead" formatted="false">%m.File canRead</string>
+    <string name="bl_spec_fileCanWrite" formatted="false">%m.File canWrite</string>
+    <string name="bl_spec_fileGetName" formatted="false">%m.File getName</string>
+    <string name="bl_spec_fileGetParent" formatted="false">%m.File getParent</string>
+    <string name="bl_spec_fileGetPath" formatted="false">%m.File getPath</string>
+    <string name="bl_spec_fileIsHidden" formatted="false">%m.File isHidden</string>
+    <string name="bl_spec_strParseInteger" formatted="false">parse int %s</string>
+    <string name="bl_spec_toHashCode" formatted="false">toHashCode %s</string>
+    <string name="bl_spec_ternaryNumber" formatted="false">%b ? %d : %d</string>
+    <string name="bl_spec_getLastVisiblePosition" formatted="false">%m.listview getLastVisiblePosition</string>
+    <string name="bl_spec_listSetSelector" formatted="false">%m.listview setSelector %m.color</string>
+    <string name="bl_spec_whileLoop" formatted="false">while %b</string>
+    <string name="bl_spec_repeatKnownNum" formatted="false">repeat %d: %s.inputOnly ++</string>
+    <string name="bl_spec_RepeatKnownNumDescending" formatted="false">repeat %d: %s.inputOnly --</string>
+    <string name="bl_spec_switchStr" formatted="false">switch %s</string>
+    <string name="bl_spec_caseStrAnd" formatted="false">case %s and</string>
+    <string name="bl_spec_caseStr" formatted="false">case %s</string>
+    <string name="bl_spec_switchNum" formatted="false">switch %d</string>
+    <string name="bl_spec_caseNumAnd" formatted="false">case %d and</string>
+    <string name="bl_spec_caseNum" formatted="false">case %d</string>
+    <string name="bl_spec_defaultSwitch" formatted="false">default</string>
+    <string name="bl_spec_tryCatch" formatted="false">try</string>
+    <string name="bl_spec_continue" formatted="false">continue</string>
+    <string name="bl_spec_returnString" formatted="false">return %s</string>
+    <string name="bl_spec_returnNumber" formatted="false">return %d</string>
+    <string name="bl_spec_returnBoolean" formatted="false">return %b</string>
+    <string name="bl_spec_returnMap" formatted="false">return %m.varMap</string>
+    <string name="bl_spec_returnListStr" formatted="false">return %m.listStr</string>
+    <string name="bl_spec_returnListMap" formatted="false">return %m.listMap</string>
+    <string name="bl_spec_returnView" formatted="false">return %m.view</string>
+    <string name="bl_spec_isEmpty" formatted="false">%s isEmpty</string>
+    <string name="bl_spec_instanceOfOperator" formatted="false">%s instanceOf %s</string>
+    <string name="bl_spec_ternaryString" formatted="false">%b ? %s : %s</string>
+    <string name="bl_spec_stringSubSingle" formatted="false">%s subString %d</string>
+    <string name="bl_spec_stringMatches" formatted="false">%s matches RegExp %s</string>
+    <string name="bl_spec_reverse" formatted="false">reverse %s</string>
+    <string name="bl_spec_html" formatted="false">html %s</string>
+    <string name="bl_spec_GsonStringToListString" formatted="false">JSON %s to %m.listStr</string>
+    <string name="bl_spec_GsonStringToListNumber" formatted="false">JSON %s to %m.listInt</string>
+    <string name="bl_spec_GsonListTojsonString" formatted="false">%m.list to JSON String</string>
+    <string name="bl_spec_stringSplitToList" formatted="false">split %s RegExp %s into %m.listStr</string>
+    <string name="bl_spec_asdBoolean" formatted="false">boolean %s.inputOnly</string>
+    <string name="bl_spec_asdNumber" formatted="false">number %s.inputOnly</string>
+    <string name="bl_spec_asdString" formatted="false">string %s.inputOnly</string>
+    <string name="bl_spec_sortList" formatted="false">sort %m.listStr</string>
+    <string name="bl_spec_sortListnum" formatted="false">sort %m.listInt</string>
+    <string name="bl_spec_sortListmap" formatted="false">sort %m.listMap key %s isNumber %b isAscending %b</string>
+    <string name="bl_spec_reverseList" formatted="false">reverse %m.list</string>
+    <string name="bl_spec_shuffleList" formatted="false">shuffle %m.list</string>
+    <string name="bl_spec_swapInList" formatted="false">swap %m.list position %d with %d</string>
+    <string name="bl_spec_listAddAll" formatted="false">%m.listStr addAll from %m.list</string>
+    <string name="bl_spec_getMapAtPosListmap" formatted="false">get Map at %d of %m.listMap</string>
+    <string name="bl_spec_setMapAtPosListmap" formatted="false">set %m.varMap at %d of %m.listMap</string>
+    <string name="bl_spec_setAtPosListstr" formatted="false">set %s at %d of %m.listStr</string>
+    <string name="bl_spec_setAtPosListnum" formatted="false">set %d at %d of %m.listInt</string>
+    <string name="bl_spec_deleteMapFromListmap" formatted="false">delete %m.varMap of %m.listMap</string>
+    <string name="bl_spec_mapContainValue" formatted="false">%m.varMap contain value %s</string>
+    <string name="bl_spec_hashmapGetNumber" formatted="false">%m.varMap get number key %s</string>
+    <string name="bl_spec_hashmapPutNumber" formatted="false">%m.varMap put key %s value int %d</string>
+    <string name="bl_spec_hashmapPutNumber2" formatted="false">%m.varMap put key %s value double %d</string>
+    <string name="bl_spec_hashmapGetBoolean" formatted="false">%m.varMap get boolean key %s</string>
+    <string name="bl_spec_hashmapPutBoolean" formatted="false">%m.varMap put key %s value %b</string>
+    <string name="bl_spec_hashmapGetMap" formatted="false">%m.varMap get Map key %s</string>
+    <string name="bl_spec_hashmapPutMap" formatted="false">%m.varMap put key %s value %m.varMap</string>
+    <string name="bl_spec_hashmapListstr" formatted="false">%m.varMap get List String key %s</string>
+    <string name="bl_spec_hashmapPutListstr" formatted="false">%m.varMap put key %s value %m.listStr</string>
+    <string name="bl_spec_hashmapGetListmap" formatted="false">%m.varMap get List Map key %s</string>
+    <string name="bl_spec_hashmapPutListmap" formatted="false">%m.varMap put key %s value %m.listMap</string>
+    <string name="bl_spec_importStatement" formatted="false">import %s.inputOnly</string>
+    <string name="bl_spec_menuInflate" formatted="false">मेनू फ़ाइल से मेनू लें %s.menuName</string>
+    <string name="bl_spec_menuAdd" formatted="false">मेनू जोड़ें id %d.id title %s.title</string>
+    <string name="bl_spec_menuAddIcon" formatted="false">मेनू जोड़ें id %d.id title %s.title icon %m.icon</string>
+    <string name="bl_spec_menuAddSubMenu" formatted="false">मेनू जोड़ें submenu %s.title</string>
+    <string name="bl_spec_subMenuAdd" formatted="false">submenu add id %d.id title %s.title</string>
+    <string name="bl_spec_menuItemSetVisible" formatted="false">Menuitem %m.menuitem setVisible %b.visible</string>
+    <string name="bl_spec_menuItemSetEnabled" formatted="false">Menuitem %m.menuitem setEnabled %b.enabled</string>
+    <string name="bl_spec_menuFindItem" formatted="false">MenuItem findItem %s.inputOnly</string>
+    <string name="bl_spec_menuItemGetItemId" formatted="false">Menuitem %m.menuitem getItemId</string>
+    <string name="bl_spec_menuItemGetTitle" formatted="false">Menuitem %m.menuitem getTitle</string>
+    <string name="bl_spec_contextMenuAdd" formatted="false">Contextमेनू जोड़ें id %d.id title %s.title</string>
+    <string name="bl_spec_activityResultGetRequestCode" formatted="false">requestCode</string>
+    <string name="bl_spec_activityResultGetResultCode" formatted="false">resultCode</string>
+    <string name="bl_spec_activityResultGetIntent" formatted="false">intent data</string>
+    <string name="bl_spec_listBindGetPosition" formatted="false">position</string>
+    <string name="bl_spec_recyclerSetLayoutManagerLinear" formatted="false">%m.recyclerview setLayoutManager LinearLayoutManager</string>
+    <string name="bl_spec_recyclerSetLayoutManagerGrid" formatted="false">%m.recyclerview setLayoutManager GridLayoutManager span %d.span</string>
+    <string name="bl_spec_faReturnFragment" formatted="false">Fragment वापस करें %m.activity</string>
+    <string name="bl_spec_faReturnTitle" formatted="false">Title वापस करें %s</string>
+    <string name="bl_spec_faReturnCount" formatted="false">return %d</string>
+    <string name="bl_spec_listBindGetData" formatted="false">%m.map._data</string>
+    <string name="bl_spec_tabEventGetPosition" formatted="false">%d._position</string>
+    <string name="bl_spec_eventGetIsChecked" formatted="false">%b._isChecked</string>
+    <string name="bl_spec_eventGetItemId" formatted="false">%d._itemId</string>
+    <string name="bl_spec_eventGetProgress" formatted="false">%d._progressValue</string>
+    <string name="bl_spec_eventGetCharSeq" formatted="false">%s._charSeq</string>
+    <string name="bl_spec_eventGetQuery" formatted="false">%s._query</string>
+    <string name="bl_spec_eventGetRating" formatted="false">%d._rating</string>
+    <string name="bl_spec_eventGetYear" formatted="false">%d._year</string>
+    <string name="bl_spec_eventGetMonth" formatted="false">%d._month</string>
+    <string name="bl_spec_eventGetDay" formatted="false">%d._day</string>
+    <string name="bl_spec_eventGetHour" formatted="false">%d._hourOfDay</string>
+    <string name="bl_spec_eventGetMinute" formatted="false">%d._minute</string>
+    <string name="bl_spec_linearLayoutSetOrientation" formatted="false">%m.linearlayout setOrientation %m.orientation</string>
+    <string name="bl_spec_gridLayoutSetColumnCount" formatted="false">%m.gridlayout setColumnCount %d.count</string>
+    <string name="bl_spec_gridLayoutSetRowCount" formatted="false">%m.gridlayout setRowCount %d.count</string>
+    <string name="bl_spec_nestedScrollScrollTo" formatted="false">%m.nestedscrollview scrollTo x %d.x y %d.y</string>
+    <string name="bl_spec_materialCardSetRadius" formatted="false">%m.cardview setRadius %d.radius</string>
+    <string name="bl_spec_materialCardSetElevation" formatted="false">%m.cardview setCardElevation %d.elevation</string>
+    <string name="bl_spec_materialCardSetBackgroundColor" formatted="false">%m.cardview setCardBackgroundColor %m.color</string>
+    <string name="bl_spec_materialSwitchSetChecked" formatted="false">%m.materialswitch setChecked %b.checked</string>
+    <string name="bl_spec_materialSwitchGetChecked" formatted="false">%m.materialswitch isChecked</string>
+    <string name="bl_spec_collapsingToolbarSetTitle" formatted="false">%m.collapsingtoolbarlayout setTitle %s.title</string>
+    <string name="bl_spec_collapsingToolbarSetExpanded" formatted="false">%m.collapsingtoolbarlayout setExpanded %b.expanded</string>
+    <string name="bl_spec_collapsingToolbarSetContentScrimColor" formatted="false">%m.collapsingtoolbarlayout setContentScrimColor %m.color</string>
+    <string name="bl_spec_motionLayoutTransitionToStart" formatted="false">%m.motionlayout transitionToStart</string>
+    <string name="bl_spec_motionLayoutTransitionToEnd" formatted="false">%m.motionlayout transitionToEnd</string>
+    <string name="bl_spec_motionLayoutSetProgress" formatted="false">%m.motionlayout setProgress %d.progress</string>
+    <string name="bl_spec_motionLayoutGetProgress" formatted="false">%m.motionlayout getProgress</string>
+    <string name="bl_spec_spinnerSetSelection" formatted="false">%m.spinner setSelection %d.position</string>
+    <string name="bl_spec_spinnerGetSelectedItemPosition" formatted="false">%m.spinner getSelectedItemPosition</string>
+    <string name="bl_spec_spinnerGetSelectedItem" formatted="false">%m.spinner getSelectedItem</string>
+    <string name="bl_spec_videoViewGetDuration" formatted="false">%m.videoview getDuration</string>
+    <string name="bl_spec_videoViewGetCurrentPosition" formatted="false">%m.videoview getCurrentPosition</string>
+    <string name="bl_spec_chipGroupGetCheckedChipId" formatted="false">%m.chipgroup getCheckedChipId</string>
+    <string name="bl_spec_materialButtonSetIcon" formatted="false">%m.materialbutton setIcon %m.resource</string>
+    <string name="bl_spec_ratingBarSetIsIndicator" formatted="false">%m.ratingbar setIsIndicator %b.isIndicator</string>
+    <string name="bl_spec_textInputLayoutSetHelperText" formatted="false">%m.textinputlayout setHelperText %s.text</string>
+    <string name="bl_spec_textInputLayoutGetEditText" formatted="false">%m.textinputlayout getEditText</string>
+    <string name="bl_spec_tabLayoutSetupWithViewPager" formatted="false">%m.tablayout setupWithViewPager %m.viewpager</string>
+    <string name="bl_spec_recyclerSetCustomViewData" formatted="false">%m.recyclerview setAdapter %m.adapter</string>
+    <string name="bl_spec_recyclerSetHasFixedSize" formatted="false">%m.recyclerview setHasFixedSize %b.fixed</string>
+    <string name="bl_spec_recyclerNotifyDataSetChanged" formatted="false">%m.recyclerview notifyDataSetChanged</string>
+    <string name="bl_spec_recyclerNotifyItemInserted" formatted="false">%m.recyclerview notifyItemInserted position %d.position</string>
+    <string name="bl_spec_recyclerNotifyItemRemoved" formatted="false">%m.recyclerview notifyItemRemoved position %d.position</string>
+    <string name="bl_spec_recyclerNotifyItemChanged" formatted="false">%m.recyclerview notifyItemChanged position %d.position</string>
+    <string name="bl_spec_recyclerScrollToPosition" formatted="false">%m.recyclerview scrollToPosition %d.position</string>
+    <string name="bl_spec_recyclerSmoothScrollToPosition" formatted="false">%m.recyclerview smoothScrollToPosition %d.position</string>
+    <string name="bl_spec_listSetSelection" formatted="false">%m.listview setSelection %d.position</string>
+    <string name="bl_spec_gridSetNumColumns" formatted="false">%m.gridview setNumColumns %d.columns</string>
+    <string name="bl_spec_expandableExpandGroup" formatted="false">%m.expandablelistview expandGroup %d.group</string>
+    <string name="bl_spec_expandableCollapseGroup" formatted="false">%m.expandablelistview collapseGroup %d.group</string>
+    <string name="bl_spec_viewPagerSetCurrentItem" formatted="false">%m.viewpager setCurrentItem %d.item</string>
+    <string name="bl_spec_viewPagerGetCurrentItem" formatted="false">%m.viewpager getCurrentItem</string>
+    <string name="bl_spec_viewPager2SetCurrentItem" formatted="false">%m.viewpager2 setCurrentItem %d.item</string>
+    <string name="bl_spec_viewPager2GetCurrentItem" formatted="false">%m.viewpager2 getCurrentItem</string>
+    <string name="bl_spec_viewPager2SetUserInputEnabled" formatted="false">%m.viewpager2 setUserInputEnabled %b.enabled</string>
+    <string name="bl_spec_viewPagerSetAdapter" formatted="false">%m.viewpager setAdapter %m.fragmentadapter</string>
+    <string name="bl_spec_viewPagerNotifyDataSetChanged" formatted="false">%m.viewpager notifyDataSetChanged</string>
+    <string name="bl_spec_viewPager2SetAdapter" formatted="false">%m.viewpager2 setAdapter %m.fragmentadapter</string>
+    <string name="bl_spec_viewPager2NotifyDataSetChanged" formatted="false">%m.viewpager2 notifyDataSetChanged</string>
+    <string name="bl_spec_tabLayoutAddTab" formatted="false">%m.tablayout addTab %s.title</string>
+    <string name="bl_spec_tabLayoutGetSelected" formatted="false">%m.tablayout getSelectedTabPosition</string>
+    <string name="bl_spec_tabLayoutRemoveAllTabs" formatted="false">%m.tablayout removeAllTabs</string>
+    <string name="bl_spec_tabLayoutSelectTab" formatted="false">%m.tablayout selectTab %d.position</string>
+    <string name="bl_spec_bottomNavSetSelectedItemId" formatted="false">%m.bottomnavigationview setSelectedItemId %d.id</string>
+    <string name="bl_spec_bottomNavGetSelectedItemId" formatted="false">%m.bottomnavigationview getSelectedItemId</string>
+    <string name="bl_spec_navViewSetCheckedItem" formatted="false">%m.navigationview setCheckedItem %d.id</string>
+    <string name="bl_spec_cardViewSetRadius" formatted="false">%m.cardview setRadius %d.radius</string>
+    <string name="bl_spec_cardViewSetCardElevation" formatted="false">%m.cardview setCardElevation %d.elevation</string>
+    <string name="bl_spec_cardViewSetCardBackgroundColor" formatted="false">%m.cardview setCardBackgroundColor %m.color</string>
+    <string name="bl_spec_ratingBarSetRating" formatted="false">%m.ratingbar setRating %d.rating</string>
+    <string name="bl_spec_ratingBarGetRating" formatted="false">%m.ratingbar getRating</string>
+    <string name="bl_spec_ratingBarSetNumStars" formatted="false">%m.ratingbar setNumStars %d.stars</string>
+    <string name="bl_spec_progressBarSetProgress" formatted="false">%m.progressbar setProgress %d.progress</string>
+    <string name="bl_spec_progressBarGetProgress" formatted="false">%m.progressbar getProgress</string>
+    <string name="bl_spec_progressBarSetMax" formatted="false">%m.progressbar setMax %d.max</string>
+    <string name="bl_spec_progressBarSetIndeterminate" formatted="false">%m.progressbar setIndeterminate %b.indeterminate</string>
+    <string name="bl_spec_seekBarSetProgress" formatted="false">%m.seekbar setProgress %d.progress</string>
+    <string name="bl_spec_seekBarGetProgress" formatted="false">%m.seekbar getProgress</string>
+    <string name="bl_spec_seekBarSetMax" formatted="false">%m.seekbar setMax %d.max</string>
+    <string name="bl_spec_switchSetChecked" formatted="false">%m.switch setChecked %b.checked</string>
+    <string name="bl_spec_switchGetChecked" formatted="false">%m.switch getChecked</string>
+    <string name="bl_spec_checkBoxSetChecked" formatted="false">%m.checkbox setChecked %b.checked</string>
+    <string name="bl_spec_checkBoxGetChecked" formatted="false">%m.checkbox getChecked</string>
+    <string name="bl_spec_radioButtonSetChecked" formatted="false">%m.radiobutton setChecked %b.checked</string>
+    <string name="bl_spec_radioButtonGetChecked" formatted="false">%m.radiobutton getChecked</string>
+    <string name="bl_spec_toggleButtonSetChecked" formatted="false">%m.togglebutton setChecked %b.checked</string>
+    <string name="bl_spec_toggleButtonGetChecked" formatted="false">%m.togglebutton getChecked</string>
+    <string name="bl_spec_videoViewSetPath" formatted="false">%m.videoview setVideoPath %s.path</string>
+    <string name="bl_spec_videoViewStart" formatted="false">%m.videoview Start</string>
+    <string name="bl_spec_videoViewPause" formatted="false">%m.videoview Pause</string>
+    <string name="bl_spec_videoViewStop" formatted="false">%m.videoview stopPlayback</string>
+    <string name="bl_spec_videoViewSeekTo" formatted="false">%m.videoview seekTo %d.msec</string>
+    <string name="bl_spec_videoViewIsPlaying" formatted="false">%m.videoview isPlaying</string>
+    <string name="bl_spec_searchViewSetQuery" formatted="false">%m.searchview setQuery %s.query submit %b.submit</string>
+    <string name="bl_spec_searchViewGetQuery" formatted="false">%m.searchview getQuery</string>
+    <string name="bl_spec_searchViewSetIconified" formatted="false">%m.searchview setIconified %b.iconified</string>
+    <string name="bl_spec_chipSetText" formatted="false">%m.chip setText %s.text</string>
+    <string name="bl_spec_chipGetText" formatted="false">%m.chip getText</string>
+    <string name="bl_spec_chipSetCheckable" formatted="false">%m.chip setCheckable %b.checkable</string>
+    <string name="bl_spec_chipSetChecked" formatted="false">%m.chip setChecked %b.checked</string>
+    <string name="bl_spec_chipIsChecked" formatted="false">%m.chip isChecked</string>
+    <string name="bl_spec_chipGroupSetSingleSelection" formatted="false">%m.chipgroup setSingleSelection %b.single</string>
+    <string name="bl_spec_chipGroupClearCheck" formatted="false">%m.chipgroup clearCheck</string>
+    <string name="bl_spec_textInputLayoutSetHint" formatted="false">%m.textinputlayout setHint %s.hint</string>
+    <string name="bl_spec_textInputLayoutSetError" formatted="false">%m.textinputlayout setError %s.error</string>
+    <string name="bl_spec_textInputLayoutSetErrorEnabled" formatted="false">%m.textinputlayout setErrorEnabled %b.enabled</string>
+    <string name="bl_spec_materialButtonSetText" formatted="false">%m.materialbutton setText %s.text</string>
+    <string name="bl_spec_materialButtonGetText" formatted="false">%m.materialbutton getText</string>
+    <string name="bl_spec_materialButtonSetEnabled" formatted="false">%m.materialbutton setEnabled %b.enabled</string>
+    <string name="bl_spec_lottieSetAnimation" formatted="false">%m.lottieanimationview setAnimation %s.asset</string>
+    <string name="bl_spec_lottiePlayAnimation" formatted="false">%m.lottieanimationview playAnimation</string>
+    <string name="bl_spec_lottiePauseAnimation" formatted="false">%m.lottieanimationview pauseAnimation</string>
+    <string name="bl_spec_lottieCancelAnimation" formatted="false">%m.lottieanimationview cancelAnimation</string>
+    <string name="bl_spec_lottieSetRepeatCount" formatted="false">%m.lottieanimationview setRepeatCount %d.count</string>
+    <string name="bl_spec_lottieSetSpeed" formatted="false">%m.lottieanimationview setSpeed %d.speed</string>
+    <string name="bl_spec_circleImageSetImageResource" formatted="false">%m.circleimageview setImageResource %m.resource</string>
+    <string name="bl_spec_imageButtonSetImageResource" formatted="false">%m.imagebutton setImageResource %m.resource</string>
+    <string name="bl_spec_nestedScrollSmoothScrollTo" formatted="false">%m.nestedscrollview smoothScrollTo x %d.x y %d.y</string>
+    <string name="bl_spec_scrollViewSmoothScrollTo" formatted="false">%m.scrollview smoothScrollTo x %d.x y %d.y</string>
+    <string name="bl_spec_hScrollSmoothScrollTo" formatted="false">%m.horizontalscrollview smoothScrollTo x %d.x y %d.y</string>
+    <string name="bl_spec_webViewLoadData" formatted="false">%m.webview loadData data %s.data mime %s.mime encoding %s.encoding</string>
+    <string name="bl_spec_webViewEvaluateJavascript" formatted="false">%m.webview evaluateJavascript %s.script</string>
+    <string name="bl_spec_AsyncTaskExecute" formatted="false">%m.asynctask execute</string>
+    <string name="bl_spec_CommandBlockJava" formatted="false">Java Command Block reference %s distance %d frontend %d backend %d command %m.Command</string>
+    <string name="bl_spec_CommandBlockXML" formatted="false">XML Command Block reference %s distance %d frontend %d backend %d command %m.Command</string>
+    <string name="bl_spec_DialogSetIcon" formatted="false">%m.dialog setIcon %m.icon</string>
+    <string name="bl_spec_EditTextLines" formatted="false">%m.edittext setLines %d.lines</string>
+    <string name="bl_spec_EditTextSelectAll" formatted="false">%m.edittext selectAll</string>
+    <string name="bl_spec_EditTextSetMaxLines" formatted="false">%m.edittext setMaxLines %d.max</string>
+    <string name="bl_spec_EditTextSetSelection" formatted="false">%m.edittext setSelection start %d.start end %d.end</string>
+    <string name="bl_spec_EditTextShowError" formatted="false">%m.edittext setError %s.error</string>
+    <string name="bl_spec_EditTextSingleLine" formatted="false">%m.edittext setSingleLine %b.single</string>
+    <string name="bl_spec_EditTextdiableSuggestion" formatted="false">%m.edittext disableSuggestions</string>
+    <string name="bl_spec_EdittextGetselectionEnd" formatted="false">%m.edittext getSelectionEnd</string>
+    <string name="bl_spec_EdittextGetselectionStart" formatted="false">%m.edittext getSelectionStart</string>
+    <string name="bl_spec_ViewPagerNotifyOnDtatChange" formatted="false">%m.viewpager notifyDataSetChanged</string>
+    <string name="bl_spec_YTPVLifecycle" formatted="false">%m.youtubeplayer lifecycle</string>
+    <string name="bl_spec_YTPVSetListener" formatted="false">%m.youtubeplayer setListener</string>
+    <string name="bl_spec_addCustomVariable" formatted="false">addCustomVariable name %s.name type %s.type</string>
+    <string name="bl_spec_addInitializer" formatted="false">addInitializer code %s.code</string>
+    <string name="bl_spec_addPermission" formatted="false">addPermission %s.permission</string>
+    <string name="bl_spec_addTab" formatted="false">%m.tablayout addTab %s.title</string>
+    <string name="bl_spec_addView" formatted="false">%m.viewgroup addView %m.view</string>
+    <string name="bl_spec_autoComSetData" formatted="false">%m.autocomplete setData %m.listMap</string>
+    <string name="bl_spec_bannerAdViewLoadAd" formatted="false">%m.adview loadAd</string>
+    <string name="bl_spec_bottomMenuAddItem" formatted="false">%m.bottomnavigationview addItem id %d.id title %s.title icon %m.icon</string>
+    <string name="bl_spec_checkViewVisibility" formatted="false">visibility of %m.view equals %m.visible</string>
+    <string name="bl_spec_codeviewApply" formatted="false">%m.codeview apply</string>
+    <string name="bl_spec_codeviewSetCode" formatted="false">%m.codeview setCode %s.code</string>
+    <string name="bl_spec_codeviewSetLanguage" formatted="false">%m.codeview setLanguage %s.language</string>
+    <string name="bl_spec_codeviewSetTheme" formatted="false">%m.codeview setTheme %s.theme</string>
+    <string name="bl_spec_copyAssetFile" formatted="false">copyAssetFile from %s.name to %s.dest</string>
+    <string name="bl_spec_customImport" formatted="false">customImport %s.import</string>
+    <string name="bl_spec_customImport2" formatted="false">customImport2 %s.import</string>
+    <string name="bl_spec_customToast" formatted="false">CustomToast %s.message textColor %m.color textSize %d.textSize bgColor %m.color radius %d.radius gravity %d.gravity</string>
+    <string name="bl_spec_customToastWithIcon" formatted="false">CustomToastWithIcon %s.message textColor %m.color textSize %d.textSize bgColor %m.color radius %d.radius gravity %d.gravity icon %m.icon</string>
+    <string name="bl_spec_fabIcon" formatted="false">%m.floatingactionbutton setImageResource %m.icon</string>
+    <string name="bl_spec_fabSize" formatted="false">%m.floatingactionbutton setSize %d.size</string>
+    <string name="bl_spec_fabVisibility" formatted="false">%m.floatingactionbutton setVisibility %b.visible</string>
+    <string name="bl_spec_fileContainsData" formatted="false">%m.file contains %s.key</string>
+    <string name="bl_spec_fileutilcopydir" formatted="false">FileUtil copyDir from %s.src to %s.dest</string>
+    <string name="bl_spec_finishAffinity" formatted="false">finishAffinity</string>
+    <string name="bl_spec_getAssetFile" formatted="false">getAssetFile name %s.name</string>
+    <string name="bl_spec_getBadgeCount" formatted="false">%m.badge getBadgeCount</string>
+    <string name="bl_spec_getHeight" formatted="false">%m.view getHeight</string>
+    <string name="bl_spec_getRating" formatted="false">%m.ratingbar getRating</string>
+    <string name="bl_spec_getResStr" formatted="false">getResStr name %s.name</string>
+    <string name="bl_spec_getResString" formatted="false">getResString name %s.name</string>
+    <string name="bl_spec_getWidth" formatted="false">%m.view getWidth</string>
+    <string name="bl_spec_gridSetColumnWidth" formatted="false">%m.gridview setColumnWidth %d.width</string>
+    <string name="bl_spec_gridSetCustomViewData" formatted="false">%m.gridview setCustomViewData listMap %m.listMap customView %m.customview</string>
+    <string name="bl_spec_gridSetHorizontalSpacing" formatted="false">%m.gridview setHorizontalSpacing %d.spacing</string>
+    <string name="bl_spec_gridSetStretchMode" formatted="false">%m.gridview setStretchMode %d.mode</string>
+    <string name="bl_spec_gridSetVerticalSpacing" formatted="false">%m.gridview setVerticalSpacing %d.spacing</string>
+    <string name="bl_spec_hideKeyboard" formatted="false">hideKeyboard</string>
+    <string name="bl_spec_intentHasExtra" formatted="false">Activity hasExtra key %s</string>
+    <string name="bl_spec_intentRemoveExtra" formatted="false">Intent removeExtra key %s.key</string>
+    <string name="bl_spec_intentSetType" formatted="false">Intent setType %s.type</string>
+    <string name="bl_spec_interstitialAdIsLoaded" formatted="false">%m.interstitialad isLoaded</string>
+    <string name="bl_spec_interstitialAdLoad" formatted="false">%m.interstitialad load</string>
+    <string name="bl_spec_interstitialAdShow" formatted="false">%m.interstitialad show</string>
+    <string name="bl_spec_isConnected" formatted="false">isNetworkConnected</string>
+    <string name="bl_spec_listAddCustom" formatted="false">%m.listview add %s.item</string>
+    <string name="bl_spec_listGetCheckedCount" formatted="false">%m.listview getCheckedItemCount</string>
+    <string name="bl_spec_listGetCheckedPosition" formatted="false">%m.listview getCheckedItemPosition</string>
+    <string name="bl_spec_listGetCheckedPositions" formatted="false">%m.listview getCheckedItemPositions</string>
+    <string name="bl_spec_listRefresh" formatted="false">%m.listview refresh</string>
+    <string name="bl_spec_listSetCustomViewData" formatted="false">%m.listview setCustomViewData listMap %m.listMap customView %m.customview</string>
+    <string name="bl_spec_listSetData" formatted="false">%m.listview setData %m.listMap</string>
+    <string name="bl_spec_listSetItemChecked" formatted="false">%m.listview setItemChecked position %d.position चुना गया %b.checked</string>
+    <string name="bl_spec_listSetStackFromBottom" formatted="false">%m.listview setStackFromBottom %b.stack</string>
+    <string name="bl_spec_listSetTranscriptMode" formatted="false">%m.listview setTranscriptMode %d.mode</string>
+    <string name="bl_spec_listSmoothScrollTo" formatted="false">%m.listview smoothScrollToPosition %d.position</string>
+    <string name="bl_spec_listViewSetSelection" formatted="false">%m.listview setSelection %d.position</string>
+    <string name="bl_spec_lottieSetAnimationFromAsset" formatted="false">%m.lottieanimationview setAnimation %s.asset</string>
+    <string name="bl_spec_lottieSetAnimationFromJson" formatted="false">%m.lottieanimationview setAnimationFromJson %s.json</string>
+    <string name="bl_spec_lottieSetAnimationFromUrl" formatted="false">%m.lottieanimationview setAnimationFromUrl %s.url</string>
+    <string name="bl_spec_multiAutoComSetData" formatted="false">%m.multiautocomplete setData %m.listMap</string>
+    <string name="bl_spec_onSwipeRefreshLayout" formatted="false">%m.swiperefreshlayout setOnRefreshListener</string>
+    <string name="bl_spec_openResourcesEditor" formatted="false">openResourcesEditor</string>
+    <string name="bl_spec_otpViewGetOTPText" formatted="false">%m.otpview getOTP</string>
+    <string name="bl_spec_otpViewSetFieldCount" formatted="false">%m.otpview setFieldCount %d.count</string>
+    <string name="bl_spec_otpViewSetOTPListener" formatted="false">%m.otpview setOTPListener</string>
+    <string name="bl_spec_otpViewSetOTPText" formatted="false">%m.otpview setOTPText %s.text</string>
+    <string name="bl_spec_pagerGetCurrentItem" formatted="false">%m.viewpager getCurrentItem</string>
+    <string name="bl_spec_pagerGetOffscreenPageLimit" formatted="false">%m.viewpager getOffscreenPageLimit</string>
+    <string name="bl_spec_pagerSetCurrentItem" formatted="false">%m.viewpager setCurrentItem %d.item</string>
+    <string name="bl_spec_pagerSetCustomViewData" formatted="false">%m.viewpager setCustomViewData listMap %m.listMap customView %m.customview</string>
+    <string name="bl_spec_pagerSetFragmentAdapter" formatted="false">%m.viewpager setAdapter %m.fragmentadapter</string>
+    <string name="bl_spec_pagerSetOffscreenPageLimit" formatted="false">%m.viewpager setOffscreenPageLimit %d.limit</string>
+    <string name="bl_spec_patternLockClear" formatted="false">%m.patternlockview clearPattern</string>
+    <string name="bl_spec_patternSetCorrectStateColor" formatted="false">%m.patternlockview setCorrectStateColor %m.color</string>
+    <string name="bl_spec_patternSetDotCount" formatted="false">%m.patternlockview setDotCount %d.count</string>
+    <string name="bl_spec_patternSetNormalStateColor" formatted="false">%m.patternlockview setNormalStateColor %m.color</string>
+    <string name="bl_spec_patternSetViewMode" formatted="false">%m.patternlockview setViewMode %d.mode</string>
+    <string name="bl_spec_patternSetWrongStateColor" formatted="false">%m.patternlockview setWrongStateColor %m.color</string>
+    <string name="bl_spec_patternToMD5" formatted="false">%m.patternlockview patternToMD5</string>
+    <string name="bl_spec_patternToSha1" formatted="false">%m.patternlockview patternToSha1</string>
+    <string name="bl_spec_patternToString" formatted="false">%m.patternlockview patternToString</string>
+    <string name="bl_spec_performClick" formatted="false">%m.view performClick</string>
+    <string name="bl_spec_progressdialogDismiss" formatted="false">%m.progressdialog dismiss</string>
+    <string name="bl_spec_progressdialogSetCancelable" formatted="false">%m.progressdialog setCancelable %b.cancelable</string>
+    <string name="bl_spec_progressdialogSetCanceledOutside" formatted="false">%m.progressdialog setCanceledOnTouchOutside %b.outside</string>
+    <string name="bl_spec_progressdialogSetMax" formatted="false">%m.progressdialog setMax %d.max</string>
+    <string name="bl_spec_progressdialogSetMessage" formatted="false">%m.progressdialog setMessage %s.message</string>
+    <string name="bl_spec_progressdialogSetProgress" formatted="false">%m.progressdialog setProgress %d.progress</string>
+    <string name="bl_spec_progressdialogSetStyle" formatted="false">%m.progressdialog setProgressStyle %d.style</string>
+    <string name="bl_spec_progressdialogSetTitle" formatted="false">%m.progressdialog setTitle %s.title</string>
+    <string name="bl_spec_progressdialogShow" formatted="false">%m.progressdialog show</string>
+    <string name="bl_spec_recyclerScrollToPositionWithOffset" formatted="false">%m.recyclerview scrollToPositionWithOffset position %d.position offset %d.offset</string>
+    <string name="bl_spec_recyclerSetLayoutManager" formatted="false">%m.recyclerview setLayoutManager Linear</string>
+    <string name="bl_spec_recyclerSetLayoutManagerHorizontal" formatted="false">%m.recyclerview setLayoutManager Horizontal</string>
+    <string name="bl_spec_refreshingList" formatted="false">%m.listview refreshing</string>
+    <string name="bl_spec_removePermission" formatted="false">removePermission %s.permission</string>
+    <string name="bl_spec_removeView" formatted="false">%m.viewgroup removeView %m.view</string>
+    <string name="bl_spec_removeViews" formatted="false">%m.viewgroup removeAllViews</string>
+    <string name="bl_spec_renameFile" formatted="false">FileUtil rename from %s.old to %s.new</string>
+    <string name="bl_spec_rewardedVideoAdLoad" formatted="false">%m.rewardedvideoad load</string>
+    <string name="bl_spec_rewardedVideoAdShow" formatted="false">%m.rewardedvideoad show</string>
+    <string name="bl_spec_setBadgeBackground" formatted="false">%m.badge setBadgeBackground %m.color</string>
+    <string name="bl_spec_setBadgeNumber" formatted="false">%m.badge setBadgeNumber %d.number</string>
+    <string name="bl_spec_setBadgeString" formatted="false">%m.badge setBadgeString %s.text</string>
+    <string name="bl_spec_setBadgeTextColor" formatted="false">%m.badge setBadgeTextColor %m.color</string>
+    <string name="bl_spec_setBadgeTextSize" formatted="false">%m.badge setBadgeTextSize %d.size</string>
+    <string name="bl_spec_setBgDrawable" formatted="false">%m.view setBackground %m.drawable</string>
+    <string name="bl_spec_setBubbleArrowHeight" formatted="false">%m.bubble setBubbleArrowHeight %d.height</string>
+    <string name="bl_spec_setBubbleArrowPosition" formatted="false">%m.bubble setBubbleArrowPosition %d.position</string>
+    <string name="bl_spec_setBubbleArrowWidth" formatted="false">%m.bubble setBubbleArrowWidth %d.width</string>
+    <string name="bl_spec_setBubbleColor" formatted="false">%m.bubble setBubbleColor %m.color</string>
+    <string name="bl_spec_setBubbleCornerRadius" formatted="false">%m.bubble setBubbleCornerRadius %d.radius</string>
+    <string name="bl_spec_setBubbleStrokeColor" formatted="false">%m.bubble setBubbleStrokeColor %m.color</string>
+    <string name="bl_spec_setBubbleStrokeWidth" formatted="false">%m.bubble setBubbleStrokeWidth %d.width</string>
+    <string name="bl_spec_setCardBackgroundColor" formatted="false">%m.cardview setCardBackgroundColor %m.color</string>
+    <string name="bl_spec_setCardElevation" formatted="false">%m.cardview setCardElevation %d.elevation</string>
+    <string name="bl_spec_setCardRadius" formatted="false">%m.cardview setRadius %d.radius</string>
+    <string name="bl_spec_setColorFilterView" formatted="false">%m.view setColorFilter %m.color</string>
+    <string name="bl_spec_setCustomLetter" formatted="false">%m.view setCustomLetter %s.letter</string>
+    <string name="bl_spec_setElevation" formatted="false">%m.view setElevation %d.elevation</string>
+    <string name="bl_spec_setGradientBackground" formatted="false">%m.view setGradient startColor %m.color endColor %m.color</string>
+    <string name="bl_spec_setGravity" formatted="false">%m.view setGravity %m.gravity</string>
+    <string name="bl_spec_setImageCustomRes" formatted="false">%m.imageview setImageResource %m.resource</string>
+    <string name="bl_spec_setImageIdentifier" formatted="false">%m.imageview setImage %s.name</string>
+    <string name="bl_spec_setInlineLabel" formatted="false">%m.tablayout setInlineLabel %b.inline</string>
+    <string name="bl_spec_setNumStars" formatted="false">%m.ratingbar setNumStars %d.stars</string>
+    <string name="bl_spec_setPreventCornerOverlap" formatted="false">%m.cardview setPreventCornerOverlap %b.prevent</string>
+    <string name="bl_spec_setRating" formatted="false">%m.ratingbar setRating %d.rating</string>
+    <string name="bl_spec_setRecyclerViewLayoutParams" formatted="false">%m.recyclerview setLayoutParams width %d.width height %d.height</string>
+    <string name="bl_spec_setRefreshing" formatted="false">%m.swiperefreshlayout setRefreshing %b.refreshing</string>
+    <string name="bl_spec_setSelectedTabIndicatorColor" formatted="false">%m.tablayout setSelectedTabIndicatorColor %m.color</string>
+    <string name="bl_spec_setSelectedTabIndicatorHeight" formatted="false">%m.tablayout setSelectedTabIndicatorHeight %d.height</string>
+    <string name="bl_spec_setStepSize" formatted="false">%m.ratingbar setStepSize %d.step</string>
+    <string name="bl_spec_setTabRippleColor" formatted="false">%m.tablayout setTabRippleColor %m.color</string>
+    <string name="bl_spec_setTabTextColors" formatted="false">%m.tablayout setTabTextColors normal %m.color selected %m.color</string>
+    <string name="bl_spec_setTextSize" formatted="false">%m.view setTextSize %d.size</string>
+    <string name="bl_spec_setThreshold" formatted="false">%m.autocomplete setThreshold %d.threshold</string>
+    <string name="bl_spec_setTokenizer" formatted="false">%m.multiautocomplete setTokenizer</string>
+    <string name="bl_spec_setUseCompatPadding" formatted="false">%m.cardview setUseCompatPadding %b.use</string>
+    <string name="bl_spec_setupWithViewPager" formatted="false">%m.tablayout setupWithViewPager %m.viewpager</string>
+    <string name="bl_spec_signInButtonSetColorScheme" formatted="false">%m.signinbutton setColorScheme %m.SignButtonColor</string>
+    <string name="bl_spec_signInButtonSetSize" formatted="false">%m.signinbutton setSize %m.SignButtonSize</string>
+    <string name="bl_spec_spnSetCustomViewData" formatted="false">%m.spinner setCustomViewData listMap %m.listMap customView %m.customview</string>
+    <string name="bl_spec_startActivityWithChooser" formatted="false">startActivityWithChooser title %s.title</string>
+    <string name="bl_spec_startService" formatted="false">startService</string>
+    <string name="bl_spec_stopService" formatted="false">stopService</string>
+    <string name="bl_spec_tilGetCounterMaxLength" formatted="false">%m.textinputlayout getCounterMaxLength</string>
+    <string name="bl_spec_tilSetBoxBgColor" formatted="false">%m.textinputlayout setBoxBackgroundColor %m.color</string>
+    <string name="bl_spec_tilSetBoxBgMode" formatted="false">%m.textinputlayout setBoxBackgroundMode %d.mode</string>
+    <string name="bl_spec_tilSetBoxCornerRadii" formatted="false">%m.textinputlayout setBoxCornerRadii topStart %d.topStart topEnd %d.topEnd bottomStart %d.bottomStart bottomEnd %d.bottomEnd</string>
+    <string name="bl_spec_tilSetBoxStrokeColor" formatted="false">%m.textinputlayout setBoxStrokeColor %m.color</string>
+    <string name="bl_spec_tilSetCounterEnabled" formatted="false">%m.textinputlayout setCounterEnabled %b.enabled</string>
+    <string name="bl_spec_tilSetCounterMaxLength" formatted="false">%m.textinputlayout setCounterMaxLength %d.max</string>
+    <string name="bl_spec_tilSetError" formatted="false">%m.textinputlayout setError %s.error</string>
+    <string name="bl_spec_tilSetErrorEnabled" formatted="false">%m.textinputlayout setErrorEnabled %b.enabled</string>
+    <string name="bl_spec_timePickerDialogShow" formatted="false">%m.timepickerdialog show</string>
+    <string name="bl_spec_timepickerSetCurrentHour" formatted="false">%m.timepicker setCurrentHour %d.hour</string>
+    <string name="bl_spec_timepickerSetCurrentMinute" formatted="false">%m.timepicker setCurrentMinute %d.minute</string>
+    <string name="bl_spec_timepickerSetHour" formatted="false">%m.timepicker setHour %d.hour</string>
+    <string name="bl_spec_timepickerSetIs24Hour" formatted="false">%m.timepicker setIs24HourView %b.is24Hour</string>
+    <string name="bl_spec_timepickerSetMinute" formatted="false">%m.timepicker setMinute %d.minute</string>
+    <string name="bl_spec_variableAddNew" formatted="false">addVariable name %s.name type %m.type</string>
+    <string name="bl_spec_videoviewCanPause" formatted="false">%m.videoview canPause</string>
+    <string name="bl_spec_videoviewCanSeekBackward" formatted="false">%m.videoview canSeekBackward</string>
+    <string name="bl_spec_videoviewCanSeekForward" formatted="false">%m.videoview canSeekForward</string>
+    <string name="bl_spec_videoviewGetCurrentPosition" formatted="false">%m.videoview getCurrentPosition</string>
+    <string name="bl_spec_videoviewGetDuration" formatted="false">%m.videoview getDuration</string>
+    <string name="bl_spec_videoviewIsPlaying" formatted="false">%m.videoview isPlaying</string>
+    <string name="bl_spec_videoviewPause" formatted="false">%m.videoview pause</string>
+    <string name="bl_spec_videoviewSetVideoUri" formatted="false">%m.videoview setVideoURI %s.uri</string>
+    <string name="bl_spec_videoviewStart" formatted="false">%m.videoview start</string>
+    <string name="bl_spec_videoviewStop" formatted="false">%m.videoview stopPlayback</string>
+    <string name="bl_spec_viewGetChildAt" formatted="false">%m.viewgroup getChildAt %d.index</string>
+    <string name="bl_spec_viewOnLongClick" formatted="false">%m.view setOnLongClickListener</string>
+    <string name="bl_spec_viewOnTouch" formatted="false">%m.view setOnTouchListener</string>
+    <string name="bl_spec_webviewGetProgress" formatted="false">%m.webview getProgress</string>
+    <string name="bl_spec_recyclerSetAdapter" formatted="false">%m.recyclerview setAdapter %m.adapter</string>
+</resources>

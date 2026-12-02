@@ -21,7 +21,7 @@
 			android:id="@+id/text_title"
 			android:layout_width="0dp"
 			android:layout_height="wrap_content"
-			android:text="TestClass.java"
+			android:text="@string/hc_fae8ea5b1a"
 			android:textSize="12sp"
 			android:layout_weight="1"
 			android:textAppearance="?attr/textAppearanceTitleMedium"
@@ -35,10 +35,10 @@
 			android:layout_height="48dp"
 			android:background="?attr/selectableItemBackgroundBorderless"
 			android:gravity="center_horizontal|center_vertical"
-			android:text="+"
+			android:text="@string/hc_26b17225b6"
 			android:textSize="18sp"
 			android:textAppearance="?attr/textAppearanceHeadlineSmall"
-			android:contentDescription="Zoomin"
+			android:contentDescription="@string/hc_7bc49d120e"
 			android:focusable="true" />
 		<TextView
 			android:id="@+id/code_editor_zoomout"
@@ -46,10 +46,10 @@
 			android:layout_height="48dp"
 			android:background="?attr/selectableItemBackgroundBorderless"
 			android:gravity="center_horizontal|center_vertical"
-			android:text="−"
+			android:text="@string/hc_5499493768"
 			android:textSize="18sp"
 			android:textAppearance="?attr/textAppearanceHeadlineSmall"
-			android:contentDescription="Zoomout"
+			android:contentDescription="@string/hc_4dac755c2d"
 			android:focusable="true" />
 		<ImageView
 			android:id="@+id/codeeditor_more_options"
@@ -57,10 +57,10 @@
 			android:layout_height="48dp"
 			android:padding="12dp"
 			android:background="?attr/selectableItemBackgroundBorderless"
-			android:src="@drawable/ic_more_vert_white_24dp"
+			android:src="@drawable/ic_pg_more"
 			android:scaleType="fitCenter"
 			app:tint="?attr/colorOnSurface"
-			android:contentDescription="Moreoptions"
+			android:contentDescription="@string/hc_58aeb623de"
 			android:focusable="true" />
 	</LinearLayout>
 	<com.nexusteam.sdk.lib.code_editor.CodeEditorLayout

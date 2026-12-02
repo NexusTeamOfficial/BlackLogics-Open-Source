@@ -29,7 +29,6 @@
 					android:padding="8dp"
 					android:text="match_parent"
 					android:textSize="12sp"
-					android:textColor="@color/textColor"
 					android:checked="true" />
 				<RadioButton
 					android:id="@+id/width_wrap_content"
@@ -39,7 +38,6 @@
 					android:padding="8dp"
 					android:text="wrap_content"
 					android:textSize="12sp"
-					android:textColor="@color/textColor"
 					android:checked="true" />
 				<RadioButton
 					android:id="@+id/width_custom"
@@ -48,8 +46,7 @@
 					android:layout_height="wrap_content"
 					android:padding="8dp"
 					android:text="Value in Dp"
-					android:textSize="12sp"
-					android:textColor="@color/textColor" />
+					android:textSize="12sp" />
 				<LinearLayout
 					android:id="@+id/linear13"
 					android:layout_width="match_parent"
@@ -63,8 +60,6 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:textSize="12sp"
-						android:textColor="@color/textColor"
-						android:textColorHint="@color/textColorSecondary"
 						android:layout_weight="1" />
 					<TextView
 						android:id="@+id/textview8"
@@ -73,8 +68,7 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:text="dp"
-						android:textSize="12sp"
-						android:textColor="@color/textColor" />
+						android:textSize="12sp" />
 				</LinearLayout>
 			</RadioGroup>
 			<RadioGroup
@@ -91,7 +85,6 @@
 					android:padding="8dp"
 					android:text="match_parent"
 					android:textSize="12sp"
-					android:textColor="@color/textColor"
 					android:checked="true" />
 				<RadioButton
 					android:id="@+id/height_wrap_content"
@@ -101,7 +94,6 @@
 					android:padding="8dp"
 					android:text="wrap_content"
 					android:textSize="12sp"
-					android:textColor="@color/textColor"
 					android:checked="true" />
 				<RadioButton
 					android:id="@+id/height_custom"
@@ -110,8 +102,7 @@
 					android:layout_height="wrap_content"
 					android:padding="8dp"
 					android:text="Value in Dp"
-					android:textSize="12sp"
-					android:textColor="@color/textColor" />
+					android:textSize="12sp" />
 				<LinearLayout
 					android:id="@+id/linear10"
 					android:layout_width="match_parent"
@@ -125,8 +116,6 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:textSize="12sp"
-						android:textColor="@color/textColor"
-						android:textColorHint="@color/textColorSecondary"
 						android:layout_weight="1" />
 					<TextView
 						android:id="@+id/textview7"
@@ -135,8 +124,7 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:text="dp"
-						android:textSize="12sp"
-						android:textColor="@color/textColor" />
+						android:textSize="12sp" />
 				</LinearLayout>
 			</RadioGroup>
 			<LinearLayout
@@ -158,9 +146,7 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:textSize="12sp"
-						android:textColor="@color/textColor"
 						android:hint="All"
-						android:textColorHint="@color/textColorSecondary"
 						android:layout_weight="1" />
 					<TextView
 						android:id="@+id/textview2"
@@ -169,8 +155,7 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:text="dp"
-						android:textSize="12sp"
-						android:textColor="@color/textColor" />
+						android:textSize="12sp" />
 					<CheckBox
 						android:id="@+id/cb_padding_all"
 						android:focusable="false"
@@ -179,8 +164,7 @@
 						android:padding="8dp"
 						android:gravity="center_horizontal|center_vertical"
 						android:text="All"
-						android:textSize="12sp"
-						android:textColor="@color/textColor" />
+						android:textSize="12sp" />
 				</LinearLayout>
 				<LinearLayout
 					android:id="@+id/linear7"
@@ -195,9 +179,7 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:textSize="12sp"
-						android:textColor="@color/textColor"
 						android:hint="left"
-						android:textColorHint="@color/textColorSecondary"
 						android:layout_weight="1" />
 					<TextView
 						android:id="@+id/textview3"
@@ -206,8 +188,7 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:text="dp"
-						android:textSize="12sp"
-						android:textColor="@color/textColor" />
+						android:textSize="12sp" />
 					<EditText
 						android:id="@+id/padding_top"
 						android:focusable="false"
@@ -215,9 +196,7 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:textSize="12sp"
-						android:textColor="@color/textColor"
 						android:hint="top"
-						android:textColorHint="@color/textColorSecondary"
 						android:layout_weight="1" />
 					<TextView
 						android:id="@+id/textview4"
@@ -226,8 +205,7 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:text="dp"
-						android:textSize="12sp"
-						android:textColor="@color/textColor" />
+						android:textSize="12sp" />
 				</LinearLayout>
 				<LinearLayout
 					android:id="@+id/linear8"
@@ -242,9 +220,7 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:textSize="12sp"
-						android:textColor="@color/textColor"
 						android:hint="right"
-						android:textColorHint="@color/textColorSecondary"
 						android:layout_weight="1" />
 					<TextView
 						android:id="@+id/textview5"
@@ -253,8 +229,7 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:text="dp"
-						android:textSize="12sp"
-						android:textColor="@color/textColor" />
+						android:textSize="12sp" />
 					<EditText
 						android:id="@+id/padding_bottom"
 						android:focusable="false"
@@ -262,9 +237,7 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:textSize="12sp"
-						android:textColor="@color/textColor"
 						android:hint="bottom"
-						android:textColorHint="@color/textColorSecondary"
 						android:layout_weight="1" />
 					<TextView
 						android:id="@+id/textview6"
@@ -273,8 +246,7 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:text="dp"
-						android:textSize="12sp"
-						android:textColor="@color/textColor" />
+						android:textSize="12sp" />
 				</LinearLayout>
 			</LinearLayout>
 			<LinearLayout
@@ -296,9 +268,7 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:textSize="12sp"
-						android:textColor="@color/textColor"
 						android:hint="All"
-						android:textColorHint="@color/textColorSecondary"
 						android:layout_weight="1" />
 					<TextView
 						android:id="@+id/textview9"
@@ -307,8 +277,7 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:text="dp"
-						android:textSize="12sp"
-						android:textColor="@color/textColor" />
+						android:textSize="12sp" />
 					<CheckBox
 						android:id="@+id/cb_margin_all"
 						android:focusable="false"
@@ -317,8 +286,7 @@
 						android:padding="8dp"
 						android:gravity="center_horizontal|center_vertical"
 						android:text="All"
-						android:textSize="12sp"
-						android:textColor="@color/textColor" />
+						android:textSize="12sp" />
 				</LinearLayout>
 				<LinearLayout
 					android:id="@+id/linear16"
@@ -333,9 +301,7 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:textSize="12sp"
-						android:textColor="@color/textColor"
 						android:hint="left"
-						android:textColorHint="@color/textColorSecondary"
 						android:layout_weight="1" />
 					<TextView
 						android:id="@+id/textview10"
@@ -344,8 +310,7 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:text="dp"
-						android:textSize="12sp"
-						android:textColor="@color/textColor" />
+						android:textSize="12sp" />
 					<EditText
 						android:id="@+id/margin_top"
 						android:focusable="false"
@@ -353,9 +318,7 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:textSize="12sp"
-						android:textColor="@color/textColor"
 						android:hint="top"
-						android:textColorHint="@color/textColorSecondary"
 						android:layout_weight="1" />
 					<TextView
 						android:id="@+id/textview11"
@@ -364,8 +327,7 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:text="dp"
-						android:textSize="12sp"
-						android:textColor="@color/textColor" />
+						android:textSize="12sp" />
 				</LinearLayout>
 				<LinearLayout
 					android:id="@+id/linear17"
@@ -380,9 +342,7 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:textSize="12sp"
-						android:textColor="@color/textColor"
 						android:hint="right"
-						android:textColorHint="@color/textColorSecondary"
 						android:layout_weight="1" />
 					<TextView
 						android:id="@+id/textview12"
@@ -391,8 +351,7 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:text="dp"
-						android:textSize="12sp"
-						android:textColor="@color/textColor" />
+						android:textSize="12sp" />
 					<EditText
 						android:id="@+id/margin_bottom"
 						android:focusable="false"
@@ -400,9 +359,7 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:textSize="12sp"
-						android:textColor="@color/textColor"
 						android:hint="bottom"
-						android:textColorHint="@color/textColorSecondary"
 						android:layout_weight="1" />
 					<TextView
 						android:id="@+id/textview13"
@@ -411,8 +368,7 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:text="dp"
-						android:textSize="12sp"
-						android:textColor="@color/textColor" />
+						android:textSize="12sp" />
 				</LinearLayout>
 			</LinearLayout>
 		</LinearLayout>

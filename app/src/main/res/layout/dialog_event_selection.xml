@@ -2,7 +2,6 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
-	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="wrap_content"
 	android:orientation="vertical"
@@ -14,8 +13,7 @@
 		android:layout_height="wrap_content"
 		android:text="Select Widgets and Event"
 		android:textSize="18sp"
-		android:textStyle="bold"
-		android:textColor="@color/textColor" />
+		android:textStyle="bold" />
 	<RecyclerView
 		android:id="@+id/rv_widgets"
 		android:layout_width="match_parent"
@@ -35,6 +33,5 @@
 		android:layout_marginTop="8dp"
 		android:text="Select"
 		android:textSize="12sp"
-		android:textColor="@color/textColor"
 		android:layout_gravity="end" />
 </LinearLayout>

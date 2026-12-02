@@ -1,73 +1,95 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout
-    android:fitsSystemWindows="true" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:orientation="vertical"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurface"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
     <com.google.android.material.appbar.AppBarLayout
-        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content">
-        <include layout="@layout/toolbar"/>
-        <com.google.android.material.tabs.TabLayout
-            android:layout_gravity="bottom"
-            android:id="@+id/tab_layout"
+        android:layout_height="wrap_content"
+        android:background="?attr/colorSurface">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
             android:layout_width="match_parent"
-            android:layout_height="40dp"
-            style="@style/ManageViewTabLayout"/>
+            android:layout_height="?attr/actionBarSize" />
+
+        <!-- old toolbar logo: the activity hides it, so it only has to exist -->
+        <View
+            android:id="@+id/layout_main_logo"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:visibility="gone" />
+
+        <com.google.android.material.tabs.TabLayout
+            android:id="@+id/tab_layout"
+            style="@style/Widget.Material3.TabLayout"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_gravity="bottom"
+            app:tabIndicatorFullWidth="false" />
     </com.google.android.material.appbar.AppBarLayout>
+
     <LinearLayout
-        android:orientation="vertical"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:animateLayoutChanges="true">
+        android:animateLayoutChanges="true"
+        android:orientation="vertical">
+
         <androidx.coordinatorlayout.widget.CoordinatorLayout
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:layout_weight="1">
+
             <androidx.viewpager.widget.ViewPager
                 android:id="@+id/view_pager"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
-                app:layout_behavior="@string/appbar_scrolling_view_behavior"/>
+                app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+
             <com.google.android.material.floatingactionbutton.FloatingActionButton
-                android:layout_gravity="bottom|right"
                 android:id="@+id/fab"
+                style="@style/Widget.Material3.FloatingActionButton.Primary"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:layout_gravity="bottom|right"
                 android:layout_margin="16dp"
+                android:contentDescription="@null"
                 android:src="@drawable/ic_add_white_36dp"
-                app:borderWidth="0dp"/>
+                app:borderWidth="0dp"
+                app:tint="?attr/colorOnPrimaryContainer" />
         </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+        <!-- shown while deleting (selection mode) -->
         <LinearLayout
-            android:layout_gravity="bottom"
-            android:orientation="horizontal"
             android:id="@+id/layout_btn_group"
-            android:background="@color/backgroundColor"
-            android:padding="4dp"
-            android:visibility="gone"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content">
-            <Button
-                android:theme="@style/AppTheme.Button.Blue"
-                android:textSize="@dimen/text_size_button_material"
-                android:textColor="?attr/colorOnPrimary"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:background="?attr/colorSurfaceContainer"
+            android:orientation="horizontal"
+            android:padding="12dp"
+            android:visibility="gone">
+
+            <com.google.android.material.button.MaterialButton
                 android:id="@+id/btn_cancel"
+                style="@style/Widget.Material3.Button.TonalButton"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:layout_marginLeft="8dp"
-                android:layout_weight="1"/>
-            <Button
-                android:theme="@style/AppTheme.Button.LightBlue"
-                android:textSize="@dimen/text_size_button_material"
-                android:textStyle="bold"
-                android:textColor="?attr/colorOnPrimary"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1" />
+
+            <com.google.android.material.button.MaterialButton
                 android:id="@+id/btn_delete"
+                style="@style/Widget.Material3.Button.TonalButton"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:layout_marginLeft="8dp"
-                android:layout_marginRight="8dp"
-                android:layout_weight="1"/>
+                android:layout_weight="1"
+                android:textColor="?attr/colorOnErrorContainer"
+                app:backgroundTint="?attr/colorErrorContainer" />
         </LinearLayout>
     </LinearLayout>
 </LinearLayout>

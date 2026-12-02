@@ -2,12 +2,12 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
-	android:fitsSystemWindows="true"
 	android:orientation="vertical"
 	android:layout_width="match_parent"
 	android:layout_height="match_parent"
 	android:background="?attr/colorSurface"
-	tools:context=".security.AiJiaMiEnterpriseActivity">
+	tools:context=".security.AiJiaMiEnterpriseActivity"
+	android:id="@+id/_main">
 	<include layout="@layout/toolbar_improved" />
 	<ScrollView
 		android:id="@+id/vscroll2"
@@ -47,6 +47,7 @@
 						android:layout_height="wrap_content"
 						android:text="@string/enable_dex_protection"
 						android:textSize="12sp"
+						android:textColor="?attr/colorOnSurface"
 						android:minHeight="48dp"
 						android:textAppearance="?attr/textAppearanceTitleMedium" />
 					<LinearLayout
@@ -72,6 +73,7 @@
 							android:layout_height="wrap_content"
 							android:text="@string/aijiami_enterprise_desc"
 							android:textSize="12sp"
+							android:textColor="?attr/colorOnSurfaceVariant"
 							android:layout_weight="1"
 							android:textAppearance="?attr/textAppearanceBodyMedium"
 							android:lineSpacingExtra="2dp"
@@ -90,6 +92,7 @@
 				android:gravity="center_vertical"
 				android:text="@string/dex_protection_warning"
 				android:textSize="12sp"
+				android:textColor="?attr/colorOnErrorContainer"
 				android:paddingStart="16dp"
 				android:paddingEnd="16dp"
 				android:textAppearance="?attr/textAppearanceBodyMedium"
@@ -105,6 +108,7 @@
 				android:layout_marginBottom="8dp"
 				android:text="@string/benefits"
 				android:textSize="12sp"
+				android:textColor="?attr/colorPrimary"
 				android:textAppearance="?attr/textAppearanceTitleMedium"
 				android:focusable="false" />
 			<TextView
@@ -113,6 +117,7 @@
 				android:layout_height="wrap_content"
 				android:text="@string/dex_protection_benefits"
 				android:textSize="12sp"
+				android:textColor="?attr/colorOnSurfaceVariant"
 				android:textAppearance="?attr/textAppearanceBodyMedium"
 				android:lineSpacingExtra="2dp"
 				android:focusable="false" />
@@ -124,6 +129,7 @@
 				android:layout_marginBottom="8dp"
 				android:text="@string/disadvantages"
 				android:textSize="12sp"
+				android:textColor="?attr/colorTertiary"
 				android:textAppearance="?attr/textAppearanceTitleMedium"
 				android:focusable="false" />
 			<TextView
@@ -132,6 +138,7 @@
 				android:layout_height="wrap_content"
 				android:text="@string/dex_protection_disadvantages"
 				android:textSize="12sp"
+				android:textColor="?attr/colorOnSurfaceVariant"
 				android:textAppearance="?attr/textAppearanceBodyMedium"
 				android:lineSpacingExtra="2dp"
 				android:focusable="false" />
@@ -164,6 +171,7 @@
 						android:layout_height="wrap_content"
 						android:text="@string/encryption_configuration"
 						android:textSize="12sp"
+						android:textColor="?attr/colorOnSurface"
 						android:layout_weight="1"
 						android:textAppearance="?attr/textAppearanceTitleMedium"
 						android:maxLines="1"

@@ -68,7 +68,7 @@ public class AddImageCollectionActivity extends BaseDialogActivity implements Vi
         super.onCreate(bundle);
         a(kq.a().a(this, R.string.design_manager_image_title_add_image));
         b(kq.a().a(getApplicationContext(), R.string.common_word_save));
-        setContentView(R.layout.manage_image_add);
+        setContentView(R.layout.manage_image_add_m3);
         Intent intent = getIntent();
         this.p = intent.getParcelableArrayListExtra("images");
         this.o = intent.getStringExtra("sc_id");

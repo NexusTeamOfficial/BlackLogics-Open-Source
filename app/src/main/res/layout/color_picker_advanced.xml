@@ -2,7 +2,6 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
-	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="wrap_content"
 	android:orientation="vertical"
@@ -24,7 +23,6 @@
 				android:text="Pick your color"
 				android:textSize="20sp"
 				android:textStyle="bold"
-				android:textColor="@color/textColor"
 				android:focusable="false" />
 			<TextView
 				android:id="@+id/textview7"
@@ -33,7 +31,6 @@
 				android:layout_marginTop="8dp"
 				android:text="Either enter a hex color code or pick a color from the list below."
 				android:textSize="14sp"
-				android:textColor="@color/textColor"
 				android:focusable="false" />
 			<TextView
 				android:id="@+id/textview8"
@@ -43,7 +40,6 @@
 				android:text="Hex color code"
 				android:textSize="16sp"
 				android:textStyle="bold"
-				android:textColor="@color/textColor"
 				android:focusable="false" />
 			<LinearLayout
 				android:id="@+id/linear2"
@@ -68,9 +64,7 @@
 					android:layout_height="48dp"
 					android:padding="8dp"
 					android:textSize="14sp"
-					android:textColor="#000000"
 					android:hint="#AARRGGBB"
-					android:textColorHint="#607D8B"
 					android:layout_weight="1"
 					android:focusable="true"
 					android:maxLength="9"
@@ -93,7 +87,6 @@
 				android:text="CUSTOM colors.xml"
 				android:textSize="16sp"
 				android:textStyle="bold"
-				android:textColor="@color/textColor"
 				android:focusable="false" />
 			<HorizontalScrollView
 				android:id="@+id/hscroll2"
@@ -114,7 +107,6 @@
 				android:text="COLOR SHADES"
 				android:textSize="16sp"
 				android:textStyle="bold"
-				android:textColor="@color/textColor"
 				android:focusable="false" />
 			<LinearLayout
 				android:id="@+id/shadesContainer"

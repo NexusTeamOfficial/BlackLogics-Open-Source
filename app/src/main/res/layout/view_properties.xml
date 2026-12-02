@@ -1,36 +1,67 @@
-<?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:background="@drawable/properties_bg"
+<?xml version="1.0" encoding="UTF-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
-    android:layout_height="48dp">
+    android:layout_height="48dp"
+    android:background="@drawable/ve_sheet_top_bg"
+    android:fitsSystemWindows="true">
+
     <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
         android:gravity="center_vertical"
         android:orientation="horizontal"
-        android:paddingLeft="4dp"
-        android:paddingRight="4dp"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent">
-        <Spinner
-            android:id="@+id/spn_widget"
-            android:background="@color/backgroundColor"
+        android:paddingStart="12dp"
+        android:paddingTop="4dp"
+        android:paddingEnd="8dp"
+        android:paddingBottom="4dp">
+
+        <FrameLayout
             android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:spinnerMode="dropdown"/>
-        <Button
-            android:theme="@style/AppTheme.Button.LightBlue"
-            android:textSize="12sp"
-            android:textColor="?attr/colorOnPrimary"
+            android:layout_height="36dp"
+            android:layout_weight="1">
+
+            <Spinner
+                android:id="@+id/spn_widget"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/ve_dropdown_bg"
+                android:paddingStart="8dp"
+                android:spinnerMode="dropdown" />
+
+            <!-- shown while no widget is selected -->
+            <TextView
+                android:id="@+id/tv_empty_hint"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:ellipsize="end"
+                android:gravity="center_vertical"
+                android:maxLines="1"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:text="@string/ve_select_widget"
+                android:textAppearance="?attr/textAppearanceBodyMedium"
+                android:textColor="?attr/colorOnSurfaceVariant" />
+        </FrameLayout>
+
+        <com.google.android.material.button.MaterialButton
             android:id="@+id/btn_editproperties"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"/>
+            style="@style/Widget.Material3.Button.IconButton.Filled.Tonal"
+            android:layout_width="40dp"
+            android:layout_height="36dp"
+            android:layout_marginStart="8dp"
+            android:contentDescription="@string/ve_edit_properties"
+            app:icon="@drawable/ic_ve_list"
+            app:iconSize="20dp" />
+
+        <!-- Kept for ViewEditor (it binds a click listener to it) but it did nothing, so it is hidden. -->
         <ImageView
-            android:layout_gravity="top"
             android:id="@+id/img_close"
             android:layout_width="24dp"
             android:layout_height="24dp"
-            android:layout_marginTop="4dp"
+            android:contentDescription="@null"
             android:src="@drawable/icon_close"
-            android:contentDescription="@null"/>
+            android:visibility="gone" />
     </LinearLayout>
 </RelativeLayout>

@@ -69,7 +69,7 @@ public class ActivityManager {
             File dir = new File("/storage/emulated/0" + "/.blacklogics/data/" + sc_id);
             if (!dir.exists()) dir.mkdirs();
 
-            File file = new File(dir, "logic");
+            File file = new File(dir, "project_data");
             JSONObject json = file.exists()
                     ? new JSONObject(new String(Files.readAllBytes(file.toPath()), StandardCharsets.UTF_8))
                     : new JSONObject();
@@ -106,7 +106,7 @@ public class ActivityManager {
     public void load(Context context, String sc_id) {
         try {
             File dir = new File("/storage/emulated/0" + "/.blacklogics/data/" + sc_id);
-            File file = new File(dir, "logic");
+            File file = new File(dir, "project_data");
             if (!file.exists()) return;
 
             JSONObject json = new JSONObject(new String(Files.readAllBytes(file.toPath()), StandardCharsets.UTF_8));

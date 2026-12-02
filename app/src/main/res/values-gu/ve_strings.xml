@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ve_edit_properties">આ વિજેટનાં તમામ ગુણધર્મો</string>
+    <string name="ve_select_widget">તેને એડિટ કરવા માટે વિજેટ પર ટેપ કરો</string>
+    <string name="ve_save_to_favorite">મનપસંદમાં સેવ કરો</string>
+</resources>

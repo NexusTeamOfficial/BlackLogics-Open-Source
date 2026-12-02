@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="admob_edit">संपादन</string>
+    <string name="admob_no_ad_units">दाखवण्यासाठी कोणतेही ॲड युनिट्स नाहीत</string>
+    <string name="admob_cd_back">मागे</string>
+    <string name="admob_cd_console">ॲडमोब कन्सोल उघडा</string>
+    <string name="admob_cd_add_ad_unit">ॲड युनिट जोडा</string>
+    <string name="admob_cd_import_ad_units">ॲड युनिट्स आयात करा</string>
+    <string name="admob_cd_add_test_device">टेस्ट डिव्हाइस जोडा</string>
+    <string name="admob_cd_app_icon">ॲप आयकॉन</string>
+    <string name="admob_cd_selected">निवडलेले</string>
+    <string name="admob_cd_delete">काढून टाका</string>
+    <string name="admob_cd_delete_device">डिव्हाइस काढून टाका</string>
+    <string name="admob_hint_name">नाव</string>
+    <string name="admob_hint_ad_unit_id">ॲड युनिट आयडी</string>
+    <string name="admob_hint_device_id">डिव्हाइस आयडी</string>
+    <string name="admob_menu_help">मदत</string>
+    <string name="admob_menu_settings">सेटिंग्ज</string>
+    <string name="admob_subscription_required">ॲडमोबला सक्रिय सबस्क्रिप्शनची आवश्यकता आहे. ते चालू करण्यासाठी सबस्क्राइब करा.</string>
+</resources>

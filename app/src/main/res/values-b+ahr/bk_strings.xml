@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Khandeshi (Sakri/Dhule) — bk_strings.xml -->
+<resources>
+    <!-- Backup / restore (.blb) -->
+    <string name="bk_backup">बॅकअप</string>
+    <string name="bk_restore">बॅकअप परत आणा</string>
+    <string name="bk_restore_action">परत आणा</string>
+    <string name="bk_restore_as_copy">कॉपी करून परत आणा</string>
+    <string name="bk_replace_existing">आसलेला बदलून टाका</string>
+    <string name="bk_browse">ब्राउझ करा…</string>
+    <string name="bk_created">बॅकअपची तारीख</string>
+    <string name="bk_backing_up">%1$s चा बॅकअप घेतोय…</string>
+    <string name="bk_restoring">%1$s परत आणतोय…</string>
+    <string name="bk_importing">बॅकअप वाचतोय…</string>
+    <string name="bk_backup_done_title">बॅकअप तयार जाला</string>
+    <string name="bk_backup_done_msg">हिथे साठवला:\n%1$s\n\nसाइज: %2$s</string>
+    <string name="bk_restored">परत आणला: %1$s</string>
+    <string name="bk_no_backups">हिथे कुन्ही बॅकअप सापडला नाय\n%1$s\n\n.blb किंवा Sketchware .swb फाइल निवडायला ब्राउझ करा वर टिचका.</string>
+    <string name="bk_no_picker">ह्या फोनवर फाइल पिकर नाय आहे</string>
+    <string name="bk_busy">दुसरं बॅकअप काम अजून चालू आहे</string>
+    <string name="bk_exists_warn">ह्याच ID चा प्रोजेक्ट आधीच आहे. \"कॉपी करून परत आणा\" तो ठेवतो, \"आसलेला बदलून टाका\" आधी तो काढून टाकतो.</string>
+</resources>

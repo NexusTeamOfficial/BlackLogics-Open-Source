@@ -1,7 +1,8 @@
 package com.nexusteam.blacklogics.editor.manage.image_manager;
 
+import com.google.android.material.snackbar.Snackbar;
+import com.google.android.material.color.DynamicColors;
 import com.nexusteam.internal.fc;
-import com.nexusteam.internal.ke;
 import com.nexusteam.internal.ki;
 import com.nexusteam.internal.kq;
 import com.nexusteam.internal.li;
@@ -58,11 +59,12 @@ public class ManageImageImportActivity extends BaseAppCompatActivity implements 
 
     @Override
     public void onCreate(Bundle bundle) {
+        DynamicColors.applyToActivityIfAvailable(this);
         super.onCreate(bundle);
         if (!super.n()) {
             finish();
         }
-        setContentView(R.layout.manage_image_import);
+        setContentView(R.layout.manage_image_import_m3);
         this.b = (ImageView) findViewById(R.id.img_backbtn);
         this.b.setOnClickListener(this);
         this.c = (TextView) findViewById(R.id.tv_currentnum);
@@ -190,9 +192,9 @@ public class ManageImageImportActivity extends BaseAppCompatActivity implements 
             }
         }
         if (arrayList.size() > 0) {
-            ke.b(getApplicationContext(), kq.a().a(getApplicationContext(), R.string.design_manager_message_collection_name_conflict), 1).show();
+            snackError(kq.a().a(getApplicationContext(), R.string.design_manager_message_collection_name_conflict));
         } else {
-            ke.a(getApplicationContext(), kq.a().a(getApplicationContext(), R.string.design_manager_message_collection_name_no_conflict), 0).show();
+            snack(kq.a().a(getApplicationContext(), R.string.design_manager_message_collection_name_no_conflict));
         }
         this.m = new ArrayList<>();
         Iterator it = arrayList.iterator();
@@ -223,7 +225,7 @@ public class ManageImageImportActivity extends BaseAppCompatActivity implements 
             }
             str = str + str2;
         }
-        ke.a(getApplicationContext(), strA + "\n[" + str + "]", 1).show();
+        snack(strA + "\n[" + str + "]");
         return true;
     }
 
@@ -276,7 +278,7 @@ public class ManageImageImportActivity extends BaseAppCompatActivity implements 
 
         @Override
         public C0057a onCreateViewHolder(ViewGroup viewGroup, int i) {
-            return new C0057a(LayoutInflater.from(viewGroup.getContext()).inflate(R.layout.manage_import_list_item, viewGroup, false));
+            return new C0057a(LayoutInflater.from(viewGroup.getContext()).inflate(R.layout.manage_import_list_item_m3, viewGroup, false));
         }
 
         @Override
@@ -288,11 +290,7 @@ public class ManageImageImportActivity extends BaseAppCompatActivity implements 
             } else {
                 c0057a.b.setImageResource(R.drawable.ic_ok_48dp);
             }
-            if (i == ManageImageImportActivity.this.o) {
-                c0057a.c.setBackgroundResource(R.drawable.bg_outline_dark_yellow);
-            } else {
-                c0057a.c.setBackgroundColor(Color.parseColor("#ffffff"));
-            }
+            c0057a.f1216a.setSelected(i == ManageImageImportActivity.this.o);
             Glide.with(ManageImageImportActivity.this.getApplicationContext()).asBitmap().load(str).centerCrop().error(R.drawable.ic_remove_grey600_24dp).into(new BitmapImageViewTarget(c0057a.c) {
                 @Override
                 public void onResourceReady(Bitmap bitmap, Transition<? super Bitmap> glideAnimation) {
@@ -342,5 +340,13 @@ public class ManageImageImportActivity extends BaseAppCompatActivity implements 
                 });
             }
         }
+    }
+
+    private void snack(String message) {
+        Snackbar.make(findViewById(android.R.id.content), message, Snackbar.LENGTH_LONG).show();
+    }
+
+    private void snackError(String message) {
+        Snackbar.make(findViewById(android.R.id.content), message, Snackbar.LENGTH_LONG).show();
     }
 }

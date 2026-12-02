@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lc_level_v">#607D8B</color>
+    <color name="lc_level_d">#1E88E5</color>
+    <color name="lc_level_i">#2E7D32</color>
+    <color name="lc_level_w">#E65100</color>
+    <color name="lc_level_e">#C62828</color>
+    <color name="lc_on_badge">#FFFFFF</color>
+</resources>

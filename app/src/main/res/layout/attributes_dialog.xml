@@ -3,15 +3,16 @@
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
 	android:layout_width="match_parent"
-	android:layout_height="match_parent"
-    android:background="@color/backgroundColor"
-	android:orientation="vertical">
+	android:layout_height="wrap_content"
+	android:orientation="vertical"
+	android:background="#FFFFFF"
+	android:padding="16dp">
 	<LinearLayout
 		android:id="@+id/lin_main"
 		android:layout_width="match_parent"
 		android:layout_height="wrap_content"
 		android:layout_margin="15dp"
-		android:background="@color/backgroundColor"
+		android:background="#FFFFFF"
 		android:orientation="vertical">
 		<LinearLayout
 			android:id="@+id/linear1"
@@ -42,7 +43,6 @@
 				android:padding="8dp"
 				android:text="TextView"
 				android:textSize="16sp"
-				android:textColor="@color/textColor"
 				android:layout_weight="1" />
 			<ImageView
 				android:id="@+id/img_custom"
@@ -57,7 +57,7 @@
 			android:layout_width="match_parent"
 			android:layout_height="2dp"
 			android:padding="8dp"
-			android:background="@color/backgroundColor"
+			android:background="#CFD8DC"
 			android:orientation="horizontal" />
 		<ListView
 			android:id="@+id/lv_attributes"

@@ -1,4 +1,5 @@
 package com.nexusteam.sdk.lib.code_editor;
+import com.nexusteam.internal.StringResourceManager;
 
 import android.app.Activity;
 import android.app.AlertDialog;
@@ -36,7 +37,7 @@ import java.util.regex.Matcher;
 
 import a.a.a.Lx;
 import a.a.a.wB;
-import mod.SketchwareUtil;
+import com.nexusteam.blacklogics.utils.BlackLogicsUtil;
 
 public class CodeEditorLayout extends LinearLayout implements TextWatcher {
 
@@ -149,7 +150,7 @@ public class CodeEditorLayout extends LinearLayout implements TextWatcher {
                         numPicker.setDescendantFocusability(NumberPicker.FOCUS_BLOCK_DESCENDANTS);
 
                         builder.setView(numPicker)
-                                .setTitle("Select font size")
+                                .setTitle(StringResourceManager.a().a(CodeEditorLayout.this.getContext(), R.string.select_text_size))
                                 .setPositiveButton(R.string.common_word_save, new DialogInterface.OnClickListener() {
                                     @Override
                                     public void onClick(DialogInterface dialog, int which) {
@@ -195,7 +196,7 @@ public class CodeEditorLayout extends LinearLayout implements TextWatcher {
                         try {
 
                         } catch (Exception e) {
-                            SketchwareUtil.toastError("Error: Your code contains incorrectly nested parentheses");
+                            BlackLogicsUtil.toastError("Error: Your code contains incorrectly nested parentheses");
                             break;
                         }
 

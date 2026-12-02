@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Optional side panel: component tree (outline). Include in view_builder_fragment or design. -->
+<com.nexusteam.internal.editor.view.ComponentTreePanel
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/component_tree"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurfaceContainer"
+    android:fillViewport="true" />

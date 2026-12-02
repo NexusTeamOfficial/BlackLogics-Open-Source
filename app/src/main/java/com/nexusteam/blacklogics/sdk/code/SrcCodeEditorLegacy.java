@@ -1,4 +1,6 @@
 package com.nexusteam.sdk.code;
+import com.nexusteam.internal.StringResourceManager;
+import android.content.Context;
 
 import android.app.Activity;
 import android.app.AlertDialog;
@@ -10,7 +12,7 @@ import android.view.View;
 import android.widget.TextView;
 import android.widget.Toast;
 import com.nexusteam.blacklogics.R;
-import com.nexusteam.sdk.lib.FileUtil;
+import com.nexusteam.blacklogics.utils.FileUtil;
 import com.nexusteam.sdk.lib.code_editor.CodeEditorLayout;
 import com.nexusteam.sdk.lib.code_editor.ColorScheme;
 
@@ -62,8 +64,8 @@ public class SrcCodeEditorLegacy extends Activity {
         boolean exitConfirmationDialogEnabled = sp.getBoolean("exit_confirmation_dialog", false);
         if (exitConfirmationDialogEnabled) {
             new AlertDialog.Builder(this)
-                .setTitle("Save Changes?")
-                .setMessage("Do you want to save your changes? If not, the file will be reverted.")
+                .setTitle(StringResourceManager.a().a((Context) this, R.string.ui_save_changes))
+                .setMessage(StringResourceManager.a().a((Context) this, R.string.ui_do_you_want_to_save_your))
                 .setPositiveButton(R.string.common_word_save,
                     new DialogInterface.OnClickListener() {
                         @Override
@@ -72,12 +74,12 @@ public class SrcCodeEditorLegacy extends Activity {
                                 getIntent().getStringExtra("content"), codeEditor.getText());
                             Toast
                                 .makeText(
-                                    SrcCodeEditorLegacy.this, "File saved", Toast.LENGTH_SHORT)
+                                    SrcCodeEditorLegacy.this, StringResourceManager.a().a(SrcCodeEditorLegacy.this, R.string.ui_file_saved), Toast.LENGTH_SHORT)
                                 .show();
                             finish();
                         }
                     })
-                .setNeutralButton("Discard",
+                .setNeutralButton(StringResourceManager.a().a((Context) this, R.string.ui_discard),
                     new DialogInterface.OnClickListener() {
                         @Override
                         public void onClick(DialogInterface dialog, int which) {
@@ -90,7 +92,7 @@ public class SrcCodeEditorLegacy extends Activity {
             super.onBackPressed();
 
             FileUtil.writeFile(getIntent().getStringExtra("content"), codeEditor.getText());
-            Toast.makeText(this, "File saved", Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, StringResourceManager.a().a((Context) this, R.string.ui_file_saved), Toast.LENGTH_SHORT).show();
         }
     }
 

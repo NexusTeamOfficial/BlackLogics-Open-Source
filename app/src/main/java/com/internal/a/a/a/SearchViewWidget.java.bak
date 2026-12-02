@@ -1,0 +1,91 @@
+package com.nexusteam.internal;
+
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.Rect;
+import android.view.MotionEvent;
+
+import androidx.appcompat.widget.SearchView;
+
+import com.nexusteam.internal.beans.ViewBean;
+
+/**
+ * Editor canvas widget for SearchView — exact Sketchware Pro ItemSearchView pattern.
+ * Real SearchView + intercept. Java 7 compatible.
+ */
+public class SearchViewWidget extends SearchView implements hq {
+
+    private final Paint paint;
+    private final float dip;
+    private final Rect rect;
+    private ViewBean viewBean;
+    private boolean selected;
+    private boolean fixed;
+
+    public SearchViewWidget(Context context) {
+        super(context);
+        dip = kp.a(context, 1.0f);
+        paint = new Paint(Paint.ANTI_ALIAS_FLAG);
+        paint.setColor(0x9599d5d0);
+        rect = new Rect();
+        setDrawingCacheEnabled(true);
+        setFocusable(false);
+        setFocusableInTouchMode(false);
+        setIconifiedByDefault(false);
+        setClickable(false);
+        setQueryHint("Search...");
+    }
+
+    @Override
+    public ViewBean getBean() {
+        return viewBean;
+    }
+
+    @Override
+    public void setBean(ViewBean viewBean) {
+        this.viewBean = viewBean;
+        if (viewBean != null && viewBean.text != null && viewBean.text.hint != null) {
+            setQueryHint(viewBean.text.hint);
+        }
+    }
+
+    @Override
+    public boolean getFixed() {
+        return fixed;
+    }
+
+    public void setFixed(boolean fixed) {
+        this.fixed = fixed;
+    }
+
+    public boolean getSelection() {
+        return selected;
+    }
+
+    @Override
+    public void setSelection(boolean selected) {
+        this.selected = selected;
+        invalidate();
+    }
+
+    @Override
+    protected void onDraw(Canvas canvas) {
+        if (selected) {
+            rect.set(0, 0, getMeasuredWidth(), getMeasuredHeight());
+            canvas.drawRect(rect, paint);
+        }
+        super.onDraw(canvas);
+    }
+
+    @Override
+    public void setPadding(int left, int top, int right, int bottom) {
+        super.setPadding((int) (left * dip), (int) (top * dip),
+                (int) (right * dip), (int) (bottom * dip));
+    }
+
+    @Override
+    public boolean onInterceptTouchEvent(MotionEvent event) {
+        return true;
+    }
+}

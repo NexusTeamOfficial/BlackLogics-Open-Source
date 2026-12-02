@@ -17,7 +17,7 @@
         <com.google.android.material.textview.MaterialTextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Old Package:"
+            android:text="@string/ui_old_package"
             android:textSize="14sp"
             android:textStyle="bold"
             android:textColor="@color/textColor"/>
@@ -31,7 +31,7 @@
                 android:id="@+id/et_old_package"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:hint="com.example.oldpackage"
+                android:hint="@string/hc_e42c2bc2a1"
                 android:inputType="text"
                 android:textSize="14sp"/>
         </com.google.android.material.textfield.TextInputLayout>
@@ -40,7 +40,7 @@
         <com.google.android.material.textview.MaterialTextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="New Package:"
+            android:text="@string/ui_new_package"
             android:textSize="14sp"
             android:textStyle="bold"
             android:textColor="@color/textColor"
@@ -55,7 +55,7 @@
                 android:id="@+id/et_new_package"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:hint="com.example.newpackage"
+                android:hint="@string/hc_911f5b1674"
                 android:inputType="text"
                 android:textSize="14sp"/>
         </com.google.android.material.textfield.TextInputLayout>
@@ -71,7 +71,7 @@
             android:id="@+id/cb_dry_run"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Dry Run (Preview only)"
+            android:text="@string/refactor_dry_run"
             android:checked="true"
             android:textSize="14sp"
             android:textColor="@color/textColor"/>
@@ -80,7 +80,7 @@
             android:id="@+id/cb_update_imports"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Update import statements"
+            android:text="@string/ui_update_import_statements"
             android:checked="true"
             android:textSize="14sp"
             android:textColor="@color/textColor"/>
@@ -89,7 +89,7 @@
             android:id="@+id/cb_move_files"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Move files to new directory structure"
+            android:text="@string/ui_move_files_to_new_directory_structure"
             android:checked="true"
             android:textSize="14sp"
             android:textColor="@color/textColor"/>
@@ -101,7 +101,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
-            android:text="🔍 Preview Changes"
+            android:text="@string/ui_preview_changes"
             android:textSize="14sp"
             android:padding="10dp"
             app:strokeColor="@color/colorPrimary"
@@ -143,7 +143,7 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:layout_marginEnd="8dp"
-                android:text="✅ Execute"
+                android:text="@string/ui_execute"
                 android:textSize="14sp"
                 android:textColor="?attr/colorOnPrimary"
                 app:backgroundTint="@color/colorPrimary"/>
@@ -153,7 +153,7 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="❌ Cancel"
+                android:text="@string/ui_cancel"
                 android:textSize="14sp"
                 android:textColor="?attr/colorOnError"
                 app:backgroundTint="@color/error"/>

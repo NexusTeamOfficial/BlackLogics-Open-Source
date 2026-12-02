@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ld_title">लाइब्रेरी जोड़ें</string>
+    <string name="ld_subtitle">Maven रिपॉज़िटरी से डाउनलोड करें</string>
+    <string name="ld_hint">डिपेंडेंसी</string>
+    <string name="ld_helper">group:artifact:version</string>
+    <string name="ld_error_format">group:artifact:version का इस्तेमाल करें</string>
+    <string name="ld_paste">पेस्ट करें</string>
+    <string name="ld_info">डिपेंडेंसी लाइब्रेरी के GitHub Readme में मिलेगी। अंदर की डिपेंडेंसियाँ (2 स्तर तक) भी डाउनलोड होती हैं, और जो लाइब्रेरी पहले से मौजूद हैं वे छोड़ दी जाती हैं।</string>
+    <string name="ld_start">शुरू करें</string>
+    <string name="ld_pause">रोकें</string>
+    <string name="ld_resume">जारी रखें</string>
+    <string name="ld_cancel">रद्द करें</string>
+</resources>

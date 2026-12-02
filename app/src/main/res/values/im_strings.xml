@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="im_import">Import from collection</string>
+    <string name="im_delete">Delete</string>
+    <string name="im_cd_image">Image</string>
+    <string name="im_cd_rotate">Rotate</string>
+    <string name="im_cd_flip_h">Flip horizontally</string>
+    <string name="im_cd_flip_v">Flip vertically</string>
+    <string name="im_cd_ninepatch">9-patch image</string>
+</resources>

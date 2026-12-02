@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mr_cd_back">Back</string>
+    <string name="mr_cd_more">More options</string>
+    <string name="mr_new_folder">New folder</string>
+    <string name="mr_new_file">New file</string>
+    <string name="mr_cancel">Cancel</string>
+    <string name="mr_create">Create</string>
+    <string name="mr_save">Save</string>
+    <string name="mr_error">Error: %1$s</string>
+    <string name="mr_selected">%1$d selected</string>
+    <plurals name="mr_items">
+        <item quantity="one">%1$d item</item>
+        <item quantity="other">%1$d items</item>
+    </plurals>
+
+    <string name="mr_search">Search</string>
+    <string name="mr_search_hint">Search resources</string>
+    <string name="mr_import">Import files</string>
+    <string name="mr_sort_by">Sort by</string>
+    <string name="mr_sort_name">Name</string>
+    <string name="mr_sort_date">Date modified</string>
+    <string name="mr_sort_size">Size</string>
+    <string name="mr_sort_type">Type</string>
+    <string name="mr_sort_desc">Descending</string>
+    <string name="mr_folders_first">Folders first</string>
+    <string name="mr_search_subfolders">Search in subfolders</string>
+    <string name="mr_refresh">Refresh</string>
+    <string name="mr_select_all">Select all</string>
+    <string name="mr_copied">Copied</string>
+
+    <string name="mr_filter_all">All</string>
+    <string name="mr_filter_images">Images</string>
+    <string name="mr_filter_xml">XML</string>
+    <string name="mr_filter_other">Other</string>
+
+    <string name="mr_empty_root_title">No resource folders</string>
+    <string name="mr_empty_root_msg">Create a folder such as drawable, layout or values.</string>
+    <string name="mr_empty_title">This folder is empty</string>
+    <string name="mr_empty_msg">Create an XML file or import images and other files.</string>
+    <string name="mr_no_results_title">No matches</string>
+    <string name="mr_no_results_msg">Try a different search or filter.</string>
+    <string name="mr_clear_filters">Clear filters</string>
+
+    <string name="mr_open">Open</string>
+    <string name="mr_open_with">Open with…</string>
+    <string name="mr_rename">Rename</string>
+    <string name="mr_duplicate">Duplicate</string>
+    <string name="mr_move">Move to…</string>
+    <string name="mr_copy_ref">Copy @reference</string>
+    <string name="mr_copy_path">Copy path</string>
+    <string name="mr_share">Share</string>
+    <string name="mr_properties">Properties</string>
+    <string name="mr_delete">Delete</string>
+    <string name="mr_no_app">No app found to open this file</string>
+    <string name="mr_only_xml">Only XML and image files can be opened here</string>
+
+    <string name="mr_create_folder_title">New resource folder</string>
+    <string name="mr_create_file_title">New XML file</string>
+    <string name="mr_template">Template</string>
+    <string name="mr_name">File name</string>
+    <string name="mr_folder_name">Folder name</string>
+    <string name="mr_open_after">Open in editor after creating</string>
+    <string name="mr_tpl_empty">Empty XML</string>
+    <string name="mr_tpl_values">Values (resources)</string>
+    <string name="mr_tpl_layout">Layout</string>
+    <string name="mr_tpl_shape">Shape drawable</string>
+    <string name="mr_tpl_selector">Selector</string>
+    <string name="mr_tpl_menu">Menu</string>
+    <string name="mr_tpl_anim">Animation set</string>
+    <string name="mr_err_empty">Enter a name</string>
+    <string name="mr_err_file_name">Use lowercase letters, digits and _ only (must not start with a digit)</string>
+    <string name="mr_err_folder_name">Use a valid resource folder name, e.g. drawable-xhdpi</string>
+    <string name="mr_err_exists">%1$s already exists</string>
+    <string name="mr_created">Created %1$s</string>
+    <string name="mr_create_failed">Could not create %1$s</string>
+
+    <string name="mr_import_title">Select files or folders</string>
+    <string name="mr_conflict_title">Files already exist</string>
+    <string name="mr_conflict_msg">%1$d item(s) already exist in this folder.</string>
+    <string name="mr_overwrite">Overwrite</string>
+    <string name="mr_skip_existing">Skip existing</string>
+    <string name="mr_imported">Imported %1$d item(s)</string>
+    <string name="mr_skipped">%1$d skipped</string>
+
+    <string name="mr_rename_title">Rename</string>
+    <string name="mr_duplicate_title">Duplicate</string>
+    <string name="mr_renamed">Renamed to %1$s</string>
+    <string name="mr_duplicated">Duplicated as %1$s</string>
+
+    <string name="mr_delete_title">Delete?</string>
+    <string name="mr_delete_msg_file">%1$s will be deleted.</string>
+    <string name="mr_delete_msg_folder">%1$s and everything inside it will be deleted.</string>
+    <string name="mr_delete_msg_multi">%1$d items will be deleted.</string>
+    <string name="mr_deleted_n">Deleted %1$d item(s)</string>
+    <string name="mr_delete_failed">%1$d item(s) could not be deleted</string>
+    <string name="mr_undo">Undo</string>
+    <string name="mr_restored">Restored</string>
+
+    <string name="mr_move_to">Move to folder</string>
+    <string name="mr_moved">Moved %1$d file(s)</string>
+
+    <string name="mr_preview">Preview</string>
+    <string name="mr_prop_name">Name</string>
+    <string name="mr_prop_type">Type</string>
+    <string name="mr_prop_path">Path</string>
+    <string name="mr_prop_size">Size</string>
+    <string name="mr_prop_modified">Modified</string>
+    <string name="mr_prop_dimensions">Dimensions</string>
+    <string name="mr_prop_root_tag">Root element</string>
+    <string name="mr_prop_contents">Contents</string>
+    <string name="mr_prop_folder">Folder</string>
+    <string name="mr_prop_image">Image</string>
+    <string name="mr_prop_xml">XML file</string>
+    <string name="mr_prop_file">File</string>
+    <string name="mr_prop_contents_value">%1$d files, %2$d folders</string>
+</resources>

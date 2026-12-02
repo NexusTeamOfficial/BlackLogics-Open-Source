@@ -5,6 +5,8 @@ import com.nexusteam.sdk.util.Helper;
 import java.lang.ref.Reference;
 import java.lang.reflect.Array;
 import java.util.ArrayList;
+import com.nexusteam.blacklogics.utils.FileUtil;
+import com.nexusteam.blacklogics.utils.FilePathUtil;
 
 public class FileResConfig {
     public FilePathUtil fpu = new FilePathUtil();

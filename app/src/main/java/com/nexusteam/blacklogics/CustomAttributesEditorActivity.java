@@ -1,4 +1,5 @@
 package com.nexusteam.blacklogics;
+import android.content.Context;
 
 import android.animation.*;
 import android.app.*;
@@ -29,10 +30,10 @@ import androidx.fragment.app.Fragment;
 import androidx.fragment.app.FragmentManager;
 import androidx.multidex.*;
 import com.nexusteam.blacklogics.R;
+import com.nexusteam.blacklogics.lib.language.LanguageManager;
 import com.nexusteam.blacklogics.generator.source.AndroidManifestGenerator;
 import com.nexusteam.blacklogics.development.Complex;
-import com.nexusteam.blacklogics.beans.ProjectActivityBean;
-import com.nexusteam.blacklogics.FileUtil;
+import com.nexusteam.blacklogics.utils.FileUtil;
 import com.nexusteam.internal.*;
 import com.bumptech.glide.*;
 import com.github.angads25.filepicker.*;
@@ -71,6 +72,11 @@ public class CustomAttributesEditorActivity extends AppCompatActivity {
     private Complex complex;
     private String sc_id;
     private AndroidManifestGenerator manifestGenerator;
+    @Override
+    protected void attachBaseContext(Context newBase) {
+        super.attachBaseContext(LanguageManager.apply(newBase));
+    }
+
     
     @Override
     protected void onCreate(Bundle _savedInstanceState) {
@@ -127,7 +133,7 @@ public class CustomAttributesEditorActivity extends AppCompatActivity {
                     public boolean onMenuItemClick(MenuItem item) {
                         switch (item.getItemId()) {
                             case R.id.action_format:
-                                showMessage("Format feature coming soon");
+                                showMessage(StringResourceManager.a().a(CustomAttributesEditorActivity.this, R.string.ui_format_feature_coming_soon));
                                 return true;
                             case R.id.action_undo_all:
                                 editor.undo();
@@ -159,7 +165,7 @@ public class CustomAttributesEditorActivity extends AppCompatActivity {
         editor.setLineNumberEnabled(true);
         
         acName.setText("custom_attributes.txt");
-        textview9.setText("Custom Manifest Attributes");
+        textview9.setText(StringResourceManager.a().a((Context) this, R.string.ui_custom_manifest_attributes));
         
         loadAttributes();
     }
@@ -190,7 +196,7 @@ public class CustomAttributesEditorActivity extends AppCompatActivity {
             
         } catch (Exception e) {
             e.printStackTrace();
-            showMessage("Error loading attributes: " + e.getMessage());
+            showMessage(StringResourceManager.a().a((Context) this, R.string.ui_error_loading_attributes, e.getMessage()));
             editor.setText("");
         }
     }
@@ -201,7 +207,7 @@ public class CustomAttributesEditorActivity extends AppCompatActivity {
 			saveToFile(textContent);
 		} catch (Exception e) {
 			e.printStackTrace();
-			showMessage("Error: " + e.getMessage());
+			showMessage(StringResourceManager.a().a((Context) this, R.string.ui_error, e.getMessage()));
 		}
 	}
     
@@ -217,7 +223,7 @@ public class CustomAttributesEditorActivity extends AppCompatActivity {
                 manifestGenerator.load(this, sc_id);
             }
             
-            showMessage("Saved to app_components.txt");
+            showMessage(StringResourceManager.a().a((Context) this, R.string.ui_saved_to_app_components_txt));
             
             File dir = new File("/storage/emulated/0/.blacklogics/data/" + sc_id);
             File manifestFile = new File(dir, "manifest.txt");
@@ -227,7 +233,7 @@ public class CustomAttributesEditorActivity extends AppCompatActivity {
             
         } catch (Exception e) {
             e.printStackTrace();
-            showMessage("Save failed: " + e.getMessage());
+            showMessage(StringResourceManager.a().a((Context) this, R.string.ui_save_failed, e.getMessage()));
         }
     }
     
@@ -248,14 +254,14 @@ public class CustomAttributesEditorActivity extends AppCompatActivity {
             scrollView.addView(textView);
             
             new AlertDialog.Builder(this)
-                .setTitle("AndroidManifest.xml Preview")
+                .setTitle(StringResourceManager.a().a((Context) this, R.string.ui_androidmanifest_xml_preview))
                 .setView(scrollView)
-                .setPositiveButton("Close", null)
+                .setPositiveButton(StringResourceManager.a().a((Context) this, R.string.ui_close), null)
                 .show();
                 
         } catch (Exception e) {
             e.printStackTrace();
-            showMessage("Preview error: " + e.getMessage());
+            showMessage(StringResourceManager.a().a((Context) this, R.string.ui_preview_error, e.getMessage()));
         }
     }
     

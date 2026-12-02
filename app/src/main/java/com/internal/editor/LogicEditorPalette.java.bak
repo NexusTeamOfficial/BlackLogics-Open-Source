@@ -1,0 +1,1230 @@
+package com.nexusteam.internal.editor;
+import com.nexusteam.blacklogics.R;
+
+import com.nexusteam.internal.BlockStorage;
+import com.nexusteam.internal.FullStorage;
+import com.nexusteam.internal.manager.ComponentManager;
+import com.nexusteam.internal.ei;
+import com.nexusteam.internal.ej;
+import com.nexusteam.internal.es;
+import com.nexusteam.internal.hb;
+import com.nexusteam.internal.ek;
+import com.nexusteam.internal.el;
+import com.nexusteam.internal.em;
+import com.nexusteam.internal.et;
+import com.nexusteam.internal.fa;
+import com.nexusteam.internal.fc;
+import com.nexusteam.internal.fe;
+import com.nexusteam.internal.ff;
+import com.nexusteam.internal.fm;
+import com.nexusteam.internal.fn;
+import com.nexusteam.internal.fo;
+import com.nexusteam.internal.fp;
+import com.nexusteam.internal.fq;
+import com.nexusteam.internal.fr;
+import com.nexusteam.internal.hc;
+import com.nexusteam.internal.hl;
+import com.nexusteam.internal.jg;
+import com.nexusteam.internal.jq;
+import com.nexusteam.internal.CustomAlertDialog;
+import com.nexusteam.internal.ke;
+import com.nexusteam.internal.ki;
+import com.nexusteam.internal.kk;
+import com.nexusteam.internal.kq;
+import com.nexusteam.internal.ViewHelper;
+import com.nexusteam.internal.StringResourceManager;
+import com.nexusteam.blacklogics.logic.ProjectLogicRepository;
+import com.nexusteam.internal.kv;
+import com.nexusteam.internal.kx;
+import com.nexusteam.internal.ky;
+import com.nexusteam.internal.lf;
+import com.nexusteam.internal.lr;
+import com.nexusteam.internal.lu;
+import com.nexusteam.internal.lw;
+import com.nexusteam.internal.ma;
+import com.nexusteam.internal.mb;
+import com.nexusteam.blacklogics.utils.FileUtil;
+import com.nexusteam.internal.model.ComponentData;
+import com.nexusteam.internal.model.VariableData;
+import android.animation.ObjectAnimator;
+import android.content.Context;
+import android.content.Intent;
+import android.content.res.Configuration;
+import android.graphics.Color;
+import android.graphics.Typeface;
+import android.media.AudioAttributes;
+import android.media.SoundPool;
+import android.media.AudioAttributes.Builder;
+import android.net.Uri;
+import android.os.Bundle;
+import android.os.Handler;
+import android.os.Vibrator;
+import android.os.Build.VERSION;
+import android.util.Log;
+import androidx.fragment.app.FragmentActivity;
+import androidx.core.app.NotificationCompat;
+import androidx.core.content.FileProvider;
+import androidx.appcompat.app.ActionBar;
+import androidx.core.view.ViewCompat;
+import androidx.recyclerview.widget.LinearLayoutManager;
+import androidx.recyclerview.widget.RecyclerView;
+import androidx.recyclerview.widget.RecyclerView.*;
+import androidx.appcompat.widget.Toolbar;
+import com.google.android.material.textfield.TextInputLayout;
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+import com.google.android.material.floatingactionbutton.FloatingActionButton;
+import com.google.android.material.color.MaterialColors;
+import android.util.Pair;
+import android.view.LayoutInflater;
+import android.view.Menu;
+import android.view.MenuItem;
+import android.view.MotionEvent;
+import android.view.View;
+import android.view.ViewConfiguration;
+import android.view.ViewGroup;
+import android.view.View.OnClickListener;
+import android.view.View.OnTouchListener;
+import android.view.animation.AnimationUtils;
+import android.view.animation.DecelerateInterpolator;
+import android.widget.EditText;
+import android.widget.ImageView;
+import android.widget.LinearLayout;
+import android.widget.RadioButton;
+import android.widget.RadioGroup;
+import android.widget.TextView;
+import android.widget.Toast;
+import android.widget.ImageView.ScaleType;
+import android.widget.LinearLayout.LayoutParams;
+import com.nexusteam.internal.beans.BlockBean;
+import com.nexusteam.internal.beans.BlockCollectionBean;
+import com.nexusteam.internal.beans.ComponentBean;
+import com.nexusteam.internal.beans.HistoryBlockBean;
+import com.nexusteam.internal.beans.MoreBlockCollectionBean;
+import com.nexusteam.internal.beans.ProjectFileBean;
+import com.nexusteam.internal.beans.ProjectResourceBean;
+import com.nexusteam.internal.beans.ViewBean;
+import com.nexusteam.internal.editor.component.ComponentAddActivity;
+import com.nexusteam.internal.editor.logic.LogicTopMenu;
+import com.nexusteam.internal.editor.logic.PaletteBlock;
+import com.nexusteam.internal.editor.logic.PaletteSelector;
+import com.nexusteam.internal.editor.makeblock.MakeBlockActivity;
+import com.nexusteam.blacklogics.development.Complex;
+
+import com.nexusteam.internal.editor.view.ViewDummy;
+import com.nexusteam.internal.editor.view.ViewLogicEditor;
+import com.nexusteam.internal.lib.base.BaseAppCompatActivity;
+
+import com.nexusteam.internal.editor.blockparser.CodeToBlockDialog;
+import com.nexusteam.internal.editor.blockparser.CodeToBlockManager;
+import com.nexusteam.internal.beans.BlockBean;
+import java.util.List;
+
+//import com.bumptech.glide.DrawableRequestBuilder;
+//import com.bumptech.glide.DrawableTypeRequest;
+import com.bumptech.glide.Glide;
+import com.bumptech.glide.RequestManager;
+//import com.fasterxml.jackson.core.util.MinimalPrettyPrinter;
+
+import java.util.Map;
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.DataInputStream;
+import java.io.ByteArrayInputStream;
+import java.io.StringReader;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Arrays;
+import java.util.HashMap;
+import java.util.HashSet;
+import java.io.BufferedReader;
+import java.io.FileReader;
+import java.io.IOException;
+
+import org.json.JSONArray;
+import org.json.JSONObject;
+import org.json.JSONException;
+import java.util.Iterator;
+
+/**
+ * LogicEditorPalette
+ * Palette block builders: built-in blocks, event specific blocks, Recycler/extra widget blocks, Sk/Swp blocks, custom blocks, variable/list palette fillers.
+ * Part of the split of the original LogicEditorActivity (chain: LogicEditorBase -> LogicEditorListeners -> LogicEditorViewSelector -> LogicEditorPalette -> LogicEditorDialogs -> LogicEditorHelpers -> LogicEditorCodeToBlock -> LogicEditorBlockCallbacks -> LogicEditorTouchHandler -> LogicEditorActivity).
+ */
+public abstract class LogicEditorPalette extends LogicEditorViewSelector {
+	/** Built-in palette block with full spec (sockets) — same path as custom blocks. */
+	public  void addBuiltInBlock(String spec, String type, String opcode) {
+		try {
+			fo block = this.c.a(spec, type, opcode);
+			if (block != null) {
+				block.setTag(opcode);
+				block.setClickable(true);
+				block.setOnTouchListener(owner());
+			}
+		} catch (Exception e) {
+			Log.e("BUILT_IN_BLOCK", "Failed: " + opcode + " — " + e.getMessage());
+		}
+	}
+
+	/** RecyclerView + extra list/widget built-in blocks (palette only uses this; codegen in hb). */
+	
+	
+	/** Current editor event Imports hai? */
+	public  boolean isImportsEvent() {
+		if (this.h != null && (this.h.equals("Imports") || this.h.contains("Imports"))) return true;
+		if (this.type != null && this.type.equals("Imports")) return true;
+		return false;
+	}
+
+	/** Event name normalize (placeholder strip) */
+	public  String getCurrentEventName() {
+		if (this.type != null && this.type.length() > 0) {
+			// type often pure event name
+			if (!this.type.contains("%") && !this.type.contains(" ")) return this.type;
+		}
+		if (this.h != null && this.h.length() > 0) {
+			String e = this.h;
+			// "onCustomListBind %d.position" → onCustomListBind
+			int sp = e.indexOf(' ');
+			if (sp > 0) e = e.substring(0, sp);
+			return e;
+		}
+		return "";
+	}
+
+	/**
+* Event-specific special blocks — sirf us event ke editor me.
+* Sketchware Pro style: Menu blocks only on onCreateOptionsMenu, etc.
+*/	
+	public  void addEventSpecificBlocks() {
+		String event = getCurrentEventName();
+		if (event == null) event = "";
+		
+		// ── Imports ──
+		if (isImportsEvent() || "Imports".equals(event)) {
+			this.a("Imports", 0xFF5D4037);
+			this.b(" ", "importStatement");
+			this.b(" ", "addSourceDirectly");
+			return;
+		}
+		
+		// ── Options Menu ──
+		if ("onCreateOptionsMenu".equals(event)) {
+			this.a("Menu", 0xFF1565C0);
+			this.b(" ", "menuInflate");
+			this.b(" ", "menuAdd");
+			this.b(" ", "menuAddIcon");
+			this.b("c", "menuAddSubMenu");
+			this.b(" ", "subMenuAdd");
+			this.a("Menu Item", 0xFF1565C0);
+			this.b(" ", "menuItemSetVisible");
+			this.b(" ", "menuItemSetEnabled");
+			this.b("m", "menuFindItem");
+			return;
+		}
+		if ("onOptionsItemSelected".equals(event) || "onPrepareOptionsMenu".equals(event)) {
+			this.a("Menu Item", 0xFF1565C0);
+			this.b("m", "menuFindItem");
+			this.b("d", "menuItemGetItemId");
+			this.b("s", "menuItemGetTitle");
+			this.b(" ", "menuItemSetVisible");
+			this.b(" ", "menuItemSetEnabled");
+			return;
+		}
+		if ("onCreateContextMenu".equals(event)) {
+			this.a("Context Menu", 0xFF1565C0);
+			this.b(" ", "contextMenuAdd");
+			this.b(" ", "menuItemSetVisible");
+			return;
+		}
+		if ("onContextItemSelected".equals(event)) {
+			this.a("Menu Item", 0xFF1565C0);
+			this.b("d", "menuItemGetItemId");
+			this.b("s", "menuItemGetTitle");
+			return;
+		}
+		
+		// ── Activity result ──
+		if ("onActivityResult".equals(event)) {
+			this.a("Activity Result", 0xFFE65100);
+			this.b("d", "activityResultGetRequestCode");
+			this.b("d", "activityResultGetResultCode");
+			this.b("m", "activityResultGetIntent");
+			return;
+		}
+		
+		// ── Custom list bind ──
+		if ("onCustomListBind".equals(event) || "onBindCustomView".equals(event)
+		|| (this.h != null && (this.h.contains("onCustomListBind") || this.h.contains("onBindCustomView")))) {
+			this.a("List item", 0xFF1565C0);
+			this.b("d", "listBindGetPosition");
+			this.b("m", "listBindGetData");
+			return;
+		}
+		
+		// ── TabLayout events ──
+		if ("onTabSelected".equals(event) || "onTabUnselected".equals(event) || "onTabReselected".equals(event)
+				|| (this.h != null && (this.h.contains("onTabSelected") || this.h.contains("onTabUnselected") || this.h.contains("onTabReselected")))) {
+			this.a("Tab event", 0xFF37474F);
+			this.b("d", "listBindGetPosition"); // generates _position (from Tab.getPosition())
+			this.b("d", "tabEventGetPosition");
+			return;
+		}
+
+		// ── List / Spinner / Recycler item events ──
+		if ("onItemClicked".equals(event) || "onItemClick".equals(event) || "onItemLongClicked".equals(event)
+				|| "onItemLongClick".equals(event) || "onItemSelected".equals(event)
+				|| (this.h != null && (this.h.contains("onItemClicked") || this.h.contains("onItemSelected") || this.h.contains("onItemLongClicked")))) {
+			this.a("Item event", 0xFF1565C0);
+			this.b("d", "listBindGetPosition");
+			this.b("d", "tabEventGetPosition");
+			return;
+		}
+
+		// ── Checked change ──
+		if ("onCheckedChange".equals(event) || "onCheckedChanged".equals(event)
+				|| (this.h != null && this.h.contains("onCheckedChange"))) {
+			this.a("Check event", 0xFF2E7D32);
+			this.b("b", "eventGetIsChecked");
+			return;
+		}
+
+		// ── Page selected (ViewPager) ──
+		if ("onPageSelected".equals(event) || "onPageScrolled".equals(event) || "onPageScrollStateChanged".equals(event)
+				|| (this.h != null && (this.h.contains("onPageSelected") || this.h.contains("onPageScrolled")))) {
+			this.a("Page event", 0xFF37474F);
+			this.b("d", "listBindGetPosition");
+			this.b("d", "tabEventGetPosition");
+			return;
+		}
+
+		// ── Navigation item ──
+		if ("onNavigationItemSelected".equals(event)
+				|| (this.h != null && this.h.contains("onNavigationItemSelected"))) {
+			this.a("Nav event", 0xFF1565C0);
+			this.b("d", "eventGetItemId");
+			return;
+		}
+
+		// ── SeekBar / Slider progress ──
+		if ("onProgressChanged".equals(event) || "onStartTrackingTouch".equals(event) || "onStopTrackingTouch".equals(event)
+				|| (this.h != null && this.h.contains("onProgressChanged"))) {
+			this.a("Progress event", 0xFF6A1B9A);
+			this.b("d", "eventGetProgress");
+			return;
+		}
+
+		// ── Text changed ──
+		if ("onTextChanged".equals(event) || "beforeTextChanged".equals(event) || "afterTextChanged".equals(event)
+				|| (this.h != null && this.h.contains("onTextChanged"))) {
+			this.a("Text event", 0xFF00838F);
+			this.b("s", "eventGetCharSeq");
+			return;
+		}
+
+		// ── SearchView ──
+		if ("onQueryTextSubmit".equals(event) || "onQueryTextChange".equals(event)
+				|| (this.h != null && (this.h.contains("onQueryTextSubmit") || this.h.contains("onQueryTextChange")))) {
+			this.a("Search event", 0xFF00838F);
+			this.b("s", "eventGetQuery");
+			return;
+		}
+
+		// ── RatingBar ──
+		if ("onRatingChanged".equals(event) || (this.h != null && this.h.contains("onRatingChanged"))) {
+			this.a("Rating event", 0xFFF9A825);
+			this.b("d", "eventGetRating");
+			return;
+		}
+
+		// ── Date / Time ──
+		if ("onDateChange".equals(event) || "onTimeChanged".equals(event)
+				|| (this.h != null && (this.h.contains("onDateChange") || this.h.contains("onTimeChanged")))) {
+			this.a("Picker event", 0xFF5D4037);
+			this.b("d", "eventGetYear");
+			this.b("d", "eventGetMonth");
+			this.b("d", "eventGetDay");
+			this.b("d", "eventGetHour");
+			this.b("d", "eventGetMinute");
+			return;
+		}
+
+		// ── FragmentAdapter events (getItem / getPageTitle / getCount) ──
+		// Also aliases used in some builds: onFragmentAdded, onTabAdded
+		boolean isFaGetItem = "getItem".equals(event) || "onFragmentAdded".equals(event)
+		|| (this.h != null && (this.h.contains("getItem") || this.h.contains("onFragmentAdded")));
+		boolean isFaGetTitle = "getPageTitle".equals(event) || "onTabAdded".equals(event)
+		|| (this.h != null && (this.h.contains("getPageTitle") || this.h.contains("onTabAdded")));
+		boolean isFaGetCount = "getCount".equals(event)
+		|| (this.h != null && this.h.contains("getCount") && !this.h.contains("getItemCount"));
+		
+		if (isFaGetItem || isFaGetTitle || isFaGetCount) {
+			this.a("Fragment & TabLayout", 0xFF1565C0);
+			if (isFaGetItem) {
+				// return Fragment (selector / context)
+				this.b(" ", "faReturnFragment");
+			}
+			if (isFaGetTitle) {
+				this.b(" ", "faReturnTitle");
+			}
+			if (isFaGetCount) {
+				this.b("d", "faReturnCount");
+			}
+			return;
+		}
+	}
+
+	public  void addRecyclerAndExtraWidgetBlocks() {
+		// Only emit a group when at least one matching view type exists in the layout.
+		// Prevents spam of BlackLogics / Material blocks when the widget is not present.
+
+		if (hasAnyViewType("RecyclerView")) {
+			this.a("RecyclerView", 0xFF1565C0);
+			this.b(" ", "recyclerSetLayoutManagerLinear");
+			this.b(" ", "recyclerSetLayoutManagerGrid");
+			this.b(" ", "recyclerSetHasFixedSize");
+			this.b(" ", "recyclerSetCustomViewData");
+			this.b(" ", "recyclerNotifyDataSetChanged");
+			this.b(" ", "recyclerNotifyItemInserted");
+			this.b(" ", "recyclerNotifyItemRemoved");
+			this.b(" ", "recyclerNotifyItemChanged");
+			this.b(" ", "recyclerScrollToPosition");
+			this.b(" ", "recyclerSmoothScrollToPosition");
+		}
+
+		if (hasAnyViewType("ListView", "GridView", "ExpandableListView")) {
+			this.a("ListView / Grid / Expandable", 0xFF1565C0);
+			this.b(" ", "listSetSelection");
+			if (hasAnyViewType("GridView")) {
+				this.b(" ", "gridSetNumColumns");
+				this.b(" ", "gridSetCustomViewData");
+				this.b(" ", "gridSetHorizontalSpacing");
+				this.b(" ", "gridSetVerticalSpacing");
+				this.b(" ", "gridSetColumnWidth");
+				this.b(" ", "gridSetStretchMode");
+			}
+			if (hasAnyViewType("ExpandableListView")) {
+				this.b(" ", "expandableExpandGroup");
+				this.b(" ", "expandableCollapseGroup");
+			}
+		}
+
+		if (hasAnyViewType("ViewPager", "ViewPager2")) {
+			this.a("ViewPager", 0xFF37474F);
+			if (hasAnyViewType("ViewPager")) {
+				this.b(" ", "viewPagerSetCurrentItem");
+				this.b("d", "viewPagerGetCurrentItem");
+				this.b(" ", "viewPagerSetAdapter");
+				this.b(" ", "viewPagerNotifyDataSetChanged");
+			}
+			if (hasAnyViewType("ViewPager2")) {
+				this.b(" ", "viewPager2SetCurrentItem");
+				this.b("d", "viewPager2GetCurrentItem");
+				this.b(" ", "viewPager2SetUserInputEnabled");
+				this.b(" ", "viewPager2SetAdapter");
+				this.b(" ", "viewPager2NotifyDataSetChanged");
+			}
+		}
+
+		if (hasAnyViewType("TabLayout")) {
+			this.a("TabLayout", 0xFF37474F);
+			this.b(" ", "tabLayoutSetupWithViewPager");
+			this.b(" ", "tabLayoutAddTab");
+			this.b("d", "tabLayoutGetSelected");
+			this.b(" ", "tabLayoutRemoveAllTabs");
+			this.b(" ", "tabLayoutSelectTab");
+			this.b(" ", "setSelectedTabIndicatorColor");
+			this.b(" ", "setSelectedTabIndicatorHeight");
+			this.b(" ", "setTabTextColors");
+			this.b(" ", "setTabRippleColor");
+		}
+
+		if (hasAnyViewType("CardView", "MaterialCardView")) {
+			this.a("CardView / MaterialCard", 0xFF4527A0);
+			if (hasAnyViewType("CardView")) {
+				this.b(" ", "cardViewSetRadius");
+				this.b(" ", "cardViewSetCardElevation");
+				this.b(" ", "cardViewSetCardBackgroundColor");
+			}
+			if (hasAnyViewType("MaterialCardView")) {
+				this.b(" ", "materialCardSetRadius");
+				this.b(" ", "materialCardSetElevation");
+				this.b(" ", "materialCardSetBackgroundColor");
+			}
+			this.b(" ", "setCardRadius");
+			this.b(" ", "setCardElevation");
+			this.b(" ", "setCardBackgroundColor");
+			this.b(" ", "setUseCompatPadding");
+			this.b(" ", "setPreventCornerOverlap");
+		}
+
+		if (hasAnyViewType("Switch", "SwitchMaterial", "SwitchCompat",
+				"CheckBox", "MaterialCheckBox", "RadioButton", "RadioGroup", "ToggleButton")) {
+			this.a("CompoundButton", 0xFF2E7D32);
+			if (hasAnyViewType("Switch", "SwitchCompat")) {
+				this.b(" ", "switchSetChecked");
+				this.b("b", "switchGetChecked");
+			}
+			if (hasAnyViewType("CheckBox", "MaterialCheckBox")) {
+				this.b(" ", "checkBoxSetChecked");
+				this.b("b", "checkBoxGetChecked");
+			}
+			if (hasAnyViewType("RadioButton")) {
+				this.b(" ", "radioButtonSetChecked");
+				this.b("b", "radioButtonGetChecked");
+			}
+			if (hasAnyViewType("ToggleButton")) {
+				this.b(" ", "toggleButtonSetChecked");
+				this.b("b", "toggleButtonGetChecked");
+			}
+			if (hasAnyViewType("SwitchMaterial")) {
+				this.b(" ", "materialSwitchSetChecked");
+				this.b("b", "materialSwitchGetChecked");
+			}
+		}
+
+		if (hasAnyViewType("ProgressBar", "SeekBar", "RatingBar", "Slider", "MaterialSlider")) {
+			this.a("Progress / Seek / Rating / Slider", 0xFF2E7D32);
+			if (hasAnyViewType("ProgressBar")) {
+				this.b(" ", "progressBarSetProgress");
+				this.b("d", "progressBarGetProgress");
+				this.b(" ", "progressBarSetMax");
+				this.b(" ", "progressBarSetIndeterminate");
+			}
+			if (hasAnyViewType("SeekBar")) {
+				this.b(" ", "seekBarSetProgress");
+				this.b("d", "seekBarGetProgress");
+				this.b(" ", "seekBarSetMax");
+			}
+			if (hasAnyViewType("RatingBar")) {
+				this.b(" ", "ratingBarSetRating");
+				this.b("d", "ratingBarGetRating");
+				this.b(" ", "ratingBarSetNumStars");
+				this.b(" ", "ratingBarSetIsIndicator");
+				this.b(" ", "setStepSize");
+			}
+		}
+
+		if (hasAnyViewType("WebView", "WebView2")) {
+			this.a("WebView", 0xFF2E7D32);
+			this.b(" ", "webViewLoadData");
+			this.b(" ", "webViewEvaluateJavascript");
+			this.b("d", "webviewGetProgress");
+		}
+
+		if (hasAnyViewType("VideoView")) {
+			this.a("VideoView", 0xFF6A1B9A);
+			this.b(" ", "videoViewSetPath");
+			this.b(" ", "videoviewSetVideoUri");
+			this.b(" ", "videoViewStart");
+			this.b(" ", "videoViewPause");
+			this.b(" ", "videoViewStop");
+			this.b(" ", "videoViewSeekTo");
+			this.b("b", "videoViewIsPlaying");
+			this.b("d", "videoViewGetDuration");
+			this.b("d", "videoViewGetCurrentPosition");
+		}
+
+		if (hasAnyViewType("SearchView")) {
+			this.a("SearchView", 0xFF00838F);
+			this.b(" ", "searchViewSetQuery");
+			this.b("s", "searchViewGetQuery");
+			this.b(" ", "searchViewSetIconified");
+		}
+
+		if (hasAnyViewType("Chip", "ChipGroup")) {
+			this.a("Chip / ChipGroup", 0xFF4527A0);
+			if (hasAnyViewType("Chip")) {
+				this.b(" ", "chipSetText");
+				this.b("s", "chipGetText");
+				this.b(" ", "chipSetCheckable");
+				this.b(" ", "chipSetChecked");
+				this.b("b", "chipIsChecked");
+			}
+			if (hasAnyViewType("ChipGroup")) {
+				this.b(" ", "chipGroupSetSingleSelection");
+				this.b(" ", "chipGroupClearCheck");
+				this.b("d", "chipGroupGetCheckedChipId");
+			}
+		}
+
+		if (hasAnyViewType("TextInputLayout")) {
+			this.a("TextInputLayout", 0xFF4527A0);
+			this.b(" ", "textInputLayoutSetHint");
+			this.b(" ", "textInputLayoutSetError");
+			this.b(" ", "textInputLayoutSetErrorEnabled");
+			this.b(" ", "textInputLayoutSetHelperText");
+			this.b("m", "textInputLayoutGetEditText");
+			this.b(" ", "tilSetError");
+			this.b(" ", "tilSetErrorEnabled");
+			this.b(" ", "tilSetCounterEnabled");
+			this.b(" ", "tilSetCounterMaxLength");
+			this.b("d", "tilGetCounterMaxLength");
+			this.b(" ", "tilSetBoxBgColor");
+			this.b(" ", "tilSetBoxStrokeColor");
+			this.b(" ", "tilSetBoxBgMode");
+			this.b(" ", "tilSetBoxCornerRadii");
+		}
+
+		if (hasAnyViewType("FloatingActionButton", "BottomNavigationView", "SwipeRefreshLayout")) {
+			this.a("FAB / BottomNav / SwipeRefresh", 0xFF2E7D32);
+			if (hasAnyViewType("FloatingActionButton")) {
+				this.b(" ", "fabIcon");
+				this.b(" ", "fabSize");
+				this.b(" ", "fabVisibility");
+			}
+			if (hasAnyViewType("BottomNavigationView")) {
+				this.b(" ", "bottomNavSetSelectedItemId");
+				this.b("d", "bottomNavGetSelectedItemId");
+				this.b(" ", "bottomMenuAddItem");
+			}
+			if (hasAnyViewType("SwipeRefreshLayout")) {
+				this.b(" ", "onSwipeRefreshLayout");
+				this.b(" ", "setRefreshing");
+			}
+		}
+
+		if (hasAnyViewType("NestedScrollView", "CollapsingToolbarLayout")) {
+			this.a("NestedScroll / CollapsingToolbar", 0xFF1565C0);
+			if (hasAnyViewType("NestedScrollView")) {
+				this.b(" ", "nestedScrollScrollTo");
+				this.b(" ", "nestedScrollSmoothScrollTo");
+			}
+			if (hasAnyViewType("CollapsingToolbarLayout")) {
+				this.b(" ", "collapsingToolbarSetTitle");
+				this.b(" ", "collapsingToolbarSetExpanded");
+				this.b(" ", "collapsingToolbarSetContentScrimColor");
+			}
+		}
+
+		if (hasAnyViewType("YouTubePlayerView")) {
+			this.a("YouTube Player", 0xFFC62828);
+			this.b(" ", "YTPVLifecycle");
+			this.b(" ", "YTPVSetListener");
+		}
+
+		if (hasAnyViewType("MaterialButton", "SignInButton")) {
+			this.a("Material Button / SignIn", 0xFF4527A0);
+			if (hasAnyViewType("MaterialButton")) {
+				this.b(" ", "materialButtonSetText");
+				this.b("s", "materialButtonGetText");
+				this.b(" ", "materialButtonSetIcon");
+				this.b(" ", "materialButtonSetEnabled");
+			}
+			if (hasAnyViewType("SignInButton")) {
+				this.b(" ", "signInButtonSetSize");
+				this.b(" ", "signInButtonSetColorScheme");
+			}
+		}
+
+		if (hasAnyViewType("LottieAnimationView")) {
+			this.a("Lottie", 0xFF6A1B9A);
+			this.b(" ", "lottieSetAnimation");
+			this.b(" ", "lottiePlayAnimation");
+			this.b(" ", "lottiePauseAnimation");
+			this.b(" ", "lottieCancelAnimation");
+			this.b(" ", "lottieSetRepeatCount");
+			this.b(" ", "lottieSetSpeed");
+		}
+	}
+
+	/**
+	 * Sketchware-style type name for a ViewBean palette block.
+	 * Primary: ViewBean.getViewTypeName(type)
+	 * Fallback: bean.name simple class, then "View"
+	 * NO ViewParser.
+	 */
+	private String resolveViewTypeName(ViewBean vb) {
+		if (vb == null) return "View";
+		String typeName = null;
+		try {
+			typeName = ViewBean.getViewTypeName(vb.type);
+		} catch (Throwable ignore) {}
+		if (typeName == null || typeName.length() == 0) {
+			if (vb.name != null && vb.name.length() > 0) {
+				String nm = vb.name;
+				if (nm.contains(".")) nm = nm.substring(nm.lastIndexOf('.') + 1);
+				typeName = nm;
+			}
+		}
+		if (typeName == null || typeName.length() == 0) typeName = "View";
+		return typeName;
+	}
+
+	public  void k() {
+		ArrayList var5 = ma.a(this.f).e(this.getJavaName());
+		Iterator var6 = var5.iterator();
+		int var4 = 0;
+		int var3 = 0;
+		int var2 = 0;
+		int var1 = 0;
+		
+		while(var6.hasNext()) {
+			Pair var8 = (Pair)var6.next();
+			View var7;
+			if ((Integer)var8.first == 0) {
+				var7 = this.a((String)var8.second, "b", "getVar");
+				var7.setTag(var8.second);
+				++var4;
+			} else if ((Integer)var8.first == 1) {
+				var7 = this.a((String)var8.second, "d", "getVar");
+				var7.setTag(var8.second);
+				++var3;
+			} else if ((Integer)var8.first == 2) {
+				var7 = this.a((String)var8.second, "s", "getVar");
+				var7.setTag(var8.second);
+				++var2;
+			} else if ((Integer)var8.first == 3) {
+				var7 = this.a((String)var8.second, "a", et.b((Integer)var8.first), "getVar");
+				var7.setTag(var8.second);
+				++var1;
+			}
+		}
+		
+		if (var4 > 0) {
+			this.b(" ", "setVarBoolean");
+		}
+		
+		if (var3 > 0) {
+			this.b(" ", "setVarInt");
+			this.b(" ", "increaseInt");
+			this.b(" ", "decreaseInt");
+		}
+		
+		if (var2 > 0) {
+			this.b(" ", "setVarString");
+		}
+		
+		if (var1 > 0) {
+			this.b(" ", "mapCreateNew");
+			this.b(" ", "mapPut");
+			this.b("s", "mapGet");
+			this.b("b", "mapContainKey");
+			this.b(" ", "mapRemoveKey");
+			this.b("d", "mapSize");
+			this.b(" ", "mapClear");
+			this.b("b", "mapIsEmpty");
+			this.b(" ", "mapGetAllKeys");
+		}
+		
+		// ============================================================
+		// Views palette — Sketchware-style (ma/lw ViewBean only)
+		// Same as LogicEditorActivity.k():
+		//   a(id, "v", ViewBean.getViewTypeName(type), "getVar").setTag(id)
+		// No ViewParser. Save/load path = ma.a(scId).a(xmlName)
+		// ============================================================
+		View var11;
+		ViewBean var14;
+
+		if (isCustomListBindEvent()) {
+			// onCustomListBind / onBindCustomView → item-layout widgets only
+			String customViewName = resolveCustomViewLayoutName();
+			this.a("Views", -11184811);
+
+			ArrayList<ViewBean> itemBeans = loadCustomViewItemBeans(customViewName);
+			if (itemBeans != null) {
+				for (int vi = 0; vi < itemBeans.size(); vi++) {
+					var14 = itemBeans.get(vi);
+					if (var14 == null || var14.id == null || var14.id.length() == 0) continue;
+					String typeName = resolveViewTypeName(var14);
+					var11 = this.a(var14.id, "v", typeName, "getVar");
+					var11.setTag(var14.id);
+				}
+			}
+		} else {
+			// Normal activity / widget event → this activity's widgets only
+			this.a("Views", -11184811);
+
+			ArrayList<ViewBean> activityBeans = loadActivityViewBeans();
+			if (activityBeans != null) {
+				for (int vi = 0; vi < activityBeans.size(); vi++) {
+					var14 = activityBeans.get(vi);
+					if (var14 == null || var14.id == null || var14.id.length() == 0) continue;
+					String typeName = resolveViewTypeName(var14);
+					var11 = this.a(var14.id, "v", typeName, "getVar");
+					var11.setTag(var14.id);
+				}
+			}
+
+			try {
+				if (this.m != null) {
+					this.m.hasActivityOption(8);
+					this.m.hasActivityOption(4);
+				}
+			} catch (Throwable ignore) {}
+		}
+		
+		this.a("Components", -11184811);
+
+		// SK-only: components from lw.k(javaName) — no BlockStorage
+		ArrayList<ComponentBean> defaultComps = ma.a(this.f).k(this.getJavaName());
+		if (defaultComps == null) defaultComps = new ArrayList<ComponentBean>();
+
+		for (int i = 0; i < defaultComps.size(); i++) {
+			ComponentBean comp = defaultComps.get(i);
+			String dispType = ComponentBean.getComponentTypeName(comp.type);
+			if (dispType == null || dispType.isEmpty()) {
+				dispType = (comp.typeName != null && !comp.typeName.isEmpty())
+					? comp.typeName
+					: ("CustomComponent_" + comp.type);
+			}
+			View componentView = this.a(
+				comp.componentId,
+				"p",
+				dispType,
+				"getVar"
+			);
+			componentView.setTag(comp.componentId);
+		}
+	}
+
+	public  void k(String var1) {
+		if (this.ah == null) {
+			this.ah = new ArrayList();
+		}
+		
+		Iterator var4 = ma.c(this.f).n().iterator();
+		
+		while(var4.hasNext()) {
+			String var5 = (String)var4.next();
+			if (var5.equals(var1)) {
+				return;
+			}
+		}
+		
+		ProjectResourceBean var7 = em.f().b(var1);
+		if (var7 != null) {
+			boolean var3 = false;
+			Iterator var6 = this.ah.iterator();
+			
+			boolean var2;
+			while(true) {
+				var2 = var3;
+				if (!var6.hasNext()) {
+					break;
+				}
+				
+				ProjectResourceBean var8 = (ProjectResourceBean)var6.next();
+				if (var8.resName.equals(var1)) {
+					var2 = true;
+					break;
+				}
+			}
+			
+			if (!var2) {
+				this.ah.add(var7);
+			}
+			
+		}
+	}
+
+	public  void l() {
+		ArrayList var4 = ma.a(this.f).f(this.getJavaName());
+		if (var4 == null) var4 = new ArrayList();
+		java.util.HashSet shown = new java.util.HashSet();
+		Iterator var7 = var4.iterator();
+		int var3 = 0;
+		int var2 = 0;
+		int var1 = 0;
+		
+		while(var7.hasNext()) {
+			Pair var6 = (Pair)var7.next();
+			int lt = ((Integer)var6.first).intValue();
+			if (lt == 1) {
+				++var3;
+			} else if (lt == 2) {
+				++var2;
+			} else {
+				// 3 = List Map (and any unknown treated as map list)
+				++var1;
+			}
+			
+			View var5 = this.a((String)var6.second, "l", et.a((Integer)var6.first), "getVar");
+			var5.setTag(var6.second);
+			if (var6.second != null) shown.add(String.valueOf(var6.second));
+		}
+		
+		if (var3 > 0) {
+			this.b(" ", "addListInt");
+			this.b(" ", "insertListInt");
+			this.b("d", "getAtListInt");
+			this.b("d", "indexListInt");
+			this.b("b", "containListInt");
+		}
+		
+		if (var2 > 0) {
+			this.b(" ", "addListStr");
+			this.b(" ", "insertListStr");
+			this.b("s", "getAtListStr");
+			this.b("d", "indexListStr");
+			this.b("b", "containListStr");
+		}
+		
+		boolean bind = isCustomListBindEvent();
+		if (var1 > 0 || bind) {
+			this.b(" ", "addListMap");
+			this.b(" ", "insertListMap");
+			this.b(" ", "setListMap");
+			this.b("s", "getAtListMap");
+			this.b("b", "containListMap");
+			this.b(" ", "addMapToList");
+			this.b(" ", "insertMapToList");
+			this.b(" ", "getMapInList");
+			
+		}
+		
+		if (var3 > 0 || var2 > 0 || var1 > 0 || bind) {
+			this.b(" ", "deleteList");
+			this.b("d", "lengthList");
+			this.b(" ", "clearList");
+			this.b(" ", "sortList");
+		this.b(" ", "sortListnum");
+		this.b(" ", "sortListmap");
+		this.b(" ", "shuffleList");
+		this.b(" ", "swapInList");
+		}
+		
+	}
+
+	public  void l(String var1) {
+		if (this.ai == null) {
+			this.ai = new ArrayList();
+		}
+		
+		Iterator var5 = ma.c(this.f).o().iterator();
+		
+		while(var5.hasNext()) {
+			String var4 = (String)var5.next();
+			if (var4.equals(var1)) {
+				return;
+			}
+		}
+		
+		ProjectResourceBean var8 = ej.f().b(var1);
+		if (var8 != null) {
+			boolean var3 = false;
+			Iterator var7 = this.ai.iterator();
+			
+			boolean var2;
+			while(true) {
+				var2 = var3;
+				if (!var7.hasNext()) {
+					break;
+				}
+				
+				ProjectResourceBean var6 = (ProjectResourceBean)var7.next();
+				if (var6.resName.equals(var1)) {
+					var2 = true;
+					break;
+				}
+			}
+			
+			if (!var2) {
+				this.ai.add(var8);
+			}
+			
+		}
+	}
+
+	public  void m(String var1) {
+		if (ek.f().a(var1)) {
+			ProjectResourceBean var5 = ek.f().b(var1);
+			StringBuilder var2 = new StringBuilder();
+			var2.append(fe.w());
+			var2.append(File.separator);
+			var2.append("image");
+			var2.append(File.separator);
+			var2.append("data");
+			var2.append(File.separator);
+			var2.append(var5.resFullName);
+			String var6 = var2.toString();
+			StringBuilder var3 = new StringBuilder();
+			var3.append(fe.r());
+			var3.append(File.separator);
+			var3.append(this.f);
+			var3.append(File.separator);
+			var3.append(var5.resFullName);
+			String var7 = var3.toString();
+			
+			try {
+				this.H.a(var6, var7);
+				ma.c(this.f).f373a.add(var5);
+			} catch (Exception var4) {
+				var4.printStackTrace();
+			}
+			
+		}
+	}
+
+	public  void n(String var1) {
+		if (em.f().a(var1)) {
+			ProjectResourceBean var5 = em.f().b(var1);
+			StringBuilder var2 = new StringBuilder();
+			var2.append(fe.w());
+			var2.append(File.separator);
+			var2.append("sound");
+			var2.append(File.separator);
+			var2.append("data");
+			var2.append(File.separator);
+			var2.append(var5.resFullName);
+			String var6 = var2.toString();
+			StringBuilder var3 = new StringBuilder();
+			var3.append(fe.s());
+			var3.append(File.separator);
+			var3.append(this.f);
+			var3.append(File.separator);
+			var3.append(var5.resFullName);
+			String var7 = var3.toString();
+			
+			try {
+				this.H.a(var6, var7);
+				ma.c(this.f).b.add(var5);
+			} catch (Exception var4) {
+				var4.printStackTrace();
+			}
+			
+		}
+	}
+
+	public  void o(String var1) {
+		if (ej.f().a(var1)) {
+			ProjectResourceBean var5 = ej.f().b(var1);
+			StringBuilder var2 = new StringBuilder();
+			var2.append(fe.w());
+			var2.append(File.separator);
+			var2.append("font");
+			var2.append(File.separator);
+			var2.append("data");
+			var2.append(File.separator);
+			var2.append(var5.resFullName);
+			String var6 = var2.toString();
+			StringBuilder var3 = new StringBuilder();
+			var3.append(fe.t());
+			var3.append(File.separator);
+			var3.append(this.f);
+			var3.append(File.separator);
+			var3.append(var5.resFullName);
+			String var7 = var3.toString();
+			
+			try {
+				this.H.a(var6, var7);
+				ma.c(this.f).c.add(var5);
+			} catch (Exception var4) {
+				var4.printStackTrace();
+			}
+			
+		}
+	}
+
+	public  void r() {
+		ArrayList var1 = ma.a(this.f).h(this.getJavaName());
+		Iterator var2 = var1.iterator();
+		
+		while(var2.hasNext()) {
+			Pair var4 = (Pair)var2.next();
+			View var3 = this.a((String)var4.second, " ", "definedFunc");
+			var3.setTag(var4.second);
+		}
+		
+	}
+
+	public  void loadCustomBlocks(int paletteIndex, int defaultColor) {
+		try {
+			Log.d("CUSTOM_BLOCK", "Loading custom blocks...");
+			
+			BufferedReader br = new BufferedReader(new FileReader(BLOCK_PATH));
+			StringBuilder sb = new StringBuilder();
+			String line;
+			
+			while ((line = br.readLine()) != null) {
+				sb.append(line);
+			}
+			br.close();
+			
+			JSONArray arr = new JSONArray(sb.toString());
+			Log.d("CUSTOM_BLOCK", "Total blocks in JSON = " + arr.length());
+			
+			for (int i = 0; i < arr.length(); i++) {
+				JSONObject obj = arr.getJSONObject(i);
+				
+				String code = obj.getString("code");
+				String type = obj.getString("type");
+				String spec = obj.getString("spec");
+				String name = obj.getString("name");
+				int palette = obj.getInt("palette");
+				
+				Log.d("CUSTOM_BLOCK", "Block Found → name=" + name + " spec=" + spec);
+				
+				int color = defaultColor;
+				if (obj.has("color")) {
+					String c = obj.getString("color");
+					if (c.startsWith("#"))
+					color = Color.parseColor(c);
+					else
+					color = Integer.parseInt(c);
+				}
+				
+				if (palette == paletteIndex) {
+					Log.d("CUSTOM_BLOCK", "Palette matched → creating block");
+					
+					// Use PaletteBlock's a() method to create block
+					fm block = (fm) this.c.a(spec, type, code);
+					
+					// Set all important fields
+					block.setSpec(spec);
+					block.z = color;
+					block.w = type;
+					block.b = code;
+					
+					// CRITICAL: Use NEGATIVE ID to identify custom blocks
+					// This will be used in fq.c() to preserve data
+					int uniqueId = -2000 - i;  // Negative IDs for palette blocks
+					block.setTag(uniqueId);
+					
+					block.setClickable(true);
+					block.setOnTouchListener(owner());
+					
+					block.setBlockType(1);  // Palette block
+					
+					// Force refresh to create parameter blocks
+					block.b();  // This calls fm.b() which positions all children
+					
+					Log.d("CUSTOM_BLOCK", "Block created successfully → id=" + uniqueId + 
+					" opcode=" + block.b + " type=" + block.w + " spec=" + block.a +
+					" color=" + block.z);
+				}
+			}
+			
+			Log.d("CUSTOM_BLOCK", "Custom block loading finished");
+			
+		} catch (Exception e) {
+			Log.e("CUSTOM_BLOCK", "ERROR = " + e.toString());
+		}
+	}
+
+	// ===================== Sketchware Pro extra blocks (added) =====================
+	/** Typed block (a / l ...) with typeName, spec resolved exactly like b(type, opcode). */
+	public  View addTypedSwpBlock(String type, String typeName, String opcode) {
+		String spec = "";
+		try {
+			spec = StringResourceManager.a().a(this.getApplicationContext(), opcode);
+			if (spec == null) spec = "";
+		} catch (Throwable ignore) {}
+		if (spec.length() == 0) {
+			try {
+				if (kq.BL_PROFESSIONAL_LABELS.containsKey(opcode)) spec = kq.BL_PROFESSIONAL_LABELS.get(opcode);
+			} catch (Throwable ignore) {}
+		}
+		if (spec == null || spec.length() == 0) spec = opcode;
+		fo blk = this.c.a(spec, type, typeName, opcode);
+		if (blk != null) {
+			blk.setTag(opcode);
+			blk.setClickable(true);
+			blk.setOnTouchListener(owner());
+		}
+		return blk;
+	}
+
+	/** Variable palette (case 0): HashMap extra blocks */
+	public  void addNewSwpVariableBlocks() {
+		// SK-Pro spam blocks removed
+	}
+
+	/** List palette (case 1) */
+	public  void addNewSwpListBlocks() {
+		// SK-Pro spam blocks removed
+	}
+
+	/** Control palette (case 2) */
+	public  void addNewSwpControlBlocks() {
+		// SK-Pro spam blocks removed
+	}
+
+	/** Operator palette (case 3) */
+	public  void addNewSwpOperatorBlocks() {
+		// SK-Pro spam blocks removed
+	}
+
+	/** Math palette (case 4) */
+	public  void addNewSwpMathBlocks() {
+		// SK-Pro spam blocks removed
+	}
+
+	/** NEW SK blocks that belong to the View palette (case 6) */
+	public  void addNewSkViewBlocks() {
+		// View Extra — always useful when any view exists (we are already in View palette)
+		this.a("View Extra", 0xFF37474F);
+		this.b("d", "getWidth");
+		this.b("d", "getHeight");
+		this.b("b", "checkViewVisibility");
+		this.b(" ", "setElevation");
+		this.b(" ", "setGravity");
+		this.b(" ", "setTextSize");
+		this.b(" ", "setBgDrawable");
+		this.b(" ", "setGradientBackground");
+		this.b(" ", "setCornerRadiusView");
+		this.b(" ", "setStrokeView");
+		this.b(" ", "setRadiusAndStrokeView");
+		this.b(" ", "setColorFilterView");
+		this.b("m", "viewGetChildAt");
+		this.b(" ", "addView");
+		this.b(" ", "addViews");
+
+		// EditText extras only when EditText-family present
+		if (hasAnyViewType("EditText", "TextInputEditText", "AutoCompleteTextView", "MultiAutoCompleteTextView")) {
+			this.a("EditText Extra", 0xFF00897B);
+			this.b(" ", "EditTextSelectAll");
+			this.b(" ", "EditTextSetSelection");
+			this.b("d", "EdittextGetselectionStart");
+			this.b("d", "EdittextGetselectionEnd");
+			this.b(" ", "EditTextSetMaxLines");
+			this.b(" ", "EditTextLines");
+			this.b(" ", "EditTextSingleLine");
+			this.b(" ", "EditTextShowError");
+			this.b(" ", "EditTextdiableSuggestion");
+			if (hasAnyViewType("AutoCompleteTextView")) {
+				this.b(" ", "setThreshold");
+			}
+			if (hasAnyViewType("MultiAutoCompleteTextView")) {
+				this.b(" ", "setTokenizer");
+			}
+		}
+
+		// Image extras only when Image-family present
+		if (hasAnyViewType("ImageView", "CircleImageView", "ImageButton", "ShapeableImageView")) {
+			this.a("Image / CircleImage", 0xFF6A1B9A);
+			if (hasAnyViewType("CircleImageView")) {
+				this.b(" ", "circleImageSetImageResource");
+			}
+			if (hasAnyViewType("ImageButton")) {
+				this.b(" ", "imageButtonSetImageResource");
+			}
+			this.b(" ", "setImageCustomRes");
+		}
+	}
+
+	/** NEW SK blocks that belong to the File palette (case 5) — cleaned */
+	public  void addNewSkFileBlocks() {
+		this.a("Asset & File Extra", 0xFF5D4037);
+		this.b(" ", "fileutilcopydir");
+		this.b(" ", "renameFile");
+		this.b(" ", "imageCrop");
+	}
+
+	/** NEW SK blocks that belong to the Component palette (case 7) — only solid ones */
+	public  void addNewSkComponentBlocks() {
+	}
+
+		/** NEW SK blocks that belong to the More Block palette (case 8) */
+	public  void addNewSkMoreBlocks() {
+		this.a("Custom Toast / Snackbar", 0xFFE65100);
+		this.b(" ", "customToast");
+		this.b(" ", "customToastWithIcon");
+
+		this.a("Command Block", 0xFF00897B);
+		this.b("c", "CommandBlockJava");
+		this.b("c", "CommandBlockXML");
+		
+	}
+
+}

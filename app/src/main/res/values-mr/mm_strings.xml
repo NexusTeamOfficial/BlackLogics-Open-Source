@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="mm_section_theme">थीम</string>
+    <string name="mm_section_seed">सीड आणि पॅलेट</string>
+    <string name="mm_section_colors">रंग</string>
+    <string name="mm_section_styles">कस्टम स्टाइल्स</string>
+
+    <string name="mm_seed_color">सीड रंग</string>
+    <string name="mm_apply_seed">लागू करा आणि तयार करा</string>
+    <string name="mm_set_seed_only">फक्त सेट करा</string>
+    <string name="mm_generate_from_seed">सीडपासून पॅलेट तयार करा</string>
+    <string name="mm_generate_from_seed_hint">सीड रंगातून सर्व मटेरियल रोल्स पुन्हा तयार करते</string>
+    <string name="mm_random_seed">यादृच्छिक सीड</string>
+    <string name="mm_random_seed_hint">यादृच्छिक ठळक सीड निवडा आणि रंग पुन्हा तयार करा</string>
+    <string name="mm_random_seed_done">नवीन सीड %1$s</string>
+    <string name="mm_palette_generated">सीडपासून पॅलेट तयार झाले</string>
+
+    <string name="mm_enable">मटेरियल थीम सुरू करा</string>
+    <string name="mm_enable_hint">बंद असल्यास, ResourceManager जुने पेरेंट लॉजिक वापरते</string>
+
+    <string name="mm_family">मटेरियल फॅमिली</string>
+    <string name="mm_family_m3">मटेरियल 3</string>
+    <string name="mm_family_m2">मटेरियल 2</string>
+
+    <string name="mm_mode">स्वरूप</string>
+    <string name="mm_mode_daynight">दिवस / रात्र</string>
+    <string name="mm_mode_light">लाइट</string>
+    <string name="mm_mode_dark">डार्क</string>
+
+    <string name="mm_parent">पेरेंट थीम</string>
+    <string name="mm_dynamic">डायनॅमिक रंग (Android 12+)</string>
+    <string name="mm_dynamic_hint">वॉलपेपर पॅलेट वापरते; पेरेंट Theme.Material3.DynamicColors.* वर बदलते</string>
+
+    <string name="mm_reset_colors">रंग मटेरियल डीफॉल्टवर रीसेट करा</string>
+    <string name="mm_reset_colors_hint">अंगभूत M3 इंडिगो / पिंक पॅलेट पुन्हा आणते</string>
+    <string name="mm_colors_reset">रंग रीसेट झाले</string>
+
+    <string name="mm_add_color">रंग जोडा</string>
+    <string name="mm_add_color_hint">तयार होणाऱ्या colors.xml मध्ये वापरले जाणारे कस्टम टोकन</string>
+    <string name="mm_hint_hex">हेक्स रंग</string>
+    <string name="mm_helper_hex">उदा. #FF6750A4 किंवा #6750A4</string>
+    <string name="mm_hint_color_name">नाव</string>
+    <string name="mm_helper_color_name">उदा. colorPrimary किंवा SurfaceTint</string>
+    <string name="mm_error_color">नाव आणि हेक्स मूल्य प्रविष्ट करा</string>
+
+    <string name="mm_no_styles">अजून कोणतेही कस्टम स्टाइल नाहीत</string>
+    <string name="mm_add_style">स्टाइल जोडा</string>
+    <string name="mm_add_style_hint">styles.xml मध्ये लिहिले जाणारे अतिरिक्त &lt;style&gt; ब्लॉक्स</string>
+    <string name="mm_edit_style">स्टाइल संपादित करा</string>
+    <string name="mm_hint_style_name">स्टाइल नाव</string>
+    <string name="mm_helper_style_name">उदा. Widget.MyApp.Button</string>
+    <string name="mm_hint_style_parent">पेरेंट</string>
+    <string name="mm_helper_style_parent">उदा. Widget.Material3.Button</string>
+    <string name="mm_error_style">स्टाइल नाव आणि पेरेंट प्रविष्ट करा</string>
+
+    <string name="mm_save">जतन करा</string>
+    <string name="mm_saved">मटेरियल थीम जतन झाली</string>
+    <string name="mm_cancel">रद्द करा</string>
+    <string name="mm_delete">हटवा</string>
+    <string name="mm_add">जोडा</string>
+    <string name="mm_reset">रीसेट</string>
+    <string name="mm_discard">रद्द करा</string>
+    <string name="mm_discard_title">न जतन केलेले बदल</string>
+    <string name="mm_discard_msg">जाण्यापूर्वी जतन करायचे, की बदल रद्द करायचे?</string>
+    <string name="mm_reset_title">सर्व रीसेट करायचे?</string>
+    <string name="mm_reset_msg">थीम, रंग आणि कस्टम स्टाइल्स मटेरियल 3 डीफॉल्टवर पुनर्संचयित होतील.</string>
+
+    <string name="mm_cd_back">वर जा</string>
+</resources>

@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<resources>
+    <string name="mr_cd_back">मागे</string>
+    <string name="mr_cd_more">अधिक पर्याय</string>
+    <string name="mr_new_folder">नवीन फोल्डर</string>
+    <string name="mr_new_file">नवीन फाईल</string>
+    <string name="mr_cancel">रद्द कर</string>
+    <string name="mr_create">तयार करा</string>
+    <string name="mr_save">सेव्ह कर</string>
+    <string name="mr_error">एरर: %1$s</string>
+    <string name="mr_selected">%1$d निवडले</string>
+    <plurals name="mr_items">
+        <item quantity="one">%1$d आयटम</item>
+        <item quantity="other">%1$d आयटम्स</item>
+    </plurals>
+
+    <string name="mr_search">शोध</string>
+    <string name="mr_search_hint">रिसोर्सेस सर्च करा</string>
+    <string name="mr_import">फाईल्स इम्पोर्ट करा</string>
+    <string name="mr_sort_by">यानुसार क्रमवारी लावा</string>
+    <string name="mr_sort_name">नाव</string>
+    <string name="mr_sort_date">बदललेली तारीख</string>
+    <string name="mr_sort_size">आकार</string>
+    <string name="mr_sort_type">प्रकार</string>
+    <string name="mr_sort_desc">उतरता क्रम</string>
+    <string name="mr_folders_first">आधी फोल्डर्स</string>
+    <string name="mr_search_subfolders">सबफोल्डर्समध्ये शोधा</string>
+    <string name="mr_refresh">रिफ्रेश</string>
+    <string name="mr_select_all">समद निवड</string>
+    <string name="mr_copied">कॉपी केले</string>
+
+    <string name="mr_filter_all">समद</string>
+    <string name="mr_filter_images">इमेजेस</string>
+    <string name="mr_filter_xml">XML</string>
+    <string name="mr_filter_other">इतर</string>
+
+    <string name="mr_empty_root_title">कोणतेही रिसोर्स फोल्डर्स नाहीत</string>
+    <string name="mr_empty_root_msg">drawable, layout किंवा values सारखे फोल्डर तयार करा.</string>
+    <string name="mr_empty_title">हे फोल्डर रिकामे आहे</string>
+    <string name="mr_empty_msg">XML फाईल तयार करा किंवा इमेजेस आणि इतर फाईल्स इम्पोर्ट करा.</string>
+    <string name="mr_no_results_title">कोणतेही मॅनेस नाहीत</string>
+    <string name="mr_no_results_msg">वेगळा शोध किंवा फिल्टर वापरून पाहा.</string>
+    <string name="mr_clear_filters">फिल्टर्स क्लिअर करा</string>
+
+    <string name="mr_open">उघड</string>
+    <string name="mr_open_with">यासह उघड…</string>
+    <string name="mr_rename">नाव बदला</string>
+    <string name="mr_duplicate">डुप्लिकेट करा</string>
+    <string name="mr_move">इथे हलवा…</string>
+    <string name="mr_copy_ref">@reference कॉपी करा</string>
+    <string name="mr_copy_path">पाथ कॉपी करा</string>
+    <string name="mr_share">सामायिक करा</string>
+    <string name="mr_properties">प्रॉपर्टीज</string>
+    <string name="mr_delete">काढ</string>
+    <string name="mr_no_app">ही फाईल उघडण्यासाठी कोणतेही अ‍ॅप सापडले नाही</string>
+    <string name="mr_only_xml">येथे फक्त XML आणि इमेज फाईल्स उघडल्या जाऊ शकतात</string>
+
+    <string name="mr_create_folder_title">नवीन रिसोर्स फोल्डर</string>
+    <string name="mr_create_file_title">नवीन XML फाईल</string>
+    <string name="mr_template">टेम्प्लेट</string>
+    <string name="mr_name">फाईलचे नाव</string>
+    <string name="mr_folder_name">फोल्डरचे नाव</string>
+    <string name="mr_open_after">तयार केल्यानंतर एडिटरमध्ये उघड</string>
+    <string name="mr_tpl_empty">रिकामी XML</string>
+    <string name="mr_tpl_values">Values (रिसोर्सेस)</string>
+    <string name="mr_tpl_layout">Layout</string>
+    <string name="mr_tpl_shape">Shape drawable</string>
+    <string name="mr_tpl_selector">Selector</string>
+    <string name="mr_tpl_menu">Menu</string>
+    <string name="mr_tpl_anim">Animation set</string>
+    <string name="mr_err_empty">नाव टाका</string>
+    <string name="mr_err_file_name">फक्त लहान अक्षरे, अंक आणि _ वापरा (अंकाने सुरुवात नसावी)</string>
+    <string name="mr_err_folder_name">योग्य रिसोर्स फोल्डरचे नाव वापरा, उदा. drawable-xhdpi</string>
+    <string name="mr_err_exists">%1$s आधीच अस्तित्वात आहे</string>
+    <string name="mr_created">%1$s तयार केले</string>
+    <string name="mr_create_failed">%1$s तयार करता आले नाही</string>
+
+    <string name="mr_import_title">फाईल्स किंवा फोल्डर्स निवड</string>
+    <string name="mr_conflict_title">फाईल्स आधीच अस्तित्वात शेत</string>
+    <string name="mr_conflict_msg">या फोल्डरमध्ये %1$d आयटम आधीपासूनच अस्तित्वात शेत.</string>
+    <string name="mr_overwrite">ओव्हरराइट करा</string>
+    <string name="mr_skip_existing">अस्तित्वात असलेले सोडून द्या</string>
+    <string name="mr_imported">इम्पोर्ट केलेले %1$d आयटम</string>
+    <string name="mr_skipped">%1$d सोडून दिले</string>
+
+    <string name="mr_rename_title">नाव बदला</string>
+    <string name="mr_duplicate_title">डुप्लिकेट करा</string>
+    <string name="mr_renamed">%1$s असे नाव बदलले</string>
+    <string name="mr_duplicated">%1$s म्हणून डुप्लिकेट केले</string>
+
+    <string name="mr_delete_title">डिलीट करायचे आहे का?</string>
+    <string name="mr_delete_msg_file">%1$s डिलीट केले जाईल.</string>
+    <string name="mr_delete_msg_folder">%1$s आणि त्यातील समद काही डिलीट केले जाईल.</string>
+    <string name="mr_delete_msg_multi">%1$d आयटम्स डिलीट केले जातील.</string>
+    <string name="mr_deleted_n">%1$d आयटम(्स) डिलीट केले</string>
+    <string name="mr_delete_failed">%1$d आयटम(्स) डिलीट करता आले नाहीत</string>
+    <string name="mr_undo">अनडू करा</string>
+    <string name="mr_restored">रिस्टोअर केले</string>
+
+    <string name="mr_move_to">फोल्डरमध्ये हलवा</string>
+    <string name="mr_moved">हलवलेल्या %1$d फाईल</string>
+
+    <string name="mr_preview">पूर्वावलोकन</string>
+    <string name="mr_prop_name">नाव</string>
+    <string name="mr_prop_type">प्रकार</string>
+    <string name="mr_prop_path">मार्ग</string>
+    <string name="mr_prop_size">आकार</string>
+    <string name="mr_prop_modified">सुधारित</string>
+    <string name="mr_prop_dimensions">आकारमान</string>
+    <string name="mr_prop_root_tag">रूट एलिमेंट</string>
+    <string name="mr_prop_contents">आशय</string>
+    <string name="mr_prop_folder">फोल्डर</string>
+    <string name="mr_prop_image">इमेज</string>
+    <string name="mr_prop_xml">XML फाईल</string>
+    <string name="mr_prop_file">फाईल</string>
+    <string name="mr_prop_contents_value">%1$d फाईल्स, %2$d फोल्डर्स</string>
+</resources>

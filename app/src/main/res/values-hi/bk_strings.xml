@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hindi — bk_strings.xml -->
+<resources>
+    <!-- Backup / restore (.blb) -->
+    <string name="bk_backup">बैकअप</string>
+    <string name="bk_restore">बैकअप पुनर्स्थापित करें</string>
+    <string name="bk_restore_action">पुनर्स्थापित करें</string>
+    <string name="bk_restore_as_copy">कॉपी के रूप में पुनर्स्थापित करें</string>
+    <string name="bk_replace_existing">मौजूदा को बदलें</string>
+    <string name="bk_browse">ब्राउज़ करें…</string>
+    <string name="bk_created">बैकअप की तारीख</string>
+    <string name="bk_backing_up">%1$s का बैकअप बनाया जा रहा है…</string>
+    <string name="bk_restoring">%1$s पुनर्स्थापित किया जा रहा है…</string>
+    <string name="bk_importing">बैकअप पढ़ा जा रहा है…</string>
+    <string name="bk_backup_done_title">बैकअप बन गया</string>
+    <string name="bk_backup_done_msg">यहाँ सहेजा गया:\n%1$s\n\nआकार: %2$s</string>
+    <string name="bk_restored">पुनर्स्थापित: %1$s</string>
+    <string name="bk_no_backups">यहाँ कोई बैकअप नहीं मिला\n%1$s\n\n.blb या Sketchware .swb फ़ाइल चुनने के लिए ब्राउज़ करें पर टैप करें।</string>
+    <string name="bk_no_picker">इस डिवाइस पर कोई फ़ाइल पिकर उपलब्ध नहीं है</string>
+    <string name="bk_busy">एक और बैकअप कार्य अभी भी चल रहा है</string>
+    <string name="bk_exists_warn">इसी ID वाला प्रोजेक्ट पहले से मौजूद है। \"कॉपी के रूप में पुनर्स्थापित करें\" उसे रखता है, \"मौजूदा को बदलें\" पहले उसे हटा देता है।</string>
+</resources>

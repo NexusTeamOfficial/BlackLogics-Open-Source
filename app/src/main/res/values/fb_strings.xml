@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fb_cd_back">Back</string>
+    <string name="fb_cd_console">Open Firebase console</string>
+    <string name="fb_cd_app_icon">App icon</string>
+    <string name="fb_cd_selected">Selected</string>
+    <string name="fb_menu_help">Help</string>
+    <string name="fb_menu_settings">Settings</string>
+</resources>

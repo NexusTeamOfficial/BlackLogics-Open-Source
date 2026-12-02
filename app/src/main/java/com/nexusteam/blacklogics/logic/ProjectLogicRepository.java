@@ -700,7 +700,7 @@ public class ProjectLogicRepository {
 	String eventName) {
 		
 		Map<String, Object> result = new HashMap<String, Object>();
-		result.put("logic", "");
+		result.put("project_data", "");
 		result.put("extraData", "");
 		
 		Map<String, Object> all = loadAll();
@@ -724,7 +724,7 @@ public class ProjectLogicRepository {
 				if (ev instanceof Map) {
 					Map<String, String> events = (Map<String, String>) ev;
 					String logic = events.get(eventName);
-					result.put("logic", logic != null ? logic : "");
+					result.put("project_data", logic != null ? logic : "");
 				}
 				
 				break;

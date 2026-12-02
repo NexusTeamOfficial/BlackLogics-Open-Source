@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Material 3 style widget icon (24dp, 1.8dp rounded stroke) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?attr/colorOnSurface"
+    android:alpha="0.8">
+    <path
+        android:pathData="M4,16 C8,4 14,20 20,8"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"/>
+    <path
+        android:pathData="M18.5,8 A1.5,1.5 0 1 1 21.5,8 A1.5,1.5 0 1 1 18.5,8 Z"
+        android:fillColor="#FF000000"/>
+</vector>

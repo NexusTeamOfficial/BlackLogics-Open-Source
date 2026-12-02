@@ -16,12 +16,12 @@ import android.view.*;
 import android.view.View;
 import android.view.View.*;
 import android.view.animation.*;
-import android.webkit.*;
 import android.widget.*;
 import android.widget.HorizontalScrollView;
 import android.widget.LinearLayout;
 import android.widget.ScrollView;
 import android.widget.TextView;
+import androidx.activity.EdgeToEdge;
 import androidx.annotation.*;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.constraintlayout.solver.*;
@@ -29,7 +29,6 @@ import androidx.constraintlayout.widget.*;
 import androidx.core.*;
 import androidx.core.splashscreen.*;
 import androidx.customview.*;
-import androidx.draganddrop.*;
 import androidx.dynamicanimation.*;
 import androidx.fragment.app.DialogFragment;
 import androidx.fragment.app.Fragment;
@@ -38,14 +37,17 @@ import androidx.multidex.*;
 import com.airbnb.viewmodeladapter.*;
 import com.bumptech.glide.*;
 import com.bumptech.glide.gifdecoder.*;
+import com.developer.filepicker.*;
 import com.example.myapp.*;
 import com.github.angads25.filepicker.*;
 import com.google.android.flexbox.*;
 import com.google.android.gms.ads.MobileAds;
+import com.google.android.gms.auth.api.*;
 import com.google.android.material.*;
 import com.google.android.material.button.*;
 import com.google.android.material.card.*;
 import com.google.android.material.textfield.*;
+import com.google.firebase.auth.*;
 import com.google.gson.*;
 import com.googlecode.d2j.*;
 import com.larswerkman.holocolorpicker.*;
@@ -65,13 +67,10 @@ import java.util.regex.*;
 import org.antlr.v4.runtime.*;
 import org.benf.cfr.reader.*;
 import org.json.*;
+import q.rorbin.badgeview.*;
 import com.nexusteam.blacklogics.utils.BlackLogicsUtil;
 import com.nexusteam.blacklogics.utils.Helper;
 import com.nexusteam.blacklogics.block_manager.BlocksManagerActivity;
-import com.nexusteam.blacklogics.logic.editor.PaletteBlock;
-import com.nexusteam.blacklogics.logic.editor.BlockBase;
-import com.nexusteam.blacklogics.logic.editor.LayoutUtil;
-import com.nexusteam.blacklogics.logic.editor.Block;
 import android.widget.RelativeLayout.LayoutParams;
 import org.json.JSONArray;
 import org.json.JSONObject;
@@ -104,7 +103,10 @@ import com.nexusteam.blacklogics.file.BlockMaker;
 
 import android.text.Editable;
 import android.text.TextWatcher;
-import android.graphics.Color;
+import android.graphics.Color;
+
+import com.nexusteam.internal.ViewHelper;
+import com.nexusteam.internal.fm;
 
 public class BlocksManageCreatorActivity extends com.nexusteam.blacklogics.lib.base.LocaleBaseActivity {
 	
@@ -164,9 +166,11 @@ public class BlocksManageCreatorActivity extends com.nexusteam.blacklogics.lib.b
 	@Override
 	protected void onCreate(Bundle _savedInstanceState) {
 		super.onCreate(_savedInstanceState);
+		EdgeToEdge.enable(this);
 		setContentView(R.layout.blocks_manage_creator);
 		initialize(_savedInstanceState);
 		
+		// It is causing a noticeable decrease in performance! We recommend you do this in the Application instead here if you know how.
 		MobileAds.initialize(this);
 		
 		initializeLogic();
@@ -337,7 +341,7 @@ public class BlocksManageCreatorActivity extends com.nexusteam.blacklogics.lib.b
 	}
 	
 	private void initializeLogic() {
-		dip = LayoutUtil.getDip(this, 1.0f); 
+		dip = ViewHelper.a(this, 1.0f);
 		ImageView back = findViewById(R.id.ig_toolbar_back);
 		TextView title = findViewById(R.id.tx_toolbar_title);
 		ImageView loadFile = findViewById(R.id.ig_toolbar_load_file);
@@ -350,9 +354,7 @@ public class BlocksManageCreatorActivity extends com.nexusteam.blacklogics.lib.b
 		loadFile.setVisibility(View.GONE);
 		Helper.applyRippleToToolbarView(loadFile);
 		addParameters();
-		if (getIntent().hasExtra("index")) {
-			paletteId = getIntent().getStringExtra("index");
-		}
+		if (getIntent().hasExtra("index")) paletteId = getIntent().getStringExtra("index");
 		if (getIntent().hasExtra("isUpdateMode") && getIntent().getBooleanExtra("isUpdateMode", false)) {
 			isUpdateMode = true;
 			blockCode = getIntent().getStringExtra("blockCode");
@@ -504,18 +506,23 @@ public class BlocksManageCreatorActivity extends com.nexusteam.blacklogics.lib.b
 	public void _b() {
 	}
 	private void addBlockToPalette(RelativeLayout blockBuilder, String str, String str2, String str3, int i, Object... objArr) {
-		BlockBase addBlock = addBlock(blockBuilder, str, str2, str3, i, objArr);
-		addBlock.setClickable(false);
-		//	addBlock.setOnTouchListener(this);
+		fm addBlock = addBlock(blockBuilder, str, str2, str3, i, objArr);
+		if (addBlock != null) addBlock.setClickable(false);
 	}
 	
-	public BlockBase addBlock(RelativeLayout blockBuilder, String str, String str2, String str3, int i, Object... objArr) {
+	public fm addBlock(RelativeLayout blockBuilder, String str, String str2, String str3, int i, Object... objArr) {
 		View view = new View(this);
 		view.setLayoutParams(new RelativeLayout.LayoutParams(-1, (int) (8.0f * this.dip)));
 		blockBuilder.addView(view);
-		Block block = new Block(this, -1, str, str2, str3, new Object[]{Integer.valueOf(i), objArr});
+		String safeSpec = (str != null && str.length() > 0) ? str : " ";
+		String safeType = (str2 != null && str2.length() > 0) ? str2 : " ";
+		String safeOpcode = (str3 != null) ? str3 : "";
+		fm block = new fm(this, -1, safeSpec, safeType, "", safeOpcode);
 		if (i != 0xFF000000 && i != 0x30000000) {
-			block.setBlockColor(i);
+			try {
+				block.z = i;
+				block.isCustomBlock = true;
+			} catch (Throwable ignore) {}
 		}
 		block.setBlockType(1);
 		blockBuilder.addView(block);
@@ -583,11 +590,6 @@ public class BlocksManageCreatorActivity extends com.nexusteam.blacklogics.lib.b
 	}
 	
 	{
-		
-		
-		
-		
-		
 	}
 	
 	
@@ -621,8 +623,7 @@ public class BlocksManageCreatorActivity extends com.nexusteam.blacklogics.lib.b
 		ArrayList<Double> _result = new ArrayList<Double>();
 		SparseBooleanArray _arr = _list.getCheckedItemPositions();
 		for (int _iIdx = 0; _iIdx < _arr.size(); _iIdx++) {
-			if (_arr.valueAt(_iIdx))
-			_result.add((double)_arr.keyAt(_iIdx));
+			if (_arr.valueAt(_iIdx)) _result.add((double)_arr.keyAt(_iIdx));
 		}
 		return _result;
 	}

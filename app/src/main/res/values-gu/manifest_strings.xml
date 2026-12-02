@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<!-- titles -->
+	<string name="mf_permissions_title">પરવાનગીઓ</string>
+	<string name="mf_application_title">એપ્લિકેશન</string>
+	<string name="mf_activity_attrs_title">%1$s એટ્રિબ્યુટ્સ</string>
+	<string name="mf_source_code">મેનિફેસ્ટ સોર્સ જુઓ</string>
+
+	<!-- counts / summaries -->
+	<string name="mf_perm_count">%1$d પરવાનગીઓ</string>
+	<string name="mf_attr_count">%1$d એટ્રિબ્યુટ્સ</string>
+	<string name="mf_perm_summary">%1$d પરવાનગીઓ ઉમેરવામાં આવી</string>
+	<string name="mf_attr_summary">%1$d કસ્ટમ એટ્રિબ્યુટ્સ</string>
+	<string name="mf_act_attr_summary">%1$d એટ્રિબ્યુટ્સ</string>
+	<string name="mf_act_no_attrs">એટ્રિબ્યુટ્સ સંપાદિત કરવા માટે ટેપ કરો</string>
+	<string name="mf_act_summary">%1$d પ્રવૃત્તિઓ</string>
+
+	<!-- actions -->
+	<string name="mf_add_permission">પરવાનગી ઉમેરો</string>
+	<string name="mf_add_attribute">એટ્રિબ્યુટ ઉમેરો</string>
+	<string name="mf_add_activity">પ્રવૃત્તિ ઉમેરો</string>
+	<string name="mf_cancel">રદ કરો</string>
+	<string name="mf_save">સેવ કરો</string>
+	<string name="mf_add">ઉમેરો</string>
+	<string name="mf_delete">ડિલીટ કરો</string>
+	<string name="mf_undo">અનડૂ કરો</string>
+	<string name="mf_removed">%1$s દૂર કરેલ</string>
+	<string name="mf_save_failed">સેવ નિષ્ફળ: %1$s</string>
+
+	<!-- dialogs -->
+	<string name="mf_dialog_add_permission">પરવાનગી ઉમેરો</string>
+	<string name="mf_dialog_edit_permission">પરવાનગી સંપાદિત કરો</string>
+	<string name="mf_dialog_add_attr">એપ્લિકેશન એટ્રિબ્યુટ ઉમેરો</string>
+	<string name="mf_dialog_edit_attr">એપ્લિકેશન એટ્રિબ્યુટ સંપાદિત કરો</string>
+	<string name="mf_dialog_add_activity">પ્રવૃત્તિ ઉમેરો</string>
+	<string name="mf_hint_permission">પરવાનગી</string>
+	<string name="mf_hint_activity">પ્રવૃત્તિનું નામ</string>
+	<string name="mf_helper_permission">એક પસંદ કરો અથવા નામ ટાઇપ કરો (INTERNET અથવા સંપૂર્ણ નામ)</string>
+	<string name="mf_helper_activity">દા.ત. Second, SecondActivity અથવા .SecondActivity</string>
+	<string name="mf_error_permission">અમાન્ય પરવાનગીનું નામ</string>
+	<string name="mf_error_activity">માન્ય પ્રવૃત્તિનું નામ દાખલ કરો</string>
+	<string name="mf_error_duplicate">પહેલેથી ઉમેર્યું છે</string>
+	<string name="mf_error_attr_name">જગ્યા વિના નામ દાખલ કરો, દા.ત. android:allowBackup</string>
+
+	<!-- empty states -->
+	<string name="mf_empty_perm_title">હજુ કોઈ પરવાનગીઓ નથી</string>
+	<string name="mf_empty_perm_msg">એક જાહેર કરવા માટે Add permission પર ટેપ કરો</string>
+	<string name="mf_empty_attr_title">કોઈ કસ્ટમ એટ્રિબ્યુટ્સ નથી</string>
+	<string name="mf_empty_attr_msg">allowBackup, largeHeap, theme અને વધુ સેટ કરવા માટે Add attribute પર ટેપ કરો</string>
+	<string name="mf_empty_act_title">કોઈ પ્રવૃત્તિઓ સૂચિબદ્ધ નથી</string>
+	<string name="mf_empty_act_msg">એક જાહેર કરવા અને એટ્રિબ્યુટ્સ સેટ કરવા માટે Add activity પર ટેપ કરો</string>
+	<string name="mf_empty_act_attr_title">હજુ કોઈ એટ્રિબ્યુટ્સ નથી</string>
+	<string name="mf_empty_act_attr_msg">exported, theme, launchMode, orientation અને વધુ માટે Add attribute પર ટેપ કરો</string>
+
+	<!-- launcher / generate -->
+	<string name="mf_launcher_title">લોન્ચર પ્રવૃત્તિ સેટ કરો</string>
+	<string name="mf_launcher_hint">લોન્ચર પ્રવૃત્તિ</string>
+	<string name="mf_launcher_enter">કૃપા કરીને પ્રવૃત્તિનું નામ દાખલ કરો</string>
+	<string name="mf_launcher_updated">લોન્ચર પ્રવૃત્તિ અપડેટ થઈ: %1$s</string>
+	<string name="mf_generating">મેનિફેસ્ટ જનરેટ થઈ રહ્યું છે…</string>
+	<string name="mf_activity_added">પ્રવૃત્તિ ઉમેરવામાં આવી: %1$s</string>
+</resources>

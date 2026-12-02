@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ld_title">Add library</string>
+    <string name="ld_subtitle">Download from Maven repositories</string>
+    <string name="ld_hint">Dependency</string>
+    <string name="ld_helper">group:artifact:version</string>
+    <string name="ld_error_format">Use group:artifact:version</string>
+    <string name="ld_paste">Paste</string>
+    <string name="ld_info">Find the dependency in the library\'s GitHub Readme. Inner dependencies (up to 2 levels) are downloaded too, and libraries you already have are skipped.</string>
+    <string name="ld_start">Start</string>
+    <string name="ld_pause">Pause</string>
+    <string name="ld_resume">Resume</string>
+    <string name="ld_cancel">Cancel</string>
+</resources>

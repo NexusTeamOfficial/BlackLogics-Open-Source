@@ -15,7 +15,7 @@
 			android:layout_width="match_parent"
 			android:layout_height="wrap_content"
 			android:theme="@style/AppTheme.AppBarOverlay">
-			<androidx.appcompat.widget.Toolbar
+			<com.google.android.material.appbar.MaterialToolbar
 				android:id="@+id/_toolbar"
 				android:layout_width="0dp"
 				android:layout_height="0dp"
@@ -34,10 +34,12 @@
 				android:layout_width="match_parent"
 				android:background="?attr/colorSurface"
 				android:layout_height="?attr/actionBarSize"
+				android:elevation="2dp"
 				android:contentInsetStart="4dp"
 				android:contentInsetEnd="4dp"
 				app:contentInsetStart="4dp"
-				app:contentInsetEnd="4dp">
+				app:contentInsetEnd="4dp"
+				app:titleCentered="true">
 				<ImageView
 					android:id="@+id/baseMenu"
 					android:layout_width="48dp"
@@ -79,27 +81,37 @@
 					android:layout_width="match_parent"
 					android:layout_height="match_parent"
 					android:fillViewport="true"
-					android:overScrollMode="never">
+					android:overScrollMode="never"
+					android:clipToPadding="false">
 					<LinearLayout
 						android:id="@+id/uiUx"
 						android:layout_width="match_parent"
 						android:layout_height="wrap_content"
 						android:orientation="vertical">
-						<LinearLayout
+						<com.google.android.material.card.MaterialCardView
 							android:id="@+id/searchBarLayout"
 							android:layout_width="match_parent"
 							android:layout_height="wrap_content"
-							android:paddingBottom="8dp"
-							android:orientation="horizontal"
-							android:paddingHorizontal="12dp"
-							android:visibility="gone">
+							android:layout_marginTop="8dp"
+							android:layout_marginBottom="8dp"
+							app:cardBackgroundColor="?attr/colorSurfaceContainerHigh"
+							android:layout_marginHorizontal="12dp"
+							android:visibility="gone"
+							style="@style/Widget.Material3.CardView.Outlined"
+							app:cardCornerRadius="28dp"
+							app:cardElevation="0dp"
+							app:strokeColor="?attr/colorOutlineVariant"
+							app:strokeWidth="1dp">
 							<androidx.appcompat.widget.SearchView
 								android:id="@+id/searchBar"
 								android:layout_width="match_parent"
 								android:layout_height="wrap_content"
 								android:queryHint="Searchprojects..."
-								app:iconifiedByDefault="false" />
-						</LinearLayout>
+								android:paddingHorizontal="8dp"
+								app:iconifiedByDefault="false"
+								app:searchIcon="@drawable/icon_search_sharp"
+								app:closeIcon="@drawable/default_image" />
+						</com.google.android.material.card.MaterialCardView>
 						<com.google.android.material.card.MaterialCardView
 							android:id="@+id/linear1"
 							android:layout_width="match_parent"
@@ -107,12 +119,15 @@
 							android:layout_marginTop="8dp"
 							android:layout_marginBottom="4dp"
 							app:cardBackgroundColor="?attr/colorSurfaceContainerHigh"
-							style="@style/Widget.Material3.CardView.Filled"
 							android:layout_marginHorizontal="12dp"
 							android:focusable="true"
+							android:checkable="true"
+							style="@style/Widget.Material3.CardView.Filled"
 							app:cardCornerRadius="20dp"
-							app:cardElevation="0dp"
-							app:strokeWidth="0dp">
+							app:cardElevation="1dp"
+							app:strokeColor="?attr/colorOutlineVariant"
+							app:strokeWidth="1dp"
+							app:rippleColor="?attr/colorPrimaryContainer">
 							<LinearLayout
 								android:id="@+id/linear3"
 								android:layout_width="match_parent"
@@ -124,8 +139,12 @@
 									android:id="@+id/imageview1"
 									android:layout_width="48dp"
 									android:layout_height="48dp"
+									android:padding="6dp"
+									android:background="?attr/selectableItemBackgroundBorderless"
 									android:src="@drawable/data_backup_96"
-									app:shapeAppearanceOverlay="@style/roundedImageView" />
+									app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Full"
+									app:strokeColor="?attr/colorPrimary"
+									app:strokeWidth="1dp" />
 								<com.google.android.material.textview.MaterialTextView
 									android:id="@+id/textview1"
 									android:layout_width="wrap_content"
@@ -140,25 +159,31 @@
 							android:id="@+id/adview1"
 							android:layout_width="0dp"
 							android:layout_height="0dp"
-							app:adSize="SMART_BANNER"
-							app:adUnitId="ca-app-pub-2903137488772866~9885828915" />
+							android:layout_marginTop="4dp"
+							app:adSize="BANNER"
+							app:adUnitId="ca-app-pub-2903137488772866~9885828915"
+							android:layout_marginHorizontal="12dp" />
 						<de.hdodenhof.circleimageview.CircleImageView
 							android:id="@+id/circleimageview2"
 							android:layout_width="0dp"
 							android:layout_height="0dp"
+							android:layout_margin="16dp"
 							android:src="@drawable/default_image"
+							android:layout_gravity="center_horizontal"
 							app:civ_border_width="3dp"
 							app:civ_border_color="#008DCD"
 							app:civ_circle_background_color="#FFFFFF"
 							app:civ_border_overlay="true" />
 						<com.google.android.material.imageview.ShapeableImageView
 							android:id="@+id/circleimageview1"
-							android:layout_width="100dp"
+							android:layout_width="0dp"
 							android:layout_height="0dp"
 							android:layout_margin="16dp"
+							android:padding="3dp"
+							android:background="?attr/colorSurfaceContainerHighest"
 							android:src="@drawable/default_image"
 							android:layout_gravity="center_horizontal"
-							app:shapeAppearanceOverlay="@style/circleImageView"
+							app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Full"
 							app:strokeColor="?attr/colorPrimary"
 							app:strokeWidth="3dp" />
 						<androidx.recyclerview.widget.RecyclerView
@@ -167,13 +192,16 @@
 							android:layout_height="wrap_content"
 							android:paddingTop="4dp"
 							android:paddingBottom="88dp"
+							android:paddingHorizontal="4dp"
 							android:clipToPadding="false"
 							android:nestedScrollingEnabled="false"
-							android:paddingHorizontal="4dp" />
+							android:overScrollMode="never"
+							android:scrollbars="none" />
 						<com.nexusteam.blacklogics.widget.AdLayout
 							android:id="@+id/adLayout"
 							android:layout_width="match_parent"
 							android:layout_height="wrap_content"
+							android:layout_marginTop="8dp"
 							app:bannerAdUnitId="ca-app-pub-2903137488772866/3754424748"
 							app:interstitialAdUnitId="ca-app-pub-2903137488772866/3754424748" />
 					</LinearLayout>

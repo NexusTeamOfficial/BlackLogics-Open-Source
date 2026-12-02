@@ -1,14 +1,20 @@
 package com.nexusteam.blacklogics.manager;
+import com.nexusteam.internal.StringResourceManager;
 
 import android.app.Activity;
 import android.app.ProgressDialog;
 import android.content.DialogInterface;
 import android.content.Intent;
+import android.content.pm.PackageManager;
 import android.net.Uri;
+import android.os.Build;
 import android.os.Environment;
 import android.os.Handler;
 import android.os.Looper;
+import android.provider.Settings;
 import android.widget.Toast;
+
+import androidx.core.content.ContextCompat;
 
 import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.nexusteam.blacklogics.R;
@@ -21,28 +27,29 @@ import com.nexusteam.blacklogics.utils.BlackLogicsUtil;
 import com.nexusteam.blacklogics.utils.SketchwareImporter;
 import com.nexusteam.internal.ProjectModel;
 
-import com.nexusteam.filepicker.elitefileselector.EliteFilePicker;
-import com.nexusteam.filepicker.elitefileselector.FileItem;
-import com.nexusteam.filepicker.elitefileselector.callback.FilePickerCallback;
+import com.developer.filepicker.controller.DialogSelectionListener;
+import com.developer.filepicker.model.DialogConfigs;
+import com.developer.filepicker.model.DialogProperties;
+import com.developer.filepicker.view.FilePickerDialog;
 
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
 import java.io.InputStream;
-import java.util.List;
 
-public class BackupManager implements FilePickerCallback {
+public class BackupManager {
 
     public static final int REQUEST_RESTORE_BLB = 1001;
     public static final int REQUEST_IMPORT_SWB  = 1002;
+    public static final int REQUEST_STORAGE_PERMISSION = 2001;
 
     private static final int BUFFER = 4096;
 
     private final Activity activity;
     private final Handler mainHandler = new Handler(Looper.getMainLooper());
-    private final EliteFilePicker filePicker;
 
     private int pendingRequestCode = -1;
+    private String pendingExtension;
 
     public interface OnImportListener {
         void onImportSuccess(String newScId, String projectName);
@@ -53,13 +60,16 @@ public class BackupManager implements FilePickerCallback {
 
     public BackupManager(Activity activity) {
         this.activity = activity;
-        this.filePicker = EliteFilePicker.getInstance();
     }
 
     public void setOnImportListener(OnImportListener listener) {
         this.importListener = listener;
     }
 
+
+    // =========================================================
+    //  BACKUP
+    // =========================================================
 
     public void backup(String sc_id, String project_name) {
         BackupConfig config = new BackupConfig(sc_id, project_name);
@@ -72,15 +82,15 @@ public class BackupManager implements FilePickerCallback {
 
         new MaterialAlertDialogBuilder(activity)
                 .setIcon(R.drawable.ic_backup)
-                .setTitle("Backup Options")
+                .setTitle(StringResourceManager.a().a(activity, R.string.ui_backup_options))
                 .setView(optionsView)
-                .setPositiveButton("Back up", new DialogInterface.OnClickListener() {
+                .setPositiveButton(StringResourceManager.a().a(activity, R.string.ui_back_up), new DialogInterface.OnClickListener() {
                     public void onClick(DialogInterface dialog, int which) {
                         dialog.dismiss();
                         executeBackup(config);
                     }
                 })
-                .setNegativeButton("Cancel", new DialogInterface.OnClickListener() {
+                .setNegativeButton(StringResourceManager.a().a(activity, R.string.cancel), new DialogInterface.OnClickListener() {
                     public void onClick(DialogInterface dialog, int which) {
                         dialog.dismiss();
                     }
@@ -90,7 +100,7 @@ public class BackupManager implements FilePickerCallback {
 
     private void executeBackup(final BackupConfig config) {
         final ProgressDialog pd = new ProgressDialog(activity);
-        pd.setMessage("Creating backup...");
+        pd.setMessage(StringResourceManager.a().a(activity, R.string.ui_creating_backup));
         pd.setCancelable(false);
         pd.show();
 
@@ -105,8 +115,7 @@ public class BackupManager implements FilePickerCallback {
                     public void run() {
                         if (pd.isShowing()) pd.dismiss();
                         if (result.isSuccess()) {
-                            BlackLogicsUtil.toast("Backup saved: "
-                                    + result.getOutputFile().getAbsolutePath());
+                            BlackLogicsUtil.toast(StringResourceManager.a().a(activity, R.string.ui_backup_saved, result.getOutputFile().getAbsolutePath()));
                         } else {
                             BlackLogicsUtil.toastError("Backup failed: "
                                     + result.getError(), Toast.LENGTH_LONG);
@@ -118,13 +127,17 @@ public class BackupManager implements FilePickerCallback {
     }
 
 
+    // =========================================================
+    //  RESTORE
+    // =========================================================
+
     public void restore() {
         openFilePicker(REQUEST_RESTORE_BLB, BackupFactory.EXTENSION);
     }
 
     private void executeRestore(final File sourceFile, final boolean restoreLocalLibs) {
         final ProgressDialog pd = new ProgressDialog(activity);
-        pd.setMessage("Restoring...");
+        pd.setMessage(StringResourceManager.a().a(activity, R.string.ui_restoring));
         pd.setCancelable(false);
         pd.show();
 
@@ -143,7 +156,7 @@ public class BackupManager implements FilePickerCallback {
                         public void run() {
                             if (pd.isShowing()) pd.dismiss();
                             if (result.isSuccess()) {
-                                BlackLogicsUtil.toast("Restored successfully");
+                                BlackLogicsUtil.toast(StringResourceManager.a().a(activity, R.string.ui_restored_successfully));
                                 if (importListener != null) {
                                     importListener.onImportSuccess(null, null);
                                 }
@@ -167,27 +180,31 @@ public class BackupManager implements FilePickerCallback {
     }
 
 
+    // =========================================================
+    //  IMPORT
+    // =========================================================
+
     public void importFromSketchware() {
         new MaterialAlertDialogBuilder(activity)
-                .setTitle("Import Project")
-                .setMessage("Choose backup type to import:")
-                .setPositiveButton("Sketchware (.swb)", new DialogInterface.OnClickListener() {
+                .setTitle(StringResourceManager.a().a(activity, R.string.ui_import_project))
+                .setMessage(StringResourceManager.a().a(activity, R.string.ui_choose_backup_type_to_import))
+                .setPositiveButton(StringResourceManager.a().a(activity, R.string.ui_sketchware_swb), new DialogInterface.OnClickListener() {
                     public void onClick(DialogInterface dialog, int which) {
                         openFilePicker(REQUEST_IMPORT_SWB, "swb");
                     }
                 })
-                .setNegativeButton("BlackLogics (.blb)", new DialogInterface.OnClickListener() {
+                .setNegativeButton(StringResourceManager.a().a(activity, R.string.ui_blacklogics_blb), new DialogInterface.OnClickListener() {
                     public void onClick(DialogInterface dialog, int which) {
                         restore();
                     }
                 })
-                .setNeutralButton("Cancel", null)
+                .setNeutralButton(StringResourceManager.a().a(activity, R.string.cancel), null)
                 .show();
     }
 
     private void executeSketchwareImport(final File sourceFile) {
         final ProgressDialog pd = new ProgressDialog(activity);
-        pd.setMessage("Importing from Sketchware...");
+        pd.setMessage(StringResourceManager.a().a(activity, R.string.ui_importing_from_sketchware));
         pd.setCancelable(false);
         pd.show();
 
@@ -233,9 +250,151 @@ public class BackupManager implements FilePickerCallback {
     }
 
 
-    public void onActivityResult(int requestCode, int resultCode, Intent data) {
+    // =========================================================
+    //  FILE PICKER + PERMISSION
+    // =========================================================
+
+    /**
+     * Picker kholne se pehle permission check karein.
+     */
+    private void openFilePicker(int requestCode, String extension) {
+        pendingRequestCode = requestCode;
+        pendingExtension = extension;
+
+        if (hasRequiredAccess()) {
+            showPickerDialog(extension);
+        } else {
+            requestStorageAccess();
+        }
     }
 
+    /**
+     * Storage access available hai ya nahi.
+     */
+    private boolean hasRequiredAccess() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+            return Environment.isExternalStorageManager();
+        }
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+            return ContextCompat.checkSelfPermission(
+                    activity,
+                    android.Manifest.permission.READ_EXTERNAL_STORAGE
+            ) == PackageManager.PERMISSION_GRANTED;
+        }
+        return true;
+    }
+
+    /**
+     * Permission request flow (Android version ke hisaab se).
+     */
+    private void requestStorageAccess() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+            showAllFilesAccessDialog();
+        } else if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+            activity.requestPermissions(
+                    new String[]{android.Manifest.permission.READ_EXTERNAL_STORAGE},
+                    REQUEST_STORAGE_PERMISSION
+            );
+        }
+    }
+
+    private void showAllFilesAccessDialog() {
+        new MaterialAlertDialogBuilder(activity)
+                .setTitle(StringResourceManager.a().a(activity, R.string.ui_storage_permission_required))
+                .setMessage(StringResourceManager.a().a(activity, R.string.ui_to_browse_all_files_and_folders))
+                .setPositiveButton(StringResourceManager.a().a(activity, R.string.ui_open_settings), new DialogInterface.OnClickListener() {
+                    public void onClick(DialogInterface dialog, int which) {
+                        openAllFilesAccessSettings();
+                    }
+                })
+                .setNegativeButton(StringResourceManager.a().a(activity, R.string.cancel), null)
+                .show();
+    }
+
+    private void openAllFilesAccessSettings() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+            try {
+                Intent intent = new Intent(
+                        Settings.ACTION_MANAGE_APP_ALL_FILES_ACCESS_PERMISSION,
+                        Uri.parse("package:" + activity.getPackageName())
+                );
+                activity.startActivity(intent);
+            } catch (Exception e) {
+                Intent intent = new Intent(Settings.ACTION_MANAGE_ALL_FILES_ACCESS_PERMISSION);
+                activity.startActivity(intent);
+            }
+        }
+    }
+
+    /**
+     * Activity ke onRequestPermissionsResult se call karein.
+     */
+    public void onRequestPermissionsResult(int requestCode, String[] permissions, int[] grantResults) {
+        if (requestCode == REQUEST_STORAGE_PERMISSION) {
+            if (grantResults.length > 0 && grantResults[0] == PackageManager.PERMISSION_GRANTED) {
+                if (pendingRequestCode != -1 && pendingExtension != null) {
+                    showPickerDialog(pendingExtension);
+                }
+            } else {
+                BlackLogicsUtil.toastError(
+                        "Storage permission is required to browse files.",
+                        Toast.LENGTH_LONG);
+                pendingRequestCode = -1;
+                pendingExtension = null;
+            }
+        }
+    }
+
+    /**
+     * Actual picker dialog dikhayein.
+     */
+    private void showPickerDialog(String extension) {
+        DialogProperties properties = new DialogProperties();
+        properties.selection_mode = DialogConfigs.SINGLE_MODE;
+        properties.selection_type = DialogConfigs.FILE_SELECT;
+        properties.root = new File(DialogConfigs.DEFAULT_DIR);
+        properties.offset = new File(DialogConfigs.DEFAULT_DIR);
+        properties.error_dir = new File(DialogConfigs.DEFAULT_DIR);
+        properties.extensions = new String[]{extension};
+        properties.show_hidden_files = false;
+
+        FilePickerDialog dialog = new FilePickerDialog(activity, properties);
+        dialog.setTitle(StringResourceManager.a().a(activity, R.string.ui_select_backup_file));
+        dialog.setPositiveBtnName("Select");
+        dialog.setNegativeBtnName("Cancel");
+
+        dialog.setDialogSelectionListener(new DialogSelectionListener() {
+            @Override
+            public void onSelectedFilePaths(String[] files) {
+                final int capturedRequestCode = pendingRequestCode;
+                pendingRequestCode = -1;
+                pendingExtension = null;
+
+                if (files == null || files.length == 0) {
+                    mainHandler.post(new Runnable() {
+                        public void run() {
+                            BlackLogicsUtil.toastError("No file selected", Toast.LENGTH_SHORT);
+                        }
+                    });
+                    return;
+                }
+
+                final File picked = new File(files[0]);
+                mainHandler.post(new Runnable() {
+                    public void run() {
+                        handlePickedFile(capturedRequestCode, picked);
+                    }
+                });
+            }
+        });
+
+        dialog.show();
+    }
+
+
+    // =========================================================
+    //  PICKED FILE HANDLING
+    // =========================================================
 
     private void handlePickedFile(int requestCode, final File picked) {
         if (picked == null || !picked.exists()) {
@@ -249,19 +408,19 @@ public class BackupManager implements FilePickerCallback {
 
             if (hasLocalLibs) {
                 new MaterialAlertDialogBuilder(activity)
-                        .setTitle("Warning")
-                        .setMessage("This backup contains local libraries. Copy them?")
-                        .setPositiveButton("Copy", new DialogInterface.OnClickListener() {
+                        .setTitle(StringResourceManager.a().a(activity, R.string.warning))
+                        .setMessage(StringResourceManager.a().a(activity, R.string.ui_this_backup_contains_local_libraries_copy))
+                        .setPositiveButton(StringResourceManager.a().a(activity, R.string.ui_copy), new DialogInterface.OnClickListener() {
                             public void onClick(DialogInterface dialog, int which) {
                                 executeRestore(picked, true);
                             }
                         })
-                        .setNegativeButton("Don't copy", new DialogInterface.OnClickListener() {
+                        .setNegativeButton(StringResourceManager.a().a(activity, R.string.ui_don_t_copy), new DialogInterface.OnClickListener() {
                             public void onClick(DialogInterface dialog, int which) {
                                 executeRestore(picked, false);
                             }
                         })
-                        .setNeutralButton("Cancel", null)
+                        .setNeutralButton(StringResourceManager.a().a(activity, R.string.cancel), null)
                         .show();
             } else {
                 executeRestore(picked, false);
@@ -273,66 +432,9 @@ public class BackupManager implements FilePickerCallback {
     }
 
 
-    private void openFilePicker(int requestCode, String extension) {
-        pendingRequestCode = requestCode;
-
-        filePicker.init(activity, this);
-
-        new EliteFilePicker.Builder(activity)
-                .setInitialPath(Environment.getExternalStorageDirectory().getAbsolutePath())
-                .setSelectionMode("single")
-                .setAllowedExtensions(extension)
-                .setMaxSelectionCount(1)
-                .setShowHiddenFiles(false)
-                .launch();
-    }
-
-
-    @Override
-    public void onSuccess(final List<FileItem> files) {
-        if (files == null || files.isEmpty()) {
-            mainHandler.post(new Runnable() {
-                public void run() {
-                    BlackLogicsUtil.toastError("No file selected", Toast.LENGTH_SHORT);
-                }
-            });
-            return;
-        }
-        final File picked = new File(files.get(0).getPath());
-        final int requestCode = pendingRequestCode;
-        pendingRequestCode = -1;
-
-        mainHandler.post(new Runnable() {
-            public void run() {
-                handlePickedFile(requestCode, picked);
-            }
-        });
-    }
-
-    @Override
-    public void onError(final Exception error) {
-        mainHandler.post(new Runnable() {
-            public void run() {
-                BlackLogicsUtil.toastError("File picker error: " + error.getMessage(),
-                        Toast.LENGTH_LONG);
-            }
-        });
-    }
-
-    @Override
-    public void onCancelled() {
-    }
-
-    @Override
-    public void onPermissionDenied(final String permission) {
-        mainHandler.post(new Runnable() {
-            public void run() {
-                BlackLogicsUtil.toastError("Permission required: " + permission,
-                        Toast.LENGTH_LONG);
-            }
-        });
-    }
-
+    // =========================================================
+    //  UTILS
+    // =========================================================
 
     private File copyFileToTemp(File source, String tempName) throws Exception {
         File tempFile = new File(activity.getCacheDir(), tempName);

@@ -1,140 +1,146 @@
-<LinearLayout
-	xmlns:android="http://schemas.android.com/apk/res/android"
-	xmlns:app="http://schemas.android.com/apk/res-auto"
-	xmlns:tools="http://schemas.android.com/tools"
-	android:fitsSystemWindows="true"
-	android:layout_width="match_parent"
-	android:layout_height="wrap_content"
-	android:orientation="vertical"
-	android:background="?attr/colorSurface">
-	<TextView
-		android:id="@+id/textview3"
-		android:layout_width="wrap_content"
-		android:layout_height="wrap_content"
-		android:layout_marginTop="16dp"
-		android:layout_marginBottom="4dp"
-		android:textSize="12sp"
-		android:layout_marginStart="16dp"
-		android:layout_marginEnd="16dp"
-		android:textAppearance="?attr/textAppearanceLabelLarge"
-		android:letterSpacing="0.1"
-		android:focusable="false"
-		android:tag="tv_variant" />
-	<LinearLayout
-		android:id="@+id/linear12"
-		android:layout_width="match_parent"
-		android:layout_height="wrap_content"
-		android:layout_marginTop="4dp"
-		android:layout_marginBottom="8dp"
-		android:background="?attr/colorSurfaceContainerHigh"
-		android:orientation="vertical"
-		android:layout_marginStart="12dp"
-		android:layout_marginEnd="12dp"
-		android:animateLayoutChanges="true"
-		android:tag="log_background">
-		<LinearLayout
-			android:id="@+id/linear13"
-			android:layout_width="match_parent"
-			android:layout_height="wrap_content"
-			android:paddingTop="8dp"
-			android:paddingBottom="8dp"
-			android:gravity="center_vertical"
-			android:orientation="horizontal"
-			android:paddingStart="12dp"
-			android:paddingEnd="8dp">
-			<View
-				android:id="@+id/view_leftline"
-				android:layout_width="4dp"
-				android:layout_height="match_parent"
-				android:layout_marginTop="8dp"
-				android:layout_marginBottom="8dp"
-				android:background="?attr/colorPrimary"
-				android:layout_marginEnd="12dp" />
-			<com.google.android.material.card.MaterialCardView
-				android:id="@+id/cardview3"
-				android:layout_width="48dp"
-				android:layout_height="48dp"
-				app:cardBackgroundColor="?attr/colorPrimaryContainer"
-				android:layout_marginEnd="12dp"
-				style="@style/Widget.Material3.CardView.Filled"
-				app:cardCornerRadius="24dp"
-				app:cardElevation="0dp"
-				app:strokeWidth="0dp">
-				<ImageView
-					android:id="@+id/img_user_icon"
-					android:layout_width="match_parent"
-					android:layout_height="match_parent"
-					android:src="@drawable/app_icon"
-					android:scaleType="centerCrop"
-					android:contentDescription="@null"
-					android:focusable="false" />
-			</com.google.android.material.card.MaterialCardView>
-			<LinearLayout
-				android:id="@+id/linear14"
-				android:layout_width="0dp"
-				android:layout_height="wrap_content"
-				android:gravity="center_vertical"
-				android:orientation="vertical"
-				android:layout_weight="1"
-				android:paddingEnd="8dp">
-				<TextView
-					android:id="@+id/tv_title"
-					android:layout_width="match_parent"
-					android:layout_height="wrap_content"
-					android:textSize="12sp"
-					android:textAppearance="?attr/textAppearanceTitleMedium"
-					android:maxLines="1"
-					android:ellipsize="end"
-					android:focusable="false" />
-				<TextView
-					android:id="@+id/tv_release_note"
-					android:layout_width="match_parent"
-					android:layout_height="wrap_content"
-					android:layout_marginTop="2dp"
-					android:textSize="12sp"
-					android:textAppearance="?attr/textAppearanceBodySmall"
-					android:maxLines="2"
-					android:ellipsize="end"
-					android:focusable="false" />
-			</LinearLayout>
-			<ImageButton
-				android:id="@+id/imageview3"
-				android:layout_width="48dp"
-				android:layout_height="48dp"
-				android:padding="12dp"
-				android:background="?attr/selectableItemBackgroundBorderless"
-				android:src="@drawable/ic_expand_less_grey600_24dp"
-				android:scaleType="fitCenter"
-				app:tint="?attr/colorOnSurfaceVariant"
-				android:contentDescription="Toggledetails"
-				android:tag="ic_arrow"
-				android:focusable="true" />
-		</LinearLayout>
-		<LinearLayout
-			android:id="@+id/linear15"
-			android:layout_width="match_parent"
-			android:layout_height="wrap_content"
-			android:layout_marginBottom="12dp"
-			android:orientation="vertical"
-			android:tag="view_additional_info">
-			<View
-				android:id="@+id/view16"
-				android:layout_width="match_parent"
-				android:layout_height="1dp"
-				android:layout_marginBottom="8dp"
-				android:background="?attr/colorOutlineVariant"
-				android:layout_marginStart="24dp"
-				android:layout_marginEnd="24dp" />
-			<TextView
-				android:id="@+id/tv_sub_title"
-				android:layout_width="match_parent"
-				android:layout_height="wrap_content"
-				android:textSize="12sp"
-				android:layout_marginStart="24dp"
-				android:layout_marginEnd="24dp"
-				android:textAppearance="?attr/textAppearanceBodyMedium"
-				android:autoLink="all"
-				android:focusable="true" />
-		</LinearLayout>
-	</LinearLayout>
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/tv_section"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="6dp"
+        android:letterSpacing="0.08"
+        android:textAppearance="?attr/textAppearanceLabelLarge"
+        android:textColor="?attr/colorPrimary"
+        android:visibility="gone" />
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/card"
+        style="@style/Widget.Material3.CardView.Filled"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:clickable="true"
+        android:focusable="true"
+        app:cardCornerRadius="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="12dp"
+                android:paddingTop="12dp"
+                android:paddingEnd="4dp"
+                android:paddingBottom="12dp">
+
+                <View
+                    android:id="@+id/view_leftline"
+                    android:layout_width="4dp"
+                    android:layout_height="40dp"
+                    android:background="?attr/colorPrimary" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/tv_log_title"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:ellipsize="end"
+                            android:maxLines="1"
+                            android:textAppearance="?attr/textAppearanceTitleMedium"
+                            android:textColor="?attr/colorOnSurface" />
+
+                        <com.google.android.material.card.MaterialCardView
+                            android:id="@+id/variant_container"
+                            style="@style/Widget.Material3.CardView.Filled"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="8dp"
+                            app:cardBackgroundColor="?attr/colorTertiaryContainer"
+                            app:cardCornerRadius="8dp"
+                            app:cardElevation="0dp"
+                            app:strokeWidth="0dp">
+
+                            <TextView
+                                android:id="@+id/tv_variant"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:paddingStart="8dp"
+                                android:paddingTop="2dp"
+                                android:paddingEnd="8dp"
+                                android:paddingBottom="2dp"
+                                android:textAppearance="?attr/textAppearanceLabelSmall"
+                                android:textColor="?attr/colorOnTertiaryContainer" />
+                        </com.google.android.material.card.MaterialCardView>
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/tv_release_note"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:ellipsize="end"
+                        android:maxLines="2"
+                        android:textAppearance="?attr/textAppearanceBodySmall"
+                        android:textColor="?attr/colorOnSurfaceVariant"
+                        android:visibility="gone" />
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/ic_arrow"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="@string/about_cd_toggle_details"
+                    android:padding="12dp"
+                    android:src="@drawable/ic_expand_less_grey600_24dp"
+                    android:scaleType="fitCenter"
+                    app:tint="?attr/colorOnSurfaceVariant" />
+            </LinearLayout>
+
+            <View
+                android:id="@+id/view_divider"
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginStart="28dp"
+                android:layout_marginEnd="24dp"
+                android:background="?attr/colorOutlineVariant"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/tv_sub_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:autoLink="web"
+                android:linksClickable="true"
+                android:paddingStart="28dp"
+                android:paddingTop="8dp"
+                android:paddingEnd="24dp"
+                android:paddingBottom="12dp"
+                android:textAppearance="?attr/textAppearanceBodyMedium"
+                android:textColor="?attr/colorOnSurface"
+                android:visibility="gone" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
 </LinearLayout>

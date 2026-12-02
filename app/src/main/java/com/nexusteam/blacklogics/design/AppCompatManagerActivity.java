@@ -1,6 +1,7 @@
 package com.nexusteam.blacklogics.design;
 
 import android.content.DialogInterface;
+import android.content.Context;
 import android.content.res.Configuration;
 import android.os.Bundle;
 import android.text.Editable;
@@ -39,6 +40,7 @@ import com.google.android.material.textfield.TextInputEditText;
 import com.google.android.material.textfield.TextInputLayout;
 
 import com.nexusteam.blacklogics.R;
+import com.nexusteam.blacklogics.lib.language.LanguageManager;
 
 import org.json.JSONArray;
 import org.json.JSONException;
@@ -83,7 +85,7 @@ public class AppCompatManagerActivity extends AppCompatActivity {
     private static final String BASE_PATH = "/storage/emulated/0/.blacklogics/data/";
 
     private static final String[] DEFAULT_TYPES = {
-            "toolbar", "appbarlayout", "coordinatorlayout", "drawerlayout", "navigationdrawer",
+            "root", "toolbar", "appbarlayout", "coordinatorlayout", "drawerlayout", "navigationdrawer",
             "fab", "collapsingtoolbarlayout", "tablayout", "bottomnavigationview", "nestedscrollview"
     };
 
@@ -96,6 +98,10 @@ public class AppCompatManagerActivity extends AppCompatActivity {
     private static final Map<String, String[]> SUGGESTIONS = new HashMap<String, String[]>();
 
     static {
+        SUGGESTIONS.put("root", new String[]{
+                "android:layout_width", "android:layout_height", "android:background",
+                "android:orientation", "android:gravity", "android:padding",
+                "android:paddingTop", "android:fitsSystemWindows", "android:clipToPadding"});
         SUGGESTIONS.put("toolbar", new String[]{
                 "android:layout_width", "android:layout_height", "android:background",
                 "android:visibility", "android:paddingTop", "android:elevation", "android:theme",
@@ -132,14 +138,22 @@ public class AppCompatManagerActivity extends AppCompatActivity {
                 "app:layout_behavior"});
     }
 
-    /** {type, attribute name, value} */
+    /**
+     * {type, attribute name, value}
+     * Must mirror what hj generates for the activity chrome when no injection exists,
+     * so "Reset" / first open gives exactly the default layout (nothing hidden, no 0dp).
+     */
     private static final String[][] DEFAULTS = {
-            {"toolbar", "android:layout_width", "0dp"},
-            {"toolbar", "android:layout_height", "0dp"},
+            {"root", "android:layout_width", "match_parent"},
+            {"root", "android:layout_height", "match_parent"},
+            {"root", "android:orientation", "vertical"},
+            {"root", "android:fitsSystemWindows", "true"},
+            {"toolbar", "android:layout_width", "match_parent"},
+            {"toolbar", "android:layout_height", "?attr/actionBarSize"},
             {"toolbar", "android:background", "?attr/colorPrimary"},
             {"toolbar", "app:popupTheme", "@style/AppTheme.PopupOverlay"},
-            {"appbarlayout", "android:layout_width", "0dp"},
-            {"appbarlayout", "android:layout_height", "0dp"},
+            {"appbarlayout", "android:layout_width", "match_parent"},
+            {"appbarlayout", "android:layout_height", "wrap_content"},
             {"appbarlayout", "android:theme", "@style/AppTheme.AppBarOverlay"},
             {"coordinatorlayout", "android:layout_width", "match_parent"},
             {"coordinatorlayout", "android:layout_height", "match_parent"},
@@ -149,10 +163,9 @@ public class AppCompatManagerActivity extends AppCompatActivity {
             {"navigationdrawer", "android:layout_width", "320dp"},
             {"navigationdrawer", "android:layout_height", "match_parent"},
             {"navigationdrawer", "android:layout_gravity", "start"},
-            {"navigationdrawer", "android:background", "?attr/colorSurface"},
-            {"toolbar", "android:visibility", "gone"},
-            {"appbarlayout", "android:visibility", "gone"},
-            {"toolbar", "android:paddingTop", "0dp"}
+            {"navigationdrawer", "android:background", "#EEEEEE"},
+            {"fab", "android:layout_width", "wrap_content"},
+            {"fab", "android:layout_height", "wrap_content"}
     };
 
     // ------------------------------------------------------------------ models
@@ -333,6 +346,21 @@ public class AppCompatManagerActivity extends AppCompatActivity {
             return super.onOptionsItemSelected(item);
         }
         return true;
+    }
+    
+    @Override
+    protected void attachBaseContext(Context newBase) {
+        super.attachBaseContext(LanguageManager.apply(newBase));
+    }
+
+    @Override
+    public void applyOverrideConfiguration(Configuration overrideConfiguration) {
+        if (overrideConfiguration != null) {
+            int uiMode = overrideConfiguration.uiMode;
+            overrideConfiguration.setTo(getBaseContext().getResources().getConfiguration());
+            overrideConfiguration.uiMode = uiMode;
+        }
+        super.applyOverrideConfiguration(overrideConfiguration);
     }
 
     // ------------------------------------------------------------------ rendering

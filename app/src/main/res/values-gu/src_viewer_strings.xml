@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings for the Material 3 source viewer.
+     Merge into res/values/strings.xml (mirror in res/values-*/ if you localise). -->
+<resources>
+    <string name="src_title">સોર્સ કોડ</string>
+    <string name="src_cd_back">પાછળ</string>
+    <string name="src_cd_close">સર્ચ બંધ કરો</string>
+    <string name="src_cd_prev">અગાઉનો મેળ</string>
+    <string name="src_cd_next">આગળનો મેળ</string>
+
+    <string name="src_status">Ln %1$d:%2$d · %3$d લીટીઓ</string>
+    <string name="src_generating">// સોર્સ જનરેટ થઈ રહ્યું છે…</string>
+    <string name="src_no_file">// કોઈ ફાઇલ પસંદ કરેલ નથી.</string>
+
+    <string name="src_hint_search">ફાઇલમાં શોધો</string>
+    <string name="src_matches">%1$d/%2$d</string>
+    <string name="src_no_matches">0</string>
+
+    <string name="src_find">ફાઇલમાં શોધો</string>
+    <string name="src_word_wrap">વર્ડ રેપ</string>
+    <string name="src_copy">કોડ કૉપિ કરો</string>
+    <string name="src_share">ફાઇલ શેર કરો</string>
+    <string name="src_text_size">ટેક્સ્ટ સાઇઝ</string>
+    <string name="src_theme">એડિટર થીમ</string>
+    <string name="src_theme_auto">ઓટો (એપને અનુસરો)</string>
+    <string name="src_theme_darcula">Darcula (ડાર્ક)</string>
+    <string name="src_theme_eclipse">Eclipse (લાઇટ)</string>
+    <string name="src_theme_github">GitHub (લાઇટ)</string>
+    <string name="src_theme_vs2019">VS2019 (ડાર્ક)</string>
+    <string name="src_cancel">રદ કરો</string>
+    <string name="src_font_value">%1$d sp</string>
+    <string name="src_font_minus">A−</string>
+    <string name="src_font_plus">A+</string>
+    <string name="src_done">થઈ ગયું</string>
+
+    <string name="src_empty_title">અત્યાર સુધી કોઈ સોર્સ ફાઇલો નથી</string>
+    <string name="src_empty_desc">પ્રોજેક્ટ જનરેટ કરો, પછી Java અને XML ફાઇલો અહીં દેખાશે.</string>
+    <string name="src_retry">ફરી પ્રયાસ કરો</string>
+    <string name="src_lang_java">Java</string>
+    <string name="src_lang_xml">XML</string>
+    <string name="src_lang_text">ટેક્સ્ટ</string>
+
+    <string name="src_copied">કોડ ક્લિપબોર્ડ પર કોપી થઈ ગયો</string>
+    <string name="src_copy_failed">કોડ કોપી કરી શકાયો નથી</string>
+    <string name="src_share_title">સોર્સ ફાઇલ શેર કરો</string>
+    <string name="src_share_failed">શેર કરવા માટે કોઈ એપ ઉપલબ્ધ નથી</string>
+</resources>

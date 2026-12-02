@@ -1,93 +1,108 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/common_dialog_container"
-    android:background="#80000000"
-    android:paddingLeft="24dp"
-    android:paddingRight="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color_scrim"
     android:clipChildren="false"
     android:clipToPadding="false"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:fitsSystemWindows="true"
+    android:paddingLeft="24dp"
+    android:paddingRight="24dp">
+
     <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
         android:layout_gravity="center"
         android:clipChildren="false"
-        android:clipToPadding="false"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content">
+        android:clipToPadding="false">
+
+        <!-- the dialog card (clickable so taps on it do not close the dialog) -->
         <LinearLayout
-            android:gravity="center"
-            android:orientation="vertical"
-            android:background="@drawable/bg_dialog_rounded"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bd_dialog_bg"
+            android:clickable="true"
             android:clipChildren="false"
             android:clipToPadding="false"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content">
+            android:focusable="false"
+            android:orientation="vertical">
+
             <LinearLayout
+                android:id="@+id/common_dialog_title_layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
                 android:gravity="center_vertical"
                 android:orientation="horizontal"
-                android:id="@+id/common_dialog_title_layout"
-                android:background="?attr/colorSurface"
-                android:padding="16dp"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content">
+                android:paddingStart="24dp"
+                android:paddingTop="24dp"
+                android:paddingEnd="24dp"
+                android:paddingBottom="12dp">
+
                 <ImageView
                     android:id="@+id/common_dialog_icon"
-                    android:layout_width="24dp"
-                    android:layout_height="24dp"
-                    android:layout_marginRight="8dp"/>
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:layout_marginEnd="12dp"
+                    android:contentDescription="@null" />
+
                 <TextView
-                    android:textStyle="bold"
-                    android:textColor="?attr/colorPrimary"
                     android:id="@+id/common_dialog_tv_title"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"/>
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:textAppearance="?attr/textAppearanceHeadlineSmall"
+                    android:textColor="?attr/colorOnSurface" />
             </LinearLayout>
+
             <LinearLayout
-                android:orientation="vertical"
                 android:id="@+id/common_dialog_content"
-                android:background="?attr/colorSurface"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
                 android:clipChildren="false"
                 android:clipToPadding="false"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"/>
+                android:orientation="vertical" />
+
             <LinearLayout
-                android:orientation="horizontal"
                 android:id="@+id/common_dialog_button_layout"
-                android:background="?attr/colorPrimary"
-                android:padding="8dp"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content">
-                <TextView
-                    android:textColor="?attr/colorOnPrimary"
-                    android:layout_gravity="center_horizontal"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="16dp"
+                android:paddingTop="8dp"
+                android:paddingEnd="16dp"
+                android:paddingBottom="16dp">
+
+                <com.google.android.material.button.MaterialButton
                     android:id="@+id/common_dialog_default_button"
-                    android:padding="4dp"
+                    style="@style/Widget.Material3.Button.TextButton"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginLeft="8dp"/>
+                    android:minWidth="0dp" />
+
                 <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
                     android:gravity="end|center_vertical"
-                    android:orientation="horizontal"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content">
-                    <TextView
-                        android:textColor="?attr/colorOnPrimary"
-                        android:gravity="center"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.button.MaterialButton
                         android:id="@+id/common_dialog_cancel_button"
-                        android:background="?attr/selectableItemBackground"
-                        android:padding="8dp"
-                        android:focusable="true"
-                        android:clickable="true"
+                        style="@style/Widget.Material3.Button.TextButton"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:layout_marginRight="8dp"/>
-                    <TextView
-                        android:textColor="?attr/colorOnPrimary"
+                        android:minWidth="0dp" />
+
+                    <com.google.android.material.button.MaterialButton
                         android:id="@+id/common_dialog_ok_button"
-                        android:padding="8dp"
+                        style="@style/Widget.Material3.Button.TextButton"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:layout_marginRight="8dp"/>
+                        android:layout_marginStart="8dp"
+                        android:minWidth="0dp" />
                 </LinearLayout>
             </LinearLayout>
         </LinearLayout>

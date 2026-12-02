@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- permission manager -->
+    <string name="mp_cd_back">પાછળ</string>
+    <string name="mp_search_hint">પરમિશન્સ શોધો</string>
+    <string name="mp_chip_all">બધા</string>
+    <string name="mp_chip_on">સિલેક્ટ કરેલ (%1$d)</string>
+    <string name="mp_chip_off">સિલેક્ટ કરેલ નથી</string>
+    <string name="mp_subtitle">%1$d સિલેક્ટ કરેલ · %2$d કુલ</string>
+    <string name="mp_reset">રિસેટ કરો</string>
+    <string name="mp_selected_first">પહેલા સિલેક્ટ કરેલ</string>
+    <string name="mp_empty_title">કોઈ પરમિશન મળી નથી</string>
+    <string name="mp_empty_search">\"%1$s\" સાથે કંઈ મેચ થતું નથી.</string>
+    <string name="mp_empty_filter">આ ફિલ્ટરમાં કોઈ પરમિશન નથી.</string>
+    <string name="mp_copied">કોપી થઈ ગયું</string>
+
+    <!-- local library manager -->
+    <string name="ml_cd_back">પાછળ</string>
+    <string name="ml_search_hint">લાઇબ્રેરીઓ શોધો</string>
+    <string name="ml_chip_all">બધા</string>
+    <string name="ml_chip_on">સક્ષમ (%1$d)</string>
+    <string name="ml_chip_off">અક્ષમ</string>
+    <plurals name="ml_libraries">
+        <item quantity="one">%1$d લાઇબ્રેરી</item>
+        <item quantity="other">%1$d લાઇબ્રેરીઓ</item>
+    </plurals>
+    <string name="ml_enabled_count">%1$d સક્ષમ</string>
+    <string name="ml_import">આયાત કરો</string>
+    <string name="ml_menu_import">લાઇબ્રેરી આયાત કરો</string>
+    <string name="ml_enabled_first">પહેલા સક્ષમ કરો</string>
+    <string name="ml_more">વધુ વિકલ્પો</string>
+    <string name="ml_delete">ડિલીટ કરો</string>
+    <string name="ml_delete_title">લાઇબ્રેરી કાઢી નાખવી છે?</string>
+    <string name="ml_delete_msg">\"%1$s\" સ્ટોરેજમાંથી અને આ પ્રોજેક્ટમાંથી દૂર કરવામાં આવશે.</string>
+    <string name="ml_deleted">સફળતાપૂર્વક કાઢી નાખ્યું</string>
+    <string name="ml_empty_title">કોઈ સ્થાનિક લાઇબ્રેરીઓ નથી</string>
+    <string name="ml_empty_msg">તમારા પ્રોજેક્ટ્સમાં ઉપયોગ કરવા માટે લાઇબ્રેરી આયાત કરો.</string>
+    <string name="ml_empty_search_title">કંઈ મેળ ખાતું નથી</string>
+    <string name="ml_empty_search_msg">કોઈ લાઇબ્રેરી \"%1$s\" સાથે મેળ ખાતી નથી.</string>
+    <string name="ml_empty_filter_title">અહીં કંઈ નથી</string>
+    <string name="ml_empty_filter_msg">આ ફિલ્ટરમાં કોઈ લાઇબ્રેરીઓ નથી.</string>
+    <string name="ml_dexer_title">Dexer</string>
+    <string name="ml_dexer_d8">D8</string>
+    <string name="ml_dexer_dx">Dx</string>
+</resources>

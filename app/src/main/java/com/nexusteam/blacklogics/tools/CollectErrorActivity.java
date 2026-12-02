@@ -1,4 +1,6 @@
 package com.nexusteam.blacklogics.tools;
+import com.nexusteam.internal.StringResourceManager;
+import android.content.Context;
 
 import android.app.Activity;
 import android.app.AlertDialog;
@@ -25,8 +27,8 @@ public class CollectErrorActivity extends Activity {
             
             new AlertDialog.Builder(this)
             .setTitle(xB.b().a(getApplicationContext(), R.string.common_error_an_error_occurred))
-            .setMessage("An error occurred while running application.\nDo you want to send this error log?")
-            .setPositiveButton("send", new DialogInterface.OnClickListener() {
+            .setMessage(StringResourceManager.a().a((Context) this, R.string.ui_an_error_occurred_while_running_application))
+            .setPositiveButton(StringResourceManager.a().a((Context) this, R.string.ui_send), new DialogInterface.OnClickListener() {
                 @Override
                 public void onClick(DialogInterface dialog, int which) {
                     String log = "SKETCHWARE ver=" + GB.d(getApplicationContext())
@@ -46,7 +48,7 @@ public class CollectErrorActivity extends Activity {
                     new a().execute(log);
                 }
             })
-            .setNegativeButton("no", new DialogInterface.OnClickListener() {
+            .setNegativeButton(StringResourceManager.a().a((Context) this, R.string.ui_no), new DialogInterface.OnClickListener() {
                 @Override
                 public void onClick(DialogInterface dialog, int which) {
                     finish();

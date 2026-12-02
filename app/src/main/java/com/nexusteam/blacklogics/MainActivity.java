@@ -1,4 +1,5 @@
 package com.nexusteam.blacklogics;
+import com.nexusteam.internal.StringResourceManager;
 
 import com.nexusteam.blacklogics.SplashActivity;
 import android.animation.*;
@@ -30,7 +31,6 @@ import androidx.annotation.*;
 import androidx.appcompat.app.ActionBarDrawerToggle;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.SearchView;
-import androidx.appcompat.widget.Toolbar;
 import androidx.constraintlayout.solver.*;
 import androidx.constraintlayout.widget.*;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
@@ -39,7 +39,6 @@ import androidx.core.splashscreen.*;
 import androidx.core.view.GravityCompat;
 import androidx.core.widget.NestedScrollView;
 import androidx.customview.*;
-import androidx.draganddrop.*;
 import androidx.drawerlayout.widget.DrawerLayout;
 import androidx.dynamicanimation.*;
 import androidx.fragment.app.DialogFragment;
@@ -55,6 +54,7 @@ import androidx.swiperefreshlayout.widget.SwipeRefreshLayout.OnRefreshListener;
 import com.airbnb.viewmodeladapter.*;
 import com.bumptech.glide.*;
 import com.bumptech.glide.gifdecoder.*;
+import com.developer.filepicker.*;
 import com.example.myapp.*;
 import com.github.angads25.filepicker.*;
 import com.google.android.flexbox.*;
@@ -63,6 +63,8 @@ import com.google.android.gms.ads.AdRequest;
 import com.google.android.gms.ads.AdView;
 import com.google.android.gms.ads.LoadAdError;
 import com.google.android.gms.ads.MobileAds;
+import com.google.android.gms.ads.RequestConfiguration;
+import com.google.android.gms.auth.api.*;
 import com.google.android.material.*;
 import com.google.android.material.appbar.AppBarLayout;
 import com.google.android.material.appbar.MaterialToolbar;
@@ -70,6 +72,7 @@ import com.google.android.material.card.*;
 import com.google.android.material.floatingactionbutton.FloatingActionButton;
 import com.google.android.material.imageview.ShapeableImageView;
 import com.google.android.material.textview.MaterialTextView;
+import com.google.firebase.auth.*;
 import com.google.gson.*;
 import com.googlecode.d2j.*;
 import com.larswerkman.holocolorpicker.*;
@@ -93,16 +96,13 @@ import org.benf.cfr.reader.*;
 import org.json.*;
 import com.nexusteam.blacklogics.manager.ProjectSettingsManager;
 import com.nexusteam.blacklogics.ui.ProjectSettingsBuilder;
-import com.nexusteam.blacklogics.dialogfragment.CreateProjectBottomSheet;
 import com.nexusteam.blacklogics.adapter.ProjectAdapter;
 import com.nexusteam.blacklogics.model.*;
 import com.nexusteam.blacklogics.manager.BackupManager;
 import com.nexusteam.blacklogics.util.FileHandler;
-import com.nexusteam.blacklogics.beans.ProjectActivityBean;
 import com.nexusteam.blacklogics.sdk.util.BlockWrite;
 import com.nexusteam.blacklogics.ui.CrashLogUpdateNotice;
 import com.nexusteam.filepicker.elitefileselector.EliteFilePicker;
-import com.nexusteam.blacklogics.activities.project.CreateProjectActivity;
 // Android core
 import android.Manifest;
 import android.content.pm.PackageManager;
@@ -116,18 +116,18 @@ import androidx.core.app.ActivityCompat;
 // Material Components
 import com.google.android.material.snackbar.Snackbar;
 import com.google.android.material.dialog.MaterialAlertDialogBuilder;
-import com.nexusteam.blacklogics.activities.AboutTeamActivity;
+import com.nexusteam.blacklogics.activities.AboutTeamActivity;
+
 
 public class MainActivity extends com.nexusteam.blacklogics.lib.base.LocaleBaseActivity {
 	
-	private Toolbar _toolbar;
+	private MaterialToolbar _toolbar;
 	private AppBarLayout _app_bar;
 	private CoordinatorLayout _coordinator;
 	private FloatingActionButton _fab;
 	private DrawerLayout _drawer;
 	private boolean isSearchVisible = false;
 	public ProjectAdapter adapter;
-	public ProjectActivityBean bean;
 	public BackupManager backUpRestore;
 	private BlockWrite blockWrite;
 	private HashMap<String, Object> e = new HashMap<>();
@@ -140,7 +140,7 @@ public class MainActivity extends com.nexusteam.blacklogics.lib.base.LocaleBaseA
 	private ImageView baseSearch;
 	private NestedScrollView baseDesign;
 	private LinearLayout uiUx;
-	private LinearLayout searchBarLayout;
+	private MaterialCardView searchBarLayout;
 	private MaterialCardView linear1;
 	private AdView adview1;
 	private CircleImageView circleimageview2;
@@ -214,6 +214,8 @@ public class MainActivity extends com.nexusteam.blacklogics.lib.base.LocaleBaseA
 		
 		MobileAds.initialize(this);
 		
+		List<String> testDeviceIds = Arrays.asList();
+		MobileAds.setRequestConfiguration(new RequestConfiguration.Builder().setTestDeviceIds(testDeviceIds).build());
 		initializeLogic();
 	}
 	
@@ -353,7 +355,7 @@ public class MainActivity extends com.nexusteam.blacklogics.lib.base.LocaleBaseA
 		_fab.setOnClickListener(new View.OnClickListener() {
 			@Override
 			public void onClick(View _view) {
-				com.nexusteam.blacklogics.activities.project.CreateProjectActivity.launch(MainActivity.this, false, null, REQ_CREATE_PROJECT);
+				
 			}
 		});
 		
@@ -472,7 +474,7 @@ public class MainActivity extends com.nexusteam.blacklogics.lib.base.LocaleBaseA
 			}
 			@Override
 			public void onImportError(String reason) {
-				showMessage("Import failed: " + reason);
+				showMessage(StringResourceManager.a().a(MainActivity.this, R.string.ui_import_failed, reason));
 			}
 		});
 		baseRecycler.setLayoutManager(new LinearLayoutManager(this));
@@ -485,9 +487,6 @@ public class MainActivity extends com.nexusteam.blacklogics.lib.base.LocaleBaseA
 			@Override
 			public void onItemClick(int position, ProjectAdapter.ProjectItem project) {
 				// Handle item click
-				com.nexusteam.blacklogics.model.DesignDataManager.setJavaName("MainActivity");
-				// DesignActivity.currentActivityBean.setLayoutName("main");
-				//DesignActivity.currentActivityBean.setActivityName("MainActivity");
 				Intent intent = new Intent(MainActivity.this, DesignActivity.class);
 				intent.putExtra("projectPath", project.projectDir.getAbsolutePath());
 				intent.putExtra("sc_id", String.valueOf(project.projectId));
@@ -506,7 +505,6 @@ public class MainActivity extends com.nexusteam.blacklogics.lib.base.LocaleBaseA
 			
 			@Override
 			public void onEditClick(int position, ProjectAdapter.ProjectItem project) {
-				com.nexusteam.blacklogics.activities.project.CreateProjectActivity.launch(MainActivity.this, true, project.projectDir, REQ_CREATE_PROJECT);
 			}
 			
 			@Override
@@ -579,29 +577,6 @@ public class MainActivity extends com.nexusteam.blacklogics.lib.base.LocaleBaseA
 		adLayout.loadBannerAd();
 	}
 	
-	@Override
-	protected void onActivityResult(int _requestCode, int _resultCode, Intent _data) {
-		super.onActivityResult(_requestCode, _resultCode, _data);
-		EliteFilePicker.getInstance().handleResult(_requestCode, _resultCode, _data);
-		if (backUpRestore != null) {
-			backUpRestore.onActivityResult(_requestCode, _resultCode, _data);
-		}
-		
-		if (_requestCode == REQ_CREATE_PROJECT) {
-			if (_resultCode == CreateProjectActivity.RESULT_CREATED) {
-				// Project created/updated successfully
-				refreshProjects();
-			}
-			return;
-		}
-		
-		switch (_requestCode) {
-			
-			default:
-			break;
-		}
-	}
-	
 	
 	@Override
 	public void onBackPressed() {
@@ -622,7 +597,7 @@ public class MainActivity extends com.nexusteam.blacklogics.lib.base.LocaleBaseA
 			public void onLoaded() {
 				// Ad successfully load ho gayi
 				Log.d("MainActivity", "Ad loaded successfully!");
-				Toast.makeText(MainActivity.this, "Ad Loaded!", Toast.LENGTH_SHORT).show();
+				Toast.makeText(MainActivity.this, StringResourceManager.a().a(MainActivity.this, R.string.ui_ad_loaded), Toast.LENGTH_SHORT).show();
 				
 				// Agar chahe to yahan banner ko visible karo
 				adLayout.setVisibility(View.VISIBLE);
@@ -634,7 +609,7 @@ public class MainActivity extends com.nexusteam.blacklogics.lib.base.LocaleBaseA
 			public void onFailed(String error) {
 				// Ad load karne mein error aayi
 				Log.e("MainActivity", "Ad failed to load: " + error);
-				Toast.makeText(MainActivity.this, "Ad Failed: " + error, Toast.LENGTH_SHORT).show();
+				Toast.makeText(MainActivity.this, StringResourceManager.a().a(MainActivity.this, R.string.ui_ad_failed, error), Toast.LENGTH_SHORT).show();
 				
 				// Error par banner ko hide kar do
 				adLayout.setVisibility(View.GONE);
@@ -663,13 +638,11 @@ public class MainActivity extends com.nexusteam.blacklogics.lib.base.LocaleBaseA
 	}
 	private void showDeleteDialog(final int position, final ProjectAdapter.ProjectItem project) {
 		new MaterialAlertDialogBuilder(this)
-		.setTitle("Delete Project")
+		.setTitle(StringResourceManager.a().a((Context) this, R.string.ui_delete_project))
 		.setMessage(
-		"Are you sure you want to delete \"" 
-		+ project.projectName 
-		+ "\"? This action cannot be undone."
+		StringResourceManager.a().a((Context) this, R.string.ui_are_you_sure_you_want_to, project.projectName)
 		)
-		.setPositiveButton("Delete", new DialogInterface.OnClickListener() {
+		.setPositiveButton(StringResourceManager.a().a((Context) this, R.string.delete), new DialogInterface.OnClickListener() {
 			@Override
 			public void onClick(DialogInterface dialog, int which) {
 				String scId = String.valueOf(project.projectId);
@@ -684,13 +657,13 @@ public class MainActivity extends com.nexusteam.blacklogics.lib.base.LocaleBaseA
 					if (adapter != null) {
 						adapter.removeProject(position);
 					}
-					showMessage("Project deleted successfully");
+					showMessage(StringResourceManager.a().a(MainActivity.this, R.string.ui_project_deleted_successfully));
 				} else {
-					showMessage("Failed to delete project");
+					showMessage(StringResourceManager.a().a(MainActivity.this, R.string.ui_failed_to_delete_project));
 				}
 			}
 		})
-		.setNegativeButton("Cancel", null)
+		.setNegativeButton(StringResourceManager.a().a((Context) this, R.string.cancel), null)
 		.show();
 	}
 	
@@ -745,7 +718,7 @@ public class MainActivity extends com.nexusteam.blacklogics.lib.base.LocaleBaseA
 			// requestPermission();
 			Snackbar.make(
 			swipeRefresh,
-			"Storage permission is required to refresh projects.",
+			StringResourceManager.a().a((Context) this, R.string.ui_storage_permission_is_required_to_refresh),
 			Snackbar.LENGTH_LONG
 			)
 			.setAction("Grant", new View.OnClickListener() {
@@ -790,6 +763,14 @@ public class MainActivity extends com.nexusteam.blacklogics.lib.base.LocaleBaseA
 			ActivityCompat.requestPermissions(this, 
 			new String[]{Manifest.permission.READ_EXTERNAL_STORAGE, Manifest.permission.WRITE_EXTERNAL_STORAGE}, 
 			1000);
+		}
+	}
+	
+	@Override
+	public void onRequestPermissionsResult(int requestCode, String[] permissions, int[] grantResults) {
+		super.onRequestPermissionsResult(requestCode, permissions, grantResults);
+		if (backUpRestore != null) {
+			backUpRestore.onRequestPermissionsResult(requestCode, permissions, grantResults);
 		}
 	}
 	{
@@ -880,4 +861,4 @@ public class MainActivity extends com.nexusteam.blacklogics.lib.base.LocaleBaseA
 	public int getDisplayHeightPixels() {
 		return getResources().getDisplayMetrics().heightPixels;
 	}
-}
+}

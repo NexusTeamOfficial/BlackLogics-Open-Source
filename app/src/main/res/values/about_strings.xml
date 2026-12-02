@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings for the Material 3 About screen.
+     Merge into res/values/strings.xml (mirror in res/values-*/ if you localise). -->
+<resources>
+    <string name="about_title">About BlackLogics</string>
+    <string name="about_tab_team">Team Members</string>
+    <string name="about_tab_changelog">Changelog</string>
+    <string name="about_tab_major">Major changes</string>
+
+    <string name="about_join_discord">Join our Discord</string>
+    <string name="about_refresh">Refresh</string>
+    <string name="about_copy_invite">Copy Discord invite</string>
+    <string name="about_updated_on">Updated %1$s</string>
+
+    <string name="about_loading_title">Getting data</string>
+    <string name="about_loading_desc">Don\'t worry, it won\'t take more than a second…</string>
+    <string name="about_retry">Retry</string>
+    <string name="about_error_fetch">Couldn\'t load team data. Check your connection and try again.</string>
+    <string name="about_error_parse">The team data couldn\'t be read. Please try again later.</string>
+    <string name="about_offline">Showing saved data — couldn\'t reach the server</string>
+
+    <string name="about_empty_team_title">No team members yet</string>
+    <string name="about_empty_team_msg">Team details will show up here once they\'re published.</string>
+    <string name="about_empty_changelog_title">Nothing in this filter</string>
+    <string name="about_empty_changelog_msg">Try a different filter or pull fresh data.</string>
+
+    <string name="about_filter_all">All</string>
+    <string name="about_filter_official">Official</string>
+    <string name="about_filter_beta">Beta</string>
+    <string name="about_variant_beta">Beta</string>
+    <string name="about_variant_official">Official</string>
+
+    <string name="about_major_changes">Major changes to BlackLogics will appear here.</string>
+    <string name="about_cd_toggle_details">Toggle details</string>
+    <string name="about_discord_unavailable">Discord invite link isn\'t available yet</string>
+    <string name="about_invite_copied">Discord invite copied to clipboard</string>
+    <string name="about_invite_missing">No invite link to copy yet</string>
+</resources>

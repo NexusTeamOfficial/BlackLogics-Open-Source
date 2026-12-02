@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gujarati — bk_strings.xml -->
+<resources>
+    <!-- Backup / restore (.blb) -->
+    <string name="bk_backup">બેકઅપ</string>
+    <string name="bk_restore">બેકઅપ પુનઃસ્થાપિત કરો</string>
+    <string name="bk_restore_action">પુનઃસ્થાપિત કરો</string>
+    <string name="bk_restore_as_copy">નકલ તરીકે પુનઃસ્થાપિત કરો</string>
+    <string name="bk_replace_existing">હાલનું બદલો</string>
+    <string name="bk_browse">બ્રાઉઝ કરો…</string>
+    <string name="bk_created">બેકઅપની તારીખ</string>
+    <string name="bk_backing_up">%1$s નું બેકઅપ થઈ રહ્યું છે…</string>
+    <string name="bk_restoring">%1$s પુનઃસ્થાપિત થઈ રહ્યું છે…</string>
+    <string name="bk_importing">બેકઅપ વંચાઈ રહ્યું છે…</string>
+    <string name="bk_backup_done_title">બેકઅપ બની ગયું</string>
+    <string name="bk_backup_done_msg">અહીં સાચવ્યું:\n%1$s\n\nકદ: %2$s</string>
+    <string name="bk_restored">પુનઃસ્થાપિત: %1$s</string>
+    <string name="bk_no_backups">અહીં કોઈ બેકઅપ મળ્યું નથી\n%1$s\n\n.blb અથવા Sketchware .swb ફાઇલ પસંદ કરવા બ્રાઉઝ કરો પર ટૅપ કરો.</string>
+    <string name="bk_no_picker">આ ઉપકરણ પર કોઈ ફાઇલ પિકર ઉપલબ્ધ નથી</string>
+    <string name="bk_busy">બીજું બેકઅપ કાર્ય હજી ચાલુ છે</string>
+    <string name="bk_exists_warn">સમાન ID ધરાવતો પ્રોજેક્ટ પહેલેથી હાજર છે. \"નકલ તરીકે પુનઃસ્થાપિત કરો\" તેને રાખે છે, \"હાલનું બદલો\" પહેલાં તેને ડિલીટ કરે છે.</string>
+</resources>

@@ -9,7 +9,7 @@
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Refactor Results"
+        android:text="@string/ui_refactor_results"
         android:textSize="18sp"
         android:textColor="@android:color/black"
         android:textStyle="bold"
@@ -38,7 +38,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="16dp"
-        android:text="OK"
+        android:text="@string/ui_ok"
         android:textColor="?attr/colorOnPrimary"
         android:backgroundTint="@color/colorPrimary"
         android:textSize="14sp"

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="as_cd_back">Back</string>
+    <string name="as_cd_more">More options</string>
+    <string name="as_new">New</string>
+    <string name="as_search">Search</string>
+    <string name="as_search_hint">Search assets</string>
+    <string name="as_import">Import files</string>
+    <string name="as_sort_by">Sort by</string>
+    <string name="as_sort_name">Name</string>
+    <string name="as_sort_date">Date modified</string>
+    <string name="as_sort_size">Size</string>
+    <string name="as_sort_type">Type</string>
+    <string name="as_sort_desc">Descending</string>
+    <string name="as_folders_first">Folders first</string>
+    <string name="as_refresh">Refresh</string>
+
+    <string name="as_filter_all">All</string>
+    <string name="as_filter_images">Images</string>
+    <string name="as_filter_files">Files</string>
+
+    <plurals name="as_items">
+        <item quantity="one">%1$d item</item>
+        <item quantity="other">%1$d items</item>
+    </plurals>
+
+    <string name="as_no_results_title">No matches</string>
+    <string name="as_no_results_msg">Try a different search or filter.</string>
+    <string name="as_clear_filters">Clear filters</string>
+    <string name="as_empty_action">New file or folder</string>
+
+    <string name="as_edit">Open / Edit</string>
+    <string name="as_rename">Rename</string>
+    <string name="as_duplicate">Duplicate</string>
+    <string name="as_copy_path">Copy path</string>
+    <string name="as_share">Share</string>
+    <string name="as_properties">Properties</string>
+    <string name="as_delete">Delete</string>
+    <string name="as_copied">Copied</string>
+    <string name="as_no_app">No app found to share this file</string>
+
+    <string name="as_create_title">Create new</string>
+    <string name="as_create">Create</string>
+    <string name="as_cancel">Cancel</string>
+    <string name="as_save">Save</string>
+    <string name="as_type_file">File</string>
+    <string name="as_type_folder">Folder</string>
+    <string name="as_name">Name</string>
+    <string name="as_err_empty">Enter a name</string>
+    <string name="as_err_invalid">The name cannot contain /</string>
+    <string name="as_err_exists">%1$s already exists</string>
+    <string name="as_created">Created %1$s</string>
+    <string name="as_create_failed">Could not create %1$s</string>
+
+    <string name="as_rename_title">Rename</string>
+    <string name="as_renamed">Renamed to %1$s</string>
+    <string name="as_rename_failed">Could not rename</string>
+    <string name="as_duplicate_title">Duplicate</string>
+    <string name="as_duplicated">Duplicated as %1$s</string>
+
+    <string name="as_conflict_title">Already exists</string>
+    <string name="as_conflict_msg">%1$d item(s) already exist in this folder.</string>
+    <string name="as_overwrite">Overwrite</string>
+    <string name="as_skip_existing">Skip existing</string>
+    <string name="as_imported">Imported %1$d item(s)</string>
+    <string name="as_skipped">%1$d skipped</string>
+
+    <string name="as_delete_title">Delete?</string>
+    <string name="as_delete_msg_file">%1$s will be deleted.</string>
+    <string name="as_delete_msg_folder">%1$s and everything inside it will be deleted.</string>
+    <string name="as_deleted">Deleted %1$s</string>
+    <string name="as_undo">Undo</string>
+    <string name="as_restored">Restored</string>
+
+    <string name="as_prop_name">Name</string>
+    <string name="as_prop_type">Type</string>
+    <string name="as_prop_path">Path</string>
+    <string name="as_prop_size">Size</string>
+    <string name="as_prop_modified">Modified</string>
+    <string name="as_prop_contents">Contents</string>
+    <string name="as_prop_folder">Folder</string>
+    <string name="as_prop_image">Image</string>
+    <string name="as_prop_file">File</string>
+    <string name="as_prop_calculating">calculating…</string>
+    <string name="as_prop_contents_value">%1$d files, %2$d folders</string>
+    <string name="as_ok">OK</string>
+    <string name="as_error">Error: %1$s</string>
+</resources>

@@ -1,0 +1,99 @@
+{
+  "name": "light",
+  "type": "light",
+  "colors": {
+    "editor.background": "#ffffff",
+    "editor.foreground": "#24292e",
+    "editorLineNumber.foreground": "#8b949e",
+    "editorCursor.foreground": "#0969da",
+    "editor.selectionBackground": "#b6d7ff"
+  },
+  "settings": [
+    {
+      "settings": {
+        "background": "#ffffff",
+        "foreground": "#24292e"
+      }
+    },
+    {
+      "scope": "comment",
+      "settings": {
+        "foreground": "#6a737d",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": "punctuation.definition.comment",
+      "settings": {
+        "foreground": "#6a737d"
+      }
+    },
+    {
+      "scope": "punctuation.definition.tag, punctuation.separator.key-value",
+      "settings": {
+        "foreground": "#57606a"
+      }
+    },
+    {
+      "scope": "punctuation.definition.tag.begin, punctuation.definition.tag.end",
+      "settings": {
+        "foreground": "#57606a"
+      }
+    },
+    {
+      "scope": "entity.name.tag",
+      "settings": {
+        "foreground": "#22863a"
+      }
+    },
+    {
+      "scope": "entity.other.attribute-name",
+      "settings": {
+        "foreground": "#6f42c1"
+      }
+    },
+    {
+      "scope": "string.quoted.double, string.quoted.single",
+      "settings": {
+        "foreground": "#032f62"
+      }
+    },
+    {
+      "scope": "constant.numeric, constant.language",
+      "settings": {
+        "foreground": "#005cc5"
+      }
+    },
+    {
+      "scope": "keyword, storage.type",
+      "settings": {
+        "foreground": "#d73a49"
+      }
+    },
+    {
+      "scope": "entity.name.type, support.class",
+      "settings": {
+        "foreground": "#6f42c1"
+      }
+    },
+    {
+      "scope": "variable, variable.other",
+      "settings": {
+        "foreground": "#24292e"
+      }
+    },
+    {
+      "scope": "meta.tag.preprocessor.xml, entity.name.tag.localname",
+      "settings": {
+        "foreground": "#22863a"
+      }
+    },
+    {
+      "scope": "invalid",
+      "settings": {
+        "foreground": "#ffffff",
+        "background": "#b31d28"
+      }
+    }
+  ]
+}

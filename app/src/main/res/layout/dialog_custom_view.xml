@@ -2,7 +2,6 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
-	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="match_parent"
 	android:background="@android:color/transparent">
@@ -27,7 +26,6 @@
 				android:text="View"
 				android:textSize="12sp"
 				android:textStyle="bold"
-				android:textColor="#000000"
 				android:layout_weight="1"
 				style="?attr/materialButtonOutlinedStyle" />
 			<com.google.android.material.button.MaterialButton
@@ -37,7 +35,6 @@
 				android:gravity="center_horizontal|center_vertical"
 				android:text="Custom View"
 				android:textSize="12sp"
-				android:textColor="#000000"
 				android:layout_weight="1"
 				style="?attr/materialButtonOutlinedStyle" />
 		</com.google.android.material.button.MaterialButtonToggleGroup>

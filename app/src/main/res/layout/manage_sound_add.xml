@@ -43,7 +43,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
-                android:text="Add Sound"/>
+                android:text="@string/ui_add_sound"/>
         </LinearLayout>
     </RelativeLayout>
     

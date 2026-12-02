@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cus_events_title">કસ્ટમ ઇવેન્ટ</string>
+    <string name="cus_listeners_title">કસ્ટમ લિસનર</string>
+    <string name="cus_cd_back">પાછળ</string>
+    <string name="cus_cd_next">ખોલો</string>
+    <string name="cus_cd_icon">ઇવેન્ટ આઇકન</string>
+    <string name="cus_new">નવું</string>
+    <string name="cus_saved">સાચવ્યું</string>
+    <string name="cus_save_fail">સાચવી શકાયું નહીં</string>
+    <string name="cus_delete_title">એન્ટ્રી કાઢી નાખવી?</string>
+    <string name="cus_delete_msg">%1$s દૂર થશે.</string>
+    <string name="cus_deleted">કાઢી નાખ્યું</string>
+    <string name="cus_empty">હજી કંઈ નથી</string>
+    <string name="cus_empty_msg">ઉમેરવા માટે + દબાવો</string>
+    <string name="cus_head_basic">પાયાની માહિતી</string>
+    <string name="cus_head_code">કોડ</string>
+    <string name="cus_head_meta">વિગતો</string>
+    <string name="cus_hint_name">નામ</string>
+    <string name="cus_hint_spec">હેડર સ્પેક</string>
+    <string name="cus_hint_var">ટાર્ગેટ વેરિયેબલ</string>
+    <string name="cus_hint_listener">લિસનર</string>
+    <string name="cus_hint_desc">વર્ણન</string>
+    <string name="cus_hint_params">પેરામીટર</string>
+    <string name="cus_hint_code">કોડ ટેમ્પલેટ</string>
+    <string name="cus_hint_imports">ઇમ્પોર્ટ</string>
+    <string name="cus_icon_title">આઇકન</string>
+    <string name="cus_icon_none">કોઈ આઇકન પસંદ કરેલ નથી</string>
+    <string name="cus_enabled">સક્ષમ</string>
+    <string name="cus_error_name">નામ જરૂરી છે</string>
+    <string name="cus_error_code">કોડ જરૂરી છે</string>
+    <string name="cus_dup_name">આ નામ પહેલેથી છે</string>
+    <string name="cus_edit_title">એન્ટ્રી સંપાદિત કરો</string>
+    <string name="cus_note_code">%s ની જગ્યાએ બ્લોક બોડી આવે છે</string>
+    <string name="cus_discard_title">ન સાચવેલા ફેરફાર</string>
+    <string name="cus_discard_msg">આ એન્ટ્રી કાઢી નાખવી?</string>
+    <string name="cus_discard">કાઢી નાખો</string>
+</resources>

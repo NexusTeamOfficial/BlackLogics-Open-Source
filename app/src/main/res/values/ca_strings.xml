@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Component Add (Material 3) – English only; translate later -->
+    <string name="ca_title_add_component">Add Component</string>
+    <string name="ca_hint_component_name">Component name</string>
+    <string name="ca_hint_file_name">File name</string>
+    <string name="ca_hint_firebase_path">Data location / path</string>
+    <string name="ca_hint_mime_type">MIME type</string>
+    <string name="ca_btn_add">Add</string>
+    <string name="ca_btn_docs">Docs</string>
+    <string name="ca_btn_back">Back</string>
+    <string name="ca_msg_component_added">Component block added</string>
+    <string name="ca_msg_docs_soon">Documentation will be updated soon</string>
+    <string name="ca_msg_setup_library_first">Please set up the library first</string>
+    <string name="ca_msg_device_not_support">This device does not support this component</string>
+    <string name="ca_msg_chrome_title">Chrome recommended</string>
+    <string name="ca_msg_chrome_body">For best compatibility please install or open Google Chrome.</string>
+    <string name="ca_msg_ok">OK</string>
+    <string name="ca_msg_cancel">Cancel</string>
+    <string name="ca_desc_firebase_path_example">Example: /users/uid or projects/demo</string>
+    <string name="ca_desc_file_picker_mime_example">Example: image/* or application/pdf</string>
+    <string name="ca_search_hint">Search components</string>
+    <string name="ca_empty_no_components">No components available</string>
+    <string name="ca_empty_no_results">No matching components</string>
+    <string name="ca_custom_component">Custom Component</string>
+</resources>

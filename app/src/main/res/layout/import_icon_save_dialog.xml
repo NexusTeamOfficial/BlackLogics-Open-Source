@@ -34,7 +34,7 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:layout_marginStart="16dp"
-            android:text="Name this icon"
+            android:text="@string/ui_name_this_icon"
             android:textAppearance="?attr/textAppearanceTitleMedium"
             android:textColor="?attr/colorOnSurface"/>
     </LinearLayout>
@@ -44,7 +44,7 @@
         style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Icon name">
+        android:hint="@string/ii_name_hint">
 
         <com.google.android.material.textfield.TextInputEditText
             android:id="@+id/ed_name"
@@ -59,7 +59,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="8dp"
-        android:text="Material Symbols · Apache 2.0"
+        android:text="@string/ii_license"
         android:textAppearance="?attr/textAppearanceBodySmall"
         android:textColor="?attr/colorOnSurfaceVariant"/>
 </LinearLayout>

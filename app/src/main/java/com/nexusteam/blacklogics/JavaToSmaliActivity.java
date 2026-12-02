@@ -18,10 +18,10 @@ import android.view.*;
 import android.view.View;
 import android.view.View.*;
 import android.view.animation.*;
-import android.webkit.*;
 import android.widget.*;
 import android.widget.Button;
 import android.widget.LinearLayout;
+import androidx.activity.EdgeToEdge;
 import androidx.annotation.*;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.constraintlayout.solver.*;
@@ -31,7 +31,6 @@ import androidx.core.app.ActivityCompat;
 import androidx.core.content.ContextCompat;
 import androidx.core.splashscreen.*;
 import androidx.customview.*;
-import androidx.draganddrop.*;
 import androidx.dynamicanimation.*;
 import androidx.fragment.app.DialogFragment;
 import androidx.fragment.app.Fragment;
@@ -40,12 +39,15 @@ import androidx.multidex.*;
 import com.airbnb.viewmodeladapter.*;
 import com.bumptech.glide.*;
 import com.bumptech.glide.gifdecoder.*;
+import com.developer.filepicker.*;
 import com.example.myapp.*;
 import com.github.angads25.filepicker.*;
 import com.google.android.flexbox.*;
 import com.google.android.gms.ads.MobileAds;
+import com.google.android.gms.auth.api.*;
 import com.google.android.material.*;
 import com.google.android.material.button.*;
+import com.google.firebase.auth.*;
 import com.google.gson.*;
 import com.googlecode.d2j.*;
 import com.larswerkman.holocolorpicker.*;
@@ -66,11 +68,12 @@ import java.util.regex.*;
 import org.antlr.v4.runtime.*;
 import org.benf.cfr.reader.*;
 import org.json.*;
+import q.rorbin.badgeview.*;
 import com.nexusteam.blacklogics.utils.Helper;
 import java.io.*;
 import dalvik.system.*;
 import com.android.tools.r8.D8;
-import com.hs.minijavaide.JarPackager;
+import com.nexusteam.blacklogics.JarPackager;
 import io.github.rosemoe.sora.widget.schemes.SchemeDarcula;
 
 public class JavaToSmaliActivity extends AppCompatActivity {
@@ -89,16 +92,17 @@ public class JavaToSmaliActivity extends AppCompatActivity {
 	@Override
 	protected void onCreate(Bundle _savedInstanceState) {
 		super.onCreate(_savedInstanceState);
+		EdgeToEdge.enable(this);
 		setContentView(R.layout.java_to_smali);
 		initialize(_savedInstanceState);
 		
+		// It is causing a noticeable decrease in performance! We recommend you do this in the Application instead here if you know how.
 		MobileAds.initialize(this);
 		
 		
 		if (ContextCompat.checkSelfPermission(this, Manifest.permission.READ_EXTERNAL_STORAGE) == PackageManager.PERMISSION_DENIED
 		|| ContextCompat.checkSelfPermission(this, Manifest.permission.WRITE_EXTERNAL_STORAGE) == PackageManager.PERMISSION_DENIED) {
-			ActivityCompat.requestPermissions(this, new String[] {Manifest.permission.READ_EXTERNAL_STORAGE, Manifest.permission.WRITE_EXTERNAL_STORAGE}, 1000);
-		} else {
+			ActivityCompat.requestPermissions(this, new String[] {Manifest.permission.READ_EXTERNAL_STORAGE, Manifest.permission.WRITE_EXTERNAL_STORAGE}, 1000);} else {
 			initializeLogic();
 		}
 	}
@@ -370,11 +374,7 @@ new AlertDialog.Builder(JavaToSmaliActivity.this)
 		editor.setColorScheme(new SchemeDarcula());
 		
 		editor.setTextSize(12);
-		if (FileUtil.isExistFile(FileUtil.getPackageDataDir(getApplicationContext()).concat("/bin/Main.java"))) {
-			editor.setText(FileUtil.readFile(FileUtil.getPackageDataDir(getApplicationContext()).concat("/bin/Main.java")));
-		} else {
-			editor.setText("/*\n@author Hey! Studios DEV\n@notes Do not add your package.\n       Do not change the Main class' name and\n       Do not remove its main method.\n       \n@Edited By Smart India Gaming       \n*/\n\nimport java.util.*;\n\npublic class Main {\n\n	public static void main(String[] args) {\n		\n		System.out.print(\"Hello, World!\");\n		\n	}\n	\n}");
-		}
+		if (FileUtil.isExistFile(FileUtil.getPackageDataDir(getApplicationContext()).concat("/bin/Main.java"))) editor.setText(FileUtil.readFile(FileUtil.getPackageDataDir(getApplicationContext()).concat("/bin/Main.java"))); else editor.setText("/*\n@author Hey! Studios DEV\n@notes Do not add your package.\n       Do not change the Main class' name and\n       Do not remove its main method.\n       \n@Edited By Smart India Gaming       \n*/\n\nimport java.util.*;\n\npublic class Main {\n\n	public static void main(String[] args) {\n		\n		System.out.print(\"Hello, World!\");\n		\n	}\n	\n}");
 	}
 	public static void a(StringBuilder var0, int var1) {
 		for (int var2 = 0; var2 < var1; ++var2)
@@ -725,8 +725,7 @@ edi.setEdgeEnabled(false);
 		ArrayList<Double> _result = new ArrayList<Double>();
 		SparseBooleanArray _arr = _list.getCheckedItemPositions();
 		for (int _iIdx = 0; _iIdx < _arr.size(); _iIdx++) {
-			if (_arr.valueAt(_iIdx))
-			_result.add((double)_arr.keyAt(_iIdx));
+			if (_arr.valueAt(_iIdx)) _result.add((double)_arr.keyAt(_iIdx));
 		}
 		return _result;
 	}

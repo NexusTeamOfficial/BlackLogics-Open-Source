@@ -146,6 +146,14 @@ public class DesignDrawer extends LinearLayout implements View.OnClickListener {
 		R.string.design_drawer_menu_injection,
 		R.string.design_drawer_menu_injection_subtitle
 		));
+		// Material Manager — themes / seed colors / dynamic colors
+		menusLayout.addView(addDrawerItem(
+		15,
+		false,
+		R.drawable.ic_material_manager,
+		R.string.mm_title,
+		R.string.mm_subtitle
+		));
 		menusLayout.addView(addDrawerItem(
 		13,
 		false,
@@ -177,6 +185,16 @@ public class DesignDrawer extends LinearLayout implements View.OnClickListener {
 		R.drawable.connected_96,
 		R.string.design_drawer_menu_proguard,
 		R.string.design_drawer_menu_proguard_subtitle));
+		menusLayout.addView(addDrawerItem(24,          // naya tag
+		false,
+		R.drawable.android_icon,               // koi suitable icon
+		R.string.design_drawer_menu_aab,
+		R.string.design_drawer_menu_aab_subtitle));
+		menusLayout.addView(addDrawerItem(25,
+		false,
+		R.drawable.icon_security_outline,
+		R.string.design_drawer_menu_keystore,
+		R.string.design_drawer_menu_keystore_subtitle));
 		menusLayout.addView(addDrawerItem(18,
 		true,
 		R.drawable.color_lock_96,
@@ -270,7 +288,7 @@ public class DesignDrawer extends LinearLayout implements View.OnClickListener {
 					return;
 					
 					case 15:
-					
+					designActivity.toMaterialManager();
 					return;
 					
 					case 16:
@@ -279,6 +297,14 @@ public class DesignDrawer extends LinearLayout implements View.OnClickListener {
 					
 					case 17:
 					designActivity.toProguard();
+					return;
+					
+					case 24:                                    // NEW
+					designActivity.toAABManager();
+					return;
+                    
+                	case 25:
+					designActivity.toKeystoreManager();
 					return;
 					
 					case 18:

@@ -32,6 +32,9 @@ public class ProjectSettingsManager {
         settingsData.put("target_sdk", 34);
         settingsData.put("min_sdk", 21);
         settingsData.put("application_class", ".BlackApplication");
+        settingsData.put("view_binding", false);
+        settingsData.put("remove_deprecated", false);
+        settingsData.put("material_components", true);
     }
     
     public ProjectSettingsManager setResourceEncrypt(boolean enable) {
@@ -81,6 +84,21 @@ public class ProjectSettingsManager {
         }
         return this;
     }
+
+    public ProjectSettingsManager setViewBinding(boolean enable) {
+        settingsData.put("view_binding", enable);
+        return this;
+    }
+
+    public ProjectSettingsManager setRemoveDeprecated(boolean enable) {
+        settingsData.put("remove_deprecated", enable);
+        return this;
+    }
+
+    public ProjectSettingsManager setMaterialComponents(boolean enable) {
+        settingsData.put("material_components", enable);
+        return this;
+    }
     
     public void save(Context context) {
         try {
@@ -98,8 +116,56 @@ public class ProjectSettingsManager {
             try (FileOutputStream fos = new FileOutputStream(file)) {
                 fos.write(json.toString().getBytes(StandardCharsets.UTF_8));
             }
+
+            // a save here must reach the stores the build really reads, otherwise the dialog
+            // was a dead end: min/target sdk stayed at the old value in project_data / gradle
+            // config and the MaterialComponents switch never touched the AndroidX bean.
+            applyToProject(context);
         } catch (Exception e) {
             e.printStackTrace();
+        }
+    }
+
+    /**
+     * Pushes min/target SDK and the MaterialComponents switch into the real project stores.
+     * Only touches stores that already exist, so a save can never invent default values
+     * (package name, project name) for a project that has not been created yet.
+     */
+    private void applyToProject(Context context) {
+        if (projectId == null || projectId.trim().isEmpty()) return;
+
+        File dataDir = new File("/storage/emulated/0/.blacklogics/data/" + projectId);
+
+        if (new File(dataDir, "project_data").exists()) {
+            try {
+                ProjectConfigManager cfg = new ProjectConfigManager();
+                cfg.load(context, projectId);
+                cfg.setProjectId(projectId);
+                cfg.setMinSdk(getMinSdk());
+                cfg.setTargetSdk(getTargetSdk());
+                cfg.save(context);
+            } catch (Throwable t) {
+                t.printStackTrace();
+            }
+        }
+
+        if (new File(dataDir, "project_data").exists()) {
+            try {
+                GradleConfigManager gradle = new GradleConfigManager();
+                gradle.load(context, projectId);
+                gradle.setMinSdk(getMinSdk());
+                gradle.setTargetSdk(getTargetSdk());
+                gradle.setCompileSdk(getTargetSdk());
+                gradle.save(context, projectId);
+            } catch (Throwable t) {
+                t.printStackTrace();
+            }
+        }
+
+        try {
+            ProjectCompatResolver.setAndroidXEnabled(projectId, isMaterialComponents());
+        } catch (Throwable t) {
+            t.printStackTrace();
         }
     }
     
@@ -179,6 +245,21 @@ public class ProjectSettingsManager {
             return (String) value;
         }
         return ".BlackApplication";
+    }
+
+    public boolean isViewBinding() {
+        Object v = settingsData.get("view_binding");
+        return v instanceof Boolean ? ((Boolean) v).booleanValue() : false;
+    }
+
+    public boolean isRemoveDeprecated() {
+        Object v = settingsData.get("remove_deprecated");
+        return v instanceof Boolean ? ((Boolean) v).booleanValue() : false;
+    }
+
+    public boolean isMaterialComponents() {
+        Object v = settingsData.get("material_components");
+        return v instanceof Boolean ? ((Boolean) v).booleanValue() : true;
     }
     
 

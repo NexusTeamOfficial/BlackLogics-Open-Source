@@ -1,22 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Sketchware view_editor adapted for BlackLogics packages -->
-<RelativeLayout
-    android:fitsSystemWindows="true" xmlns:android="http://schemas.android.com/apk/res/android"
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
     <LinearLayout
-        android:id="@+id/layout_palette"
-        android:layout_width="120dp"
-        android:layout_height="match_parent"
         android:orientation="vertical"
-        android:background="@drawable/palette_bg">
+        android:id="@+id/layout_palette"
+        android:background="@drawable/palette_bg"
+        android:layout_width="120dp"
+        android:layout_height="match_parent">
 
         <LinearLayout
+            android:orientation="horizontal"
             android:id="@+id/palette_group"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal" />
+            android:layout_height="wrap_content"/>
 
         <FrameLayout
             android:layout_width="match_parent"
@@ -25,28 +23,27 @@
             <com.nexusteam.internal.editor.view.palette.PaletteWidget
                 android:id="@+id/palette_widget"
                 android:layout_width="match_parent"
-                android:layout_height="match_parent" />
+                android:layout_height="match_parent"/>
 
             <com.nexusteam.internal.editor.view.palette.PaletteFavorite
                 android:id="@+id/palette_favorite"
+                android:visibility="gone"
                 android:layout_width="match_parent"
-                android:layout_height="match_parent"
-                android:visibility="gone" />
+                android:layout_height="match_parent"/>
         </FrameLayout>
     </LinearLayout>
 
     <FrameLayout
         android:id="@+id/shape"
+        android:background="#f0f0ff"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:layout_toRightOf="@+id/layout_palette"
-        android:layout_toEndOf="@+id/layout_palette"
-        android:background="@color/backgroundColor" />
+        android:layout_toRightOf="@+id/layout_palette"/>
 
     <com.nexusteam.internal.editor.view.ViewDummy
         android:id="@+id/dummy"
         android:layout_width="match_parent"
-        android:layout_height="match_parent" />
+        android:layout_height="match_parent"/>
 
     <com.nexusteam.internal.editor.view.ViewProperties
         android:id="@+id/properties"
@@ -56,17 +53,46 @@
         android:layout_marginRight="16dp"
         android:layout_alignParentBottom="true"
         android:layout_centerHorizontal="true"
-        android:translationY="150dp" />
+        android:translationY="150dp"/>
 
     <ImageView
         android:id="@+id/icon_delete"
+        android:paddingBottom="8dp"
         android:layout_width="50dp"
         android:layout_height="58dp"
         android:layout_marginLeft="8dp"
-        android:layout_alignParentLeft="true"
-        android:layout_alignParentBottom="true"
-        android:paddingBottom="8dp"
         android:src="@drawable/icon_delete"
         android:scaleType="fitXY"
-        android:contentDescription="@null" />
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentBottom="true"
+        android:contentDescription="@null"
+        android:translationY="66dp"
+        android:layout_marginStart="8dp"
+        android:layout_alignParentStart="true"/>
+
+    <!-- Extra controls referenced by the ported ViewEditor -->
+    <ImageView
+        android:id="@+id/btn_editproperties"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_margin="8dp"
+        android:src="@android:drawable/ic_menu_edit"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:padding="6dp"
+        android:contentDescription="@string/ui_edit_properties"/>
+
+    <ImageView
+        android:id="@+id/img_close"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_alignParentTop="true"
+        android:layout_toStartOf="@id/btn_editproperties"
+        android:layout_marginTop="8dp"
+        android:src="@android:drawable/ic_menu_close_clear_cancel"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:padding="6dp"
+        android:contentDescription="@string/ui_close"/>
+
 </RelativeLayout>

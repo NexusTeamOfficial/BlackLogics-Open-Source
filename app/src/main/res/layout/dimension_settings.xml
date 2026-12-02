@@ -9,7 +9,7 @@
         android:id="@+id/tv_title"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Dimension Settings"
+        android:text="@string/ui_dimension_settings"
         android:textSize="16sp"
         android:textStyle="bold"
         android:paddingBottom="8dp" />
@@ -32,7 +32,7 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:text="All Sides"
+            android:text="@string/ui_all_sides"
             android:textSize="14sp" />
 
         <EditText
@@ -40,13 +40,13 @@
             android:layout_width="80dp"
             android:layout_height="wrap_content"
             android:inputType="number"
-            android:hint="0"
+            android:hint="@string/hc_cfcd208495"
             android:textSize="14sp" />
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="dp"
+            android:text="@string/hc_95687afb5d"
             android:textSize="12sp"
             android:paddingStart="4dp" />
     </LinearLayout>
@@ -69,7 +69,7 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:text="Left"
+            android:text="@string/ui_left"
             android:textSize="14sp" />
 
         <EditText
@@ -77,13 +77,13 @@
             android:layout_width="80dp"
             android:layout_height="wrap_content"
             android:inputType="number"
-            android:hint="0"
+            android:hint="@string/hc_cfcd208495"
             android:textSize="14sp" />
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="dp"
+            android:text="@string/hc_95687afb5d"
             android:textSize="12sp"
             android:paddingStart="4dp" />
     </LinearLayout>
@@ -106,7 +106,7 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:text="Top"
+            android:text="@string/ui_top"
             android:textSize="14sp" />
 
         <EditText
@@ -114,13 +114,13 @@
             android:layout_width="80dp"
             android:layout_height="wrap_content"
             android:inputType="number"
-            android:hint="0"
+            android:hint="@string/hc_cfcd208495"
             android:textSize="14sp" />
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="dp"
+            android:text="@string/hc_95687afb5d"
             android:textSize="12sp"
             android:paddingStart="4dp" />
     </LinearLayout>
@@ -143,7 +143,7 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:text="Right"
+            android:text="@string/ui_right"
             android:textSize="14sp" />
 
         <EditText
@@ -151,13 +151,13 @@
             android:layout_width="80dp"
             android:layout_height="wrap_content"
             android:inputType="number"
-            android:hint="0"
+            android:hint="@string/hc_cfcd208495"
             android:textSize="14sp" />
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="dp"
+            android:text="@string/hc_95687afb5d"
             android:textSize="12sp"
             android:paddingStart="4dp" />
     </LinearLayout>
@@ -180,7 +180,7 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:text="Bottom"
+            android:text="@string/ui_bottom"
             android:textSize="14sp" />
 
         <EditText
@@ -188,13 +188,13 @@
             android:layout_width="80dp"
             android:layout_height="wrap_content"
             android:inputType="number"
-            android:hint="0"
+            android:hint="@string/hc_cfcd208495"
             android:textSize="14sp" />
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="dp"
+            android:text="@string/hc_95687afb5d"
             android:textSize="12sp"
             android:paddingStart="4dp" />
     </LinearLayout>

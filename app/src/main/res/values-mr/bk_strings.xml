@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Marathi — bk_strings.xml -->
+<resources>
+    <!-- Backup / restore (.blb) -->
+    <string name="bk_backup">बॅकअप</string>
+    <string name="bk_restore">बॅकअप पुनर्संचयित करा</string>
+    <string name="bk_restore_action">पुनर्संचयित करा</string>
+    <string name="bk_restore_as_copy">प्रत म्हणून पुनर्संचयित करा</string>
+    <string name="bk_replace_existing">सध्याचे बदला</string>
+    <string name="bk_browse">ब्राउझ करा…</string>
+    <string name="bk_created">बॅकअपची तारीख</string>
+    <string name="bk_backing_up">%1$s चा बॅकअप घेतला जात आहे…</string>
+    <string name="bk_restoring">%1$s पुनर्संचयित केला जात आहे…</string>
+    <string name="bk_importing">बॅकअप वाचला जात आहे…</string>
+    <string name="bk_backup_done_title">बॅकअप तयार झाला</string>
+    <string name="bk_backup_done_msg">येथे जतन केले:\n%1$s\n\nआकार: %2$s</string>
+    <string name="bk_restored">पुनर्संचयित: %1$s</string>
+    <string name="bk_no_backups">येथे कोणताही बॅकअप सापडला नाही\n%1$s\n\n.blb किंवा Sketchware .swb फाइल निवडण्यासाठी ब्राउझ करा वर टॅप करा.</string>
+    <string name="bk_no_picker">या डिव्हाइसवर फाइल पिकर उपलब्ध नाही</string>
+    <string name="bk_busy">आणखी एक बॅकअप काम अजून सुरू आहे</string>
+    <string name="bk_exists_warn">याच ID चा प्रोजेक्ट आधीच आहे. \"प्रत म्हणून पुनर्संचयित करा\" तो ठेवते, \"सध्याचे बदला\" आधी तो हटवते.</string>
+</resources>

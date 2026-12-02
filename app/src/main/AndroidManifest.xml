@@ -3,10 +3,10 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	package="com.nexusteam.blacklogics">
 	<uses-permission android:name="android.permission.INTERNET" />
-	<uses-permission android:name="android.permission.VIBRATE" />
 	<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 	<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
 	<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+	<uses-permission android:name="android.permission.VIBRATE" />
 	<uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
 	<uses-permission android:name="android.permission.WRITE_MEDIA_STORAGE" />
 	<uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
@@ -36,7 +36,7 @@
 		android:allowBackup="true"
 		android:icon="@mipmap/ic_launcher"
 		android:label="@string/app_name"
-		android:name="com.apk.builder.ApplicationLoader"
+		android:name="com.nexusteam.blacklogics.builder.ApplicationLoader"
 		android:requestLegacyExternalStorage="true"
 		android:usesCleartextTraffic="true"
 		android:theme="@style/AppTheme"
@@ -53,7 +53,7 @@
 			android:hardwareAccelerated="true"
 			android:supportsPictureInPicture="true"
 			android:screenOrientation="portrait"
-			android:theme="@style/Theme.App.Starting"
+			android:theme="@style/AppTheme"
 			android:windowSoftInputMode="stateHidden"
 			android:exported="true">
 			<intent-filter>
@@ -61,11 +61,6 @@
 				<category android:name="android.intent.category.LAUNCHER" />
 			</intent-filter>
 		</activity>
-		<activity
-			android:name=".CreateProjectActivity"
-			android:configChanges="orientation|screenSize|keyboardHidden|smallestScreenSize|screenLayout"
-			android:hardwareAccelerated="true"
-			android:supportsPictureInPicture="true" />
 		<activity
 			android:name=".DesignActivity"
 			android:configChanges="orientation|screenSize|keyboardHidden|smallestScreenSize|screenLayout"
@@ -170,132 +165,6 @@
 			android:name=".DebugActivity"
 			android:screenOrientation="portrait"
 			android:theme="@style/AppTheme.DebugActivity" />
-		<activity
-			android:name="com.google.android.gms.ads.AdActivity"
-			android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize"
-			android:exported="false"
-			android:theme="@android:style/Theme.Translucent" />
-		<provider
-			android:name="com.google.android.gms.ads.MobileAdsInitProvider"
-			android:authorities="com.nexusteam.blacklogics.mobileadsinitprovider"
-			android:exported="false"
-			android:initOrder="100" />
-		<service
-			android:name="com.google.android.gms.ads.AdService"
-			android:enabled="true"
-			android:exported="false" />
-		<activity
-			android:name="com.google.android.gms.ads.OutOfContextTestingActivity"
-			android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize"
-			android:exported="false" />
-		<service
-			android:name="androidx.room.MultiInstanceInvalidationService"
-			android:directBootAware="true"
-			android:exported="false" />
-		<provider
-			android:name="androidx.startup.InitializationProvider"
-			android:authorities="com.nexusteam.blacklogics.androidx-startup"
-			android:exported="false">
-			<meta-data
-				android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-				android:value="androidx.startup" />
-			<meta-data
-				android:name="androidx.work.WorkManagerInitializer"
-				android:value="androidx.startup" />
-			<meta-data
-				android:name="androidx.emoji2.text.EmojiCompatInitializer"
-				android:value="androidx.startup" />
-		</provider>
-		<service
-			android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
-			android:directBootAware="false"
-			android:enabled="@bool/enable_system_alarm_service_default"
-			android:exported="false" />
-		<service
-			android:name="androidx.work.impl.background.systemjob.SystemJobService"
-			android:directBootAware="false"
-			android:enabled="@bool/enable_system_job_service_default"
-			android:exported="true"
-			android:permission="android.permission.BIND_JOB_SERVICE" />
-		<service
-			android:name="androidx.work.impl.foreground.SystemForegroundService"
-			android:directBootAware="false"
-			android:enabled="@bool/enable_system_foreground_service_default"
-			android:exported="false" />
-		<receiver
-			android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
-			android:directBootAware="false"
-			android:enabled="true"
-			android:exported="false" />
-		<receiver
-			android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
-			android:directBootAware="false"
-			android:enabled="false"
-			android:exported="false">
-			<intent-filter>
-				<action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
-				<action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
-			</intent-filter>
-		</receiver>
-		<receiver
-			android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
-			android:directBootAware="false"
-			android:enabled="false"
-			android:exported="false">
-			<intent-filter>
-				<action android:name="android.intent.action.BATTERY_OKAY" />
-				<action android:name="android.intent.action.BATTERY_LOW" />
-			</intent-filter>
-		</receiver>
-		<receiver
-			android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
-			android:directBootAware="false"
-			android:enabled="false"
-			android:exported="false">
-			<intent-filter>
-				<action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
-				<action android:name="android.intent.action.DEVICE_STORAGE_OK" />
-			</intent-filter>
-		</receiver>
-		<receiver
-			android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
-			android:directBootAware="false"
-			android:enabled="false"
-			android:exported="false">
-			<intent-filter>
-				<action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
-			</intent-filter>
-		</receiver>
-		<receiver
-			android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
-			android:directBootAware="false"
-			android:enabled="false"
-			android:exported="false">
-			<intent-filter>
-				<action android:name="android.intent.action.BOOT_COMPLETED" />
-				<action android:name="android.intent.action.TIME_SET" />
-				<action android:name="android.intent.action.TIMEZONE_CHANGED" />
-			</intent-filter>
-		</receiver>
-		<receiver
-			android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
-			android:directBootAware="false"
-			android:enabled="@bool/enable_system_alarm_service_default"
-			android:exported="false">
-			<intent-filter>
-				<action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
-			</intent-filter>
-		</receiver>
-		<receiver
-			android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
-			android:directBootAware="false"
-			android:enabled="true"
-			android:exported="true"
-			android:permission="android.permission.DUMP">
-			<intent-filter>
-				<action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
-			</intent-filter>
-		</receiver>
 		<meta-data
 			android:name="com.google.android.gms.version"
 			android:value="@integer/google_play_services_version" />
@@ -465,9 +334,6 @@
 			android:name="com.nexusteam.blacklogics.activities.ViewCodeEditorActivity"
 			android:configChanges="orientation|screenSize" />
 		<activity
-			android:name="com.nexusteam.blacklogics.tools.CompileLogActivity"
-			android:configChanges="orientation|screenSize" />
-		<activity
 			android:name="com.nexusteam.blacklogics.tools.CollectErrorActivity"
 			android:configChanges="orientation|screenSize" />
 		<activity
@@ -507,27 +373,75 @@
 			android:name="com.nexusteam.blacklogics.editor.manage.image_manager.ManageImageImportActivity"
 			android:configChanges="orientation|screenSize" />
 		<activity
+			android:name="com.nexusteam.internal.editor.event.AddEventActivity"
+			android:configChanges="orientation|screenSize" />
+		<activity
+			android:name="com.nexusteam.internal.editor.manage.library.ManageLibraryActivity"
+			android:configChanges="orientation|screenSize" />
+		<activity
+			android:name="com.nexusteam.internal.editor.manage.library.admob.AdmobActivity"
+			android:configChanges="orientation|screenSize" />
+		<activity
+			android:name="com.nexusteam.internal.editor.manage.library.admob.ManageAdmobActivity"
+			android:configChanges="orientation|screenSize" />
+		<activity
+			android:name="com.nexusteam.internal.editor.manage.library.compat.ManageCompatActivity"
+			android:configChanges="orientation|screenSize" />
+		<activity
+			android:name="com.nexusteam.internal.editor.manage.library.firebase.FirebaseActivity"
+			android:configChanges="orientation|screenSize" />
+		<activity
+			android:name="com.nexusteam.internal.editor.manage.library.firebase.ManageFirebaseActivity"
+			android:configChanges="orientation|screenSize" />
+		<activity
+			android:name="com.nexusteam.internal.editor.manage.library.googlemap.ManageGoogleMapActivity"
+			android:configChanges="orientation|screenSize" />
+		<activity
+			android:name="com.nexusteam.blacklogics.projects.MyProjectsActivity"
+			android:configChanges="orientation|screenSize" />
+		<activity
 			android:name="com.nexusteam.internal.common.ImportIconActivity"
+			android:configChanges="orientation|screenSize" />
+		<activity
+			android:name="com.nexusteam.internal.editor.manage.font.AddFontActivity"
+			android:configChanges="orientation|screenSize" />
+		<activity
+			android:name="com.nexusteam.internal.editor.manage.font.AddFontCollectionActivity"
+			android:configChanges="orientation|screenSize" />
+		<activity
+			android:name="com.nexusteam.internal.editor.manage.font.AddFontCollectionActivity"
+			android:configChanges="orientation|screenSize" />
+		<activity
+			android:name="com.nexusteam.internal.editor.manage.font.ManageFontActivity"
+			android:configChanges="orientation|screenSize" />
+		<activity
+			android:name="com.nexusteam.internal.editor.manage.font.ManageFontImportActivity"
+			android:configChanges="orientation|screenSize" />
+		<activity
+			android:name="com.nexusteam.internal.help.ProgramInfoActivity"
+			android:configChanges="orientation|screenSize" />
+		<activity
+			android:name="com.nexusteam.internal.help.SystemInfoActivity"
 			android:configChanges="orientation|screenSize" />
 		<uses-library
 			android:name="org.apache.http.legacy"
-			android:required="false" />
+			android:required="false" />
 <activity
-	android:name=".ViewEditorFragmentActivity"
-	android:configChanges="orientation|screenSize|keyboardHidden|smallestScreenSize|screenLayout"
-	android:hardwareAccelerated="true"
-	android:supportsPictureInPicture="true" />
- <activity
+    android:name=".ViewEditorFragmentActivity"
+    android:configChanges="orientation|screenSize|keyboardHidden|smallestScreenSize|screenLayout"
+    android:hardwareAccelerated="true"
+    android:supportsPictureInPicture="true" />
+<activity
     android:name=".EventFragmentActivity"
     android:configChanges="orientation|screenSize|keyboardHidden|smallestScreenSize|screenLayout"
     android:hardwareAccelerated="true"
     android:supportsPictureInPicture="true" />
-    <activity
+<activity
     android:name="com.besome.blacklogics.editor.LogicEditorActivity"
     android:configChanges="orientation|screenSize|keyboardHidden|smallestScreenSize|screenLayout"
     android:hardwareAccelerated="true"
     android:supportsPictureInPicture="true" />
-<receiver 
+<receiver
     android:name="com.besome.blacklogics.lib.log.BlackLogReceiver"
     android:enabled="true"
     android:exported="true">
@@ -536,82 +450,151 @@
     </intent-filter>
 </receiver>
 <activity
-	android:name="com.nexusteam.blacklogics.logcat.LogcatActivity"
-	android:theme="@style/LogcatActivityTheme"
-	android:windowSoftInputMode="stateHidden" />
-    
- <provider
-        android:name="androidx.core.content.FileProvider"
-        android:authorities="com.nexusteam.blacklogics.provider"
-        android:exported="false"
-        android:grantUriPermissions="true">
-        <meta-data
-            android:name="android.support.FILE_PROVIDER_PATHS"
-            android:resource="@xml/file_paths" />
-    </provider>
+    android:name="com.nexusteam.blacklogics.logcat.LogcatActivity"
+    android:theme="@style/LogcatActivityTheme"
+    android:windowSoftInputMode="stateHidden" />
+<provider
+    android:name="androidx.core.content.FileProvider"
+    android:authorities="com.nexusteam.blacklogics.provider"
+    android:exported="false"
+    android:grantUriPermissions="true">
+    <meta-data
+        android:name="android.support.FILE_PROVIDER_PATHS"
+        android:resource="@xml/file_paths" />
+</provider>
 <activity
     android:name="com.nexusteam.internal.editor.LogicEditorActivity"
     android:configChanges="orientation|screenSize|keyboardHidden|smallestScreenSize|screenLayout"
     android:hardwareAccelerated="true"
-	android:exported="true"
+    android:exported="true"
     android:supportsPictureInPicture="true" />
 <activity
     android:name="com.nexusteam.internal.os.layouteditor.color.ColorPickerActivity"
     android:configChanges="orientation|screenSize|keyboardHidden|smallestScreenSize|screenLayout"
     android:hardwareAccelerated="true"
-    android:supportsPictureInPicture="true" />    
-    
-    <activity
+    android:supportsPictureInPicture="true" />
+<activity
     android:name="com.nexusteam.internal.editor.component.ComponentMakeActivity"
     android:theme="@style/AppTheme"
     android:windowSoftInputMode="adjustResize" />
-    
-    <activity
-            android:name="com.nexusteam.filepicker.elitefileselector.FilePickerActivity"
-            android:theme="@style/Theme.MaterialComponents.Light.NoActionBar"
-            android:exported="false"
-            android:configChanges="orientation|screenSize" />
-     <activity
-            android:name="com.nexusteam.blacklogics.manage.view.ManageViewActivity"
-            android:exported="false"
-            android:configChanges="orientation|screenSize" />
-        <activity
-            android:name="com.nexusteam.blacklogics.manage.view.AddViewActivity"
-            android:exported="false"
-            android:configChanges="orientation|screenSize" />
-        <activity
-            android:name="com.nexusteam.blacklogics.manage.view.AddCustomViewActivity"
-            android:exported="false"
-            android:configChanges="orientation|screenSize" />
-        <activity
-            android:name="com.nexusteam.blacklogics.manage.view.PresetSettingActivity"
-            android:exported="false"
-            android:configChanges="orientation|screenSize" />      
-                    <activity android:name="com.nexusteam.blacklogics.manage.view.ViewSelectorActivity"
-            android:exported="false"
-            android:configChanges="orientation|screenSize|keyboardHidden"
-            android:theme="@style/Theme.AppCompat.Light.Dialog"/>
-            
+<activity
+    android:name="com.nexusteam.filepicker.elitefileselector.FilePickerActivity"
+    android:theme="@style/Theme.MaterialComponents.Light.NoActionBar"
+    android:exported="false"
+    android:configChanges="orientation|screenSize" />
+<activity
+    android:name="com.nexusteam.blacklogics.manage.view.ManageViewActivity"
+    android:exported="false"
+    android:theme="@style/Theme.AppCompatManager"
+    android:configChanges="orientation|screenSize" />
+<activity
+    android:name="com.nexusteam.blacklogics.manage.view.AddViewActivity"
+    android:exported="false"
+    android:theme="@style/Theme.AppCompatManager"
+    android:configChanges="orientation|screenSize" />
+<activity
+    android:name="com.nexusteam.blacklogics.manage.view.AddCustomViewActivity"
+    android:exported="false"
+    android:theme="@style/Theme.AppCompatManager"
+    android:configChanges="orientation|screenSize" />
+<activity
+    android:name="com.nexusteam.blacklogics.manage.view.PresetSettingActivity"
+    android:exported="false"
+    android:theme="@style/Theme.AppCompatManager"
+    android:configChanges="orientation|screenSize" />
+<activity
+    android:name="com.nexusteam.blacklogics.manage.view.ViewSelectorActivity"
+    android:exported="false"
+    android:configChanges="orientation|screenSize|keyboardHidden"
+    android:theme="@style/Theme.AppCompatManager" />
 <activity
     android:name="com.nexusteam.blacklogics.activities.debug.DebugActivity"
     android:exported="true"
     android:process=":crash"
     android:launchMode="singleInstance"
     android:excludeFromRecents="true"
-    android:theme="@style/AppTheme" />            
-    
- <activity
+    android:theme="@style/AppTheme" />
+<activity
     android:name="com.nexusteam.blacklogics.activities.project.CreateProjectActivity"
     android:theme="@style/AppTheme.DialogActivity"
     android:windowSoftInputMode="adjustResize"
-    android:exported="false" />   
+    android:exported="false" />
 <activity
     android:name="com.nexusteam.blacklogics.design.AppCompatManagerActivity"
     android:exported="false"
     android:theme="@style/Theme.AppCompatManager"
-    android:windowSoftInputMode="adjustResize" />    
- <activity android:name=".activities.EditPropertiesActivity"
+    android:windowSoftInputMode="adjustResize" />
+    <activity
+    android:name="com.nexusteam.blacklogics.design.LogcatViewerActivity"
     android:exported="false"
-    android:theme="@style/Theme.Material3.DayNight.NoActionBar"/>
+    android:theme="@style/Theme.AppCompatManager"
+    android:windowSoftInputMode="adjustResize" />
+<activity
+    android:name=".WelcomeActivity"
+    android:exported="false"
+    android:theme="@style/AppTheme" />
+<activity
+    android:name="com.nexusteam.blacklogics.design.MaterialManagerActivity"
+    android:exported="false"
+    android:theme="@style/Theme.AppCompatManager"
+    android:windowSoftInputMode="adjustResize" />
+<activity
+    android:name="com.nexusteam.sdk.manage.ManageLocalLibraryActivity"
+    android:exported="false"
+    android:theme="@style/Theme.AppCompatManager"
+    android:windowSoftInputMode="adjustResize" />    
+<activity
+    android:name="com.nexusteam.blacklogics.tools.CompileLogActivity"
+    android:exported="false"
+    android:theme="@style/Theme.AppCompatManager"
+    android:windowSoftInputMode="adjustResize" />    
+<activity
+    android:name="com.nexusteam.internal.editor.blockparser.ui.CodeToBlockActivity"
+    android:exported="false"
+    android:theme="@style/Theme.AppCompatManager"
+    android:windowSoftInputMode="adjustResize" />    
+  <activity
+    android:name="com.nexusteam.internal.editor.manage.projects.MyProjectSettingActivity"
+    android:theme="@style/Theme.AppCompatManager" />
+<activity
+    android:name="com.nexusteam.sdk.project.aab.ManageAABActivity"
+    android:exported="false"
+    android:theme="@style/Theme.Material3.DayNight.NoActionBar" />   
+<activity
+    android:name="com.nexusteam.sdk.project.keystore.ManageKeystoreActivity"
+    android:exported="false"
+    android:theme="@style/Theme.Material3.DayNight.NoActionBar" />   
+<activity
+    android:name="com.nexusteam.blacklogics.design.ManifestPermissionsActivity"
+    android:theme="@style/Theme.AppCompatManager" />
+
+<activity
+    android:name="com.nexusteam.blacklogics.design.ManifestApplicationActivity"
+    android:theme="@style/Theme.AppCompatManager" />
+<activity
+	android:name="com.nexusteam.blacklogics.design.ManifestActivityAttrsActivity"
+	android:exported="false"
+	android:theme="@style/Theme.AppCompatManager" />
+<activity
+	android:name="com.nexusteam.blacklogics.design.ComponentCreateActivity"
+	android:exported="false"
+	android:theme="@style/Theme.AppCompatManager" />    
+<activity
+	android:name="com.nexusteam.blacklogics.design.ComponentListActivity"
+	android:exported="false"
+	android:theme="@style/Theme.AppCompatManager" />   
+<activity
+	android:name="com.nexusteam.blacklogics.design.CustomEditorActivity"
+	android:exported="false"
+	android:theme="@style/Theme.AppCompatManager" />    
+<activity
+	android:name="com.nexusteam.blacklogics.design.CustomListActivity"
+	android:exported="false"
+	android:theme="@style/Theme.AppCompatManager" />     
+<activity
+	android:name="com.nexusteam.internal.editor.PropertyActivity"
+	android:exported="false"
+	android:theme="@style/Theme.AppCompatManager" />            
+             
 	</application>
-</manifest>
+</manifest>

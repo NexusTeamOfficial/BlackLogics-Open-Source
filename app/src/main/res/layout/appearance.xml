@@ -2,10 +2,10 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
-	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="match_parent"
-	android:orientation="vertical">
+	android:orientation="vertical"
+	android:id="@+id/_main">
 	<include layout="@layout/toolbar_improved" />
 	<LinearLayout
 		android:id="@+id/linear5"
@@ -19,8 +19,7 @@
 			android:layout_height="wrap_content"
 			android:padding="8dp"
 			android:text="Appearance Settings"
-			android:textSize="16sp"
-			android:textColor="#000000" />
+			android:textSize="16sp" />
 		<LinearLayout
 			android:id="@+id/linear6"
 			android:layout_width="match_parent"

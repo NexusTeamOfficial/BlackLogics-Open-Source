@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mps_seed_title">सीड रंग</string>
+    <string name="mps_seed_hint">#RRGGBB</string>
+    <string name="mps_seed_gen">बनाएँ</string>
+    <string name="mps_seed_random">रैंडम</string>
+    <string name="mps_seed_reset">थीम रीसेट करें</string>
+    <string name="mps_varieties">मटेरियल वेरायटी</string>
+    <string name="mps_varieties_hint">लगाने के लिए दबाएँ</string>
+    <string name="mps_cd_seed">सीड रंग</string>
+    <string name="mps_copied">हेक्स कॉपी हुआ</string>
+    <string name="mps_seed_bad">सही हेक्स रंग डालें</string>
+    <string name="mps_seed_done">थीम बनी</string>
+    <string name="mps_reset_done">थीम रीसेट हुई</string>
+    <string name="mps_cd_back">वापस</string>
+</resources>

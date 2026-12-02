@@ -1,5 +1,5 @@
-
 package com.nexusteam.blacklogics.ui;
+import com.nexusteam.internal.StringResourceManager;
 
 import android.app.Activity;
 import android.app.AlertDialog;
@@ -10,11 +10,11 @@ import android.widget.LinearLayout;
 import android.widget.TextView;
 
 import com.google.android.material.textfield.TextInputLayout;
+import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.nexusteam.blacklogics.R;
 import com.nexusteam.blacklogics.bean.BuildSettingsConfig;
 import com.nexusteam.blacklogics.model.BuildSettings;
 import com.nexusteam.blacklogics.utils.BuildSettingsDialogHelper;
-
 import com.nexusteam.blacklogics.utils.BlackLogicsUtil;
 import com.nexusteam.blacklogics.utils.Helper;
 
@@ -31,7 +31,7 @@ public class BuildSettingsDialog {
     }
     
     public void show() {
-        AlertDialog.Builder builder = new AlertDialog.Builder(activity);
+        MaterialAlertDialogBuilder builder = new MaterialAlertDialogBuilder(activity);
         
         View inflate = activity.getLayoutInflater().inflate(R.layout.project_config_layout, null);
         
@@ -42,7 +42,7 @@ public class BuildSettingsDialog {
         TextView save = inflate.findViewById(R.id.text_save);
         
         icon.setImageResource(R.drawable.side_menu_setting_icon_over);
-        title.setText("Build Settings");
+        title.setText(StringResourceManager.a().a(activity, R.string.ui_build_settings));
         
         final View[] viewArr = new View[7];
         
@@ -80,7 +80,7 @@ public class BuildSettingsDialog {
         viewArr[3] = BuildSettingsDialogHelper.addSingleChoicePref(
             activity, 
             BuildSettings.SETTING_JAVA_VERSION, 
-            new String[]{"1.7", "1.8"}, 
+            new String[]{"1.7", "1.8", "10", "16"}, 
             "1.7", 
             "Java version", 
             contentView, 
@@ -119,10 +119,11 @@ public class BuildSettingsDialog {
         
         builder.setView(inflate);
         
-        final AlertDialog buildSettingsDialog = builder.create();
-        buildSettingsDialog.show();
+        final androidx.appcompat.app.AlertDialog dialog = builder.create();
         
-        cancel.setOnClickListener(Helper.getDialogDismissListener(buildSettingsDialog));
+        dialog.show();
+        
+        cancel.setOnClickListener(Helper.getDialogDismissListener(dialog));
         save.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
@@ -136,8 +137,8 @@ public class BuildSettingsDialog {
                 } catch (Throwable t) {
                 }
 
-                BlackLogicsUtil.toast("Build settings saved — applied");
-                buildSettingsDialog.dismiss();
+                BlackLogicsUtil.toast(StringResourceManager.a().a(v.getContext(), R.string.ui_build_settings_saved_applied));
+                dialog.dismiss();
             }
         });
     }

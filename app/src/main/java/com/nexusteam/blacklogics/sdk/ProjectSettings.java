@@ -11,7 +11,7 @@ import android.widget.RadioButton;
 import android.widget.RadioGroup;
 import com.google.gson.Gson;
 import com.nexusteam.sdk.jbk.util.LogUtil;
-import com.nexusteam.sdk.lib.FileUtil;
+import com.nexusteam.blacklogics.utils.FileUtil;
 import com.nexusteam.sdk.util.Helper;
 import java.io.File;
 import java.util.HashMap;

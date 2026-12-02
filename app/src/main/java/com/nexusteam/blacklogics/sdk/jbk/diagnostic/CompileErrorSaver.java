@@ -3,8 +3,8 @@ package com.nexusteam.sdk.jbk.diagnostic;
 import android.content.Context;
 import android.content.Intent;
 import com.nexusteam.blacklogics.tools.CompileLogActivity;
-import com.nexusteam.sdk.lib.FilePathUtil;
-import com.nexusteam.sdk.lib.FileUtil;
+import com.nexusteam.blacklogics.utils.FilePathUtil;
+import com.nexusteam.blacklogics.utils.FileUtil;
 
 public class CompileErrorSaver {
     private static final String MESSAGE_NO_COMPILE_ERRORS_SAVED =

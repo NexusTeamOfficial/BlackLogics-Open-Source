@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ld_title">लायब्ररी जोडा</string>
+    <string name="ld_subtitle">Maven रिपॉझिटरीजमधून डाउनलोड करा</string>
+    <string name="ld_hint">डिपेंडन्सी</string>
+    <string name="ld_helper">group:artifact:version</string>
+    <string name="ld_error_format">group:artifact:version वापरा</string>
+    <string name="ld_paste">पेस्ट करा</string>
+    <string name="ld_info">लायब्ररीच्या GitHub Readme मध्ये डिपेंडन्सी शोधा. आतील डिपेंडन्सीज (2 लेव्हलपर्यंत) देखील डाउनलोड केल्या जातात आणि तुमच्याकडे आधीपासून असलेल्या लायब्ररीज स्किप केल्या जातात.</string>
+    <string name="ld_start">सुरुवात करा</string>
+    <string name="ld_pause">पॉज करा</string>
+    <string name="ld_resume">पुन्हा सुरू करा</string>
+    <string name="ld_cancel">रद्द करा</string>
+</resources>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ce_cd_back">Back</string>
+    <string name="ce_undo">Undo</string>
+    <string name="ce_redo">Redo</string>
+    <string name="ce_save">Save</string>
+    <string name="ce_save_keep">Save and keep editing</string>
+    <string name="ce_saved">Saved</string>
+    <string name="ce_find_replace">Find and replace</string>
+    <string name="ce_goto_line">Go to line</string>
+    <string name="ce_format">Format code</string>
+    <string name="ce_readonly">Read-only</string>
+    <string name="ce_settings">Editor settings</string>
+    <string name="ce_cancel">Cancel</string>
+    <string name="ce_close">Close</string>
+
+    <string name="ce_lang_java">Java</string>
+    <string name="ce_lang_kotlin">Kotlin</string>
+    <string name="ce_lang_xml">XML</string>
+    <string name="ce_lang_text">Plain text</string>
+
+    <string name="ce_find">Find</string>
+    <string name="ce_replace_with">Replace with</string>
+    <string name="ce_replace">Replace</string>
+    <string name="ce_replace_all">All</string>
+    <string name="ce_toggle_replace">Show or hide replace</string>
+    <string name="ce_prev">Previous match</string>
+    <string name="ce_next">Next match</string>
+    <string name="ce_opt_case">Aa</string>
+    <string name="ce_opt_word">Word</string>
+    <string name="ce_opt_regex">.*</string>
+    <string name="ce_no_results">No results</string>
+    <string name="ce_match_of">%1$d / %2$d</string>
+    <string name="ce_match_total">%1$d found</string>
+    <string name="ce_invalid_regex">Invalid regular expression</string>
+    <string name="ce_replaced_all">Replaced all matches</string>
+
+    <string name="ce_goto_title">Go to line</string>
+    <string name="ce_goto_hint">Line number (1 - %1$d)</string>
+    <string name="ce_goto_invalid">Enter a number between 1 and %1$d</string>
+    <string name="ce_go">Go</string>
+
+    <string name="ce_format_done">Formatted</string>
+    <string name="ce_format_nothing">Already formatted</string>
+    <string name="ce_format_failed_xml">Could not format: the XML is not well-formed</string>
+    <string name="ce_format_unsupported">Formatting is available for Java, Kotlin and XML files</string>
+    <string name="ce_readonly_on">Read-only mode on</string>
+    <string name="ce_readonly_off">Editing enabled</string>
+
+    <string name="ce_unsaved_title">Unsaved changes</string>
+    <string name="ce_unsaved_msg">Save your changes before leaving?</string>
+    <string name="ce_discard">Discard</string>
+
+    <string name="ce_set_title">Editor settings</string>
+    <string name="ce_set_size">Text size: %1$d sp</string>
+    <string name="ce_set_theme">Color scheme</string>
+    <string name="ce_set_wrap">Word wrap</string>
+    <string name="ce_set_autocomplete">Auto complete</string>
+    <string name="ce_set_pairs">Auto close brackets and quotes</string>
+    <string name="ce_set_linenumbers">Line numbers</string>
+    <string name="ce_set_whitespace">Show whitespace</string>
+    <string name="ce_set_symbolbar">Symbol bar</string>
+    <string name="ce_theme_default">Default</string>
+    <string name="ce_theme_github">GitHub</string>
+    <string name="ce_theme_eclipse">Eclipse</string>
+    <string name="ce_theme_dracula">Dracula</string>
+    <string name="ce_theme_vs2019">VS2019</string>
+    <string name="ce_theme_notepad">NotepadXX</string>
+    <string name="ce_theme_auto">Auto (follow system)</string>
+    <string name="ce_done">Done</string>
+
+    <string name="ce_status_pos">Ln %1$d, Col %2$d</string>
+    <string name="ce_status_selected">%1$d selected</string>
+    <string name="ce_status_lines">%1$d lines</string>
+</resources>

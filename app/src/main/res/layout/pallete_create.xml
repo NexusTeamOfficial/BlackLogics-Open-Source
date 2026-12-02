@@ -2,7 +2,6 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
-	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="match_parent"
 	android:orientation="vertical">
@@ -30,7 +29,6 @@
 				android:textSize="12sp"
 				android:textColor="#FFFFFF"
 				android:hint="name"
-				android:textColorHint="#607D8B"
 				android:layout_weight="1"
 				android:focusable="true" />
 			<EditText
@@ -42,7 +40,6 @@
 				android:textSize="12sp"
 				android:textColor="#FFFFFF"
 				android:hint="color"
-				android:textColorHint="#607D8B"
 				android:enabled="false"
 				android:focusable="false" />
 			<ImageView
@@ -66,8 +63,7 @@
 				android:padding="8dp"
 				android:text="Create"
 				android:textSize="12sp"
-				android:textStyle="bold"
-				android:textColor="#000000" />
+				android:textStyle="bold" />
 			<Button
 				android:id="@+id/cancel"
 				android:layout_width="wrap_content"
@@ -75,8 +71,7 @@
 				android:padding="8dp"
 				android:text="Cancel"
 				android:textSize="12sp"
-				android:textStyle="bold"
-				android:textColor="#000000" />
+				android:textStyle="bold" />
 		</LinearLayout>
 	</LinearLayout>
 </LinearLayout>

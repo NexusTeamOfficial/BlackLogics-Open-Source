@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Strings for the Material 3 ViewCodeEditor screen.
+     Merge these <string> entries into res/values/strings.xml
+     (mirror them in res/values-*/strings.xml if you localise). -->
+<resources>
+    <!-- chrome -->
+    <string name="vc_title">XML एडिटर</string>
+    <string name="vc_cd_back">मागे</string>
+    <string name="vc_cd_undo">अनडू करा</string>
+    <string name="vc_cd_redo">रीडू</string>
+    <string name="vc_save">सेव्ह कर</string>
+
+    <!-- status strip -->
+    <string name="vc_status_line">ओळ %1$d:%2$d</string>
+    <string name="vc_status_counts">%1$d ओळी · %2$d अक्षरे</string>
+    <string name="vc_unsaved">अनसेव्ह्ड</string>
+
+    <!-- unsaved guard -->
+    <string name="vc_discard_title">बदल रद्द करयचे?</string>
+    <string name="vc_discard_msg">या लेआउटमधील तुमचे बदल अद्याप सेव्ह झालंले नाहीत.</string>
+    <string name="vc_discard">डिस्कार्ड</string>
+    <string name="vc_cancel">रद्द कर</string>
+
+    <!-- find / replace -->
+    <string name="vc_search_hint">लेआउटमध्ये शोधा</string>
+    <string name="vc_replace_hint">याने बदला</string>
+    <string name="vc_prev">मागील</string>
+    <string name="vc_next">पुढील</string>
+    <string name="vc_replace_all">समद बदला</string>
+    <string name="vc_matches">%2$d पैकी %1$d जुळणारे</string>
+    <string name="vc_no_matches">कोणतेही मॅनेस नाहीत</string>
+    <string name="vc_replaced">%1$d बदलले गेले</string>
+
+    <!-- menu -->
+    <string name="vc_find_replace">शोधा आणि बदला</string>
+    <string name="vc_jump_line">ओळीवर जा</string>
+    <string name="vc_editor_settings">संपादक सेटिंग्ज</string>
+    <string name="vc_copy_xml">XML कॉपी करा</string>
+    <string name="vc_share_xml">XML शेअर कर</string>
+    <string name="vc_share_title">लेआउट शेअर कर</string>
+    <string name="vc_revert">सेव्ह केलेल्या स्थितीत परत जा</string>
+    <string name="vc_revert_title">शेवटच्या सेव्हवर परत जायचे?</string>
+    <string name="vc_revert_msg">शेवटच्या सेव्हनंतर केलेले बदल गमावले जातील.</string>
+    <string name="vc_reverted">शेवटच्या सेव्ह केलेल्या आवृत्तीवर परत गेलो</string>
+
+    <!-- editor settings dialog -->
+    <string name="vc_font_size">टेक्स्ट आकार</string>
+    <string name="vc_font_value">%1$d sp</string>
+    <string name="vc_font_minus">A−</string>
+    <string name="vc_font_plus">A+</string>
+    <string name="vc_cd_font_minus">मजकुराचा आकार कमी करा</string>
+    <string name="vc_cd_font_plus">मजकुराचा आकार वाढवा</string>
+    <string name="vc_word_wrap">शब्द गुंडाळणी</string>
+    <string name="vc_word_wrap_desc">लांब ॲट्रिब्युट ओळी स्क्रीनच्या रुंदीनुसार गुंडाळा</string>
+    <string name="vc_line_numbers">ओळी क्रमांक</string>
+    <string name="vc_line_numbers_desc">डावीकडील गटर दाखवा</string>
+    <string name="vc_autosave">स्वयंचलित-सेव्ह</string>
+    <string name="vc_autosave_desc">एडिटर बॅकग्राउंडवर गेल्यावर लेआउट लिहा</string>
+    <string name="vc_done">पूर्ण झालं</string>
+
+    <!-- jump to line -->
+    <string name="vc_jump_hint">ओळ क्रमांक</string>
+    <string name="vc_jump_helper">1 आणि %1$d च्या दरम्यान</string>
+    <string name="vc_jump">जा</string>
+    <string name="vc_jump_error">1 आणि %1$d च्या दरम्यान एक ओळ टाका</string>
+
+    <!-- misc -->
+    <string name="vc_copied">XML क्लिपबोर्डवर कॉपी केले</string>
+    <string name="vc_copy_failed">XML कॉपी करता आले नाही</string>
+    <string name="vc_share_failed">शेअर करण्यासाठी कोणतेही अॅप उपलब्ध नाही</string>
+    <string name="vc_preview_unavailable">पूर्वावलोकन उपलब्ध नाही</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="16dp"
+    android:viewportWidth="40"
+    android:viewportHeight="16">
+    <!-- signal bars -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M2,12h2.4v2H2zM6.4,9h2.4v5H6.4zM10.8,6h2.4v8h-2.4zM15.2,3h2.4v11h-2.4z" />
+    <!-- battery body + tip -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M23,4h13a2,2 0 0 1 2,2v6a2,2 0 0 1 -2,2H23a2,2 0 0 1 -2,-2V6a2,2 0 0 1 2,-2zM38.6,7.2h1v3.6h-1z" />
+</vector>

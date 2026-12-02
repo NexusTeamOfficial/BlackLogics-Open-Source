@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<resources>
+    <string name="am_title">अँडपॅक्ट इंजेक्शन</string>
+    <string name="am_subtitle_attrs">%1$d गुणधर्म</string>
+    <string name="am_new_layout">नवीन लेआउट</string>
+    <string name="am_add_attribute">गुणधर्म जोडा</string>
+
+    <string name="am_empty_layouts_title">अद्याप कोणतेही इंजेक्शन फाइल्स नाहीत</string>
+    <string name="am_empty_layouts_msg">त्याचे AppCompat विजेट्स कसे तयार केले जातात हे सानुकूलित करण्यासाठी लेआउटसाठी एक तयार करा.</string>
+    <string name="am_empty_attrs_title">%1$s साठी कोणतेही गुणधर्म नाहीत</string>
+    <string name="am_empty_attrs_msg">एक इंजेक्ट करण्यासाठी ॲड ॲट्रिब्युट वर टॅप करा.</string>
+
+    <string name="am_menu_add_type">विजेट प्रकार जोडा</string>
+    <string name="am_menu_raw_json">रॉ JSON</string>
+    <string name="am_menu_reset">पूर्वतःस्थितीवर रीसेट करा</string>
+
+    <string name="am_layout_summary">%1$d गुणधर्म · %2$d विजेट प्रकार</string>
+    <string name="am_invalid_json">अवैध JSON · दुरुस्त करण्यासाठी टॅप करा</string>
+    <string name="am_chip_label">%1$s (%2$d)</string>
+    <string name="am_empty_value">(empty)</string>
+
+    <string name="am_cancel">रद्द कर</string>
+    <string name="am_save">सेव्ह कर</string>
+    <string name="am_delete">काढ</string>
+    <string name="am_create">तयार करा</string>
+    <string name="am_add">जोडा</string>
+    <string name="am_apply">लागू करा</string>
+    <string name="am_reset">रीसेट करा</string>
+    <string name="am_undo">अनडू करा</string>
+
+    <string name="am_dialog_new_layout_title">नवीन इंजेक्शन फाईल</string>
+    <string name="am_hint_layout_name">लेआउटचे नाव</string>
+    <string name="am_helper_layout_name">उदा. main, activity_login</string>
+    <string name="am_error_layout_name">फक्त अक्षरे, अंक आणि _ वापरा</string>
+
+    <string name="am_dialog_add_type_title">विजेट प्रकार जोडा</string>
+    <string name="am_hint_type">विजेट प्रकार</string>
+    <string name="am_helper_type">उदा. chip, textview</string>
+    <string name="am_error_type">फक्त लहान अक्षरे, अंक आणि _ वापरा</string>
+
+    <string name="am_dialog_add_attr_title">%1$s मध्ये जोडा</string>
+    <string name="am_dialog_edit_attr_title">गुणधर्म संपादित करा</string>
+    <string name="am_hint_attr_name">गुणधर्म</string>
+    <string name="am_helper_attr_name">उदा. android:background</string>
+    <string name="am_hint_attr_value">मूल्य</string>
+    <string name="am_error_attr_name">वैध गुणधर्माचे नाव प्रविष्ट करा</string>
+
+    <string name="am_dialog_raw_title">रॉ JSON</string>
+    <string name="am_error_json">अवैध JSON: %1$s</string>
+
+    <string name="am_delete_layout_title">\"%1$s\" डिलीट करायचे?</string>
+    <string name="am_delete_layout_msg">यामुळे या लेआउटसाठीची इंजेक्शन फाईल काढून टाकली जाते.</string>
+    <string name="am_reset_title">पूर्वतःस्थितीवर रीसेट करायचे?</string>
+    <string name="am_reset_msg">\"%1$s\" मधील गुणधर्म पूर्वनिर्धारित मूल्यांनी बदलले जातील.</string>
+    <string name="am_attr_deleted">%1$s डिलीट केले</string>
+    <string name="am_save_failed">सेव्ह झालं नाही: %1$s</string>
+
+    <string name="am_cd_back">वर जा</string>
+    <string name="am_cd_delete">काढ</string>
+</resources>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="mm_section_theme">Theme</string>
+    <string name="mm_section_seed">Seed &amp; palette</string>
+    <string name="mm_section_colors">Colors</string>
+    <string name="mm_section_styles">Custom styles</string>
+
+    <string name="mm_seed_color">Seed color</string>
+    <string name="mm_apply_seed">Apply &amp; generate</string>
+    <string name="mm_set_seed_only">Set only</string>
+    <string name="mm_generate_from_seed">Generate palette from seed</string>
+    <string name="mm_generate_from_seed_hint">Rebuilds all Material roles from the seed color</string>
+    <string name="mm_random_seed">Random seed</string>
+    <string name="mm_random_seed_hint">Pick a random vivid seed and regenerate colors</string>
+    <string name="mm_random_seed_done">New seed %1$s</string>
+    <string name="mm_palette_generated">Palette generated from seed</string>
+
+    <string name="mm_enable">Enable Material theme</string>
+    <string name="mm_enable_hint">When off, ResourceManager uses its old parent logic</string>
+
+    <string name="mm_family">Material family</string>
+    <string name="mm_family_m3">Material 3</string>
+    <string name="mm_family_m2">Material 2</string>
+
+    <string name="mm_mode">Appearance</string>
+    <string name="mm_mode_daynight">Day / Night</string>
+    <string name="mm_mode_light">Light</string>
+    <string name="mm_mode_dark">Dark</string>
+
+    <string name="mm_parent">Parent theme</string>
+    <string name="mm_dynamic">Dynamic colors (Android 12+)</string>
+    <string name="mm_dynamic_hint">Uses wallpaper palette; switches parent to Theme.Material3.DynamicColors.*</string>
+
+    <string name="mm_reset_colors">Reset colors to Material defaults</string>
+    <string name="mm_reset_colors_hint">Restores the built-in M3 Indigo / Pink palette</string>
+    <string name="mm_colors_reset">Colors reset</string>
+
+    <string name="mm_add_color">Add color</string>
+    <string name="mm_add_color_hint">Custom token used in generated colors.xml</string>
+    <string name="mm_hint_hex">Hex color</string>
+    <string name="mm_helper_hex">e.g. #FF6750A4 or #6750A4</string>
+    <string name="mm_hint_color_name">Name</string>
+    <string name="mm_helper_color_name">e.g. colorPrimary or SurfaceTint</string>
+    <string name="mm_error_color">Enter name and hex value</string>
+
+    <string name="mm_no_styles">No custom styles yet</string>
+    <string name="mm_add_style">Add style</string>
+    <string name="mm_add_style_hint">Extra &lt;style&gt; blocks written into styles.xml</string>
+    <string name="mm_edit_style">Edit style</string>
+    <string name="mm_hint_style_name">Style name</string>
+    <string name="mm_helper_style_name">e.g. Widget.MyApp.Button</string>
+    <string name="mm_hint_style_parent">Parent</string>
+    <string name="mm_helper_style_parent">e.g. Widget.Material3.Button</string>
+    <string name="mm_error_style">Enter style name and parent</string>
+
+    <string name="mm_save">Save</string>
+    <string name="mm_saved">Material theme saved</string>
+    <string name="mm_cancel">Cancel</string>
+    <string name="mm_delete">Delete</string>
+    <string name="mm_add">Add</string>
+    <string name="mm_reset">Reset</string>
+    <string name="mm_discard">Discard</string>
+    <string name="mm_discard_title">Unsaved changes</string>
+    <string name="mm_discard_msg">Save before leaving, or discard changes?</string>
+    <string name="mm_reset_title">Reset everything?</string>
+    <string name="mm_reset_msg">Theme, colors and custom styles will be restored to Material 3 defaults.</string>
+
+    <string name="mm_cd_back">Navigate up</string>
+</resources>

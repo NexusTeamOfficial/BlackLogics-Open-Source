@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="admob_edit">EDIT</string>
+    <string name="admob_no_ad_units">No Ad Units to display</string>
+    <string name="admob_cd_back">Back</string>
+    <string name="admob_cd_console">Open AdMob console</string>
+    <string name="admob_cd_add_ad_unit">Add ad unit</string>
+    <string name="admob_cd_import_ad_units">Import ad units</string>
+    <string name="admob_cd_add_test_device">Add test device</string>
+    <string name="admob_cd_app_icon">App icon</string>
+    <string name="admob_cd_selected">Selected</string>
+    <string name="admob_cd_delete">Delete</string>
+    <string name="admob_cd_delete_device">Delete device</string>
+    <string name="admob_hint_name">Name</string>
+    <string name="admob_hint_ad_unit_id">Ad Unit ID</string>
+    <string name="admob_hint_device_id">Device ID</string>
+    <string name="admob_menu_help">Help</string>
+    <string name="admob_menu_settings">Settings</string>
+    <string name="admob_subscription_required">AdMob needs an active subscription. Subscribe to turn it on.</string>
+</resources>

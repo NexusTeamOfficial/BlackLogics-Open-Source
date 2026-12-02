@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings for the Material 3 source viewer. -->
+<resources>
+    <string name="src_title">सोर्स कोड</string>
+    <string name="src_cd_back">वापस</string>
+    <string name="src_cd_close">खोज बंद करें</string>
+    <string name="src_cd_prev">पिछला मेल</string>
+    <string name="src_cd_next">अगला मेल</string>
+
+    <string name="src_status">पंक्ति %1$d:%2$d · %3$d पंक्तियाँ</string>
+    <string name="src_generating">// सोर्स बनाया जा रहा है…</string>
+    <string name="src_no_file">// कोई फ़ाइल चयनित नहीं।</string>
+
+    <string name="src_hint_search">फ़ाइल में खोजें</string>
+    <string name="src_matches">%1$d/%2$d</string>
+    <string name="src_no_matches">0</string>
+
+    <string name="src_find">फ़ाइल में खोजें</string>
+    <string name="src_word_wrap">वर्ड रैप</string>
+    <string name="src_copy">कोड कॉपी करें</string>
+    <string name="src_share">फ़ाइल शेयर करें</string>
+    <string name="src_text_size">टेक्स्ट आकार</string>
+    <string name="src_theme">एडिटर थीम</string>
+    <string name="src_theme_auto">ऑटो (ऐप के अनुसार)</string>
+    <string name="src_theme_darcula">Darcula (डार्क)</string>
+    <string name="src_theme_eclipse">Eclipse (लाइट)</string>
+    <string name="src_theme_github">GitHub (लाइट)</string>
+    <string name="src_theme_vs2019">VS2019 (डार्क)</string>
+    <string name="src_cancel">रद्द करें</string>
+    <string name="src_font_value">%1$d sp</string>
+    <string name="src_font_minus">A−</string>
+    <string name="src_font_plus">A+</string>
+    <string name="src_done">हो गया</string>
+
+    <string name="src_empty_title">अभी कोई सोर्स फ़ाइल नहीं</string>
+    <string name="src_empty_desc">प्रोजेक्ट जनरेट करें, फिर Java और XML फ़ाइलें यहाँ दिखेंगी।</string>
+    <string name="src_retry">फिर कोशिश करें</string>
+    <string name="src_lang_java">Java</string>
+    <string name="src_lang_xml">XML</string>
+    <string name="src_lang_text">टेक्स्ट</string>
+
+    <string name="src_copied">कोड क्लिपबोर्ड पर कॉपी हो गया</string>
+    <string name="src_copy_failed">कोड कॉपी नहीं हो सका</string>
+    <string name="src_share_title">सोर्स फ़ाइल शेयर करें</string>
+    <string name="src_share_failed">शेयर करने के लिए कोई ऐप उपलब्ध नहीं</string>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings for the Material 3 source viewer.
+     Merge into res/values/strings.xml (mirror in res/values-*/ if you localise). -->
+<resources>
+    <string name="src_title">स्रोत कोड</string>
+    <string name="src_cd_back">मागे</string>
+    <string name="src_cd_close">शोध बंद करा</string>
+    <string name="src_cd_prev">मागील जुळणी</string>
+    <string name="src_cd_next">पुढील जुळणी</string>
+
+    <string name="src_status">ओळ %1$d:%2$d · %3$d ओळी</string>
+    <string name="src_generating">// स्रोत तयार करत आहे…</string>
+    <string name="src_no_file">// कोणतीही फाईल निवडलेली नाही.</string>
+
+    <string name="src_hint_search">फाईलमध्ये शोधा</string>
+    <string name="src_matches">%1$d/%2$d</string>
+    <string name="src_no_matches">0</string>
+
+    <string name="src_find">फाईलमध्ये शोधा</string>
+    <string name="src_word_wrap">शब्द गुंडाळणी</string>
+    <string name="src_copy">कोड कॉपी करा</string>
+    <string name="src_share">फाईल शेअर करा</string>
+    <string name="src_text_size">टेक्स्ट आकार</string>
+    <string name="src_theme">एडिटर थीम</string>
+    <string name="src_theme_auto">ऑटो (अॅप फॉलो करा)</string>
+    <string name="src_theme_darcula">Darcula (डार्क)</string>
+    <string name="src_theme_eclipse">Eclipse (लाईट)</string>
+    <string name="src_theme_github">GitHub (लाईट)</string>
+    <string name="src_theme_vs2019">VS2019 (डार्क)</string>
+    <string name="src_cancel">रद्द करा</string>
+    <string name="src_font_value">%1$d sp</string>
+    <string name="src_font_minus">A−</string>
+    <string name="src_font_plus">A+</string>
+    <string name="src_done">पूर्ण झाले</string>
+
+    <string name="src_empty_title">अद्याप कोणतेही सोर्स फाईल्स नाहीत</string>
+    <string name="src_empty_desc">प्रोजेक्ट जनरेट करा, त्यानंतर Java आणि XML फाईल्स येथे दिसतील.</string>
+    <string name="src_retry">पुन्हा प्रयत्न करा</string>
+    <string name="src_lang_java">Java</string>
+    <string name="src_lang_xml">XML</string>
+    <string name="src_lang_text">टेक्स्ट</string>
+
+    <string name="src_copied">कोड क्लिपबोर्डवर कॉपी झाला</string>
+    <string name="src_copy_failed">कोड कॉपी करता आले नाही</string>
+    <string name="src_share_title">सोर्स फाईल शेअर करा</string>
+    <string name="src_share_failed">शेअर करण्यासाठी कोणतेही अॅप उपलब्ध नाही</string>
+</resources>

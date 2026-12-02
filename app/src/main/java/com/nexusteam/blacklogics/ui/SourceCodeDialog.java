@@ -1,4 +1,5 @@
 package com.nexusteam.blacklogics.ui;
+import com.nexusteam.internal.StringResourceManager;
 
 import android.content.Context;
 import android.content.DialogInterface;
@@ -14,6 +15,7 @@ import com.nexusteam.blacklogics.utils.SourceCodeHelper;
 import io.github.rosemoe.sora.widget.CodeEditor;
 
 import static com.nexusteam.blacklogics.utils.BlackLogicsUtil.getDip;
+import com.nexusteam.blacklogics.utils.BlackLogicsUtil;
 
 public class SourceCodeDialog {
 	
@@ -69,7 +71,7 @@ public class SourceCodeDialog {
 	final EditableCallback callback) {
 		SourceCodeData data = SourceCodeHelper.createDefaultSourceCodeData(code);
 		data.setEditable(true);
-		data.setTitle("Edit Code");
+		data.setTitle(StringResourceManager.a().a(context, R.string.ui_edit_code));
 		SourceCodeConfig config = SourceCodeHelper.getDefaultConfig();
 		showEditableDialog(context, data, config, callback);
 	}
@@ -84,7 +86,7 @@ public class SourceCodeDialog {
 		
 		builder.setTitle(data.getTitle())
 		.setIcon(R.drawable.code_icon)
-		.setPositiveButton("Save", new DialogInterface.OnClickListener() {
+		.setPositiveButton(StringResourceManager.a().a(context, R.string.common_word_save), new DialogInterface.OnClickListener() {
 			@Override
 			public void onClick(DialogInterface d, int which) {
 				if (callback != null) {
@@ -92,7 +94,7 @@ public class SourceCodeDialog {
 				}
 			}
 		})
-		.setNegativeButton("Cancel", null)
+		.setNegativeButton(StringResourceManager.a().a(context, R.string.cancel), null)
 		.setView(codeEditor,
 		(int) getDip(context, 24),
 		(int) getDip(context, 8),

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ii_title">आइकन इम्पोर्ट करें</string>
+    <string name="ii_cd_back">वापस</string>
+    <string name="ii_search_hint">आइकन खोजें</string>
+
+    <string name="ii_style_outlined">आउटलाइन</string>
+    <string name="ii_style_filled">भरा हुआ</string>
+    <string name="ii_style_rounded">गोल</string>
+    <string name="ii_style_sharp">नुकीला</string>
+    <string-array name="ii_style_labels">
+        <item>आउटलाइन</item>
+        <item>भरा हुआ</item>
+        <item>गोल</item>
+        <item>नुकीला</item>
+    </string-array>
+
+    <string name="ii_count_all">%1$d आइकन</string>
+    <string name="ii_count_filtered">%2$d में से %1$d आइकन</string>
+
+    <string name="ii_empty_pack_title">आइकन पैक नहीं मिला</string>
+    <string name="ii_empty_pack_msg">इस स्क्रीन को बंद करके दोबारा खोलें ताकि आइकन फिर से निकाले जा सकें।</string>
+    <string name="ii_empty_search_title">कोई आइकन नहीं मिला</string>
+    <string name="ii_empty_search_msg">\"%1$s\" से कुछ भी मेल नहीं खाता। छोटा शब्द आज़माएँ।</string>
+
+    <string name="ii_sheet_title">आइकन इम्पोर्ट करें</string>
+    <string name="ii_name_hint">आइकन का नाम</string>
+    <string name="ii_name_helper">केवल अक्षर, अंक और अंडरस्कोर</string>
+    <string name="ii_color_label">रंग</string>
+    <string name="ii_custom_color">कस्टम रंग</string>
+    <string name="ii_license">Material Symbols · Apache 2.0</string>
+    <string name="ii_cancel">रद्द करें</string>
+    <string name="ii_import">इम्पोर्ट करें</string>
+
+    <string name="ii_err_empty">आइकन का नाम दर्ज करें</string>
+    <string name="ii_err_digit">नाम अंक से शुरू नहीं हो सकता</string>
+    <string name="ii_err_chars">केवल अक्षर, अंक, अंडरस्कोर</string>
+    <string name="ii_err_exists">यह नाम पहले से मौजूद है</string>
+
+    <string name="ii_select_first">पहले कोई आइकन चुनें</string>
+    <string name="ii_validator_warning">वैलिडेटर की चेतावनी, फिर भी इम्पोर्ट कर रहे हैं</string>
+    <string name="ii_convert_failed">आइकन बदलना विफल रहा</string>
+</resources>

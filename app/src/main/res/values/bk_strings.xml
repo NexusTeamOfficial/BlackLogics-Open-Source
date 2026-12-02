@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Backup / restore (.blb) -->
+    <string name="bk_backup">Backup</string>
+    <string name="bk_restore">Restore backup</string>
+    <string name="bk_restore_action">Restore</string>
+    <string name="bk_restore_as_copy">Restore as copy</string>
+    <string name="bk_replace_existing">Replace existing</string>
+    <string name="bk_browse">Browse…</string>
+    <string name="bk_created">Backup date</string>
+    <string name="bk_backing_up">Backing up %1$s…</string>
+    <string name="bk_restoring">Restoring %1$s…</string>
+    <string name="bk_importing">Reading backup…</string>
+    <string name="bk_backup_done_title">Backup created</string>
+    <string name="bk_backup_done_msg">Saved to:\n%1$s\n\nSize: %2$s</string>
+    <string name="bk_restored">Restored: %1$s</string>
+    <string name="bk_no_backups">No backups found in\n%1$s\n\nTap Browse to pick a .blb or Sketchware .swb file.</string>
+    <string name="bk_no_picker">No file picker available on this device</string>
+    <string name="bk_busy">Another backup task is still running</string>
+    <string name="bk_exists_warn">A project with the same ID already exists. \"Restore as copy\" keeps it, \"Replace existing\" deletes it first.</string>
+</resources>

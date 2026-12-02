@@ -2,7 +2,7 @@ package com.nexusteam.blacklogics.editor.layout.parser;
 
 import android.util.Log;
 import android.util.Pair;
-import com.nexusteam.blacklogics.FileUtil;
+import com.nexusteam.blacklogics.utils.FileUtil;
 import com.nexusteam.blacklogics.editor.layout.model.LayoutData;
 import com.nexusteam.blacklogics.editor.layout.storage.LayoutStorage;
 import com.nexusteam.internal.beans.*;
@@ -449,12 +449,42 @@ public class ViewParser {
 						match = true;
 					}
 				}
-				if (!match && "View".equalsIgnoreCase(want)) {
-					match = true;
-				}
-				if (match) {
-					result.add(new Pair<>(bean.type, bean.id));
-				}
+				// ✅ FIX: real class name match — bean.name (from XML tag) se
+if (!match) {
+    String beanTypeName = ViewBean.getViewTypeName(bean.type);
+    if (beanTypeName != null && beanTypeName.length() > 0
+        && beanTypeName.equalsIgnoreCase(want)) {
+        match = true;
+    }
+    // unknown type ho to bean.name (real tag) se match karo
+    if (!match && bean.name != null && bean.name.length() > 0) {
+        String bn = bean.name;
+        if (bn.contains(".")) bn = bn.substring(bn.lastIndexOf('.') + 1);
+        if (bn.equalsIgnoreCase(want)
+            || bn.toLowerCase().contains(want.toLowerCase())
+            || want.toLowerCase().contains(bn.toLowerCase())) {
+            match = true;
+        }
+    }
+}
+
+// ✅ FIX: "View" fallback hatao — sirf tab jab kuch bhi match na ho
+if (!match && "View".equalsIgnoreCase(want)) {
+    match = true;
+}
+
+if (match) {
+    // ✅ FIX: type -1 ho to resolved type se return karo
+    int outType = bean.type;
+    if (outType == -1) {
+        // getViewTypeByTypeName se resolve karo
+        int resolved = ViewBean.getViewTypeByTypeName(
+            bean.name != null ? bean.name : want
+        );
+        if (resolved > 0) outType = resolved;
+    }
+    result.add(new Pair<>(outType, bean.id));
+}
 			}
 		}
 		
@@ -580,8 +610,22 @@ public class ViewParser {
 							bean.name = bean.id;
 						}
 						
-						bean.type = getViewType(tagName);
-						bean.index = viewIndex++;
+						int resolvedType = getViewType(tagName);
+bean.type = resolvedType;
+bean.index = viewIndex++;
+
+// ✅ FIX: unknown type ho to real class name bean.name mein store karo
+// taaki selector mein "View" ki jagah real naam dikhe
+if (resolvedType == -1 && bean.name == null) {
+    // tagName se package strip karo (androidx.widget.Xyz → Xyz)
+    String realName = tagName;
+    if (realName != null && realName.contains(".")) {
+        realName = realName.substring(realName.lastIndexOf('.') + 1);
+    }
+    if (realName != null && realName.length() > 0) {
+        bean.name = realName;
+    }
+}
 						
 						if (!parentStack.isEmpty()) {
 							ViewBean parent = parentStack.peek();
@@ -1289,6 +1333,88 @@ if (tagName.contains("MaterialRadioGroup")) return 91;
 if (tagName.contains("MaterialCheckBox")) return 92;
 if (tagName.contains("SwitchCompat")) return 93;
 if (tagName.contains("MaterialSpinner")) return 90;
+// ✅ FIX: AppCompat / Material / AndroidX common tags → real type
+if (tagName.contains("AppCompatTextView") || tagName.contains("MaterialTextView")) return 4;   // TextView
+if (tagName.contains("AppCompatEditText") || tagName.contains("MaterialEditText")) return 5;   // EditText
+if (tagName.contains("AppCompatButton") || tagName.contains("MaterialButton")) return 3;      // Button
+if (tagName.contains("AppCompatImageView") || tagName.contains("MaterialImageView")) return 6; // ImageView
+if (tagName.contains("AppCompatImageButton")) return 53;                                      // ImageButton
+if (tagName.contains("AppCompatCheckBox") || tagName.contains("MaterialCheckBox")) return 11;  // CheckBox
+if (tagName.contains("AppCompatRadioButton")) return 19;                                       // RadioButton
+if (tagName.contains("AppCompatAutoCompleteTextView")) return 26;                             // AutoCompleteTextView
+if (tagName.contains("MultiAutoCompleteTextView")) return 26;
+if (tagName.contains("TextInputEditText")) return 32;
+if (tagName.contains("TextInputLayout")) return 31;
+if (tagName.contains("FloatingActionButton")) return 16;
+if (tagName.contains("MaterialCardView")) return 30;
+if (tagName.contains("AppCompatSpinner") || tagName.contains("MaterialSpinner")) return 10;   // Spinner
+if (tagName.contains("AppCompatSeekBar")) return 14;
+if (tagName.contains("AppCompatRatingBar")) return 22;
+if (tagName.contains("AppCompatSwitch") || tagName.contains("SwitchCompat")) return 13;
+if (tagName.contains("SwitchMaterial")) return 37;
+if (tagName.contains("AppCompatToggleButton")) return 21;
+if (tagName.contains("ConstraintLayout")) return 43;
+if (tagName.contains("CoordinatorLayout")) return 44;
+if (tagName.contains("NestedScrollView")) return 45;
+if (tagName.contains("SwipeRefreshLayout")) return 59;
+if (tagName.contains("MaterialToolbar") || tagName.contains("AppBarLayout") || tagName.contains("Toolbar")) return 58;
+if (tagName.contains("BottomAppBar")) return 66;
+if (tagName.contains("TabLayout")) return 36;
+if (tagName.contains("TabItem")) return 77;
+if (tagName.contains("NavigationView") && !tagName.contains("Bottom")) return 48;
+if (tagName.contains("BottomNavigationView")) return 35;
+if (tagName.contains("RecyclerView")) return 39;
+if (tagName.contains("ViewPager2")) return 41;
+if (tagName.contains("ViewPager")) return 40;
+if (tagName.contains("CardView")) return 42;
+if (tagName.contains("CircleImageView")) return 47;
+if (tagName.contains("ShapeableImageView")) return 60;
+if (tagName.contains("LottieAnimationView") || tagName.contains("Lottie")) return 46;
+if (tagName.contains("VideoView")) return 24;
+if (tagName.contains("WebView") && !tagName.contains("WebView2")) return 7;
+if (tagName.contains("WebView2")) return 57;
+if (tagName.contains("SearchView") || tagName.contains("SearchViewCompat")) return 49;
+if (tagName.contains("CalendarView")) return 15;
+if (tagName.contains("DatePicker")) return 27;
+if (tagName.contains("TimePicker")) return 28;
+if (tagName.contains("NumberPicker")) return 23;
+if (tagName.contains("PatternLockView")) return 68;
+if (tagName.contains("CodeView")) return 69;
+if (tagName.contains("OTPView")) return 70;
+if (tagName.contains("BubbleLayout")) return 71;
+if (tagName.contains("BadgeView")) return 72;
+if (tagName.contains("YouTubePlayerView") || tagName.contains("YoutubePlayerView")) return 73;
+if (tagName.contains("ExoPlayerView")) return 74;
+if (tagName.contains("PlayerView")) return 86;
+if (tagName.contains("AdView")) return 17;
+if (tagName.contains("MapView")) return 18;
+if (tagName.contains("GoogleMap")) return 84;
+if (tagName.contains("OpenStreetMap")) return 85;
+if (tagName.contains("SwipeRefreshLayout")) return 59;
+if (tagName.contains("ChipGroup")) return 34;
+if (tagName.endsWith(".Chip") || tagName.equals("Chip")) return 33;
+if (tagName.contains("InputChip")) return 63;
+if (tagName.contains("FilterChip")) return 64;
+if (tagName.contains("SuggestionChip")) return 65;
+if (tagName.contains("MaterialCalendarView")) return 78;
+if (tagName.contains("MaterialTimePicker")) return 79;
+if (tagName.contains("MaterialDatePicker")) return 80;
+if (tagName.contains("CircularProgressIndicator")) return 61;
+if (tagName.contains("LinearProgressIndicator")) return 62;
+if (tagName.contains("Slider") && !tagName.contains("SeekBar")) return 38;
+if (tagName.contains("MaterialSlider")) return 67;
+if (tagName.contains("MotionLayout")) return 56;
+if (tagName.contains("CollapsingToolbarLayout")) return 55;
+if (tagName.contains("RadioGroup")) return 20;
+if (tagName.contains("GridLayout")) return 51;
+if (tagName.contains("TableLayout")) return 52;
+if (tagName.contains("FrameLayout") && !tagName.contains("AndroidX")) return 50;
+if (tagName.contains("FrameLayoutAndroidX")) return 96;
+if (tagName.contains("ExpandableListView")) return 54;
+if (tagName.contains("HorizontalScrollView")) return 2;
+if (tagName.contains("ScrollView") && !tagName.contains("Nested") && !tagName.contains("Horizontal")) return 12;
+if (tagName.contains("LinearLayout")) return 0;
+if (tagName.contains("RelativeLayout")) return 1;
 		
 		return -1;
 	}

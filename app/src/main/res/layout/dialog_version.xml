@@ -25,7 +25,7 @@
 				android:layout_width="wrap_content"
 				android:layout_height="wrap_content"
 				android:layout_marginBottom="4dp"
-				android:text="Code"
+				android:text="@string/code"
 				android:textSize="12sp" />
 			<NumberPicker
 				android:id="@+id/pickerMajor"
@@ -45,7 +45,7 @@
 				android:layout_width="wrap_content"
 				android:layout_height="wrap_content"
 				android:layout_marginBottom="4dp"
-				android:text="Name"
+				android:text="@string/common_word_name"
 				android:textSize="12sp" />
 			<NumberPicker
 				android:id="@+id/pickerMinor"

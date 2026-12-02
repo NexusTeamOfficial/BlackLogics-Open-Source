@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lc_title">लॉगकैट</string>
+    <string name="lc_cd_back">वापस</string>
+    <string name="lc_cd_scroll_end">नवीनतम लॉग तक स्क्रोल करें</string>
+    <string name="lc_search_hint">लॉग खोजें</string>
+
+    <string name="lc_level_v">वर्बोस</string>
+    <string name="lc_level_d">डीबग</string>
+    <string name="lc_level_i">जानकारी</string>
+    <string name="lc_level_w">चेतावनी</string>
+    <string name="lc_level_e">त्रुटि</string>
+
+    <string name="lc_pause">रोकें</string>
+    <string name="lc_resume">फिर शुरू करें</string>
+    <string name="lc_search">खोजें</string>
+    <string name="lc_clear">साफ़ करें</string>
+    <string name="lc_only_project">केवल यह प्रोजेक्ट</string>
+    <string name="lc_expand_all">लंबी पंक्तियाँ फैलाएँ</string>
+    <string name="lc_show_time">समय दिखाएँ</string>
+    <string name="lc_copy">लॉग कॉपी करें</string>
+    <string name="lc_share">लॉग शेयर करें</string>
+    <string name="lc_save">फ़ाइल में सहेजें</string>
+    <string name="lc_share_title">लॉग शेयर करें</string>
+
+    <string name="lc_count">%1$d लॉग</string>
+    <string name="lc_paused">रुका हुआ</string>
+    <string name="lc_cleared">लॉग साफ़ किए गए</string>
+    <string name="lc_copied">%1$d पंक्तियाँ कॉपी हुईं</string>
+    <string name="lc_line_copied">पंक्ति कॉपी हुई</string>
+    <string name="lc_saved">सहेजा गया: %1$s</string>
+    <string name="lc_save_failed">सहेजना विफल: %1$s</string>
+
+    <string name="lc_empty_title">अभी कोई लॉग नहीं</string>
+    <string name="lc_empty_msg">अपना ऐप चलाएँ, उसके लॉग यहाँ दिखाई देंगे।</string>
+    <string name="lc_empty_filtered_title">कुछ भी मेल नहीं खाता</string>
+    <string name="lc_empty_filtered_msg">कम लॉग लेवल या कोई दूसरा सर्च आज़माएँ।</string>
+</resources>

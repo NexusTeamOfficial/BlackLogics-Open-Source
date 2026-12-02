@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/ae_action_select_all"
+        android:title="@string/ae_select_all"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/ae_action_clear"
+        android:title="@string/ae_clear_selection"
+        app:showAsAction="never" />
+</menu>

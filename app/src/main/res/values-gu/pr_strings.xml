@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pr_cd_menu">મેનુ ખોલો</string>
+    <string name="pr_cd_logo">BlackLogics</string>
+    <string name="pr_cd_more">પ્રોજેક્ટ વિકલ્પો</string>
+    <string name="pr_new_project">નવો પ્રોજેક્ટ</string>
+
+    <string name="pr_search">સર્ચ</string>
+    <string name="pr_search_hint">પ્રોજેક્ટ્સ શોધો</string>
+    <string name="pr_sort_by">આના દ્વારા ગોઠવો</string>
+    <string name="pr_sort_newest">સૌથી નવું પહેલા</string>
+    <string name="pr_sort_opened">તાજેતરમાં ખોલેલા</string>
+    <string name="pr_sort_name_asc">નામ A થી Z</string>
+    <string name="pr_sort_name_desc">નામ Z થી A</string>
+    <string name="pr_refresh">રિફ્રેશ</string>
+
+    <plurals name="pr_projects">
+        <item quantity="one">%1$d પ્રોજેક્ટ</item>
+        <item quantity="other">%1$d પ્રોજેક્ટ્સ</item>
+    </plurals>
+    <string name="pr_projects_filtered">%1$d માંથી %2$d પ્રોજેક્ટ્સ</string>
+
+    <string name="pr_empty_title">હજુ સુધી કોઈ પ્રોજેક્ટ નથી</string>
+    <string name="pr_empty_msg">શરૂઆત કરવા માટે તમારો પહેલો પ્રોજેક્ટ બનાવો.</string>
+    <string name="pr_no_results_title">કોઈ મેચ નથી</string>
+    <string name="pr_no_results_msg">તમારા સર્ચ સાથે કોઈ પ્રોજેક્ટ મેચ થતો નથી.</string>
+    <string name="pr_clear_search">સર્ચ સાફ કરો</string>
+
+    <string name="pr_open">ખોલો</string>
+    <string name="pr_edit">પ્રોજેક્ટ સંપાદિત કરો</string>
+    <string name="pr_settings">પ્રોજેક્ટ સેટિંગ્સ</string>
+    <string name="pr_copy_package">પેકેજ નામ કૉપિ કરો</string>
+    <string name="pr_details">વિગતો</string>
+    <string name="pr_delete">ડિલીટ કરો</string>
+    <string name="pr_copied">કોપી થઈ ગયું</string>
+    <string name="pr_deleted">%1$s કાઢી નાખ્યું</string>
+    <string name="pr_opened_ago">%1$s ખોલ્યું</string>
+    <string name="pr_import_failed">ઇમ્પોર્ટ નિષ્ફળ: %1$s</string>
+
+    <string name="pr_det_project">પ્રોજેક્ટ</string>
+    <string name="pr_det_app">એપ નામ</string>
+    <string name="pr_det_package">પેકેજ</string>
+    <string name="pr_det_version">સંસ્કરણ</string>
+    <string name="pr_det_id">પ્રોજેક્ટ ID</string>
+    <string name="pr_det_path">પાથ</string>
+    <string name="pr_det_size">ડિસ્ક પર કદ</string>
+    <string name="pr_det_modified">છેલ્લે સુધારેલ</string>
+    <string name="pr_det_calculating">ગણતરી થઈ રહી છે…</string>
+    <string name="pr_ok">ઓકે</string>
+</resources>

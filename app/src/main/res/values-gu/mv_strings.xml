@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mv_delete">ડિલીટ કરો</string>
+    <string name="mv_add">ઉમેરો</string>
+    <string name="mv_add_view">+ વ્યુ ઉમેરો</string>
+    <string name="mv_add_custom_view">+ કસ્ટમ વ્યુ ઉમેરો</string>
+    <string name="mv_cd_add">વ્યુ ઉમેરો</string>
+    <string name="mv_cd_add_view">વ્યુ ઉમેરો</string>
+    <string name="mv_cd_delete">ડિલીટ કરો</string>
+    <string name="mv_cd_settings">વ્યુ સેટિંગ્સ</string>
+    <string name="mv_cd_previous">અગાઉની પ્રીસેટ</string>
+    <string name="mv_cd_next">આગામી પ્રીસેટ</string>
+    <string name="mv_cd_preset_preview">પ્રીસેટ પ્રિવ્યૂ</string>
+    <string name="mv_cd_thumbnail">સ્ક્રીન થંબનેલ</string>
+</resources>

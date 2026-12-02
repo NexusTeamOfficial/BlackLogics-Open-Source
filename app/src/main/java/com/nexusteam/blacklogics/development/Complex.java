@@ -24,14 +24,10 @@ import com.nexusteam.blacklogics.manager.GradleConfigManager;
 import com.nexusteam.blacklogics.generator.source.SourceCodeGenerator;
 
 import com.nexusteam.blacklogics.DesignActivity;
-import com.nexusteam.blacklogics.FileUtil;
+import com.nexusteam.blacklogics.utils.FileUtil;
 import com.nexusteam.blacklogics.R;
-import com.nexusteam.blacklogics.ViewEditorFragmentActivity;
-import com.nexusteam.blacklogics.WidgetAttributesManager;
-import com.nexusteam.blacklogics.beans.ProjectActivityBean;
+
 import com.nexusteam.blacklogics.file.AssetCopyUtil;
-import com.nexusteam.blacklogics.model.DesignDataManager;
-import com.nexusteam.blacklogics.sdk.layouteditor.ViewEditor.*;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -114,7 +110,6 @@ public class Complex {
 	public Spinner xmlSpinner;
 	
 	public Context context;
-	public ProjectActivityBean currentActivityBean;
 	
 	public JSONObject activityLogicStorage;
 	public HashMap<String, String> runtimeLogicCache = new HashMap<>();
@@ -345,7 +340,7 @@ public class Complex {
 				
 				logicObj.put(encodedKey, encodedValue);
 			}
-			jsonData.put("logic", logicObj);
+			jsonData.put("project_data", logicObj);
 			activityLogicStorage = logicObj;
 			
 			File file = new File(getStoragePath());
@@ -375,7 +370,7 @@ public class Complex {
 			if (content.length() == 0) return;
 			
 			jsonData = new JSONObject(content.toString());
-			activityLogicStorage = jsonData.optJSONObject("logic");
+			activityLogicStorage = jsonData.optJSONObject("project_data");
 			if (activityLogicStorage != null) {
 				Iterator<String> keys = activityLogicStorage.keys();
 				while (keys.hasNext()) {
@@ -556,7 +551,7 @@ public class Complex {
 			
 			
 			JSONObject javaData = jsonData.optJSONObject("java");
-			JSONObject logicData = jsonData.optJSONObject("logic");
+			JSONObject logicData = jsonData.optJSONObject("project_data");
 			
 			if (javaData != null) {
 				File folder = new File(path);
@@ -1676,32 +1671,6 @@ public class Complex {
 	}
 	
 	public void updateFragmentState() {
-		if (xmlSpinner != null && xmlSpinner.getContext() instanceof DesignActivity) {
-			DesignActivity activity = (DesignActivity) xmlSpinner.getContext();
-			if (activity.saveView()) {
-				
-			}
-			
-			
-			if (!lastSelectedXml.isEmpty()) {
-				ViewEditorFragmentActivity.layoutName = lastSelectedXml.replace(".xml", "");
-				activity.currentActivityBean.setLayoutName(lastSelectedXml);
-			}
-			
-			
-			if (!lastSelectedJava.isEmpty()) {
-				currentActivityBean.setActivityName(lastSelectedJava);
-				DesignDataManager.setJavaName(lastSelectedJava);
-				activity.currentActivityBean.setActivityName(lastSelectedJava);
-				activity.setCurrentProjectScreen(lastSelectedJava);
-			}
-			
-			
-			if (ViewEditorFragmentActivity.ll != null) {
-				ViewEditorFragmentActivity.ll.invalidate();
-			}
-			xmlSpinner.invalidate();
-		}
 	}
 	
 	
@@ -2654,7 +2623,7 @@ removeCustomViewFromRootLayout(viewName);
 			
 			jsonData.put("xml", new JSONObject());
 			jsonData.put("java", new JSONObject());
-			jsonData.put("logic", new JSONObject());
+			jsonData.put("project_data", new JSONObject());
 			
 			
 			String manifest = getManifest();
@@ -2788,10 +2757,10 @@ removeCustomViewFromRootLayout(viewName);
 					}
 					
 					
-					JSONObject logicData = jsonData.optJSONObject("logic");
+					JSONObject logicData = jsonData.optJSONObject("project_data");
 					if (logicData != null) {
 						logicData.remove(encodeData(javaName));
-						jsonData.put("logic", logicData);
+						jsonData.put("project_data", logicData);
 					}
 				}
 				
@@ -2880,7 +2849,7 @@ removeCustomViewFromRootLayout(viewName);
 	public void setCode(String activityName, String javaCode, String logicCode) {
 		try {
 			JSONObject javaData = jsonData.optJSONObject("java");
-			JSONObject logicData = jsonData.optJSONObject("logic");
+			JSONObject logicData = jsonData.optJSONObject("project_data");
 			if (javaData == null) javaData = new JSONObject();
 			if (logicData == null) logicData = new JSONObject();
 			
@@ -2895,7 +2864,7 @@ removeCustomViewFromRootLayout(viewName);
 			
 			String encodedLogicName = encodeData(activityName);
 			logicData.put(encodedLogicName, encodeData(logicCode));
-			jsonData.put("logic", logicData);
+			jsonData.put("project_data", logicData);
 			
 			saveJson();
 			
@@ -3215,33 +3184,45 @@ removeCustomViewFromRootLayout(viewName);
 		return allNames;
 	}
 	
-	public void enableAndroidX(boolean enable) {
-		try {
-			JSONObject metaData = jsonData.optJSONObject("meta");
-			if (metaData == null) metaData = new JSONObject();
-			
-			metaData.put("androidXEnabled", enable);
-			jsonData.put("meta", metaData);
-			saveJson();
-			
-			if (enable) {
-			}
-		} catch (JSONException e) {
-			e.printStackTrace();
-		}
-	}
-	public boolean getAndroidXEnable() {
-		try {
-			JSONObject metaData = jsonData.optJSONObject("meta");
-			if (metaData != null && metaData.has("androidXEnabled")) {
-				return metaData.getBoolean("androidXEnabled");
-			}
-		} catch (JSONException e) {
-			e.printStackTrace();
-		}
-		
-		return false;
-	}
+	    /**
+     * AndroidX is owned by the compat library bean. This method both updates
+     * the resolver AND mirrors the flag into meta.androidXEnabled so any legacy
+     * reader doesn't break. Reads always go through the resolver.
+     * @deprecated use ProjectCompatResolver.setAndroidXEnabled(sc_id, enable).
+     */
+    @Deprecated
+    public void enableAndroidX(boolean enable) {
+        try {
+            // 1) Primary store: compat library bean.
+            com.nexusteam.blacklogics.manager.ProjectCompatResolver
+                    .setAndroidXEnabled(sc_id, enable);
+
+            // 2) Mirror into meta for legacy readers (never used by us).
+            JSONObject metaData = jsonData.optJSONObject("meta");
+            if (metaData == null) metaData = new JSONObject();
+            metaData.put("androidXEnabled", enable);
+            jsonData.put("meta", metaData);
+            saveJson();
+        } catch (Throwable t) {
+            t.printStackTrace();
+        }
+    }
+
+    /**
+     * Reads AndroidX state from the compat library bean. The legacy
+     * meta.androidXEnabled flag is intentionally ignored — it can drift.
+     * @deprecated use ProjectCompatResolver.isAndroidXEnabled(sc_id).
+     */
+    @Deprecated
+    public boolean getAndroidXEnable() {
+        try {
+            return com.nexusteam.blacklogics.manager.ProjectCompatResolver
+                    .isAndroidXEnabled(sc_id);
+        } catch (Throwable t) {
+            t.printStackTrace();
+            return false;
+        }
+    }
 	
 	public void enableFab(String activityName) {
 		try {
@@ -4342,42 +4323,7 @@ removeCustomViewFromRootLayout(viewName);
 	}
 	
 	public void dataMathodLoad() {
-		try {
-			if (s != null && sc_id != null && !s.isEmpty() && !sc_id.isEmpty()) {
-				ProjectActivityBean existing = ProjectActivityBean.loadFromStorage(sc_id, s);
-				if (existing != null) {
-					currentActivityBean = existing;
-				} else {
-					currentActivityBean = new ProjectActivityBean(
-					s,
-					"",
-					"",
-					true,
-					sc_id,
-					""
-					);
-				}
-			} else {
-				currentActivityBean = new ProjectActivityBean(
-				"MainActivity",
-				"",
-				"",
-				true,
-				sc_id != null ? sc_id : "unknown",
-				""
-				);
-			}
-		} catch (Exception e) {
-			e.printStackTrace();
-			currentActivityBean = new ProjectActivityBean(
-			"MainActivity",
-			"",
-			"",
-			true,
-			sc_id != null ? sc_id : "unknown",
-			""
-			);
-		}
+	
 	}
 	
 	private void tryLoadData() {
@@ -4594,7 +4540,7 @@ removeCustomViewFromRootLayout(viewName);
 			context = null;
 			
 			
-			currentActivityBean = null;
+			
 			
 			
 			
@@ -4615,9 +4561,9 @@ removeCustomViewFromRootLayout(viewName);
 			if (jsonData != null) {
 				
 				
-				if (jsonData.has("logic")) {
+				if (jsonData.has("project_data")) {
 					
-					JSONObject logicData = jsonData.optJSONObject("logic");
+					JSONObject logicData = jsonData.optJSONObject("project_data");
 					if (logicData != null) {
 						Iterator<String> keys = logicData.keys();
 						while (keys.hasNext()) {
@@ -4703,7 +4649,7 @@ removeCustomViewFromRootLayout(viewName);
 			
 			
 			s = "MainActivity";
-			currentActivityBean = null;
+			
 			
 			
 			lastSelectedXml = "";
@@ -4723,40 +4669,7 @@ removeCustomViewFromRootLayout(viewName);
 	
 	
 	public String getXmlAndExtract(String activityName) {
-		WidgetAttributesManager am = new WidgetAttributesManager(context, getProjectPath(), getScName(), sc_id, getPkgName());
-		Map<String, Map<String, String>> widgets = am.getWidgetsForActivity(activityName);
-		if (widgets == null || widgets.isEmpty()) {
-			return "";
-		}
-		
-		StringBuilder sb = new StringBuilder();
-		sb.append("<?xml version=\"1.0\" encoding=\"utf-8\"?>\n");
-		sb.append("<LinearLayout xmlns:android=\"http://schemas.android.com/apk/res/android\"\n");
-		sb.append("    android:layout_width=\"match_parent\"\n");
-		sb.append("    android:layout_height=\"match_parent\"\n");
-		sb.append("    android:orientation=\"vertical\">\n\n");
-		
-		for (Map.Entry<String, Map<String, String>> widgetEntry : widgets.entrySet()) {
-			String widgetId = widgetEntry.getKey();
-			Map<String, String> attrs = widgetEntry.getValue();
-			String type = attrs.get("type");
-			if (type == null) continue;
-			
-			sb.append("    <").append(type);
-			sb.append(" android:id=\"@+id/").append(widgetId).append("\"");
-			
-			for (Map.Entry<String, String> attrEntry : attrs.entrySet()) {
-				String attrName = attrEntry.getKey();
-				if (attrName.equals("type")) continue;
-				String attrValue = attrEntry.getValue();
-				sb.append("\n        android:").append(attrName).append("=\"").append(attrValue).append("\"");
-			}
-			
-			sb.append(" />\n\n");
-		}
-		
-		sb.append("</LinearLayout>\n");
-		return sb.toString();
+		return "not need";
 	}
 	
 	public void removeDuplicateActivities() {

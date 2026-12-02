@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cl_cd_back">પાછળ</string>
+    <string name="cl_search_hint">સર્ચ લોગ</string>
+    <string name="cl_cd_prev_match">અગાઉનો મેળ</string>
+    <string name="cl_cd_next_match">આગળનો મેળ</string>
+    <string name="cl_cd_next_error">આગળની ભૂલ પર જાઓ</string>
+
+    <string name="cl_chip_all">બધા</string>
+    <string name="cl_chip_errors">ભૂલો (%1$d)</string>
+    <string name="cl_chip_warnings">ચેતવણીઓ (%1$d)</string>
+    <string name="cl_next_error">આગળની ભૂલ</string>
+    <string name="cl_error_position">ભૂલ %1$d/%2$d</string>
+
+    <plurals name="cl_errors">
+        <item quantity="one">%1$d ભૂલ</item>
+        <item quantity="other">%1$d ભૂલો</item>
+    </plurals>
+    <plurals name="cl_warnings">
+        <item quantity="one">%1$d ચેતવણી</item>
+        <item quantity="other">%1$d ચેતવણીઓ</item>
+    </plurals>
+    <plurals name="cl_lines">
+        <item quantity="one">%1$d લાઇન</item>
+        <item quantity="other">%1$d લાઇન્સ</item>
+    </plurals>
+
+    <string name="cl_search">સર્ચ</string>
+    <string name="cl_clear">લોગ સાફ કરો</string>
+    <string name="cl_copy">લોગ કોપી કરો</string>
+    <string name="cl_copy_errors">ફક્ત ભૂલો કોપી કરો</string>
+    <string name="cl_share">શેર કરો</string>
+    <string name="cl_save">ફાઇલમાં સેવ કરો</string>
+    <string name="cl_jump_top">ટોચ પર જાઓ</string>
+    <string name="cl_jump_bottom">તળિયે જાઓ</string>
+    <string name="cl_display">ડિસ્પ્લે સેટિંગ્સ</string>
+
+    <string name="cl_display_title">ડિસ્પ્લે</string>
+    <string name="cl_wrap_text">ટેક્સ્ટ રેપ કરો</string>
+    <string name="cl_monospaced">મોનોસ્પેસ્ડ ફોન્ટ</string>
+    <string name="cl_text_size">ટેક્સ્ટ સાઇઝ: %1$d sp</string>
+    <string name="cl_reset">રિસેટ કરો</string>
+
+    <string name="cl_empty_title">કોઈ કમ્પાઇલ લોગ નથી</string>
+    <string name="cl_empty_msg">બિલ્ડ ભૂલો અને ચેતવણીઓ અહીં દેખાશે.</string>
+
+    <string name="cl_count_none">કોઈ પરિણામો નથી</string>
+    <string name="cl_count_pos">%1$d/%2$d</string>
+
+    <string name="cl_clear_title">કમ્પાઇલ લોગ સાફ કરવો છે?</string>
+    <string name="cl_clear_msg">આ પ્રોજેક્ટ માટે સેવ કરેલ લોગ ડિલીટ કરવામાં આવશે.</string>
+    <string name="cl_cancel">રદ કરો</string>
+    <string name="cl_clear_confirm">ક્લિયર</string>
+
+    <string name="cl_copied">કોપી થઈ ગયું</string>
+    <string name="cl_nothing_to_copy">કોપી કરવા માટે કંઈ નથી</string>
+    <string name="cl_no_errors">આ લોગમાં કોઈ ભૂલ મળી નથી</string>
+    <string name="cl_saved">સેવ કરેલ: %1$s</string>
+    <string name="cl_save_failed">સેવ નિષ્ફળ: %1$s</string>
+    <string name="cl_share_title">લોગ શેર કરો</string>
+</resources>

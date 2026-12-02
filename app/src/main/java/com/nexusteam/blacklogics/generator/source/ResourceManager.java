@@ -11,11 +11,14 @@ import java.util.*;
 import android.util.Base64;
 import com.google.gson.Gson;
 import com.google.gson.reflect.TypeToken;
+import com.nexusteam.blacklogics.sdk.layouteditor.MaterialThemeConfig;
+
 
 public class ResourceManager {
     
     private boolean useAndroidX;
     private boolean hasCustomToolbarChrome = false;
+    private MaterialThemeConfig materialTheme; // was MaterialThemeConfig - removed
     private Map<String, String> colors;
     private Map<String, String> styles;
     private Map<String, String> dimens;
@@ -31,12 +34,9 @@ public class ResourceManager {
         
         this.strings.put("app_name", "My App");
         
-        setColor("colorPrimary", "#FF3F51B5");
-        setColor("colorPrimaryDark", "#FF303F9F");
-        setColor("colorAccent", "#FFFF4081");
-        setColor("colorBackground", "#FFEEEEEE");
-        setColor("colorControlHighlight", "#FFFF9800");
-        setColor("colorControlNormal", "#FF2196F3");
+        // Same palette MaterialThemeConfig ships with: one source of truth for the
+        // default theme, so Project Settings and Material Manager never disagree.
+        setDefaultColors();
         
         setStyle("AppTheme", "@android:style/Theme.Material.Light.DarkActionBar");
         setStyle("AppTheme.NoActionBar", "@android:style/Theme.Material.Light.NoActionBar");
@@ -63,6 +63,27 @@ public class ResourceManager {
     public boolean getHasCustomToolbarChrome() {
         return this.hasCustomToolbarChrome;
     }
+
+    public ResourceManager setMaterialTheme(MaterialThemeConfig cfg) {
+        this.materialTheme = cfg;
+        if (cfg != null && cfg.isEnabled()) {
+            // applyTo() re-derives colorPrimaryDark / colorAccent / colorControl*
+            // from the M3 roles first, so colors.xml always matches the manager.
+            cfg.applyTo(this);
+        }
+        return this;
+    }
+
+    public MaterialThemeConfig getMaterialTheme() {
+        return this.materialTheme;
+    }
+
+    /** Asked first by resolveParent when AndroidX + Material theme is active. */
+    private String resolveMaterialParent(String styleName) {
+        if (!this.useAndroidX) return null;
+        if (this.materialTheme == null || !this.materialTheme.isEnabled()) return null;
+        return this.materialTheme.resolveParent(styleName);
+    }
     
     private String normalizeColor(String color) {
         if (color == null) return "#FF000000";
@@ -82,10 +103,11 @@ public class ResourceManager {
         return color;
     }
     
-    public ResourceManager setAndroidX(boolean enable) {
-        this.useAndroidX = enable;
-        return this;
-    }
+    @Deprecated
+public ResourceManager setAndroidX(boolean enable) {
+    this.useAndroidX = enable;
+    return this;
+}
     
     public boolean getAndroidX() {
         return useAndroidX;
@@ -191,12 +213,13 @@ public class ResourceManager {
     
     private void setDefaultColors() {
         this.colors = new HashMap<String, String>();
-        this.colors.put("colorPrimary", "#FF3F51B5");
-        this.colors.put("colorPrimaryDark", "#FF303F9F");
-        this.colors.put("colorAccent", "#FFFF4081");
-        this.colors.put("colorControlHighlight", "#FFFF9800");
-        this.colors.put("colorControlNormal", "#FF2196F3");
-        this.colors.put("colorBackground", "#FFEEEEEE");
+        // Full Material 3 role set + legacy aliases, taken straight from
+        // MaterialThemeConfig.DEFAULT_M3_COLORS.
+        for (Map.Entry<String, String> entry : MaterialThemeConfig.DEFAULT_M3_COLORS.entrySet()) {
+            if (entry.getKey() != null && entry.getValue() != null) {
+                this.colors.put(entry.getKey(), entry.getValue());
+            }
+        }
     }
     
     public String generateColors() {
@@ -322,6 +345,12 @@ public class ResourceManager {
     }
     
     private String resolveParent(String styleName) {
+        // Material Manager wins when AndroidX is on and a theme is configured
+        String material = resolveMaterialParent(styleName);
+        if (material != null && !material.isEmpty()) {
+            return material;
+        }
+
         if (this.useAndroidX) {
             if ("AppTheme".equals(styleName)) {
                 return this.hasCustomToolbarChrome
@@ -359,7 +388,13 @@ public class ResourceManager {
             xml.append("        <item name=\"colorAccent\">@color/colorAccent</item>\n");
             xml.append("        <item name=\"colorControlHighlight\">@color/colorControlHighlight</item>\n");
             xml.append("        <item name=\"colorControlNormal\">@color/colorControlNormal</item>\n");
-            xml.append("        <item name=\"android:statusBarColor\">@color/colorPrimaryDark</item>\n");
+            if (this.materialTheme != null && this.materialTheme.isEnabled() && this.materialTheme.isEdgeToEdge()) {
+                // edge-to-edge: the app draws behind the bars (the activity pads itself by the insets)
+                xml.append("        <item name=\"android:statusBarColor\">@android:color/transparent</item>\n");
+                xml.append("        <item name=\"android:navigationBarColor\">@android:color/transparent</item>\n");
+            } else {
+                xml.append("        <item name=\"android:statusBarColor\">@color/colorPrimaryDark</item>\n");
+            }
         } else {
             xml.append("        <item name=\"android:colorPrimary\">@color/colorPrimary</item>\n");
             xml.append("        <item name=\"android:colorPrimaryDark\">@color/colorPrimaryDark</item>\n");
@@ -469,7 +504,7 @@ public class ResourceManager {
             if (!dir.exists()) {
                 dir.mkdirs();
             }
-            File file = new File(dir, "logic");
+            File file = new File(dir, "project_data");
             
             JSONObject json = new JSONObject();
             if (file.exists()) {
@@ -492,7 +527,6 @@ public class ResourceManager {
             }
             
             Map<String, Object> newResource = new HashMap<String, Object>();
-            newResource.put("useAndroidX", this.useAndroidX);
             
             Map<String, String> colorsToSave = new HashMap<String, String>();
             if (this.colors != null) {
@@ -551,7 +585,7 @@ public class ResourceManager {
     public void load(Context context, String sc_id) {
         try {
             File dir = new File("/storage/emulated/0/.blacklogics/data/" + sc_id);
-            File file = new File(dir, "logic");
+            File file = new File(dir, "project_data");
             if (file.exists()) {
                 JSONObject json = new JSONObject(new String(Files.readAllBytes(file.toPath()), StandardCharsets.UTF_8));
                 if (json.has("resource_data")) {
@@ -560,9 +594,12 @@ public class ResourceManager {
                         Map<String, Object> data = new Gson().fromJson(decoded, new TypeToken<Map<String, Object>>(){}.getType());
                         Map<String, Object> r = (Map<String, Object>) data.get("resources");
                         if (r != null) {
-                            if (r.containsKey("useAndroidX")) {
-                                this.useAndroidX = (Boolean) r.get("useAndroidX");
-                            }
+                          
+                          try {
+            this.useAndroidX =
+                    com.nexusteam.blacklogics.manager.ProjectCompatResolver
+                            .isAndroidXEnabled(sc_id);
+        } catch (Throwable ignored) {}
                             
                             Map<String, String> loadedColors = (Map<String, String>) r.get("colors");
                             if (loadedColors != null && !loadedColors.isEmpty()) {
@@ -619,7 +656,16 @@ public class ResourceManager {
     
     public void extractResources(String sc_id, String outputPath) {
         try {
+        try {
+            this.useAndroidX =
+                    com.nexusteam.blacklogics.manager.ProjectCompatResolver
+                            .isAndroidXEnabled(sc_id);
+        } catch (Throwable ignored) {}
             load(null, sc_id);
+
+            // load() overwrites in-memory colors from resource_data.
+            // Re-apply Material Manager palette AFTER load so colors.xml gets M3 tokens.
+            applyMaterialThemeForExtract(sc_id);
             
             if (this.colors == null || this.colors.isEmpty()) {
                 setDefaultColors();
@@ -628,6 +674,7 @@ public class ResourceManager {
             
             android.util.Log.d("ar", "Extracting colors: " + (this.colors != null ? this.colors.toString() : "null"));
             android.util.Log.d("ar", "useAndroidX: " + this.useAndroidX);
+            android.util.Log.d("ar", "materialTheme: " + (this.materialTheme != null));
             
             File valuesDir = new File(outputPath + "/values");
             if (!valuesDir.exists()) {
@@ -646,6 +693,31 @@ public class ResourceManager {
             
         } catch (Exception e) {
             e.printStackTrace();
+        }
+    }
+
+    /**
+     * After {@link #load}, merge MaterialThemeConfig colors + keep materialTheme
+     * reference so {@link #resolveParent} still uses the chosen Material parent.
+     */
+    private void applyMaterialThemeForExtract(String scId) {
+        try {
+            MaterialThemeConfig cfg = this.materialTheme;
+            if (cfg == null && scId != null && scId.trim().length() > 0) {
+                cfg = MaterialThemeConfig.load(scId.trim());
+            }
+            if (cfg == null || !cfg.isEnabled()) return;
+
+            this.materialTheme = cfg;
+            // Full palette into colors map (primary, onPrimary, containers, …)
+            cfg.applyTo(this);
+
+            // Also persist merged colors into resource_data so next load keeps them
+            try {
+                save(null, scId);
+            } catch (Throwable ignore) {}
+        } catch (Throwable t) {
+            android.util.Log.e("ar", "applyMaterialThemeForExtract failed", t);
         }
     }
 }

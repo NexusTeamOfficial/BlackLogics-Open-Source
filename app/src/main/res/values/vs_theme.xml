@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Popup activity: the window itself is transparent and not dimmed, so only the M3 sheet is
+        visible on top of the screen behind. It extends the app's Material 3 theme, so colours and
+        dark mode come from there (no separate Dark variant needed).
+    -->
+    <style name="Theme.ViewSelector" parent="Theme.AppCompatManager">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

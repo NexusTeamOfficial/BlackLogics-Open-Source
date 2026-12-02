@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ll_search_hint">ઇવેન્ટ્સ શોધો</string>
+    <string name="ll_no_matches">તમારી શોધ સાથે કોઈ ઇવેન્ટ્સ મેચ થતી નથી</string>
+    <string name="ll_add_event">ઇવેન્ટ ઉમેરો</string>
+    <string name="ll_cd_expand">ઇવેન્ટ એક્શન્સ બતાવો</string>
+
+    <string name="ll_favorite">ફેવરિટ</string>
+    <string name="ll_reset">રિસેટ કરો</string>
+    <string name="ll_delete">ડિલીટ કરો</string>
+
+    <string name="ll_reset_title">બ્લોક્સ રીસેટ કરવા?</string>
+    <string name="ll_reset_message">%1$s માંના બધા બ્લોક્સ દૂર કરવામાં આવશે. ઇવેન્ટ પોતે રહેશે.</string>
+    <string name="ll_delete_title">ડિલીટ કરવું?</string>
+    <string name="ll_delete_message_event">%1$s અને તેના બધા બ્લોક્સ ડિલીટ કરવામાં આવશે.</string>
+    <string name="ll_delete_message_block">વધુ બ્લોક %1$s ડિલીટ કરવામાં આવશે.</string>
+</resources>

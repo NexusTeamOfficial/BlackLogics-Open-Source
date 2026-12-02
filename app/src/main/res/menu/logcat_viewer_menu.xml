@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_pause"
+        android:icon="@drawable/ic_logcat_pause"
+        android:title="@string/lc_pause"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_search"
+        android:icon="@drawable/ic_logcat_search"
+        android:title="@string/lc_search"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_clear"
+        android:icon="@drawable/ic_logcat_delete"
+        android:title="@string/lc_clear"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_only_project"
+        android:checkable="true"
+        android:title="@string/lc_only_project"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_expand"
+        android:checkable="true"
+        android:title="@string/lc_expand_all"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_time"
+        android:checkable="true"
+        android:title="@string/lc_show_time"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_copy"
+        android:title="@string/lc_copy"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_share"
+        android:title="@string/lc_share"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_save"
+        android:title="@string/lc_save"
+        app:showAsAction="never" />
+</menu>

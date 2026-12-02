@@ -1,6 +1,6 @@
 package com.nexusteam.sdk.project;
 
-import static mod.SketchwareUtil.getDip;
+import static com.nexusteam.blacklogics.utils.BlackLogicsUtil.getDip;
 
 import a.a.a.aB;
 import a.a.a.xB;
@@ -16,6 +16,7 @@ import android.widget.ScrollView;
 import com.google.android.material.textfield.TextInputLayout;
 import com.nexusteam.blacklogics.R;
 import com.nexusteam.sdk.util.Helper;
+import com.nexusteam.blacklogics.utils.BlackLogicsUtil;
 
 public class ProjectSettingsDialog {
     private final Activity activity;

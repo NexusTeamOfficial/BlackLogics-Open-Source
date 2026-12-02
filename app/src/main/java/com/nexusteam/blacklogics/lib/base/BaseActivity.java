@@ -1,8 +1,6 @@
 package com.nexusteam.blacklogics.lib.base;
 
 import com.nexusteam.blacklogics.manager.ProjectSettingsManager;
-import com.nexusteam.blacklogics.manager.ProjectLogicManager;
-import com.nexusteam.blacklogics.beans.ActivityFileInfo;
 import android.content.Intent;
 import android.content.res.Configuration;
 import android.content.Context;
@@ -15,10 +13,8 @@ import android.view.WindowManager;
 import android.widget.Toast;
 
 import androidx.annotation.NonNull;
-import androidx.appcompat.app.AppCompatActivity;
-
-import androidx.appcompat.app.AppCompatActivity;
 import com.nexusteam.blacklogics.lib.language.LanguageManager;
+import com.nexusteam.internal.lib.base.BaseAppCompatActivity;
 
 import androidx.viewpager.widget.PagerAdapter;
 import androidx.viewpager.widget.ViewPager;
@@ -29,14 +25,11 @@ import androidx.fragment.app.DialogFragment;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.FragmentManager;
 
-import com.apk.builder.FileUtil;
+import com.nexusteam.blacklogics.utils.FileUtil;
 import com.nexusteam.blacklogics.*;
 import com.nexusteam.blacklogics.*;
-import com.nexusteam.blacklogics.project.ProjectDataHelper;
-import com.nexusteam.blacklogics.beans.ProjectBean;
 import com.nexusteam.blacklogics.development.Complex;
 
-import com.nexusteam.blacklogics.beans.ProjectInfoBean;
 import com.nexusteam.internal.beans.ProjectFileBean;
 import com.nexusteam.internal.BlockStorage;
 
@@ -47,14 +40,11 @@ import com.google.android.material.tabs.TabLayout.OnTabSelectedListener;
 
 import com.nexusteam.internal.os.layouteditor.util.TheBlockLogicsUtil;
 import com.nexusteam.blacklogics.sdk.*;
-import com.nexusteam.blacklogics.sdk.layouteditor.*;
 import java.lang.ref.WeakReference;
 
-public abstract class BaseActivity extends AppCompatActivity {
+public abstract class BaseActivity extends BaseAppCompatActivity {
 	
 	private static final String TAG = "BaseActivity";
-	
-	protected ProjectInfoBean projectInfo;
 	
 	public static ProjectFileBean fileBean;
 	
@@ -68,19 +58,16 @@ public abstract class BaseActivity extends AppCompatActivity {
 	public String currentActivityName = "MainActivity";
 	protected String currentLayoutName = "main";
 	
-	protected ProjectBean projectBean;
 	protected Complex complex;
 	protected ProjectSettingsManager settings;
-	public ActivityFileInfo activitySession;
+
 	protected static final String SESSION_KEY = "base_activity_session";
 	
 	private final Handler mainHandler = new Handler(Looper.getMainLooper());
 	private boolean isActivityDestroyed = false;
 	private long activityCreateTime = 0;
-	protected ViewEditor editor;
 	private WeakReference<BaseActivity> activityReference;
 	
-	protected TabAdapterFragmentAdapter baseAdapter;
 	protected int savedTabPosition = 0;
 	protected int savedXmlPosition = 0;
 	protected int savedJavaPosition = 0;
@@ -109,7 +96,6 @@ public abstract class BaseActivity extends AppCompatActivity {
 	
 	@Override
 	protected void onDestroy() {
-		ProjectLogicManager.resetCache();
 		super.onDestroy();
 		isActivityDestroyed = true;
 		mainHandler.removeCallbacksAndMessages(null);
@@ -146,10 +132,10 @@ public abstract class BaseActivity extends AppCompatActivity {
 			outState.putString("scName", scName);
 			outState.putString("current_activity_name", currentActivityName);
 			outState.putString("current_layout_name", currentLayoutName);
-			
-			if (activitySession != null) {
-				outState.putString("activity_session", activitySession.toJson());
-			}
+            
+            if (fileBean != null) {
+        outState.putParcelable("project_file", fileBean);
+    }
 			
 			saveSession();
 			super.onSaveInstanceState(outState);
@@ -171,12 +157,16 @@ public abstract class BaseActivity extends AppCompatActivity {
 			currentLayoutName = savedInstanceState.getString("current_layout_name", "main");
 			
 			
-			String sessionJson = savedInstanceState.getString("activity_session");
-			if (sessionJson != null) {
-				activitySession = ActivityFileInfo.fromJson(sessionJson);
-				log("Session restored - Activity: " + currentActivityName + ", Layout: " + currentLayoutName);
-			}
-			ProjectDataHelper.setActivityName(this, currentActivityName);
+			
+			
+            ProjectFileBean restored = savedInstanceState.getParcelable("project_file");
+    if (restored != null && restored.fileType == ProjectFileBean.PROJECT_FILE_TYPE_ACTIVITY) {
+        fileBean = restored;
+        currentActivityName = restored.getActivityName();
+        String xml = restored.getXmlName();
+        currentLayoutName = xml.endsWith(".xml") ? xml.substring(0, xml.length() - 4) : xml;
+    }
+    
 			super.onRestoreInstanceState(savedInstanceState);
 			
 			
@@ -221,25 +211,14 @@ public abstract class BaseActivity extends AppCompatActivity {
 			true,       
 			false      
 			);
-			projectInfo = new ProjectInfoBean(
-			sc_id,
-			currentActivityName,
-			currentLayoutName
-			);
+		
 			BlockStorage.setScId(sc_id);
-			ProjectLogicManager.setPath(projectPath);
 			com.nexusteam.blacklogics.logic.ProjectLogicRepository.setPath(projectPath);
 			settings = new ProjectSettingsManager(sc_id);
 			settings.load(this);
-			projectBean = new ProjectBean();
 			complex = new Complex();
-			editor = new ViewEditor(this);
-			editor.setScId(sc_id);
-			editor.setPath(projectPath);
 			complex.setC(this);
 			complex.setId(sc_id);
-			ProjectDataHelper.setScId(this, sc_id);
-			ProjectDataHelper.setActivityName(this, currentActivityName);
 		} catch (Exception e) {
 			logError("initializeCommonData", e);
 			showToastSafe("Initialization error");
@@ -393,101 +372,43 @@ public abstract class BaseActivity extends AppCompatActivity {
 	}
 	
 	protected void saveSession() {
-		if (activitySession != null && sc_id != null && !sc_id.isEmpty()) {
-			
-			activitySession.setActivityName(currentActivityName);
-			activitySession.setLayoutName(currentLayoutName);
-			
-			try {
-				getSharedPreferences(SESSION_KEY + "_" + sc_id, MODE_PRIVATE)
-				.edit()
-				.putString(SESSION_KEY, activitySession.toJson())
-				.apply();
-				log("Session saved - Activity: " + currentActivityName + ", Layout: " + currentLayoutName);
-			} catch (Exception e) {
-				logError("saveSession", e);
-			}
-		}
+	   // TUDO: STUB METHOD
 	}
 	protected void initializeSession() {
-		if (activitySession == null) {
-			activitySession = new ActivityFileInfo(
-			currentActivityName,  
-			sc_id,
-			currentLayoutName,
-			"Session Started"
-			);
-		} else {
-			
-			activitySession.setActivityName(currentActivityName);
-			activitySession.setLayoutName(currentLayoutName);
-		}
-		
-		if (sc_id == null || sc_id.isEmpty()) {
-			return;
-		}
-		
-		String savedSession = getSharedPreferences(SESSION_KEY + "_" + sc_id, MODE_PRIVATE).getString(SESSION_KEY, null);
-		if (savedSession != null) {
-			try {
-				ActivityFileInfo restoredSession = ActivityFileInfo.fromJson(savedSession);
-				
-				
-				currentActivityName = restoredSession.getActivityName();
-				currentLayoutName = restoredSession.getLayoutName();
-				
-				activitySession = restoredSession;
-				log("Session restored - Activity: " + currentActivityName + ", Layout: " + currentLayoutName);
-			} catch (Exception e) {
-				logError("initializeSession", e);
-			}
-		}
-	}
+    // ✅ Intent se ProjectFileBean nikalo — SharedPreferences nahi
+    ProjectFileBean intentBean = getIntent().getParcelableExtra("project_file");
+
+    if (intentBean != null && intentBean.fileType == ProjectFileBean.PROJECT_FILE_TYPE_ACTIVITY) {
+        fileBean = intentBean;
+        currentActivityName = intentBean.getActivityName();   // "MainActivity"
+        String xml = intentBean.getXmlName();                  // "main.xml"
+        currentLayoutName = xml.endsWith(".xml")
+            ? xml.substring(0, xml.length() - 4) : xml;
+        log("Session from intent: " + currentActivityName + " / " + currentLayoutName);
+    } else if (fileBean == null) {
+        // Fallback: current state se ek bean banao
+        fileBean = ProjectFileBeanFactory.createActivity(
+            currentLayoutName, 0, false, false, true, false);
+        currentActivityName = fileBean.getActivityName();
+    }
+
+
+    
+}
 	
 	protected void setCurrentActivityName(String activityName) {
 		this.currentActivityName = activityName;
 		
-		if (projectInfo != null) {
-			projectInfo.setActivityName(activityName);
-		}
+
 		
-		if (activitySession != null) {
-			activitySession.setActivityName(activityName);
-			saveSession();
-		}
+
 	}
 	
 	protected void setCurrentLayoutName(String layoutName) {
 		this.currentLayoutName = layoutName;
 		
-		if (projectInfo != null) {
-			projectInfo.setLayoutName(layoutName);
-		}
 		
-		if (activitySession != null) {
-			activitySession.setLayoutName(layoutName);
-			saveSession();
-		}
+	
 	}
 	
-	
-	protected String getCurrentActivityName() {
-		return activitySession != null ? activitySession.getActivityName() : currentActivityName;
-	}
-	
-	protected String getCurrentLayoutName() {
-		return activitySession != null ? activitySession.getLayoutName() : currentLayoutName;
-	}
-	
-	protected String getProjectScId() {
-		return activitySession != null ? activitySession.getScId() : sc_id;
-	}
-	
-	protected void updateSessionInfo(String info) {
-		if (activitySession != null) {
-			activitySession.setInfo(info);
-			
-			saveSession();
-		}
-	}
 }

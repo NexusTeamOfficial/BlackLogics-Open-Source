@@ -1,4 +1,6 @@
 package com.nexusteam.blacklogics.manage.view;
+import com.nexusteam.internal.StringResourceManager;
+import android.content.Context;
 
 import com.nexusteam.internal.ez;
 import com.nexusteam.internal.fc;
@@ -9,6 +11,20 @@ import com.nexusteam.internal.kq;
 import com.nexusteam.internal.ActivityNameValidator;
 import android.content.Intent;
 import android.os.Bundle;
+import android.content.res.Configuration;
+import androidx.core.graphics.Insets;
+import androidx.core.view.OnApplyWindowInsetsListener;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowCompat;
+import androidx.core.view.WindowInsetsCompat;
+import androidx.core.view.WindowInsetsControllerCompat;
+import com.google.android.material.appbar.AppBarLayout;
+import com.google.android.material.appbar.MaterialToolbar;
+import com.google.android.material.color.DynamicColors;
+import com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton;
+import com.google.android.material.snackbar.Snackbar;
+
+import androidx.annotation.NonNull;
 import com.google.android.material.textfield.TextInputLayout;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
@@ -24,21 +40,29 @@ import android.widget.TextView;
 import com.nexusteam.blacklogics.R;
 import com.nexusteam.internal.beans.ProjectFileBean;
 import com.nexusteam.internal.beans.ViewBean;
-import com.nexusteam.internal.lib.base.BaseDialogActivity;
-import com.nexusteam.internal.lib.ui.SelectableButtonBar;
+import com.nexusteam.internal.lib.base.BaseAppCompatActivity;
 import com.nexusteam.blacklogics.generator.source.model.ActivityConfig;
 import com.nexusteam.blacklogics.generator.source.model.ActivityType;
 import com.nexusteam.blacklogics.generator.source.model.ActivityTypeRegistry;
 import java.util.ArrayList;
 
-public class AddViewActivity extends BaseDialogActivity {
+public class AddViewActivity extends BaseAppCompatActivity {
+
+
+    /** Set false to always use the static palette. */
+    private static final boolean USE_DYNAMIC_COLORS = true;
+
+    private View root;
+    private AppBarLayout appBar;
+    private View vscroll;
+    private ExtendedFloatingActionButton fab;
 
     ArrayList<a> f1352a;
     RecyclerView b;
     b c;
-    SelectableButtonBar d;
-    SelectableButtonBar e;
-    SelectableButtonBar typeBar;
+    MvSegmentedBar d;
+    MvSegmentedBar e;
+    MvSegmentedBar typeBar;
     LinearLayout f;
     LinearLayout g;
     LinearLayout h;
@@ -61,9 +85,19 @@ public class AddViewActivity extends BaseDialogActivity {
 
     @Override
     public void onCreate(Bundle bundle) {
+        if (USE_DYNAMIC_COLORS) DynamicColors.applyToActivityIfAvailable(this);
         super.onCreate(bundle);
-        setContentView(R.layout.manage_screen_activity_add_temp);
-        a(kq.a().a(getApplicationContext(), R.string.design_manager_view_title_add_view));
+
+        WindowCompat.setDecorFitsSystemWindows(getWindow(), false);
+        boolean night = (getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK)
+                == Configuration.UI_MODE_NIGHT_YES;
+        WindowInsetsControllerCompat bars =
+                WindowCompat.getInsetsController(getWindow(), getWindow().getDecorView());
+        bars.setAppearanceLightStatusBars(!night);
+        bars.setAppearanceLightNavigationBars(!night);
+        setContentView(R.layout.manage_screen_activity_add_temp_m3);
+        setupShell();
+        setBarTitle(kq.a().a(getApplicationContext(), R.string.design_manager_view_title_add_view));
 
         Intent intent = getIntent();
 
@@ -93,12 +127,12 @@ public class AddViewActivity extends BaseDialogActivity {
         this.u = intent.getIntExtra("request_code", 264);
         this.v = (ProjectFileBean) intent.getParcelableExtra("project_file");
         if (this.v != null) {
-            a(kq.a().a(getApplicationContext(), R.string.design_manager_view_title_edit_view));
+            setBarTitle(kq.a().a(getApplicationContext(), R.string.design_manager_view_title_edit_view));
         }
 
-        this.d = (SelectableButtonBar) findViewById(R.id.btnbar_orientation);
-        this.e = (SelectableButtonBar) findViewById(R.id.btnbar_keyboard);
-        this.typeBar = (SelectableButtonBar) findViewById(R.id.btnbar_activity_type);
+        this.d = (MvSegmentedBar) findViewById(R.id.btnbar_orientation);
+        this.e = (MvSegmentedBar) findViewById(R.id.btnbar_keyboard);
+        this.typeBar = (MvSegmentedBar) findViewById(R.id.btnbar_activity_type);
         this.f = (LinearLayout) findViewById(R.id.preview_statusbar);
         this.g = (LinearLayout) findViewById(R.id.preview_toolbar);
         this.h = (LinearLayout) findViewById(R.id.preview_drawer);
@@ -123,7 +157,7 @@ public class AddViewActivity extends BaseDialogActivity {
         ((TextView) findViewById(R.id.tv_keyboard)).setText(kq.a().a(getApplicationContext(), R.string.design_manager_view_title_keyboad_settings));
 
         TextView tvType = (TextView) findViewById(R.id.tv_activity_type);
-        if (tvType != null) tvType.setText("Activity Type");
+        if (tvType != null) tvType.setText(StringResourceManager.a().a((Context) this, R.string.ui_activity_type));
 
         this.d.a(0, "Portrait");
         this.d.a(1, "Landscape");
@@ -152,15 +186,14 @@ public class AddViewActivity extends BaseDialogActivity {
 
         this.typeBar.a(0, "Activity");
         this.typeBar.a(1, "Fragment");
-        this.typeBar.a(2, "DialogFragment");
-        this.typeBar.a(3, "BottomSheet");
+        this.typeBar.a(2, "Dialog");
+        this.typeBar.a(3, "Sheet");
         this.typeBar.a();
         this.typeBar.setSelectedItemByKey(0);
 
-        b(kq.a().a(getApplicationContext(), R.string.common_word_add));
-        c(kq.a().a(getApplicationContext(), R.string.common_word_cancel));
+        setSaveLabel(kq.a().a(getApplicationContext(), R.string.common_word_add));
 
-        View _ok = findViewById(R.id.common_dialog_ok_button);
+        View _ok = findViewById(R.id.fab_save);
         if (_ok != null) _ok.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
@@ -181,9 +214,8 @@ public class AddViewActivity extends BaseDialogActivity {
                     Intent intent2 = new Intent();
                     intent2.putExtra("project_file", AddViewActivity.this.v);
                     AddViewActivity.this.setResult(-1, intent2);
-                    ke.a(AddViewActivity.this.getApplicationContext(),
-                            kq.a().a(AddViewActivity.this.getApplicationContext(),
-                                    R.string.design_manager_message_edit_complete), 0).show();
+                    snack(kq.a().a(AddViewActivity.this.getApplicationContext(),
+                                    R.string.design_manager_message_edit_complete));
                     AddViewActivity.this.finish();
                     return;
                 }
@@ -209,29 +241,19 @@ public class AddViewActivity extends BaseDialogActivity {
                         intent3.putExtra("preset_views", AddViewActivity.this.e(AddViewActivity.this.w));
                     }
                     AddViewActivity.this.setResult(-1, intent3);
-                    ke.a(AddViewActivity.this.getApplicationContext(),
-                            kq.a().a(AddViewActivity.this.getApplicationContext(),
-                                    R.string.design_manager_message_add_complete), 0).show();
+                    snack(kq.a().a(AddViewActivity.this.getApplicationContext(),
+                                    R.string.design_manager_message_add_complete));
                     AddViewActivity.this.finish();
                 }
             }
         });
 
-        View _cancel = findViewById(R.id.common_dialog_cancel_button);
-        if (_cancel != null) _cancel.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View view) {
-                AddViewActivity.this.setResult(0);
-                AddViewActivity.this.finish();
-            }
-        });
 
         if (this.u == 265) {
             this.n = new ActivityNameValidator(getApplicationContext(), this.l, fc.b,
                     new ArrayList(), this.v.fileName);
             this.m.setText(this.v.fileName);
             this.m.setEnabled(false);
-            this.m.setBackgroundResource(R.color.transparent);
             b(this.v.options);
             this.d.setSelectedItemByKey(this.v.orientation);
             this.e.setSelectedItemByKey(this.v.keyboardSetting);
@@ -241,7 +263,7 @@ public class AddViewActivity extends BaseDialogActivity {
             ActivityType existingType = (cfg != null) ? cfg.getType() : ActivityType.ACTIVITY;
             this.typeBar.setSelectedItemByKey(reverseTypeIndex(existingType));
 
-            TextView _saveLabel = findViewById(R.id.common_dialog_ok_button);
+            TextView _saveLabel = findViewById(R.id.fab_save);
             if (_saveLabel != null) {
                 _saveLabel.setText(kq.a().a(getApplicationContext(),
                         R.string.common_word_save).toUpperCase());
@@ -322,10 +344,10 @@ public class AddViewActivity extends BaseDialogActivity {
 
     private void c() {
         this.f1352a = new ArrayList<>();
-        this.f1352a.add(new a(0, R.drawable.ic_statusbar_color_48dp, "StatusBar", this.q));
-        this.f1352a.add(new a(1, R.drawable.ic_toolbar_color_48dp,   "Toolbar",   this.r));
-        this.f1352a.add(new a(2, R.drawable.ic_drawer_color_48dp,    "Drawer",    this.t));
-        this.f1352a.add(new a(3, R.drawable.fab_color,               "FAB",       this.s));
+        this.f1352a.add(new a(0, R.drawable.ic_mv_statusbar, "StatusBar", this.q));
+        this.f1352a.add(new a(1, R.drawable.ic_mv_toolbar,   "Toolbar",   this.r));
+        this.f1352a.add(new a(2, R.drawable.ic_mv_drawer,    "Drawer",    this.t));
+        this.f1352a.add(new a(3, R.drawable.ic_mv_fab,               "FAB",       this.s));
         this.c.notifyDataSetChanged();
     }
 
@@ -394,7 +416,7 @@ public class AddViewActivity extends BaseDialogActivity {
         @Override
         public FeatureVH onCreateViewHolder(ViewGroup viewGroup, int i) {
             View viewA = kp.a(viewGroup.getContext(),
-                    R.layout.manage_screen_activity_add_feature_item);
+                    R.layout.manage_screen_activity_add_feature_item_m3);
             viewA.setLayoutParams(new ViewGroup.LayoutParams(-1, -2));
             return new FeatureVH(viewA);
         }
@@ -460,4 +482,57 @@ public class AddViewActivity extends BaseDialogActivity {
             this.d = z;
         }
     }
+
+    // ------------------------------------------------------------------
+    // Full-activity chrome
+    // ------------------------------------------------------------------
+
+    private void setupShell() {
+        this.root = findViewById(R.id.root);
+        this.appBar = (AppBarLayout) findViewById(R.id.app_bar);
+        this.vscroll = findViewById(R.id.vscroll);
+        this.fab = (ExtendedFloatingActionButton) findViewById(R.id.fab_save);
+        applyInsets();
+
+        MaterialToolbar toolbar = (MaterialToolbar) findViewById(R.id.toolbar);
+        if (toolbar != null) {
+            toolbar.setNavigationOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View view) {
+                    setResult(0);
+                    finish();
+                }
+            });
+        }
+    }
+
+    private void applyInsets() {
+        if (this.root == null || this.appBar == null || this.vscroll == null) return;
+        ViewCompat.setOnApplyWindowInsetsListener(this.root, new OnApplyWindowInsetsListener() {
+            @NonNull
+            @Override
+            public WindowInsetsCompat onApplyWindowInsets(@NonNull View v,
+                                                          @NonNull WindowInsetsCompat insets) {
+                Insets sb = insets.getInsets(WindowInsetsCompat.Type.systemBars()
+                        | WindowInsetsCompat.Type.displayCutout());
+                appBar.setPadding(sb.left, sb.top, sb.right, 0);
+                vscroll.setPadding(0, 0, 0, sb.bottom);
+                return insets;
+            }
+        });
+    }
+
+    private void setBarTitle(String title) {
+        MaterialToolbar toolbar = (MaterialToolbar) findViewById(R.id.toolbar);
+        if (toolbar != null) toolbar.setTitle(title);
+    }
+
+    private void setSaveLabel(String label) {
+        if (this.fab != null) this.fab.setText(label);
+    }
+
+    private void snack(String message) {
+        if (this.root != null) Snackbar.make(this.root, message, Snackbar.LENGTH_SHORT).show();
+    }
+
 }

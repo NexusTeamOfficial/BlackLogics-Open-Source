@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="im_import">કલેક્શનમાંથી ઇમ્પોર્ટ કરો</string>
+    <string name="im_delete">ડિલીટ કરો</string>
+    <string name="im_cd_image">ઇમેજ</string>
+    <string name="im_cd_rotate">રોટેટ કરો</string>
+    <string name="im_cd_flip_h">આડી ફ્લિપ કરો</string>
+    <string name="im_cd_flip_v">ઊભી ફ્લિપ કરો</string>
+    <string name="im_cd_ninepatch">9-પેચ ઇમેજ</string>
+</resources>

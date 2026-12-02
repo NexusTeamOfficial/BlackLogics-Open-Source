@@ -1,9 +1,11 @@
 package com.nexusteam.blacklogics.activities;
+import com.nexusteam.internal.StringResourceManager;
+import android.content.Context;
 
 import android.app.AlertDialog;
 
 import android.content.DialogInterface;
-import com.apk.builder.ApplicationLoader;
+import com.nexusteam.blacklogics.builder.ApplicationLoader;
 import android.os.Bundle;
 import android.view.Menu;
 import android.view.MenuItem;
@@ -159,7 +161,7 @@ public class SrcCodeEditor extends AppCompatActivity {
         String[] themes = new String[]{"Default", "GitHub", "Eclipse", "Dracula", "VS2019", "NotepadXX"};
         
         new AlertDialog.Builder(this)
-        .setTitle("Switch Theme")
+        .setTitle(StringResourceManager.a().a((Context) this, R.string.ui_switch_theme))
         .setSingleChoiceItems(themes, editorModel.getSettings().getTheme(),
         new DialogInterface.OnClickListener() {
             @Override
@@ -183,12 +185,12 @@ public class SrcCodeEditor extends AppCompatActivity {
             );
             if (formatted != null) {
                 editor.setText(formatted);
-                BlackLogicsUtil.toast("XML formatted successfully");
+                BlackLogicsUtil.toast(StringResourceManager.a().a((Context) this, R.string.ui_xml_formatted_successfully));
             }
         } else if (FileTypeDetector.isJavaFile(fileName)) {
-            BlackLogicsUtil.toast("Java pretty print not implemented yet");
+            BlackLogicsUtil.toast(StringResourceManager.a().a((Context) this, R.string.ui_java_pretty_print_not_implemented_yet));
         } else {
-            BlackLogicsUtil.toast("Only Java and XML files can be formatted");
+            BlackLogicsUtil.toast(StringResourceManager.a().a((Context) this, R.string.ui_only_java_and_xml_files_can));
         }
     }
     
@@ -197,7 +199,7 @@ public class SrcCodeEditor extends AppCompatActivity {
         editor.setWordwrap(newWordWrap);
         editorModel.getSettings().setWordWrap(newWordWrap);
         editorModel.saveSettings();
-        BlackLogicsUtil.toast("Word wrap " + (newWordWrap ? "enabled" : "disabled"));
+        BlackLogicsUtil.toast(StringResourceManager.a().a((Context) this, R.string.ui_word_wrap, (newWordWrap ? StringResourceManager.a().a((Context) this, R.string.ui_word_enabled) : StringResourceManager.a().a((Context) this, R.string.ui_word_disabled))));
     }
     
     private void toggleAutoComplete() {
@@ -205,7 +207,7 @@ public class SrcCodeEditor extends AppCompatActivity {
         editor.getComponent(EditorAutoCompletion.class).setEnabled(newAutoComplete);
         editorModel.getSettings().setAutoComplete(newAutoComplete);
         editorModel.saveSettings();
-        BlackLogicsUtil.toast("Auto complete " + (newAutoComplete ? "enabled" : "disabled"));
+        BlackLogicsUtil.toast(StringResourceManager.a().a((Context) this, R.string.ui_auto_complete, (newAutoComplete ? StringResourceManager.a().a((Context) this, R.string.ui_word_enabled) : StringResourceManager.a().a((Context) this, R.string.ui_word_disabled))));
     }
     
     private void toggleSymbolPairAutoComplete() {
@@ -213,13 +215,13 @@ public class SrcCodeEditor extends AppCompatActivity {
         editor.getProps().symbolPairAutoCompletion = newSymbolPair;
         editorModel.getSettings().setSymbolPairAutoComplete(newSymbolPair);
         editorModel.saveSettings();
-        BlackLogicsUtil.toast("Symbol pair auto complete " + (newSymbolPair ? "enabled" : "disabled"));
+        BlackLogicsUtil.toast(StringResourceManager.a().a((Context) this, R.string.ui_symbol_pair_auto_complete, (newSymbolPair ? StringResourceManager.a().a((Context) this, R.string.ui_word_enabled) : StringResourceManager.a().a((Context) this, R.string.ui_word_disabled))));
     }
     
     private void saveFile() {
         String currentContent = editor.getText().toString();
         editorModel.saveContent(currentContent);
-        BlackLogicsUtil.toast("Saved");
+        BlackLogicsUtil.toast(StringResourceManager.a().a((Context) this, R.string.ui_saved));
     }
     
     @Override
@@ -233,8 +235,8 @@ public class SrcCodeEditor extends AppCompatActivity {
     
     private void showUnsavedChangesDialog() {
         new AlertDialog.Builder(this)
-        .setTitle("Warning")
-        .setMessage("You have unsaved changes. Are you sure you want to exit?")
+        .setTitle(StringResourceManager.a().a((Context) this, R.string.warning))
+        .setMessage(StringResourceManager.a().a((Context) this, R.string.ui_you_have_unsaved_changes_are_you))
         .setPositiveButton(R.string.common_word_exit, new DialogInterface.OnClickListener() {
             @Override
             public void onClick(DialogInterface dialog, int which) {

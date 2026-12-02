@@ -1,7 +1,20 @@
 package com.nexusteam.sdk.project.proguard;
+import com.nexusteam.internal.StringResourceManager;
+import android.content.Context;
 
-import android.app.Activity;
-import android.app.AlertDialog;
+import androidx.annotation.NonNull;
+import androidx.core.graphics.Insets;
+import androidx.core.view.OnApplyWindowInsetsListener;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowCompat;
+import androidx.core.view.WindowInsetsCompat;
+import androidx.core.view.WindowInsetsControllerCompat;
+import com.google.android.material.color.DynamicColors;
+import com.nexusteam.blacklogics.lib.language.LanguageManager;
+import android.content.res.Configuration;
+
+import androidx.appcompat.app.AppCompatActivity;
+import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import android.content.DialogInterface;
 import android.os.Bundle;
 import android.view.View;
@@ -19,7 +32,12 @@ import java.util.ArrayList;
 import java.util.HashMap;
 
 public class ManageProguardActivity
-    extends Activity implements View.OnClickListener, CompoundButton.OnCheckedChangeListener {
+    extends AppCompatActivity implements View.OnClickListener, CompoundButton.OnCheckedChangeListener {
+
+    /** Set false to always use the static palette. */
+    private static final boolean USE_DYNAMIC_COLORS = true;
+
+    private View root;
 
     private ProguardHandler pg;
     private MaterialSwitch sw_pg_enabled;
@@ -56,8 +74,8 @@ public class ManageProguardActivity
             }
         }
 
-        AlertDialog.Builder bld = new AlertDialog.Builder(this);
-        bld.setTitle("Select Local libraries");
+        MaterialAlertDialogBuilder bld = new MaterialAlertDialogBuilder(this);
+        bld.setTitle(StringResourceManager.a().a((Context) this, R.string.ui_select_local_libraries));
         bld.setMultiChoiceItems(
             libraries, enabledLibraries, new DialogInterface.OnMultiChoiceClickListener() {
                 @Override
@@ -94,13 +112,41 @@ public class ManageProguardActivity
         }
     }
 
-    @Override
     protected void onCreate(Bundle savedInstanceState) {
+        if (USE_DYNAMIC_COLORS) DynamicColors.applyToActivityIfAvailable(this);
         super.onCreate(savedInstanceState);
+
+        WindowCompat.setDecorFitsSystemWindows(getWindow(), false);
+        boolean night = (getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK)
+                == Configuration.UI_MODE_NIGHT_YES;
+        WindowInsetsControllerCompat bars =
+                WindowCompat.getInsetsController(getWindow(), getWindow().getDecorView());
+        bars.setAppearanceLightStatusBars(!night);
+        bars.setAppearanceLightNavigationBars(!night);
+
         setContentView(R.layout.manage_proguard);
+
+        root = findViewById(R.id.root);
+        applyInsets();
+
 
         initialize();
         initializeLogic();
+    }
+
+    @Override
+    protected void attachBaseContext(Context newBase) {
+        super.attachBaseContext(LanguageManager.apply(newBase));
+    }
+
+    @Override
+    public void applyOverrideConfiguration(Configuration overrideConfiguration) {
+        if (overrideConfiguration != null) {
+            int uiMode = overrideConfiguration.uiMode;
+            overrideConfiguration.setTo(getBaseContext().getResources().getConfiguration());
+            overrideConfiguration.uiMode = uiMode;
+        }
+        super.applyOverrideConfiguration(overrideConfiguration);
     }
 
     private void initialize() {
@@ -124,8 +170,30 @@ public class ManageProguardActivity
         sw_pg_debug.setChecked(pg.isDebugFilesEnabled());
     }
 
+    // ------------------------------------------------------------------
+    // Edge-to-edge insets (same plumbing as AppCompatManager / MaterialManager)
+    // ------------------------------------------------------------------
+
+    private void applyInsets() {
+        ViewCompat.setOnApplyWindowInsetsListener(root, new OnApplyWindowInsetsListener() {
+            @NonNull
+            @Override
+            public WindowInsetsCompat onApplyWindowInsets(@NonNull View v,
+                                                          @NonNull WindowInsetsCompat insets) {
+                Insets sb = insets.getInsets(WindowInsetsCompat.Type.systemBars()
+                        | WindowInsetsCompat.Type.displayCutout());
+                root.setPadding(sb.left, sb.top, sb.right, sb.bottom);
+                return insets;
+            }
+        });
+    }
+
+    private int dp(int v) {
+        return Math.round(v * getResources().getDisplayMetrics().density);
+    }
+
     private void _initToolbar() {
-        ((TextView) findViewById(R.id.tx_toolbar_title)).setText("ProGuard Manager");
+        ((TextView) findViewById(R.id.tx_toolbar_title)).setText(StringResourceManager.a().a((Context) this, R.string.ui_proguard_manager));
 
         ImageView back = findViewById(R.id.ig_toolbar_back);
         back.setOnClickListener(this);

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?attr/colorControlNormal">
+
+    <!-- Outer frame (parent) -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M3,5v14c0,1.1 0.9,2 2,2h14c1.1,0 2,-0.9 2,-2V5c0,-1.1 -0.9,-2 -2,-2H5C3.9,3 3,3.9 3,5zM19,19H5V5h14V19z"/>
+
+    <!-- Center child box -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M9,9h6v6H9z"/>
+
+    <!-- Constraint / relation lines (top + left) -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M11,5h2v2h-2z"/>
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M5,11h2v2H5z"/>
+</vector>

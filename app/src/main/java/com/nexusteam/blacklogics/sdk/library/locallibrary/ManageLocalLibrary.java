@@ -4,9 +4,9 @@ import android.os.Environment;
 import android.widget.Toast;
 import com.google.gson.Gson;
 import com.google.gson.JsonParseException;
-import mod.SketchwareUtil;
-import com.nexusteam.sdk.lib.FilePathUtil;
-import com.nexusteam.sdk.lib.FileUtil;
+import com.nexusteam.blacklogics.utils.BlackLogicsUtil;
+import com.nexusteam.blacklogics.utils.FilePathUtil;
+import com.nexusteam.blacklogics.utils.FileUtil;
 import com.nexusteam.sdk.util.Helper;
 import java.io.File;
 import java.util.ArrayList;
@@ -25,7 +25,7 @@ public class ManageLocalLibrary {
                     FileUtil.readFile(filePathUtil.getPathLocalLibrary(projectId)),
                     Helper.TYPE_MAP_LIST);
             } catch (JsonParseException e) {
-                SketchwareUtil.toastError(
+                BlackLogicsUtil.toastError(
                     "Invalid Local library configuration found! Temporarily using none");
                 list = new ArrayList<>();
             }
@@ -46,7 +46,7 @@ public class ManageLocalLibrary {
                 if (assetsPath instanceof String) {
                     assets.add((String) assetsPath);
                 } else {
-                    SketchwareUtil.toastError(
+                    BlackLogicsUtil.toastError(
                         "Invalid assets path of enabled Local library #" + i, Toast.LENGTH_LONG);
                 }
             }
@@ -65,7 +65,7 @@ public class ManageLocalLibrary {
             if (dexPath instanceof String) {
                 dexes.add((String) dexPath);
             } else {
-                SketchwareUtil.toastError(
+                BlackLogicsUtil.toastError(
                     "Invalid DEX path of enabled Local library #" + i, Toast.LENGTH_LONG);
             }
         }
@@ -137,7 +137,7 @@ public class ManageLocalLibrary {
                 classpath.append(":");
                 classpath.append((String) jarPath);
             } else {
-                SketchwareUtil.toastError(
+                BlackLogicsUtil.toastError(
                     "Invalid JAR path of enabled Local library #" + i, Toast.LENGTH_LONG);
             }
         }
@@ -170,7 +170,7 @@ public class ManageLocalLibrary {
                 if (packageName instanceof String) {
                     packageNames.add((String) packageName);
                 } else {
-                    SketchwareUtil.toastError(
+                    BlackLogicsUtil.toastError(
                         "Invalid package name of enabled Local library #" + i, Toast.LENGTH_LONG);
                 }
             }
@@ -203,7 +203,7 @@ public class ManageLocalLibrary {
                 if (proguardRulesPath instanceof String) {
                     proguardRules.add((String) proguardRulesPath);
                 } else {
-                    SketchwareUtil.toastError(
+                    BlackLogicsUtil.toastError(
                         "Invalid ProGuard path of enabled Local library #" + i, Toast.LENGTH_LONG);
                 }
             }
@@ -223,7 +223,7 @@ public class ManageLocalLibrary {
                 if (resPath instanceof String) {
                     localLibraryRes.add((String) resPath);
                 } else {
-                    SketchwareUtil.toastError(
+                    BlackLogicsUtil.toastError(
                         "Invalid res/ folder path of enabled Local library #" + i,
                         Toast.LENGTH_LONG);
                 }

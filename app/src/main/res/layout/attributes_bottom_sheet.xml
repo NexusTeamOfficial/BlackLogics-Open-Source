@@ -8,7 +8,7 @@
 	android:orientation="vertical"
 	android:background="?attr/colorSurfaceContainer"
 	android:fitsSystemWindows="true"
-	android:paddingBottom="16dp">
+	android:paddingBottom="0dp">
 	<View
 		android:id="@+id/view2"
 		android:layout_width="36dp"
@@ -47,9 +47,9 @@
 			android:background="?attr/selectableItemBackgroundBorderless"
 			android:src="@drawable/dimention"
 			android:scaleType="fitCenter"
-			android:contentDescription="See All properties"
+			android:contentDescription="Commonattributes"
 			android:focusable="true"
-			app:tint="?attr/colorPrimary" />
+			app:tint="?attr/colorOnSurfaceVariant" />
 		<com.nexusteam.blacklogics.custom.ViewItems
 			android:id="@+id/viewItems"
 			android:layout_width="0dp"

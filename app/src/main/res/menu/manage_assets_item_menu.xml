@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/as_item_edit" android:title="@string/as_edit" />
+    <item android:id="@+id/as_item_rename" android:title="@string/as_rename" />
+    <item android:id="@+id/as_item_duplicate" android:title="@string/as_duplicate" />
+    <item android:id="@+id/as_item_copy_path" android:title="@string/as_copy_path" />
+    <item android:id="@+id/as_item_share" android:title="@string/as_share" />
+    <item android:id="@+id/as_item_info" android:title="@string/as_properties" />
+    <item android:id="@+id/as_item_delete" android:title="@string/as_delete" />
+</menu>

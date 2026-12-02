@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hlp_cd_back">वापस</string>
+    <string name="hlp_cd_next">खोलें</string>
+    <string name="hlp_cd_reset">सिस्टम रीसेट करें</string>
+    <string name="hlp_cd_update">अपडेट जाँचें</string>
+</resources>

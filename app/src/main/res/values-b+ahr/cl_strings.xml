@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<resources>
+    <string name="cl_cd_back">मागे</string>
+    <string name="cl_search_hint">शोध लॉग</string>
+    <string name="cl_cd_prev_match">मागील जुळणी</string>
+    <string name="cl_cd_next_match">पुढील जुळणी</string>
+    <string name="cl_cd_next_error">पुढील त्रुटीवर जा</string>
+
+    <string name="cl_chip_all">समद</string>
+    <string name="cl_chip_errors">त्रुटी (%1$d)</string>
+    <string name="cl_chip_warnings">इशारे (%1$d)</string>
+    <string name="cl_next_error">पुढील त्रुटी</string>
+    <string name="cl_error_position">त्रुटी %1$d/%2$d</string>
+
+    <plurals name="cl_errors">
+        <item quantity="one">%1$d त्रुटी</item>
+        <item quantity="other">%1$d त्रुटी</item>
+    </plurals>
+    <plurals name="cl_warnings">
+        <item quantity="one">%1$d इशारा</item>
+        <item quantity="other">%1$d इशारे</item>
+    </plurals>
+    <plurals name="cl_lines">
+        <item quantity="one">%1$d ओळ</item>
+        <item quantity="other">%1$d ओळी</item>
+    </plurals>
+
+    <string name="cl_search">शोध</string>
+    <string name="cl_clear">लॉग पुसून टाका</string>
+    <string name="cl_copy">लॉग कॉपी करा</string>
+    <string name="cl_copy_errors">फक्त त्रुटी कॉपी करा</string>
+    <string name="cl_share">सामायिक करा</string>
+    <string name="cl_save">फाईलमध्ये सेव्ह कर</string>
+    <string name="cl_jump_top">वर जा</string>
+    <string name="cl_jump_bottom">खाली जा</string>
+    <string name="cl_display">प्रदर्शन सेटिंग्ज</string>
+
+    <string name="cl_display_title">प्रदर्शन</string>
+    <string name="cl_wrap_text">मजकूर गुंडाळा</string>
+    <string name="cl_monospaced">मोनोस्पेस्ड फॉन्ट</string>
+    <string name="cl_text_size">मजकुराचा आकार: %1$d sp</string>
+    <string name="cl_reset">रीसेट करा</string>
+
+    <string name="cl_empty_title">संकलन लॉग नाही</string>
+    <string name="cl_empty_msg">बांधणी त्रुटी आणि इशारे येथे दिसतील.</string>
+
+    <string name="cl_count_none">कोणतेही निकाल नाहीत</string>
+    <string name="cl_count_pos">%1$d/%2$d</string>
+
+    <string name="cl_clear_title">संकलन लॉग पुसून टाकायचा?</string>
+    <string name="cl_clear_msg">या प्रोजेक्टसाठी सेव्ह केलेला लॉग डिलीट केला जाईल.</string>
+    <string name="cl_cancel">रद्द कर</string>
+    <string name="cl_clear_confirm">क्लिअर करा</string>
+
+    <string name="cl_copied">कॉपी केले</string>
+    <string name="cl_nothing_to_copy">कॉपी करण्यासाठी काहीही नाही</string>
+    <string name="cl_no_errors">या लॉगमध्ये कोणतीही त्रुटी आढळली नाही</string>
+    <string name="cl_saved">सेव्ह केले: %1$s</string>
+    <string name="cl_save_failed">सेव्ह झालं नाही: %1$s</string>
+    <string name="cl_share_title">लॉग शेअर कर</string>
+</resources>

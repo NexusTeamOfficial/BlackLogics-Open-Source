@@ -66,7 +66,7 @@ public class AddSoundCollectionActivity extends BaseDialogActivity implements Vi
     public void onCreate(Bundle bundle) {
         super.onCreate(bundle);
         a(kq.a().a(this, R.string.design_manager_sound_title_add_sound));
-        setContentView(R.layout.manage_sound_add);
+        setContentView(R.layout.manage_sound_add_m3);
         b(kq.a().a(this, R.string.common_word_save));
         c(kq.a().a(this, R.string.common_word_cancel));
         Intent intent = getIntent();
@@ -143,7 +143,7 @@ public class AddSoundCollectionActivity extends BaseDialogActivity implements Vi
         }
         this.n.start();
         g();
-        this.m.setImageResource(R.drawable.ic_pause_circle_outline_black_36dp);
+        this.m.setImageResource(R.drawable.ic_sn_pause);
     }
 
     private void d() {
@@ -152,7 +152,7 @@ public class AddSoundCollectionActivity extends BaseDialogActivity implements Vi
         }
         this.o.cancel();
         this.n.pause();
-        this.m.setImageResource(R.drawable.ic_play_circle_outline_black_36dp);
+        this.m.setImageResource(R.drawable.ic_sn_play);
     }
 
     @Override
@@ -249,7 +249,7 @@ public class AddSoundCollectionActivity extends BaseDialogActivity implements Vi
                     if (strA == null) {
                         return;
                     }
-                    AddSoundCollectionActivity.this.m.setImageResource(R.drawable.ic_pause_circle_outline_black_36dp);
+                    AddSoundCollectionActivity.this.m.setImageResource(R.drawable.ic_sn_pause);
                     AddSoundCollectionActivity.this.m.setEnabled(true);
                     AddSoundCollectionActivity.this.q.setMax(mediaPlayer.getDuration() / 100);
                     AddSoundCollectionActivity.this.q.setProgress(0);
@@ -264,7 +264,7 @@ public class AddSoundCollectionActivity extends BaseDialogActivity implements Vi
                 @Override
                 public void onCompletion(MediaPlayer mediaPlayer) {
                     AddSoundCollectionActivity.this.o.cancel();
-                    AddSoundCollectionActivity.this.m.setImageResource(R.drawable.ic_play_circle_outline_black_36dp);
+                    AddSoundCollectionActivity.this.m.setImageResource(R.drawable.ic_sn_play);
                     AddSoundCollectionActivity.this.q.setProgress(0);
                     AddSoundCollectionActivity.this.j.setText("0 : 00");
                 }
@@ -309,7 +309,7 @@ public class AddSoundCollectionActivity extends BaseDialogActivity implements Vi
             this.n.setOnPreparedListener(new MediaPlayer.OnPreparedListener() {
                 @Override
                 public void onPrepared(MediaPlayer mediaPlayer) {
-                    AddSoundCollectionActivity.this.m.setImageResource(R.drawable.ic_pause_circle_outline_black_36dp);
+                    AddSoundCollectionActivity.this.m.setImageResource(R.drawable.ic_sn_pause);
                     AddSoundCollectionActivity.this.m.setEnabled(true);
                     AddSoundCollectionActivity.this.q.setMax(mediaPlayer.getDuration() / 100);
                     AddSoundCollectionActivity.this.q.setProgress(0);
@@ -323,7 +323,7 @@ public class AddSoundCollectionActivity extends BaseDialogActivity implements Vi
                 @Override
                 public void onCompletion(MediaPlayer mediaPlayer) {
                     AddSoundCollectionActivity.this.o.cancel();
-                    AddSoundCollectionActivity.this.m.setImageResource(R.drawable.ic_play_circle_outline_black_36dp);
+                    AddSoundCollectionActivity.this.m.setImageResource(R.drawable.ic_sn_play);
                     AddSoundCollectionActivity.this.q.setProgress(0);
                     AddSoundCollectionActivity.this.j.setText("0 : 00");
                 }

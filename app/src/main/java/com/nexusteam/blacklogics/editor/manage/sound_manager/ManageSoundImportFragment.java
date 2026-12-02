@@ -28,7 +28,7 @@ public class ManageSoundImportFragment extends BaseFragment {
     @Override
     @Nullable
     public View onCreateView(@NonNull LayoutInflater layoutInflater, @Nullable ViewGroup viewGroup, @Nullable Bundle bundle) {
-        ViewGroup viewGroup2 = (ViewGroup) layoutInflater.inflate(R.layout.manage_sound_import_pager, viewGroup, false);
+        ViewGroup viewGroup2 = (ViewGroup) layoutInflater.inflate(R.layout.manage_sound_import_pager_m3, viewGroup, false);
         this.d = (ImageView) viewGroup2.findViewById(R.id.img);
         this.e = (ImageView) viewGroup2.findViewById(R.id.img_play);
         this.b = getArguments().getString("sound_path");
@@ -41,7 +41,7 @@ public class ManageSoundImportFragment extends BaseFragment {
                         ManageSoundImportFragment.this.a();
                     } else {
                         ManageSoundImportFragment.this.f1332a.start();
-                        ManageSoundImportFragment.this.e.setImageResource(R.drawable.ic_pause_circle_outline_black_36dp);
+                        ManageSoundImportFragment.this.e.setImageResource(R.drawable.ic_sn_pause);
                     }
                 }
             }
@@ -52,7 +52,7 @@ public class ManageSoundImportFragment extends BaseFragment {
             @Override
             public void onPrepared(MediaPlayer mediaPlayer) {
                 ManageSoundImportFragment.this.c = true;
-                ManageSoundImportFragment.this.e.setImageResource(R.drawable.ic_play_circle_outline_black_36dp);
+                ManageSoundImportFragment.this.e.setImageResource(R.drawable.ic_sn_play);
             }
         });
         this.f1332a.setOnCompletionListener(new MediaPlayer.OnCompletionListener() {
@@ -99,7 +99,7 @@ public class ManageSoundImportFragment extends BaseFragment {
     public void a() {
         if (this.c && this.f1332a.isPlaying()) {
             this.f1332a.pause();
-            this.e.setImageResource(R.drawable.ic_play_circle_outline_black_36dp);
+            this.e.setImageResource(R.drawable.ic_sn_play);
         }
     }
 

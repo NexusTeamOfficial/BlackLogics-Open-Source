@@ -14,7 +14,7 @@
 		android:textSize="@dimen/text_10sp"
 		android:textStyle="bold"
 		android:typeface="monospace"
-		tools:text="D" />
+		tools:text="@string/hc_f623e75af3" />
 
 	<TextView
 		android:id="@+id/txt_log_text"
@@ -26,6 +26,6 @@
 		android:paddingRight="@dimen/offset_8dp"
 		android:textSize="@dimen/text_10sp"
 		android:typeface="monospace"
-		tools:text="Some log message" />
+		tools:text="@string/hc_1b3532fd84" />
 </FrameLayout>
 

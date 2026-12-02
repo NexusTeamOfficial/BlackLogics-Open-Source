@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mv_delete">काढून टाका</string>
+    <string name="mv_add">जोडा</string>
+    <string name="mv_add_view">+ व्ह्यू जोडा</string>
+    <string name="mv_add_custom_view">+ कस्टम व्ह्यू जोडा</string>
+    <string name="mv_cd_add">व्ह्यू जोडा</string>
+    <string name="mv_cd_add_view">व्ह्यू जोडा</string>
+    <string name="mv_cd_delete">काढून टाका</string>
+    <string name="mv_cd_settings">व्ह्यू सेटिंग्स</string>
+    <string name="mv_cd_previous">मागील प्रिसॅट</string>
+    <string name="mv_cd_next">पुढील प्रिसॅट</string>
+    <string name="mv_cd_preset_preview">प्रिसॅट प्रिव्ह्यू</string>
+    <string name="mv_cd_thumbnail">स्क्रीन थंबनेल</string>
+</resources>

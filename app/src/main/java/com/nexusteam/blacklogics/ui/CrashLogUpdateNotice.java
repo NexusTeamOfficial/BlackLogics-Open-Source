@@ -1,4 +1,6 @@
 package com.nexusteam.blacklogics.ui;
+import com.nexusteam.internal.StringResourceManager;
+import com.nexusteam.blacklogics.R;
 
 import android.content.Context;
 import android.content.DialogInterface;
@@ -76,10 +78,10 @@ public class CrashLogUpdateNotice {
         );
 
         new MaterialAlertDialogBuilder(context)
-                .setTitle("CrashLog Notice")
+                .setTitle(StringResourceManager.a().a(context, R.string.ui_crashlog_notice))
                 .setMessage(message)
 
-                .setPositiveButton("Agree", new DialogInterface.OnClickListener() {
+                .setPositiveButton(StringResourceManager.a().a(context, R.string.ui_agree), new DialogInterface.OnClickListener() {
                     @Override
                     public void onClick(DialogInterface dialog, int which) {
 
@@ -91,14 +93,14 @@ public class CrashLogUpdateNotice {
                     }
                 })
 
-                .setNegativeButton("Disagree", new DialogInterface.OnClickListener() {
+                .setNegativeButton(StringResourceManager.a().a(context, R.string.ui_disagree), new DialogInterface.OnClickListener() {
                     @Override
                     public void onClick(DialogInterface dialog, int which) {
                         dialog.dismiss();
                     }
                 })
 
-                .setNeutralButton("Report Developer", new DialogInterface.OnClickListener() {
+                .setNeutralButton(StringResourceManager.a().a(context, R.string.ui_report_developer), new DialogInterface.OnClickListener() {
                     @Override
                     public void onClick(DialogInterface dialog, int which) {
 

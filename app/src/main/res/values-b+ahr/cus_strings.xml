@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cus_events_title">कस्टम इव्हेंट</string>
+    <string name="cus_listeners_title">कस्टम लिसनर</string>
+    <string name="cus_cd_back">मागे</string>
+    <string name="cus_cd_next">उघडा</string>
+    <string name="cus_cd_icon">इव्हेंट खूण</string>
+    <string name="cus_new">नवा</string>
+    <string name="cus_saved">जतन जालं</string>
+    <string name="cus_save_fail">जतन करता आलं नाय</string>
+    <string name="cus_delete_title">एंट्री काढायची?</string>
+    <string name="cus_delete_msg">%1$s काढली जाईल.</string>
+    <string name="cus_deleted">काढलं</string>
+    <string name="cus_empty">अजून काई नाय</string>
+    <string name="cus_empty_msg">जोडपाक + दाबा</string>
+    <string name="cus_head_basic">मूलभूत</string>
+    <string name="cus_head_code">कोड</string>
+    <string name="cus_head_meta">तपशील</string>
+    <string name="cus_hint_name">नाव</string>
+    <string name="cus_hint_spec">हेडर स्पेक</string>
+    <string name="cus_hint_var">टार्गेट व्हेरिएबल</string>
+    <string name="cus_hint_listener">लिसनर</string>
+    <string name="cus_hint_desc">वर्णन</string>
+    <string name="cus_hint_params">पॅरामीटर्स</string>
+    <string name="cus_hint_code">कोड टेम्पलेट</string>
+    <string name="cus_hint_imports">इम्पोर्ट</string>
+    <string name="cus_icon_title">खूण</string>
+    <string name="cus_icon_none">काई खूण निवडली नाय</string>
+    <string name="cus_enabled">सक्षम</string>
+    <string name="cus_error_name">नाव गरजेचं हाय</string>
+    <string name="cus_error_code">कोड गरजेचो हाय</string>
+    <string name="cus_dup_name">हें नाव आधीच हाय</string>
+    <string name="cus_edit_title">एंट्री संपादित करा</string>
+    <string name="cus_note_code">%s च्या जागी ब्लॉक बॉडी येती</string>
+    <string name="cus_discard_title">न जतन केलेले बदल</string>
+    <string name="cus_discard_msg">ही एंट्री टाकून द्यायची?</string>
+    <string name="cus_discard">टाकून द्या</string>
+</resources>

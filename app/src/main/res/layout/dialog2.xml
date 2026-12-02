@@ -2,10 +2,10 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
-	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="match_parent"
-	android:orientation="vertical">
+	android:orientation="vertical"
+	android:id="@+id/_main">
 	<LinearLayout
 		android:id="@+id/linear1"
 		android:layout_width="match_parent"
@@ -85,8 +85,6 @@
 							android:text="8"
 							android:textSize="14sp"
 							android:textStyle="bold"
-							android:textColor="#000000"
-							android:textColorHint="#607D8B"
 							android:inputType="numberDecimal"
 							android:layout_weight="1" />
 						<TextView
@@ -131,8 +129,6 @@
 							android:text="8"
 							android:textSize="14sp"
 							android:textStyle="bold"
-							android:textColor="#000000"
-							android:textColorHint="#607D8B"
 							android:inputType="numberDecimal"
 							android:layout_weight="1" />
 						<TextView
@@ -177,8 +173,6 @@
 							android:text="8"
 							android:textSize="14sp"
 							android:textStyle="bold"
-							android:textColor="#000000"
-							android:textColorHint="#607D8B"
 							android:inputType="numberDecimal"
 							android:layout_weight="1" />
 						<TextView
@@ -211,8 +205,7 @@
 						android:gravity="center_vertical"
 						android:text="ALL"
 						android:textSize="14sp"
-						android:textStyle="bold"
-						android:textColor="#000000" />
+						android:textStyle="bold" />
 					<TextView
 						android:id="@+id/textview5"
 						android:layout_width="wrap_content"
@@ -242,8 +235,6 @@
 							android:text="8"
 							android:textSize="14sp"
 							android:textStyle="bold"
-							android:textColor="#000000"
-							android:textColorHint="#607D8B"
 							android:inputType="numberDecimal"
 							android:layout_weight="1" />
 						<TextView
@@ -288,8 +279,6 @@
 							android:text="8"
 							android:textSize="14sp"
 							android:textStyle="bold"
-							android:textColor="#000000"
-							android:textColorHint="#607D8B"
 							android:inputType="numberDecimal"
 							android:layout_weight="1" />
 						<TextView

@@ -1,5 +1,6 @@
 package com.nexusteam.blacklogics.editor.manage.sound_manager;
 
+import com.google.android.material.color.DynamicColors;
 import com.nexusteam.internal.em;
 import com.nexusteam.internal.jj;
 import com.nexusteam.internal.jq;
@@ -41,14 +42,14 @@ public class ManageSoundActivity extends BaseAppCompatActivity implements ViewPa
 
     @Override
     public void onCreate(Bundle bundle) {
+        DynamicColors.applyToActivityIfAvailable(this);
         super.onCreate(bundle);
         if (!super.n()) {
             finish();
         }
-        setContentView(R.layout.manage_sound);
+        setContentView(R.layout.manage_sound_m3);
         this.e = (Toolbar) findViewById(R.id.toolbar);
         setSupportActionBar(this.e);
-        findViewById(R.id.layout_main_logo).setVisibility(8);
         getSupportActionBar().setTitle(kq.a().a(getApplicationContext(), R.string.design_actionbar_title_manager_sound));
         getSupportActionBar().setHomeButtonEnabled(true);
         getSupportActionBar().setDisplayHomeAsUpEnabled(true);

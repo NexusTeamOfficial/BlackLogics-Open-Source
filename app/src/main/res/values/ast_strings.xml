@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ast_cd_back">Back</string>
+    <string name="ast_cd_next">Open</string>
+    <string name="ast_cd_icon">Section icon</string>
+    <string name="ast_events">Custom events</string>
+    <string name="ast_events_sub">Add your own events</string>
+    <string name="ast_listeners">Custom listeners</string>
+    <string name="ast_listeners_sub">Add your own listeners</string>
+</resources>

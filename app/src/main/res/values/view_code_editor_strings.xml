@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings for the Material 3 ViewCodeEditor screen.
+     Merge these <string> entries into res/values/strings.xml
+     (mirror them in res/values-*/strings.xml if you localise). -->
+<resources>
+    <!-- chrome -->
+    <string name="vc_title">XML Editor</string>
+    <string name="vc_cd_back">Back</string>
+    <string name="vc_cd_undo">Undo</string>
+    <string name="vc_cd_redo">Redo</string>
+    <string name="vc_save">Save</string>
+
+    <!-- status strip -->
+    <string name="vc_status_line">Ln %1$d:%2$d</string>
+    <string name="vc_status_counts">%1$d lines · %2$d chars</string>
+    <string name="vc_unsaved">unsaved</string>
+
+    <!-- unsaved guard -->
+    <string name="vc_discard_title">Discard changes?</string>
+    <string name="vc_discard_msg">Your edits to this layout are not saved yet.</string>
+    <string name="vc_discard">Discard</string>
+    <string name="vc_cancel">Cancel</string>
+
+    <!-- find / replace -->
+    <string name="vc_search_hint">Find in layout</string>
+    <string name="vc_replace_hint">Replace with</string>
+    <string name="vc_prev">Prev</string>
+    <string name="vc_next">Next</string>
+    <string name="vc_replace_all">Replace all</string>
+    <string name="vc_matches">%1$d of %2$d matches</string>
+    <string name="vc_no_matches">No matches</string>
+    <string name="vc_replaced">%1$d replaced</string>
+
+    <!-- menu -->
+    <string name="vc_find_replace">Find &amp; replace</string>
+    <string name="vc_jump_line">Jump to line</string>
+    <string name="vc_editor_settings">Editor settings</string>
+    <string name="vc_copy_xml">Copy XML</string>
+    <string name="vc_share_xml">Share XML</string>
+    <string name="vc_share_title">Share layout</string>
+    <string name="vc_revert">Revert to saved</string>
+    <string name="vc_revert_title">Revert to last save?</string>
+    <string name="vc_revert_msg">Edits made since the last save will be lost.</string>
+    <string name="vc_reverted">Reverted to last saved version</string>
+
+    <!-- editor settings dialog -->
+    <string name="vc_font_size">Text size</string>
+    <string name="vc_font_value">%1$d sp</string>
+    <string name="vc_font_minus">A−</string>
+    <string name="vc_font_plus">A+</string>
+    <string name="vc_cd_font_minus">Decrease text size</string>
+    <string name="vc_cd_font_plus">Increase text size</string>
+    <string name="vc_word_wrap">Word wrap</string>
+    <string name="vc_word_wrap_desc">Wrap long attribute lines to screen width</string>
+    <string name="vc_line_numbers">Line numbers</string>
+    <string name="vc_line_numbers_desc">Show the gutter on the left</string>
+    <string name="vc_autosave">Auto-save</string>
+    <string name="vc_autosave_desc">Write the layout when the editor goes to background</string>
+    <string name="vc_done">Done</string>
+
+    <!-- jump to line -->
+    <string name="vc_jump_hint">Line number</string>
+    <string name="vc_jump_helper">Between 1 and %1$d</string>
+    <string name="vc_jump">Go</string>
+    <string name="vc_jump_error">Enter a line between 1 and %1$d</string>
+
+    <!-- misc -->
+    <string name="vc_copied">XML copied to clipboard</string>
+    <string name="vc_copy_failed">Could not copy XML</string>
+    <string name="vc_share_failed">No app available to share</string>
+    <string name="vc_preview_unavailable">Preview not available</string>
+</resources>

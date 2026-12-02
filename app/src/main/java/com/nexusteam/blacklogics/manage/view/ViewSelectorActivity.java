@@ -1,5 +1,12 @@
 package com.nexusteam.blacklogics.manage.view;
 
+import com.google.android.material.color.DynamicColors;
+import androidx.core.view.WindowInsetsControllerCompat;
+import androidx.core.view.WindowInsetsCompat;
+import androidx.core.view.WindowCompat;
+import androidx.core.view.OnApplyWindowInsetsListener;
+import androidx.core.graphics.Insets;
+import androidx.annotation.NonNull;
 import com.nexusteam.internal.ez;
 import com.nexusteam.internal.fe;
 import com.nexusteam.internal.jy;
@@ -21,7 +28,10 @@ import androidx.recyclerview.widget.RecyclerView;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.text.Editable;
+import android.text.TextWatcher;
 import android.widget.Button;
+import android.widget.EditText;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.TextView;
@@ -62,7 +72,8 @@ public class ViewSelectorActivity extends AppCompatActivity {
     public void onCreate(Bundle bundle) {
         boolean night = (getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK)
                 == Configuration.UI_MODE_NIGHT_YES;
-        setTheme(night ? R.style.AppTheme_DialogActivity_Dark : R.style.AppTheme_DialogActivity);
+        setTheme(R.style.Theme_ViewSelector);
+        DynamicColors.applyToActivityIfAvailable(this);
         super.onCreate(bundle);
 
         Window w = getWindow();
@@ -73,9 +84,13 @@ public class ViewSelectorActivity extends AppCompatActivity {
             w.setNavigationBarColor(Color.TRANSPARENT);
             w.clearFlags(WindowManager.LayoutParams.FLAG_DIM_BEHIND);
             w.addFlags(WindowManager.LayoutParams.FLAG_DRAWS_SYSTEM_BAR_BACKGROUNDS);
+            WindowCompat.setDecorFitsSystemWindows(w, false);
+            WindowInsetsControllerCompat bars = WindowCompat.getInsetsController(w, w.getDecorView());
+            bars.setAppearanceLightStatusBars(!night);
+            bars.setAppearanceLightNavigationBars(!night);
         }
 
-        setContentView(R.layout.file_selector_popup_select_xml);
+        setContentView(R.layout.file_selector_popup_select_xml_m3);
         Intent intent = getIntent();
         if (bundle == null) {
             this.d = intent.getStringExtra("sc_id");
@@ -96,6 +111,19 @@ public class ViewSelectorActivity extends AppCompatActivity {
         this.b = (RecyclerView) findViewById(R.id.list_xml);
         this.h = (ImageView) findViewById(R.id.add_button);
         this.f1160a = (LinearLayout) findViewById(R.id.container);
+        if (this.f1160a != null) {
+            final int pad = Math.round(16 * getResources().getDisplayMetrics().density);
+            ViewCompat.setOnApplyWindowInsetsListener(this.f1160a, new OnApplyWindowInsetsListener() {
+                @NonNull
+                @Override
+                public WindowInsetsCompat onApplyWindowInsets(@NonNull View v, @NonNull WindowInsetsCompat insets) {
+                    Insets sb = insets.getInsets(WindowInsetsCompat.Type.systemBars()
+                            | WindowInsetsCompat.Type.displayCutout());
+                    v.setPadding(pad + sb.left, pad + sb.top, pad + sb.right, pad + sb.bottom);
+                    return insets;
+                }
+            });
+        }
         this.f.a(0, kq.a().a(this, R.string.common_word_view).toUpperCase());
         this.f.a(1, kq.a().a(this, R.string.common_word_custom_view).toUpperCase());
         this.f.setSelectedItemByIndex(this.j);
@@ -104,6 +132,8 @@ public class ViewSelectorActivity extends AppCompatActivity {
         this.b.setLayoutManager(new LinearLayoutManager(getApplicationContext(), 1, false));
         this.b.setHasFixedSize(true);
         this.b.setAdapter(this.c);
+        this.c.refresh();
+        wireSearch();
         ensureDefaultActivityListed();
         this.f.setListener(new jy() {
             @Override
@@ -112,7 +142,7 @@ public class ViewSelectorActivity extends AppCompatActivity {
                     return;
                 }
                 ViewSelectorActivity.this.j = i;
-                ViewSelectorActivity.this.c.notifyDataSetChanged();
+                ViewSelectorActivity.this.c.refresh();
                 if (ViewSelectorActivity.this.c.getItemCount() == 0) {
                     ViewSelectorActivity.this.g.setVisibility(0);
                 } else {
@@ -172,7 +202,7 @@ public class ViewSelectorActivity extends AppCompatActivity {
                     ma.b(this.d).l();
                     ma.b(this.d).g();
                     syncActivityToConfig(projectFileBean);
-                    this.c.notifyDataSetChanged();
+                    this.c.refresh();
                     Intent ok264 = new Intent();
                     ok264.putExtra("project_file", projectFileBean);
                     setResult(-1, ok264);
@@ -211,7 +241,7 @@ public class ViewSelectorActivity extends AppCompatActivity {
                     ma.b(this.d).l();
                     ma.b(this.d).g();
                     syncActivityToConfig(projectFileBean4);
-                    this.c.notifyDataSetChanged();
+                    this.c.refresh();
                     Intent ok266 = new Intent();
                     ok266.putExtra("project_file", projectFileBean4);
                     setResult(-1, ok266);
@@ -231,7 +261,7 @@ public class ViewSelectorActivity extends AppCompatActivity {
                             }
                             a(projectFileBean5, projectFileBean6, i);
                             ma.b(this.d).l();
-                            this.c.notifyDataSetChanged();
+                            this.c.refresh();
                             Intent intent3 = new Intent();
                             intent3.putExtra("project_file", projectFileBean6);
                             setResult(-1, intent3);
@@ -244,7 +274,7 @@ public class ViewSelectorActivity extends AppCompatActivity {
                             ProjectFileBean projectFileBean8 = ma.b(this.d).b().get(this.c.f1164a);
                             a(projectFileBean7, projectFileBean8, i);
                             ma.b(this.d).l();
-                            this.c.notifyDataSetChanged();
+                            this.c.refresh();
                             Intent intent4 = new Intent();
                             intent4.putExtra("project_file", projectFileBean8);
                             setResult(-1, intent4);
@@ -347,28 +377,100 @@ public class ViewSelectorActivity extends AppCompatActivity {
         return getApplicationContext().getResources().getIdentifier("activity_" + strReplace, "drawable", getApplicationContext().getPackageName());
     }
 
+    /** Optional search box — filters the list live as you type. */
+    private void wireSearch() {
+        View field = findViewById(R.id.ed_search);
+        if (!(field instanceof EditText)) return;
+        ((EditText) field).addTextChangedListener(new TextWatcher() {
+            @Override
+            public void beforeTextChanged(CharSequence s, int start, int count, int after) {
+            }
+
+            @Override
+            public void onTextChanged(CharSequence s, int start, int before, int count) {
+            }
+
+            @Override
+            public void afterTextChanged(Editable s) {
+                if (ViewSelectorActivity.this.c != null) {
+                    ViewSelectorActivity.this.c.setQuery(s == null ? "" : s.toString());
+                }
+            }
+        });
+    }
+
     class a extends RecyclerView.Adapter<a.C0052a> {
 
         int f1164a = -1;
 
+        /** Filtered copy of the project data — the source list is never modified. */
+        private final ArrayList<ProjectFileBean> items = new ArrayList<ProjectFileBean>();
+        private String query = "";
+        private boolean dirty = true;
+
         public a() {
+        }
+
+        void setQuery(String q) {
+            this.query = q == null ? "" : q.trim().toLowerCase();
+            refresh();
+        }
+
+        /** notifyDataSetChanged() is final on RecyclerView.Adapter, so re-sync through here. */
+        void refresh() {
+            this.dirty = true;
+            notifyDataSetChanged();
+        }
+
+        /** Rebuilds {@link #items} from the project, applying the current search text. */
+        private void ensureSynced() {
+            if (!this.dirty) return;
+            this.dirty = false;
+            this.items.clear();
+            ArrayList<ProjectFileBean> src = null;
+            try {
+                src = ViewSelectorActivity.this.j == 0
+                        ? ma.b(ViewSelectorActivity.this.d).a()
+                        : ma.b(ViewSelectorActivity.this.d).b();
+            } catch (Throwable ignored) {
+            }
+            if (src == null) return;
+            for (int k = 0; k < src.size(); k++) {
+                ProjectFileBean bean = src.get(k);
+                if (bean == null) continue;
+                if (this.query.length() > 0 && !matches(bean, this.query)) continue;
+                this.items.add(bean);
+            }
+        }
+
+        private boolean matches(ProjectFileBean bean, String q) {
+            try {
+                String xml = bean.getXmlName();
+                String javaName = bean.getJavaName();
+                String raw = bean.fileName;
+                return (xml != null && xml.toLowerCase().contains(q))
+                        || (javaName != null && javaName.toLowerCase().contains(q))
+                        || (raw != null && raw.toLowerCase().contains(q));
+            } catch (Throwable ignored) {
+                return false;
+            }
         }
 
         @Override
         public C0052a onCreateViewHolder(ViewGroup viewGroup, int i) {
-            return new C0052a(LayoutInflater.from(viewGroup.getContext()).inflate(R.layout.file_selector_popup_select_xml_activity_item, viewGroup, false));
+            return new C0052a(LayoutInflater.from(viewGroup.getContext()).inflate(R.layout.file_selector_popup_select_xml_activity_item_m3, viewGroup, false));
         }
 
         @Override
         public void onBindViewHolder(C0052a c0052a, int i) {
-            c0052a.f1165a.setBackgroundColor(ViewSelectorActivity.this.getResources().getColor(R.color.transparent));
+            c0052a.f1165a.setBackgroundResource(R.drawable.vs_item_bg);
             if (ViewSelectorActivity.this.j == 0) {
                 c0052a.d.setVisibility(0);
                 c0052a.e.setVisibility(0);
-                ProjectFileBean projectFileBean = ma.b(ViewSelectorActivity.this.d).a().get(i);
+                ProjectFileBean projectFileBean = items.get(i);
                 String xmlName = projectFileBean.getXmlName();
                 if (ViewSelectorActivity.this.i.equals(xmlName)) {
-                    c0052a.f1165a.setBackgroundColor(ViewSelectorActivity.this.getResources().getColor(R.color.scolor_dark_yellow_01));
+                    c0052a.f1165a.setBackgroundResource(R.drawable.vs_item_selected_bg);
                 }
                 String javaName = projectFileBean.getJavaName();
                 c0052a.b.setVisibility(0);
@@ -382,9 +484,9 @@ public class ViewSelectorActivity extends AppCompatActivity {
             if (ViewSelectorActivity.this.j == 1) {
                 c0052a.b.setVisibility(8);
                 c0052a.e.setVisibility(8);
-                ProjectFileBean projectFileBean2 = ma.b(ViewSelectorActivity.this.d).b().get(i);
+                ProjectFileBean projectFileBean2 = items.get(i);
                 if (ViewSelectorActivity.this.i.equals(projectFileBean2.getXmlName())) {
-                    c0052a.f1165a.setBackgroundColor(ViewSelectorActivity.this.getResources().getColor(R.color.scolor_dark_yellow_01));
+                    c0052a.f1165a.setBackgroundResource(R.drawable.vs_item_selected_bg);
                 }
                 if (projectFileBean2.fileType == 2) {
                     c0052a.c.setImageResource(ViewSelectorActivity.this.a(4));
@@ -400,15 +502,10 @@ public class ViewSelectorActivity extends AppCompatActivity {
 
         @Override
         public int getItemCount() {
-            int size;
-            ViewSelectorActivity.this.g.setVisibility(8);
-            if (ViewSelectorActivity.this.j == 0) {
-                size = ma.b(ViewSelectorActivity.this.d).a() != null ? ma.b(ViewSelectorActivity.this.d).a().size() : 0;
-            } else {
-                size = ViewSelectorActivity.this.j == 1 && ma.b(ViewSelectorActivity.this.d).b() != null ? ma.b(ViewSelectorActivity.this.d).b().size() : 0;
-            }
-            if (size == 0) {
-                ViewSelectorActivity.this.g.setVisibility(0);
+            ensureSynced();
+            int size = this.items.size();
+            if (ViewSelectorActivity.this.g != null) {
+                ViewSelectorActivity.this.g.setVisibility(size == 0 ? View.VISIBLE : View.GONE);
             }
             return size;
         }
@@ -437,10 +534,11 @@ public class ViewSelectorActivity extends AppCompatActivity {
                             return;
                         }
                         a.this.f1164a = C0052a.this.getLayoutPosition();
-                        if (ViewSelectorActivity.this.j == 0) {
-                            ViewSelectorActivity.this.e = ma.b(ViewSelectorActivity.this.d).a().get(C0052a.this.getLayoutPosition());
-                        } else if (ViewSelectorActivity.this.j == 1) {
-                            ViewSelectorActivity.this.e = ma.b(ViewSelectorActivity.this.d).b().get(C0052a.this.getLayoutPosition());
+                        int pos = C0052a.this.getLayoutPosition();
+                        if (pos >= 0 && pos < a.this.items.size()) {
+                            ViewSelectorActivity.this.e = a.this.items.get(pos);
+                        } else {
+                            return;
                         }
                         Intent intent = new Intent();
                         intent.putExtra("project_file", ViewSelectorActivity.this.e);
@@ -458,6 +556,7 @@ public class ViewSelectorActivity extends AppCompatActivity {
                         Intent intent = new Intent(ViewSelectorActivity.this.getApplicationContext(), (Class<?>) AddViewActivity.class);
                         intent.putExtra("project_file", ma.b(ViewSelectorActivity.this.d).a().get(C0052a.this.getLayoutPosition()));
                         intent.putExtra("request_code", 265);
+                        intent.putExtra("sc_id", ViewSelectorActivity.this.d);
                         ViewSelectorActivity.this.startActivityForResult(intent, 265);
                     }
                 });
@@ -486,10 +585,12 @@ public class ViewSelectorActivity extends AppCompatActivity {
                 Intent intent2 = new Intent(getApplicationContext(), AddViewActivity.class);
                 intent2.putStringArrayListExtra("screen_names", a());
                 intent2.putExtra("request_code", 264);
+                intent2.putExtra("sc_id", this.d);
                 startActivityForResult(intent2, 264);
             } else {
                 Intent intent3 = new Intent(getApplicationContext(), AddCustomViewActivity.class);
                 intent3.putStringArrayListExtra("screen_names", a());
+                intent3.putExtra("sc_id", this.d);
                 startActivityForResult(intent3, 266);
             }
         } catch (Throwable t) {
@@ -504,7 +605,6 @@ public class ViewSelectorActivity extends AppCompatActivity {
                 this.h.setEnabled(true);
                 this.h.setClickable(true);
                 this.h.bringToFront();
-                try { this.h.setImageResource(R.drawable.ic_add_white_24dp); } catch (Throwable ignore) {}
             }
             ViewGroup host = null;
             if (this.g != null && this.g.getParent() instanceof ViewGroup) {
@@ -514,16 +614,10 @@ public class ViewSelectorActivity extends AppCompatActivity {
             }
             if (host == null) return;
             if (extraAddBtn == null) {
-                extraAddBtn = new Button(this);
-                extraAddBtn.setAllCaps(false);
+                extraAddBtn = (Button) getLayoutInflater().inflate(R.layout.file_selector_popup_extra_add, host, false);
                 extraAddBtn.setOnClickListener(new View.OnClickListener() {
                     @Override public void onClick(View v) { openAddScreen(); }
                 });
-                LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
-                        ViewGroup.LayoutParams.WRAP_CONTENT,
-                        ViewGroup.LayoutParams.WRAP_CONTENT);
-                lp.topMargin = (int) (12 * getResources().getDisplayMetrics().density);
-                extraAddBtn.setLayoutParams(lp);
                 host.addView(extraAddBtn);
             }
             extraAddBtn.setText(this.j == 1 ? "+ Add custom view" : "+ Add view");

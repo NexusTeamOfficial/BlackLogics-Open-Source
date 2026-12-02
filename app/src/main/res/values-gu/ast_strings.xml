@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ast_cd_back">પાછળ</string>
+    <string name="ast_cd_next">ખોલો</string>
+    <string name="ast_cd_icon">વિભાગ આઇકન</string>
+    <string name="ast_events">કસ્ટમ ઇવેન્ટ</string>
+    <string name="ast_events_sub">તમારા ઇવેન્ટ ઉમેરો</string>
+    <string name="ast_listeners">કસ્ટમ લિસનર</string>
+    <string name="ast_listeners_sub">તમારા લિસનર ઉમેરો</string>
+</resources>

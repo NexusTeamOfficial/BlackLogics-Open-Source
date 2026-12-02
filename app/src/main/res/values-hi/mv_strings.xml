@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mv_delete">हटाएँ</string>
+    <string name="mv_add">जोड़ें</string>
+    <string name="mv_add_view">+ व्यू जोड़ें</string>
+    <string name="mv_add_custom_view">+ कस्टम व्यू जोड़ें</string>
+    <string name="mv_cd_add">व्यू जोड़ें</string>
+    <string name="mv_cd_add_view">व्यू जोड़ें</string>
+    <string name="mv_cd_delete">हटाएँ</string>
+    <string name="mv_cd_settings">व्यू सेटिंग्स</string>
+    <string name="mv_cd_previous">पिछला प्रीसेट</string>
+    <string name="mv_cd_next">अगला प्रीसेट</string>
+    <string name="mv_cd_preset_preview">प्रीसेट पूर्वावलोकन</string>
+    <string name="mv_cd_thumbnail">स्क्रीन थंबनेल</string>
+</resources>

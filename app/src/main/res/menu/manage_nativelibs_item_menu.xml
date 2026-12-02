@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nl_item_rename" android:title="@string/nl_rename" />
+    <item android:id="@+id/nl_item_copy_to" android:title="@string/nl_copy_to" />
+    <item android:id="@+id/nl_item_move" android:title="@string/nl_move" />
+    <item android:id="@+id/nl_item_copy_path" android:title="@string/nl_copy_path" />
+    <item android:id="@+id/nl_item_share" android:title="@string/nl_share" />
+    <item android:id="@+id/nl_item_info" android:title="@string/nl_properties" />
+    <item android:id="@+id/nl_item_delete" android:title="@string/nl_delete" />
+</menu>

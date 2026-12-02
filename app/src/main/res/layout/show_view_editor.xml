@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout
-    android:fitsSystemWindows="true" xmlns:android="http://schemas.android.com/apk/res/android"
-    android:background="@color/backgroundColor"
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#f0f0ff"
     android:layout_width="match_parent"
     android:layout_height="match_parent">
     <FrameLayout
         android:id="@+id/shape"
-        android:background="@color/backgroundColor"
+        android:background="#f0f0ff"
         android:layout_width="match_parent"
         android:layout_height="match_parent"/>
     <com.nexusteam.internal.editor.view.ViewProperties

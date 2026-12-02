@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/pr_item_open" android:title="@string/pr_open" />
+    <item android:id="@+id/pr_item_edit" android:title="@string/pr_edit" />
+    <item android:id="@+id/pr_item_settings" android:title="@string/pr_settings" />
+    <item android:id="@+id/pr_item_copy_pkg" android:title="@string/pr_copy_package" />
+    <item android:id="@+id/pr_item_details" android:title="@string/pr_details" />
+    <item android:id="@+id/pr_item_delete" android:title="@string/pr_delete" />
+</menu>

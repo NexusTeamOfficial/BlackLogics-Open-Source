@@ -31,6 +31,7 @@
 				android:paddingTop="16dp"
 				android:paddingBottom="48dp"
 				android:textSize="12sp"
+				android:textColor="?attr/colorOnSurface"
 				android:paddingStart="16dp"
 				android:paddingEnd="16dp"
 				android:textAppearance="?attr/textAppearanceBodySmall"

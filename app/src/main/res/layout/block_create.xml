@@ -2,7 +2,6 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
-	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="match_parent"
 	android:orientation="vertical">
@@ -24,9 +23,7 @@
 				android:padding="15dp"
 				android:gravity="top"
 				android:textSize="12sp"
-				android:textColor="#000000"
 				android:hint="id (not important recently)"
-				android:textColorHint="#607D8B"
 				android:focusable="true" />
 			<HorizontalScrollView
 				android:id="@+id/hscroll2"
@@ -46,7 +43,6 @@
 						android:text="%m.e"
 						android:textSize="12sp"
 						android:textStyle="bold"
-						android:textColor="@color/textColor"
 						android:focusable="false" />
 					<TextView
 						android:id="@+id/textview7"
@@ -56,7 +52,6 @@
 						android:text="%image."
 						android:textSize="12sp"
 						android:textStyle="bold"
-						android:textColor="@color/textColor"
 						android:focusable="false" />
 					<TextView
 						android:id="@+id/textview2"
@@ -66,7 +61,6 @@
 						android:text="%m.n"
 						android:textSize="12sp"
 						android:textStyle="bold"
-						android:textColor="@color/textColor"
 						android:focusable="false" />
 					<TextView
 						android:id="@+id/textview5"
@@ -76,7 +70,6 @@
 						android:text="%m.b"
 						android:textSize="12sp"
 						android:textStyle="bold"
-						android:textColor="#000000"
 						android:focusable="false" />
 					<TextView
 						android:id="@+id/textview4"
@@ -86,7 +79,6 @@
 						android:text="%m.io"
 						android:textSize="12sp"
 						android:textStyle="bold"
-						android:textColor="@color/textColor"
 						android:focusable="false" />
 					<TextView
 						android:id="@+id/textview3"
@@ -96,7 +88,6 @@
 						android:text="%m.View"
 						android:textSize="12sp"
 						android:textStyle="bold"
-						android:textColor="@color/textColor"
 						android:focusable="false" />
 					<TextView
 						android:id="@+id/textview6"
@@ -106,7 +97,6 @@
 						android:text="%m.TextView"
 						android:textSize="12sp"
 						android:textStyle="bold"
-						android:textColor="@color/textColor"
 						android:focusable="false" />
 				</LinearLayout>
 			</HorizontalScrollView>
@@ -117,9 +107,7 @@
 				android:padding="15dp"
 				android:gravity="top"
 				android:textSize="12sp"
-				android:textColor="@color/textColor"
 				android:hint="views"
-				android:textColorHint="#607D8B"
 				android:singleLine="true"
 				android:focusable="true" />
 			<HorizontalScrollView
@@ -138,7 +126,6 @@
 						android:padding="8dp"
 						android:text="if"
 						android:textSize="12sp"
-						android:textColor="@color/textColor"
 						android:focusable="false" />
 					<RadioButton
 						android:id="@+id/radiobutton6"
@@ -147,7 +134,6 @@
 						android:padding="8dp"
 						android:text="regular"
 						android:textSize="12sp"
-						android:textColor="@color/textColor"
 						android:focusable="false" />
 					<RadioButton
 						android:id="@+id/radiobutton2"
@@ -156,7 +142,6 @@
 						android:padding="8dp"
 						android:text="p (String)"
 						android:textSize="12sp"
-						android:textColor="@color/textColor"
 						android:focusable="false" />
 					<RadioButton
 						android:id="@+id/radiobutton7"
@@ -165,7 +150,6 @@
 						android:padding="8dp"
 						android:text="header"
 						android:textSize="12sp"
-						android:textColor="@color/textColor"
 						android:focusable="false" />
 					<RadioButton
 						android:id="@+id/radiobutton3"
@@ -174,7 +158,6 @@
 						android:padding="8dp"
 						android:text="b (boolean)"
 						android:textSize="12sp"
-						android:textColor="@color/textColor"
 						android:focusable="false" />
 					<RadioButton
 						android:id="@+id/radiobutton4"
@@ -183,7 +166,6 @@
 						android:padding="8dp"
 						android:text="d (number)"
 						android:textSize="12sp"
-						android:textColor="@color/textColor"
 						android:focusable="false" />
 					<RadioButton
 						android:id="@+id/radiobutton5"
@@ -192,7 +174,6 @@
 						android:padding="8dp"
 						android:text="custom"
 						android:textSize="12sp"
-						android:textColor="@color/textColor"
 						android:focusable="false" />
 				</RadioGroup>
 			</HorizontalScrollView>
@@ -203,9 +184,7 @@
 				android:padding="15dp"
 				android:gravity="top"
 				android:textSize="12sp"
-				android:textColor="@color/textColor"
 				android:hint="type"
-				android:textColorHint="#607D8B"
 				android:focusable="true" />
 			<LinearLayout
 				android:id="@+id/linear3"
@@ -221,9 +200,7 @@
 					android:padding="8dp"
 					android:text="#2195f3"
 					android:textSize="12sp"
-					android:textColor="@color/textColor"
 					android:hint="color"
-					android:textColorHint="#607D8B"
 					android:enabled="false"
 					android:layout_weight="1"
 					android:focusable="false" />
@@ -242,9 +219,7 @@
 				android:padding="15dp"
 				android:gravity="top"
 				android:textSize="12sp"
-				android:textColor="@color/textColor"
 				android:hint="Code"
-				android:textColorHint="#607D8B"
 				android:focusable="true" />
 		</LinearLayout>
 	</ScrollView>
@@ -262,7 +237,6 @@
 			android:text="Cancel"
 			android:textSize="12sp"
 			android:textStyle="bold"
-			android:textColor="@color/textColor"
 			android:layout_weight="1" />
 		<Button
 			android:id="@+id/save"
@@ -272,7 +246,6 @@
 			android:text="Save"
 			android:textSize="12sp"
 			android:textStyle="bold"
-			android:textColor="@color/textColor"
 			android:layout_weight="1" />
 	</LinearLayout>
 </LinearLayout>

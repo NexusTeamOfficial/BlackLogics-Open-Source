@@ -1,7 +1,7 @@
 package com.nexusteam.blacklogics.util;
 
 import android.util.Log;
-import com.nexusteam.blacklogics.FileUtil;
+import com.nexusteam.blacklogics.utils.FileUtil;
 
 import java.io.BufferedReader;
 import java.io.File;

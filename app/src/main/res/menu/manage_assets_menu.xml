@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/as_action_search"
+        android:icon="@drawable/ic_as_search"
+        android:title="@string/as_search"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/as_action_import"
+        android:icon="@drawable/ic_as_import"
+        android:title="@string/as_import"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/as_action_sort"
+        android:title="@string/as_sort_by"
+        app:showAsAction="never">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item android:id="@+id/as_sort_name" android:title="@string/as_sort_name" />
+                <item android:id="@+id/as_sort_date" android:title="@string/as_sort_date" />
+                <item android:id="@+id/as_sort_size" android:title="@string/as_sort_size" />
+                <item android:id="@+id/as_sort_type" android:title="@string/as_sort_type" />
+            </group>
+            <item
+                android:id="@+id/as_sort_desc"
+                android:checkable="true"
+                android:title="@string/as_sort_desc" />
+        </menu>
+    </item>
+    <item
+        android:id="@+id/as_action_folders_first"
+        android:checkable="true"
+        android:title="@string/as_folders_first"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/as_action_refresh"
+        android:title="@string/as_refresh"
+        app:showAsAction="never" />
+</menu>

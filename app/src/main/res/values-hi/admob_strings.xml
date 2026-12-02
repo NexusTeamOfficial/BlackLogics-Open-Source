@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="admob_edit">संपादित करें</string>
+    <string name="admob_no_ad_units">दिखाने के लिए कोई Ad Unit नहीं</string>
+    <string name="admob_cd_back">वापस</string>
+    <string name="admob_cd_console">AdMob कंसोल खोलें</string>
+    <string name="admob_cd_add_ad_unit">Ad unit जोड़ें</string>
+    <string name="admob_cd_import_ad_units">Ad units आयात करें</string>
+    <string name="admob_cd_add_test_device">टेस्ट डिवाइस जोड़ें</string>
+    <string name="admob_cd_app_icon">ऐप आइकन</string>
+    <string name="admob_cd_selected">चयनित</string>
+    <string name="admob_cd_delete">हटाएँ</string>
+    <string name="admob_cd_delete_device">डिवाइस हटाएँ</string>
+    <string name="admob_hint_name">नाम</string>
+    <string name="admob_hint_ad_unit_id">Ad Unit ID</string>
+    <string name="admob_hint_device_id">डिवाइस ID</string>
+    <string name="admob_menu_help">सहायता</string>
+    <string name="admob_menu_settings">सेटिंग्स</string>
+    <string name="admob_subscription_required">AdMob के लिए सक्रिय सदस्यता ज़रूरी है। इसे चालू करने के लिए सदस्यता लें।</string>
+</resources>

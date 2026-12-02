@@ -2,12 +2,12 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
-	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="match_parent"
 	android:orientation="vertical"
 	android:background="?attr/colorSurface"
-	tools:context=".ResourceEncryptActivity">
+	tools:context=".ResourceEncryptActivity"
+	android:id="@+id/_main">
 	<include layout="@layout/toolbar_improved" />
 	<ScrollView
 		android:id="@+id/vscroll2"
@@ -47,6 +47,7 @@
 						android:layout_height="wrap_content"
 						android:text="@string/activate_resource_encryption"
 						android:textSize="12sp"
+						android:textColor="?attr/colorOnSurface"
 						android:minHeight="48dp"
 						android:textAppearance="?attr/textAppearanceTitleMedium" />
 					<LinearLayout
@@ -72,6 +73,7 @@
 							android:layout_height="wrap_content"
 							android:text="@string/resource_encryption_desc"
 							android:textSize="12sp"
+							android:textColor="?attr/colorOnSurfaceVariant"
 							android:layout_weight="1"
 							android:textAppearance="?attr/textAppearanceBodyMedium"
 							android:lineSpacingExtra="2dp"
@@ -119,6 +121,7 @@
 							android:layout_height="wrap_content"
 							android:text="@string/warning"
 							android:textSize="12sp"
+							android:textColor="?attr/colorOnErrorContainer"
 							android:textAppearance="?attr/textAppearanceTitleSmall"
 							android:focusable="false" />
 						<TextView
@@ -128,6 +131,7 @@
 							android:layout_marginTop="4dp"
 							android:text="@string/resource_encryption_warning"
 							android:textSize="12sp"
+							android:textColor="?attr/colorOnErrorContainer"
 							android:textAppearance="?attr/textAppearanceBodySmall"
 							android:lineSpacingExtra="2dp"
 							android:focusable="false" />
@@ -162,6 +166,7 @@
 							android:layout_height="wrap_content"
 							android:text="@string/encryption_key"
 							android:textSize="12sp"
+							android:textColor="?attr/colorOnSurface"
 							android:layout_weight="1"
 							android:textAppearance="?attr/textAppearanceTitleMedium"
 							android:maxLines="1"
@@ -202,6 +207,7 @@
 							android:layout_height="wrap_content"
 							android:text="@string/encryption_key_desc"
 							android:textSize="12sp"
+							android:textColor="?attr/colorOnSurfaceVariant"
 							android:layout_weight="1"
 							android:textAppearance="?attr/textAppearanceBodyMedium"
 							android:lineSpacingExtra="2dp"

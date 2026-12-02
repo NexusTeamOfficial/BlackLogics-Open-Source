@@ -2,7 +2,6 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
-	android:fitsSystemWindows="true"
 	android:layout_width="300dp"
 	android:layout_height="wrap_content"
 	android:background="?attr/colorSurface"
@@ -23,6 +22,7 @@
 			android:text="+"
 			android:textSize="18sp"
 			android:textStyle="bold"
+			android:textColor="?attr/colorOnSurface"
 			android:focusable="false" />
 		<TextView
 			android:id="@+id/textview8"
@@ -31,6 +31,7 @@
 			android:text="New custom view"
 			android:textSize="18sp"
 			android:textStyle="bold"
+			android:textColor="?attr/colorOnSurface"
 			android:layout_marginStart="5dp"
 			android:focusable="false" />
 	</LinearLayout>
@@ -42,6 +43,7 @@
 		android:layout_marginBottom="15dp"
 		android:text="Custom View can be used to change the way items are displayed inside the ListView or the Spinner"
 		android:textSize="14sp"
+		android:textColor="?attr/colorOnSurfaceVariant"
 		android:focusable="false" />
 	<com.google.android.material.textfield.TextInputLayout
 		android:id="@+id/textinputlayout2"
@@ -56,6 +58,7 @@
 			android:layout_height="wrap_content"
 			android:padding="10dp"
 			android:textSize="14sp"
+			android:textColor="?attr/colorOnSurface"
 			android:hint="Enter view name" />
 	</com.google.android.material.textfield.TextInputLayout>
 	<LinearLayout
@@ -70,6 +73,7 @@
 			android:layout_height="wrap_content"
 			android:text="Cancel"
 			android:textSize="14sp"
+			android:textColor="?attr/colorPrimary"
 			android:layout_marginEnd="10dp"
 			style="@style/Widget.MaterialComponents.Button.TextButton" />
 		<com.google.android.material.button.MaterialButton
@@ -78,6 +82,7 @@
 			android:layout_height="wrap_content"
 			android:text="Add"
 			android:textSize="14sp"
+			android:textColor="?attr/colorPrimary"
 			style="@style/Widget.MaterialComponents.Button.TextButton" />
 	</LinearLayout>
 </LinearLayout>

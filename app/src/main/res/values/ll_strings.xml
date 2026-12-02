@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ll_search_hint">Search events</string>
+    <string name="ll_no_matches">No events match your search</string>
+    <string name="ll_add_event">Add event</string>
+    <string name="ll_cd_expand">Show event actions</string>
+
+    <string name="ll_favorite">Favorite</string>
+    <string name="ll_reset">Reset</string>
+    <string name="ll_delete">Delete</string>
+
+    <string name="ll_reset_title">Reset blocks?</string>
+    <string name="ll_reset_message">All blocks in %1$s will be removed. The event itself stays.</string>
+    <string name="ll_delete_title">Delete?</string>
+    <string name="ll_delete_message_event">%1$s and all of its blocks will be deleted.</string>
+    <string name="ll_delete_message_block">The more block %1$s will be deleted.</string>
+</resources>

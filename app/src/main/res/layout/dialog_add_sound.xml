@@ -2,7 +2,6 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
-	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="wrap_content"
 	android:background="@drawable/bg_dialog_rounded"
@@ -16,7 +15,6 @@
 		android:text="Add Sound"
 		android:textSize="20sp"
 		android:textStyle="bold"
-		android:textColor="@color/textColor"
 		android:focusable="false" />
 	<LinearLayout
 		android:id="@+id/add_sound_area"
@@ -62,8 +60,7 @@
 			android:layout_marginBottom="8dp"
 			android:text="loading.mp3"
 			android:textSize="16sp"
-			android:textStyle="bold"
-			android:textColor="@color/textColor" />
+			android:textStyle="bold" />
 		<LinearLayout
 			android:id="@+id/linear7"
 			android:layout_width="match_parent"
@@ -92,8 +89,7 @@
 					android:layout_width="wrap_content"
 					android:layout_height="wrap_content"
 					android:text="0:00"
-					android:textSize="14sp"
-					android:textColor="@color/textColor" />
+					android:textSize="14sp" />
 				<SeekBar
 					android:id="@+id/seekbar"
 					android:focusable="false"
@@ -109,8 +105,7 @@
 					android:layout_width="wrap_content"
 					android:layout_height="wrap_content"
 					android:text="0:00"
-					android:textSize="14sp"
-					android:textColor="@color/textColor" />
+					android:textSize="14sp" />
 			</LinearLayout>
 		</LinearLayout>
 	</LinearLayout>
@@ -137,7 +132,6 @@
 			android:layout_height="wrap_content"
 			android:text="Add to my collection"
 			android:textSize="12sp"
-			android:textColor="@color/textColor"
 			android:focusable="false" />
 		<LinearLayout
 			android:id="@+id/linear5"

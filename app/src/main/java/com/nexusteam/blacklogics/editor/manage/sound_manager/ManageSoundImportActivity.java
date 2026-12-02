@@ -1,7 +1,8 @@
 package com.nexusteam.blacklogics.editor.manage.sound_manager;
 
+import com.google.android.material.snackbar.Snackbar;
+import com.google.android.material.color.DynamicColors;
 import com.nexusteam.internal.fc;
-import com.nexusteam.internal.ke;
 import com.nexusteam.internal.ki;
 import com.nexusteam.internal.kq;
 import com.nexusteam.internal.li;
@@ -62,11 +63,12 @@ public class ManageSoundImportActivity extends BaseAppCompatActivity implements 
 
     @Override
     public void onCreate(Bundle bundle) {
+        DynamicColors.applyToActivityIfAvailable(this);
         super.onCreate(bundle);
         if (!super.n()) {
             finish();
         }
-        setContentView(R.layout.manage_sound_import);
+        setContentView(R.layout.manage_sound_import_m3);
         this.c = (ImageView) findViewById(R.id.img_backbtn);
         this.c.setOnClickListener(this);
         this.d = (TextView) findViewById(R.id.tv_currentnum);
@@ -160,7 +162,7 @@ public class ManageSoundImportActivity extends BaseAppCompatActivity implements 
                     return;
                 } else {
                     this.r.start();
-                    this.t.setImageResource(R.drawable.ic_pause_circle_outline_black_36dp);
+                    this.t.setImageResource(R.drawable.ic_sn_pause);
                     return;
                 }
             }
@@ -213,9 +215,9 @@ public class ManageSoundImportActivity extends BaseAppCompatActivity implements 
             }
         }
         if (arrayList.size() > 0) {
-            ke.b(getApplicationContext(), kq.a().a(getApplicationContext(), R.string.design_manager_message_collection_name_conflict), 1).show();
+            snackError(kq.a().a(getApplicationContext(), R.string.design_manager_message_collection_name_conflict));
         } else {
-            ke.a(getApplicationContext(), kq.a().a(getApplicationContext(), R.string.design_manager_message_collection_name_no_conflict), 0).show();
+            snack(kq.a().a(getApplicationContext(), R.string.design_manager_message_collection_name_no_conflict));
         }
         this.n = new ArrayList<>();
         Iterator it = arrayList.iterator();
@@ -246,7 +248,7 @@ public class ManageSoundImportActivity extends BaseAppCompatActivity implements 
             }
             str = str + str2;
         }
-        ke.a(getApplicationContext(), strA + "\n[" + str + "]", 1).show();
+        snack(strA + "\n[" + str + "]");
         return true;
     }
 
@@ -293,7 +295,7 @@ public class ManageSoundImportActivity extends BaseAppCompatActivity implements 
             @Override
             public void onPrepared(MediaPlayer mediaPlayer) {
                 ManageSoundImportActivity.this.b = true;
-                ManageSoundImportActivity.this.t.setImageResource(R.drawable.ic_play_circle_outline_black_36dp);
+                ManageSoundImportActivity.this.t.setImageResource(R.drawable.ic_sn_play);
             }
         });
         this.r.setOnCompletionListener(new MediaPlayer.OnCompletionListener() {
@@ -316,7 +318,7 @@ public class ManageSoundImportActivity extends BaseAppCompatActivity implements 
 
         @Override
         public C0061a onCreateViewHolder(ViewGroup viewGroup, int i) {
-            return new C0061a(LayoutInflater.from(viewGroup.getContext()).inflate(R.layout.manage_import_list_item, viewGroup, false));
+            return new C0061a(LayoutInflater.from(viewGroup.getContext()).inflate(R.layout.manage_import_list_item_m3, viewGroup, false));
         }
 
         @Override
@@ -329,11 +331,7 @@ public class ManageSoundImportActivity extends BaseAppCompatActivity implements 
             } else {
                 c0061a.b.setImageResource(R.drawable.ic_ok_48dp);
             }
-            if (i == ManageSoundImportActivity.this.p) {
-                c0061a.c.setBackgroundResource(R.drawable.bg_outline_dark_yellow);
-            } else {
-                c0061a.c.setBackgroundColor(Color.parseColor("#ffffff"));
-            }
+            c0061a.f1330a.setSelected(i == ManageSoundImportActivity.this.p);
             ManageSoundImportActivity.this.a(str, c0061a.c, i);
             c0061a.d.setText(((ProjectResourceBean) ManageSoundImportActivity.this.n.get(i)).resName);
         }
@@ -398,13 +396,11 @@ public class ManageSoundImportActivity extends BaseAppCompatActivity implements 
             } else {
                 imageView.setImageResource(R.drawable.default_album_art_200dp);
                 if (i != -1 && this.p != i) {
-                    imageView.setBackgroundResource(R.drawable.bg_outline_album);
                 }
             }
         } catch (IllegalArgumentException unused) {
             imageView.setImageResource(R.drawable.default_album_art_200dp);
             if (i != -1 && this.p != i) {
-                imageView.setBackgroundResource(R.drawable.bg_outline_album);
             }
         }
         try { mediaMetadataRetriever.release(); } catch (Exception ignored) {}
@@ -413,7 +409,7 @@ public class ManageSoundImportActivity extends BaseAppCompatActivity implements 
     public void a() {
         if (this.r != null && this.b && this.r.isPlaying()) {
             this.r.pause();
-            this.t.setImageResource(R.drawable.ic_play_circle_outline_black_36dp);
+            this.t.setImageResource(R.drawable.ic_sn_play);
         }
     }
 
@@ -430,5 +426,13 @@ public class ManageSoundImportActivity extends BaseAppCompatActivity implements 
             this.r.stop();
             this.r.release();
         }
+    }
+
+    private void snack(String message) {
+        Snackbar.make(findViewById(android.R.id.content), message, Snackbar.LENGTH_LONG).show();
+    }
+
+    private void snackError(String message) {
+        Snackbar.make(findViewById(android.R.id.content), message, Snackbar.LENGTH_LONG).show();
     }
 }

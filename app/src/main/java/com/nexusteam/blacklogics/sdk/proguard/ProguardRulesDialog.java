@@ -1,6 +1,6 @@
 package com.nexusteam.sdk.project.proguard;
 
-import static mod.SketchwareUtil.getDip;
+import static com.nexusteam.blacklogics.utils.BlackLogicsUtil.getDip;
 
 import android.app.Activity;
 import android.app.Dialog;
@@ -17,9 +17,10 @@ import android.widget.LinearLayout;
 import android.widget.LinearLayout.LayoutParams;
 import android.widget.TextView;
 import com.nexusteam.blacklogics.R;
-import com.nexusteam.sdk.lib.FileUtil;
+import com.nexusteam.blacklogics.utils.FileUtil;
 import com.nexusteam.sdk.lib.code_editor.CodeEditorLayout;
 import com.nexusteam.sdk.lib.code_editor.ColorScheme;
+import com.nexusteam.blacklogics.utils.BlackLogicsUtil;
 
 public class ProguardRulesDialog extends Dialog implements View.OnClickListener {
     private static final int cancel_id = 626;

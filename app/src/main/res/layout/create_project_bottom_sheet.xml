@@ -35,7 +35,7 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:text="New project"
+            android:text="@string/ui_new_project"
             android:textAppearance="?attr/textAppearanceHeadlineSmall"
             android:textColor="?attr/colorOnSurface"
             android:maxLines="1"
@@ -46,7 +46,7 @@
             android:id="@+id/btn_cancel"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Cancel"
+            android:text="@string/cancel"
             style="@style/Widget.Material3.Button.TextButton" />
     </LinearLayout>
 
@@ -124,7 +124,7 @@
                     android:layout_weight="1"
                     android:layout_marginStart="12dp"
                     style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
-                    android:hint="App name">
+                    android:hint="@string/ui_app_name">
 
                     <com.google.android.material.textfield.TextInputEditText
                         android:id="@+id/app_name"
@@ -144,7 +144,7 @@
                 android:layout_height="wrap_content"
                 android:paddingStart="20dp"
                 android:paddingEnd="20dp"
-                android:text="Activity template"
+                android:text="@string/ui_activity_template"
                 android:textAppearance="?attr/textAppearanceTitleMedium"
                 android:textColor="?attr/colorPrimary"
                 android:focusable="false" />
@@ -156,7 +156,7 @@
                 android:paddingStart="20dp"
                 android:paddingEnd="20dp"
                 android:layout_marginBottom="8dp"
-                android:text="Basic · Toolbar — same chrome as layout editor"
+                android:text="@string/ui_basic_toolbar_same_chrome_as_layout"
                 android:textAppearance="?attr/textAppearanceBodySmall"
                 android:textColor="?attr/colorOnSurfaceVariant"
                 android:focusable="false" />
@@ -178,7 +178,7 @@
                     android:padding="12dp"
                     android:scaleType="fitCenter"
                     android:src="@drawable/activity_0001"
-                    android:contentDescription="Activity preview" />
+                    android:contentDescription="@string/ui_activity_preview" />
             </FrameLayout>
 
             <!-- Template chips -->
@@ -202,7 +202,7 @@
                 android:paddingEnd="20dp"
                 android:layout_marginTop="20dp"
                 android:layout_marginBottom="8dp"
-                android:text="Color theme"
+                android:text="@string/ui_color_theme"
                 android:textAppearance="?attr/textAppearanceTitleMedium"
                 android:textColor="?attr/colorPrimary"
                 android:focusable="false" />
@@ -266,7 +266,7 @@
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
                             android:layout_marginStart="12dp"
-                            android:text="Custom colors"
+                            android:text="@string/ui_custom_colors"
                             android:textAppearance="?attr/textAppearanceBodyLarge"
                             android:textColor="?attr/colorOnSurface"
                             android:maxLines="1"
@@ -314,7 +314,7 @@
                 android:paddingStart="20dp"
                 android:paddingEnd="20dp"
                 android:layout_marginTop="20dp"
-                android:text="What you get"
+                android:text="@string/ui_what_you_get"
                 android:textAppearance="?attr/textAppearanceTitleMedium"
                 android:textColor="?attr/colorPrimary"
                 android:focusable="false" />
@@ -330,7 +330,7 @@
                 android:textAppearance="?attr/textAppearanceBodySmall"
                 android:textColor="?attr/colorOnSurfaceVariant"
                 android:lineSpacingExtra="2dp"
-                android:text="• MainActivity + main.xml"
+                android:text="@string/ui_mainactivity_main_xml"
                 android:focusable="false" />
 
             <!-- ============ SDK & PLATFORM ============ -->
@@ -341,7 +341,7 @@
                 android:paddingStart="20dp"
                 android:paddingEnd="20dp"
                 android:layout_marginTop="12dp"
-                android:text="SDK &amp; platform"
+                android:text="@string/ui_sdk_platform"
                 android:textAppearance="?attr/textAppearanceTitleMedium"
                 android:textColor="?attr/colorPrimary"
                 android:focusable="false" />
@@ -370,7 +370,7 @@
                 android:paddingStart="20dp"
                 android:paddingEnd="20dp"
                 android:layout_marginTop="10dp"
-                android:text="Target SDK"
+                android:text="@string/ui_target_sdk"
                 android:textAppearance="?attr/textAppearanceLabelMedium"
                 android:textColor="?attr/colorOnSurfaceVariant"
                 android:focusable="false" />
@@ -409,7 +409,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:checked="true"
-                    android:contentDescription="AndroidX (recommended)" />
+                    android:contentDescription="@string/ui_androidx_recommended" />
 
                 <TextView
                     android:id="@+id/tv_androidx_label"
@@ -417,7 +417,7 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:layout_marginStart="12dp"
-                    android:text="AndroidX (recommended)"
+                    android:text="@string/ui_androidx_recommended"
                     android:textAppearance="?attr/textAppearanceBodyLarge"
                     android:textColor="?attr/colorOnSurface"
                     android:maxLines="1"
@@ -442,7 +442,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:checked="true"
-                    android:contentDescription="Remember theme &amp; template" />
+                    android:contentDescription="@string/ui_remember_theme_template" />
 
                 <TextView
                     android:id="@+id/tv_remember_label"
@@ -450,7 +450,7 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:layout_marginStart="12dp"
-                    android:text="Remember theme &amp; template"
+                    android:text="@string/ui_remember_theme_template"
                     android:textAppearance="?attr/textAppearanceBodyLarge"
                     android:textColor="?attr/colorOnSurface"
                     android:maxLines="1"
@@ -467,7 +467,7 @@
                 android:paddingEnd="20dp"
                 android:layout_marginTop="6dp"
                 android:visibility="gone"
-                android:text="Primary color may be hard to read with white toolbar text"
+                android:text="@string/ui_primary_color_may_be_hard_to"
                 android:textAppearance="?attr/textAppearanceLabelSmall"
                 android:textColor="?attr/colorError"
                 android:focusable="false"
@@ -536,7 +536,7 @@
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
                             android:layout_marginStart="12dp"
-                            android:text="Package &amp; version"
+                            android:text="@string/ui_package_version"
                             android:textAppearance="?attr/textAppearanceBodyLarge"
                             android:textColor="?attr/colorOnSurface"
                             android:maxLines="1"
@@ -570,7 +570,7 @@
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:layout_marginBottom="10dp"
-                            android:hint="Package name"
+                            android:hint="@string/package_name"
                             style="@style/Widget.Material3.TextInputLayout.OutlinedBox.Dense">
 
                             <com.google.android.material.textfield.TextInputEditText
@@ -588,7 +588,7 @@
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:layout_marginBottom="12dp"
-                            android:hint="Project name"
+                            android:hint="@string/project_name_label"
                             style="@style/Widget.Material3.TextInputLayout.OutlinedBox.Dense">
 
                             <com.google.android.material.textfield.TextInputEditText
@@ -625,7 +625,7 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:layout_marginBottom="6dp"
-                                    android:text="Version code"
+                                    android:text="@string/version_code"
                                     android:textAppearance="?attr/textAppearanceLabelSmall"
                                     android:textColor="?attr/colorOnSurfaceVariant"
                                     android:focusable="false" />
@@ -641,7 +641,7 @@
                                     android:background="@drawable/bg_version_chip"
                                     android:backgroundTint="?attr/colorSecondaryContainer"
                                     android:gravity="center"
-                                    android:text="1"
+                                    android:text="@string/hc_c4ca4238a0"
                                     android:textAppearance="?attr/textAppearanceLabelLarge"
                                     android:textColor="?attr/colorOnSecondaryContainer"
                                     android:maxLines="1"
@@ -666,7 +666,7 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:layout_marginBottom="6dp"
-                                    android:text="Version name"
+                                    android:text="@string/ui_version_name"
                                     android:textAppearance="?attr/textAppearanceLabelSmall"
                                     android:textColor="?attr/colorOnSurfaceVariant"
                                     android:focusable="false" />
@@ -682,7 +682,7 @@
                                     android:background="@drawable/bg_version_chip"
                                     android:backgroundTint="?attr/colorPrimaryContainer"
                                     android:gravity="center"
-                                    android:text="1.0"
+                                    android:text="@string/hc_e4c2e8edac"
                                     android:textAppearance="?attr/textAppearanceLabelLarge"
                                     android:textColor="?attr/colorOnPrimaryContainer"
                                     android:maxLines="1"
@@ -707,7 +707,7 @@
         android:layout_marginEnd="20dp"
         android:layout_marginTop="8dp"
         android:layout_marginBottom="16dp"
-        android:text="Create project"
+        android:text="@string/ui_create_project"
         style="@style/Widget.Material3.Button"
         app:cornerRadius="20dp" />
 

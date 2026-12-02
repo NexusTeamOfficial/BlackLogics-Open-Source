@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mf_title_manager">Font Manager</string>
+    <string name="mf_tab_project">This project</string>
+    <string name="mf_tab_collection">My collection</string>
+    <string name="mf_title_add">Add font</string>
+    <string name="mf_title_edit">Edit font</string>
+    <string name="mf_title_edit_name">Edit font name</string>
+    <string name="mf_hint_name">Font name</string>
+    <string name="mf_add_to_collection">Add to collection</string>
+    <string name="mf_preview_sample">The quick brown fox jumps over the lazy dog</string>
+    <string name="mf_empty_project_title">No fonts yet</string>
+    <string name="mf_empty_project_msg">Add a .ttf or .otf font to this project</string>
+    <string name="mf_empty_collection_title">Collection empty</string>
+    <string name="mf_empty_collection_msg">Fonts you save to collection will show up here</string>
+    <string name="mf_empty_search_title">No matches</string>
+    <string name="mf_empty_search_msg">Try a different name</string>
+    <string name="mf_import">Import</string>
+    <string name="mf_import_count">Import (%d)</string>
+    <string name="mf_change_name">Change name</string>
+    <string name="mf_same_naming">Apply same naming to all</string>
+    <string name="mf_search_hint">Search fonts</string>
+    <string name="mf_selected_count">%d selected</string>
+    <string name="mf_add_fab">Add</string>
+</resources>

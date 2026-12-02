@@ -1,0 +1,451 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<resources>
+  <string name="bl_spec_rewardedVideoAdIsLoaded" formatted="false">%m.rewardedvideoad લોડ થયેલ છે</string>
+  <string name="bl_spec_downloadManagerEnqueue" formatted="false">%m.downloadmanager download url %s.url fileName %s.fileName</string>
+  <string name="bl_spec_downloadManagerEnqueueGetId" formatted="false">%m.downloadmanager download url %s.url fileName %s.fileName getId</string>
+  <string name="bl_spec_downloadManagerRemove" formatted="false">%m.downloadmanager remove downloadId %d.id</string>
+  <string name="bl_spec_torchSetEnabled" formatted="false">%m.torch ટોર્ચ સેટ કરો %b.enabled</string>
+  <string name="bl_spec_torchIsAvailable" formatted="false">%m.torch ઉપલબ્ધ છે</string>
+  <string name="bl_spec_batteryGetLevel" formatted="false">%m.batterymanager લેવલ મેળવો</string>
+  <string name="bl_spec_batteryIsCharging" formatted="false">%m.batterymanager ચાર્જ થઈ રહ્યું છે</string>
+  <string name="bl_spec_progressdialogSetCanceled" formatted="false">%m.progressdialog setCanceledOnTouchOutside %b</string>
+  <string name="bl_spec_forLoopIncrease" formatted="false">for %m.varInt = %d; %b; %m.varInt++</string>
+  <string name="bl_spec_notifyDataSetChanged" formatted="false">ડેટા રિફ્રેશ કરો</string>
+  <string name="bl_spec_listscrollparam" formatted="false">%m.listscrollparam</string>
+  <string name="bl_spec_recyclerscrollparam" formatted="false">%m.recyclerscrollparam</string>
+  <string name="bl_spec_pagerscrollparam" formatted="false">%m.pagerscrollparam</string>
+  <string name="bl_spec_menuInflater" formatted="false">Menu get menu from file %m.menu</string>
+  <string name="bl_spec_menuAddItem" formatted="false">Menu add id %d title %s</string>
+  <string name="bl_spec_menuAddMenuItem" formatted="false">%m.menuitem add id %d title %s icon %m.resource showAsAction %m.menuaction</string>
+  <string name="bl_spec_menuAddSubmenu" formatted="false">Menu add %m.submenu title %s;</string>
+  <string name="bl_spec_submenuAddItem" formatted="false">%m.submenu add id %d title %s</string>
+  <string name="bl_spec_returnTitle" formatted="false">return શીર્ષક %s</string>
+  <string name="bl_spec_returnFragment" formatted="false">return Fragment %m.activity</string>
+  <string name="bl_spec_checkboxOnChecked" formatted="false">જ્યારે %m.checkbox checked</string>
+  <string name="bl_spec_checkboxIsChecked" formatted="false">ચેક થયેલ છે</string>
+  <string name="bl_spec_fileCanExecute" formatted="false">%m.File ચલાવી શકે છે</string>
+  <string name="bl_spec_fileCanRead" formatted="false">%m.File વાંચી શકે છે</string>
+  <string name="bl_spec_fileCanWrite" formatted="false">%m.File લખી શકે છે</string>
+  <string name="bl_spec_fileGetName" formatted="false">%m.File નામ મેળવો</string>
+  <string name="bl_spec_fileGetParent" formatted="false">%m.File પેરેન્ટ મેળવો</string>
+  <string name="bl_spec_fileGetPath" formatted="false">%m.File પાથ મેળવો</string>
+  <string name="bl_spec_fileIsHidden" formatted="false">%m.File છુપાયેલ છે</string>
+  <string name="bl_spec_strParseInteger" formatted="false">પૂર્ણાંકમાં ફેરવો %s</string>
+  <string name="bl_spec_toHashCode" formatted="false">હેશકોડમાં %s</string>
+  <string name="bl_spec_ternaryNumber" formatted="false">%b ? %d : %d</string>
+  <string name="bl_spec_getLastVisiblePosition" formatted="false">%m.listview છેલ્લી દેખાતી સ્થિતિ મેળવો</string>
+  <string name="bl_spec_listSetSelector" formatted="false">%m.listview સિલેક્ટર સેટ કરો %m.color</string>
+  <string name="bl_spec_whileLoop" formatted="false">while %b</string>
+  <string name="bl_spec_repeatKnownNum" formatted="false">repeat %d: %s.inputOnly ++</string>
+  <string name="bl_spec_RepeatKnownNumDescending" formatted="false">repeat %d: %s.inputOnly --</string>
+  <string name="bl_spec_switchStr" formatted="false">switch %s</string>
+  <string name="bl_spec_caseStrAnd" formatted="false">case %s and</string>
+  <string name="bl_spec_caseStr" formatted="false">case %s</string>
+  <string name="bl_spec_switchNum" formatted="false">switch %d</string>
+  <string name="bl_spec_caseNumAnd" formatted="false">case %d and</string>
+  <string name="bl_spec_caseNum" formatted="false">case %d</string>
+  <string name="bl_spec_defaultSwitch" formatted="false">default</string>
+  <string name="bl_spec_tryCatch" formatted="false">try</string>
+  <string name="bl_spec_continue" formatted="false">continue</string>
+  <string name="bl_spec_returnString" formatted="false">return %s</string>
+  <string name="bl_spec_returnNumber" formatted="false">return %d</string>
+  <string name="bl_spec_returnBoolean" formatted="false">return %b</string>
+  <string name="bl_spec_returnMap" formatted="false">return %m.varMap</string>
+  <string name="bl_spec_returnListStr" formatted="false">return %m.listStr</string>
+  <string name="bl_spec_returnListMap" formatted="false">return %m.listMap</string>
+  <string name="bl_spec_returnView" formatted="false">return %m.view</string>
+  <string name="bl_spec_isEmpty" formatted="false">%s ખાલી છે</string>
+  <string name="bl_spec_instanceOfOperator" formatted="false">%s નો પ્રકાર છે %s</string>
+  <string name="bl_spec_ternaryString" formatted="false">%b ? %s : %s</string>
+  <string name="bl_spec_stringSubSingle" formatted="false">%s સબસ્ટ્રિંગ %d</string>
+  <string name="bl_spec_stringMatches" formatted="false">%s રેગએક્સપ સાથે મેળ ખાય છે %s</string>
+  <string name="bl_spec_reverse" formatted="false">ઉલટાવો %s</string>
+  <string name="bl_spec_html" formatted="false">html %s</string>
+  <string name="bl_spec_GsonStringToListString" formatted="false">JSON %s to %m.listStr</string>
+  <string name="bl_spec_GsonStringToListNumber" formatted="false">JSON %s to %m.listInt</string>
+  <string name="bl_spec_GsonListTojsonString" formatted="false">%m.list to JSON String</string>
+  <string name="bl_spec_stringSplitToList" formatted="false">split %s RegExp %s into %m.listStr</string>
+  <string name="bl_spec_asdBoolean" formatted="false">boolean %s.inputOnly</string>
+  <string name="bl_spec_asdNumber" formatted="false">number %s.inputOnly</string>
+  <string name="bl_spec_asdString" formatted="false">string %s.inputOnly</string>
+  <string name="bl_spec_sortList" formatted="false">સોર્ટ કરો %m.listStr</string>
+  <string name="bl_spec_sortListnum" formatted="false">સોર્ટ કરો %m.listInt</string>
+  <string name="bl_spec_sortListmap" formatted="false">સોર્ટ કરો %m.listMap key %s isNumber %b isAscending %b</string>
+  <string name="bl_spec_reverseList" formatted="false">ઉલટાવો %m.list</string>
+  <string name="bl_spec_shuffleList" formatted="false">શફલ કરો %m.list</string>
+  <string name="bl_spec_swapInList" formatted="false">સ્વેપ કરો %m.list position %d with %d</string>
+  <string name="bl_spec_listAddAll" formatted="false">%m.listStr addAll from %m.list</string>
+  <string name="bl_spec_getMapAtPosListmap" formatted="false">get Map at %d of %m.listMap</string>
+  <string name="bl_spec_setMapAtPosListmap" formatted="false">set %m.varMap at %d of %m.listMap</string>
+  <string name="bl_spec_setAtPosListstr" formatted="false">set %s at %d of %m.listStr</string>
+  <string name="bl_spec_setAtPosListnum" formatted="false">set %d at %d of %m.listInt</string>
+  <string name="bl_spec_deleteMapFromListmap" formatted="false">delete %m.varMap of %m.listMap</string>
+  <string name="bl_spec_mapContainValue" formatted="false">%m.varMap contain value %s</string>
+  <string name="bl_spec_hashmapGetNumber" formatted="false">%m.varMap get number key %s</string>
+  <string name="bl_spec_hashmapPutNumber" formatted="false">%m.varMap put key %s value int %d</string>
+  <string name="bl_spec_hashmapPutNumber2" formatted="false">%m.varMap put key %s value double %d</string>
+  <string name="bl_spec_hashmapGetBoolean" formatted="false">%m.varMap get boolean key %s</string>
+  <string name="bl_spec_hashmapPutBoolean" formatted="false">%m.varMap put key %s value %b</string>
+  <string name="bl_spec_hashmapGetMap" formatted="false">%m.varMap get Map key %s</string>
+  <string name="bl_spec_hashmapPutMap" formatted="false">%m.varMap put key %s value %m.varMap</string>
+  <string name="bl_spec_hashmapListstr" formatted="false">%m.varMap get List String key %s</string>
+  <string name="bl_spec_hashmapPutListstr" formatted="false">%m.varMap put key %s value %m.listStr</string>
+  <string name="bl_spec_hashmapGetListmap" formatted="false">%m.varMap get List Map key %s</string>
+  <string name="bl_spec_hashmapPutListmap" formatted="false">%m.varMap put key %s value %m.listMap</string>
+  <string name="bl_spec_importStatement" formatted="false">import %s.inputOnly</string>
+  <string name="bl_spec_menuInflate" formatted="false">Menu get menu from file %s.menuName</string>
+  <string name="bl_spec_menuAdd" formatted="false">Menu add id %d.id title %s.title</string>
+  <string name="bl_spec_menuAddIcon" formatted="false">Menu add id %d.id title %s.title icon %m.icon</string>
+  <string name="bl_spec_menuAddSubMenu" formatted="false">Menu add submenu %s.title</string>
+  <string name="bl_spec_subMenuAdd" formatted="false">submenu add id %d.id title %s.title</string>
+  <string name="bl_spec_menuItemSetVisible" formatted="false">Menuitem %m.menuitem દૃશ્યમાન સેટ કરો %b.visible</string>
+  <string name="bl_spec_menuItemSetEnabled" formatted="false">Menuitem %m.menuitem સક્ષમ સેટ કરો %b.enabled</string>
+  <string name="bl_spec_menuFindItem" formatted="false">MenuItem આઇટમ શોધો %s.inputOnly</string>
+  <string name="bl_spec_menuItemGetItemId" formatted="false">Menuitem %m.menuitem આઇટમ આઈડી મેળવો</string>
+  <string name="bl_spec_menuItemGetTitle" formatted="false">Menuitem %m.menuitem શીર્ષક મેળવો</string>
+  <string name="bl_spec_contextMenuAdd" formatted="false">ContextMenu add id %d.id title %s.title</string>
+  <string name="bl_spec_activityResultGetRequestCode" formatted="false">રિક્વેસ્ટ કોડ</string>
+  <string name="bl_spec_activityResultGetResultCode" formatted="false">રિઝલ્ટ કોડ</string>
+  <string name="bl_spec_activityResultGetIntent" formatted="false">ઇન્ટેન્ટ ડેટા</string>
+  <string name="bl_spec_recyclerSetLayoutManagerLinear" formatted="false">%m.recyclerview setLayoutManager LinearLayoutManager</string>
+  <string name="bl_spec_recyclerSetLayoutManagerGrid" formatted="false">%m.recyclerview setLayoutManager GridLayoutManager span %d.span</string>
+  <string name="bl_spec_listBindGetData" formatted="false">%m.map._data</string>
+  <string name="bl_spec_listBindGetPosition" formatted="false">%d._position</string>
+  <string name="bl_spec_tabEventGetPosition" formatted="false">%d._position</string>
+  <string name="bl_spec_eventGetIsChecked" formatted="false">%b._isChecked</string>
+  <string name="bl_spec_eventGetItemId" formatted="false">%d._itemId</string>
+  <string name="bl_spec_eventGetProgress" formatted="false">%d._progressValue</string>
+  <string name="bl_spec_eventGetCharSeq" formatted="false">%s._charSeq</string>
+  <string name="bl_spec_eventGetQuery" formatted="false">%s._query</string>
+  <string name="bl_spec_eventGetRating" formatted="false">%d._rating</string>
+  <string name="bl_spec_eventGetYear" formatted="false">%d._year</string>
+  <string name="bl_spec_eventGetMonth" formatted="false">%d._month</string>
+  <string name="bl_spec_eventGetDay" formatted="false">%d._day</string>
+  <string name="bl_spec_eventGetHour" formatted="false">%d._hourOfDay</string>
+  <string name="bl_spec_eventGetMinute" formatted="false">%d._minute</string>
+  <string name="bl_spec_faReturnFragment" formatted="false">return Fragment %m.activity</string>
+  <string name="bl_spec_faReturnTitle" formatted="false">return શીર્ષક %s.title</string>
+  <string name="bl_spec_faReturnCount" formatted="false">return Count %d.count</string>
+  <string name="bl_spec_linearLayoutSetOrientation" formatted="false">%m.linearlayout ઓરિએન્ટેશન સેટ કરો %m.orientation</string>
+  <string name="bl_spec_gridLayoutSetColumnCount" formatted="false">%m.gridlayout કૉલમ કાઉન્ટ સેટ કરો %d.count</string>
+  <string name="bl_spec_gridLayoutSetRowCount" formatted="false">%m.gridlayout રો કાઉન્ટ સેટ કરો %d.count</string>
+  <string name="bl_spec_nestedScrollScrollTo" formatted="false">%m.nestedscrollview scrollTo x %d.x y %d.y</string>
+  <string name="bl_spec_materialCardSetRadius" formatted="false">%m.cardview રેડિયસ સેટ કરો %d.radius</string>
+  <string name="bl_spec_materialCardSetElevation" formatted="false">%m.cardview કાર્ડ એલિવેશન સેટ કરો %d.elevation</string>
+  <string name="bl_spec_materialCardSetBackgroundColor" formatted="false">%m.cardview કાર્ડ બેકગ્રાઉન્ડ કલર સેટ કરો %m.color</string>
+  <string name="bl_spec_materialSwitchSetChecked" formatted="false">%m.materialswitch ચેક કરેલ સેટ કરો %b.checked</string>
+  <string name="bl_spec_materialSwitchGetChecked" formatted="false">%m.materialswitch ચેક થયેલ છે</string>
+  <string name="bl_spec_collapsingToolbarSetTitle" formatted="false">%m.collapsingtoolbarlayout શીર્ષક સેટ કરો %s.title</string>
+  <string name="bl_spec_collapsingToolbarSetExpanded" formatted="false">%m.collapsingtoolbarlayout વિસ્તૃત સેટ કરો %b.expanded</string>
+  <string name="bl_spec_collapsingToolbarSetContentScrimColor" formatted="false">%m.collapsingtoolbarlayout setContentScrimColor %m.color</string>
+  <string name="bl_spec_motionLayoutTransitionToStart" formatted="false">%m.motionlayout શરૂઆતમાં ટ્રાન્ઝિશન</string>
+  <string name="bl_spec_motionLayoutTransitionToEnd" formatted="false">%m.motionlayout અંતમાં ટ્રાન્ઝિશન</string>
+  <string name="bl_spec_motionLayoutSetProgress" formatted="false">%m.motionlayout પ્રોગ્રેસ સેટ કરો %d.progress</string>
+  <string name="bl_spec_motionLayoutGetProgress" formatted="false">%m.motionlayout પ્રોગ્રેસ મેળવો</string>
+  <string name="bl_spec_spinnerSetSelection" formatted="false">%m.spinner સિલેક્શન સેટ કરો %d.position</string>
+  <string name="bl_spec_spinnerGetSelectedItemPosition" formatted="false">%m.spinner પસંદ કરેલ આઇટમ સ્થિતિ મેળવો</string>
+  <string name="bl_spec_spinnerGetSelectedItem" formatted="false">%m.spinner પસંદ કરેલ આઇટમ મેળવો</string>
+  <string name="bl_spec_videoViewGetDuration" formatted="false">%m.videoview સમયગાળો મેળવો</string>
+  <string name="bl_spec_videoViewGetCurrentPosition" formatted="false">%m.videoview વર્તમાન સ્થિતિ મેળવો</string>
+  <string name="bl_spec_chipGroupGetCheckedChipId" formatted="false">%m.chipgroup getCheckedChipId</string>
+  <string name="bl_spec_materialButtonSetIcon" formatted="false">%m.materialbutton આઇકન સેટ કરો %m.resource</string>
+  <string name="bl_spec_ratingBarSetIsIndicator" formatted="false">%m.ratingbar setIsIndicator %b.isIndicator</string>
+  <string name="bl_spec_textInputLayoutSetHelperText" formatted="false">%m.textinputlayout હેલ્પર ટેક્સ્ટ સેટ કરો %s.text</string>
+  <string name="bl_spec_textInputLayoutGetEditText" formatted="false">%m.textinputlayout એડિટટેક્સ્ટ મેળવો</string>
+  <string name="bl_spec_tabLayoutSetupWithViewPager" formatted="false">%m.tablayout વ્યૂપેજર સાથે સેટઅપ %m.viewpager</string>
+  <string name="bl_spec_recyclerSetHasFixedSize" formatted="false">%m.recyclerview ફિક્સ્ડ સાઇઝ સેટ કરો %b.fixed</string>
+  <string name="bl_spec_recyclerSetCustomViewData" formatted="false">%m.recyclerview એડેપ્ટર સેટ કરો %m.adapter</string>
+  <string name="bl_spec_recyclerNotifyDataSetChanged" formatted="false">%m.recyclerview ડેટાસેટ બદલાયેલ સૂચિત કરો</string>
+  <string name="bl_spec_recyclerNotifyItemInserted" formatted="false">%m.recyclerview notifyItemInserted position %d.position</string>
+  <string name="bl_spec_recyclerNotifyItemRemoved" formatted="false">%m.recyclerview notifyItemRemoved position %d.position</string>
+  <string name="bl_spec_recyclerNotifyItemChanged" formatted="false">%m.recyclerview notifyItemChanged position %d.position</string>
+  <string name="bl_spec_recyclerScrollToPosition" formatted="false">%m.recyclerview સ્થિતિ પર સ્ક્રોલ કરો %d.position</string>
+  <string name="bl_spec_recyclerSmoothScrollToPosition" formatted="false">%m.recyclerview સ્થિતિ પર સ્મૂથ સ્ક્રોલ કરો %d.position</string>
+  <string name="bl_spec_listSetSelection" formatted="false">%m.listview સિલેક્શન સેટ કરો %d.position</string>
+  <string name="bl_spec_gridSetNumColumns" formatted="false">%m.gridview કૉલમની સંખ્યા સેટ કરો %d.columns</string>
+  <string name="bl_spec_expandableExpandGroup" formatted="false">%m.expandablelistview ગ્રુપ વિસ્તૃત કરો %d.group</string>
+  <string name="bl_spec_expandableCollapseGroup" formatted="false">%m.expandablelistview ગ્રુપ સંકુચિત કરો %d.group</string>
+  <string name="bl_spec_viewPagerSetCurrentItem" formatted="false">%m.viewpager વર્તમાન આઇટમ સેટ કરો %d.item</string>
+  <string name="bl_spec_viewPagerGetCurrentItem" formatted="false">%m.viewpager વર્તમાન આઇટમ મેળવો</string>
+  <string name="bl_spec_viewPager2SetCurrentItem" formatted="false">%m.viewpager2 વર્તમાન આઇટમ સેટ કરો %d.item</string>
+  <string name="bl_spec_viewPager2GetCurrentItem" formatted="false">%m.viewpager2 વર્તમાન આઇટમ મેળવો</string>
+  <string name="bl_spec_viewPager2SetUserInputEnabled" formatted="false">%m.viewpager2 યુઝર ઇનપુટ સક્ષમ સેટ કરો %b.enabled</string>
+  <string name="bl_spec_viewPagerSetAdapter" formatted="false">%m.viewpager એડેપ્ટર સેટ કરો %m.fragmentadapter</string>
+  <string name="bl_spec_viewPagerNotifyDataSetChanged" formatted="false">%m.viewpager ડેટાસેટ બદલાયેલ સૂચિત કરો</string>
+  <string name="bl_spec_viewPager2SetAdapter" formatted="false">%m.viewpager2 એડેપ્ટર સેટ કરો %m.fragmentadapter</string>
+  <string name="bl_spec_viewPager2NotifyDataSetChanged" formatted="false">%m.viewpager2 ડેટાસેટ બદલાયેલ સૂચિત કરો</string>
+  <string name="bl_spec_tabLayoutAddTab" formatted="false">%m.tablayout ટેબ ઉમેરો %s.title</string>
+  <string name="bl_spec_tabLayoutGetSelected" formatted="false">%m.tablayout પસંદ કરેલ ટેબ સ્થિતિ મેળવો</string>
+  <string name="bl_spec_tabLayoutRemoveAllTabs" formatted="false">%m.tablayout બધા ટેબ દૂર કરો</string>
+  <string name="bl_spec_tabLayoutSelectTab" formatted="false">%m.tablayout ટેબ પસંદ કરો %d.position</string>
+  <string name="bl_spec_bottomNavSetSelectedItemId" formatted="false">%m.bottomnavigationview પસંદ કરેલ આઇટમ આઈડી સેટ કરો %d.id</string>
+  <string name="bl_spec_bottomNavGetSelectedItemId" formatted="false">%m.bottomnavigationview પસંદ કરેલ આઇટમ આઈડી મેળવો</string>
+  <string name="bl_spec_navViewSetCheckedItem" formatted="false">%m.navigationview ચેક કરેલ આઇટમ સેટ કરો %d.id</string>
+  <string name="bl_spec_cardViewSetRadius" formatted="false">%m.cardview રેડિયસ સેટ કરો %d.radius</string>
+  <string name="bl_spec_cardViewSetCardElevation" formatted="false">%m.cardview કાર્ડ એલિવેશન સેટ કરો %d.elevation</string>
+  <string name="bl_spec_cardViewSetCardBackgroundColor" formatted="false">%m.cardview કાર્ડ બેકગ્રાઉન્ડ કલર સેટ કરો %m.color</string>
+  <string name="bl_spec_ratingBarSetRating" formatted="false">%m.ratingbar રેટિંગ સેટ કરો %d.rating</string>
+  <string name="bl_spec_ratingBarGetRating" formatted="false">%m.ratingbar રેટિંગ મેળવો</string>
+  <string name="bl_spec_ratingBarSetNumStars" formatted="false">%m.ratingbar સ્ટાર્સની સંખ્યા સેટ કરો %d.stars</string>
+  <string name="bl_spec_progressBarSetProgress" formatted="false">%m.progressbar પ્રોગ્રેસ સેટ કરો %d.progress</string>
+  <string name="bl_spec_progressBarGetProgress" formatted="false">%m.progressbar પ્રોગ્રેસ મેળવો</string>
+  <string name="bl_spec_progressBarSetMax" formatted="false">%m.progressbar મહત્તમ સેટ કરો %d.max</string>
+  <string name="bl_spec_progressBarSetIndeterminate" formatted="false">%m.progressbar અનિશ્ચિત સેટ કરો %b.indeterminate</string>
+  <string name="bl_spec_seekBarSetProgress" formatted="false">%m.seekbar પ્રોગ્રેસ સેટ કરો %d.progress</string>
+  <string name="bl_spec_seekBarGetProgress" formatted="false">%m.seekbar પ્રોગ્રેસ મેળવો</string>
+  <string name="bl_spec_seekBarSetMax" formatted="false">%m.seekbar મહત્તમ સેટ કરો %d.max</string>
+  <string name="bl_spec_switchSetChecked" formatted="false">%m.switch ચેક કરેલ સેટ કરો %b.checked</string>
+  <string name="bl_spec_switchGetChecked" formatted="false">%m.switch getChecked</string>
+  <string name="bl_spec_checkBoxSetChecked" formatted="false">%m.checkbox ચેક કરેલ સેટ કરો %b.checked</string>
+  <string name="bl_spec_checkBoxGetChecked" formatted="false">%m.checkbox getChecked</string>
+  <string name="bl_spec_radioButtonSetChecked" formatted="false">%m.radiobutton ચેક કરેલ સેટ કરો %b.checked</string>
+  <string name="bl_spec_radioButtonGetChecked" formatted="false">%m.radiobutton getChecked</string>
+  <string name="bl_spec_toggleButtonSetChecked" formatted="false">%m.togglebutton ચેક કરેલ સેટ કરો %b.checked</string>
+  <string name="bl_spec_toggleButtonGetChecked" formatted="false">%m.togglebutton getChecked</string>
+  <string name="bl_spec_videoViewSetPath" formatted="false">%m.videoview વિડિયો પાથ સેટ કરો %s.path</string>
+  <string name="bl_spec_videoViewStart" formatted="false">%m.videoview Start</string>
+  <string name="bl_spec_videoViewPause" formatted="false">%m.videoview Pause</string>
+  <string name="bl_spec_videoViewStop" formatted="false">%m.videoview પ્લેબેક બંધ કરો</string>
+  <string name="bl_spec_videoViewSeekTo" formatted="false">%m.videoview પર જાઓ %d.msec</string>
+  <string name="bl_spec_videoViewIsPlaying" formatted="false">%m.videoview પ્લે થઈ રહ્યું છે</string>
+  <string name="bl_spec_searchViewSetQuery" formatted="false">%m.searchview ક્વેરી સેટ કરો %s.query submit %b.submit</string>
+  <string name="bl_spec_searchViewGetQuery" formatted="false">%m.searchview ક્વેરી મેળવો</string>
+  <string name="bl_spec_searchViewSetIconified" formatted="false">%m.searchview આઇકોનિફાઇડ સેટ કરો %b.iconified</string>
+  <string name="bl_spec_chipSetText" formatted="false">%m.chip ટેક્સ્ટ સેટ કરો %s.text</string>
+  <string name="bl_spec_chipGetText" formatted="false">%m.chip ટેક્સ્ટ મેળવો</string>
+  <string name="bl_spec_chipSetCheckable" formatted="false">%m.chip ચેક કરી શકાય તેવું સેટ કરો %b.checkable</string>
+  <string name="bl_spec_chipSetChecked" formatted="false">%m.chip ચેક કરેલ સેટ કરો %b.checked</string>
+  <string name="bl_spec_chipIsChecked" formatted="false">%m.chip ચેક થયેલ છે</string>
+  <string name="bl_spec_chipGroupSetSingleSelection" formatted="false">%m.chipgroup સિંગલ સિલેક્શન સેટ કરો %b.single</string>
+  <string name="bl_spec_chipGroupClearCheck" formatted="false">%m.chipgroup ચેક સાફ કરો</string>
+  <string name="bl_spec_textInputLayoutSetHint" formatted="false">%m.textinputlayout હિન્ટ સેટ કરો %s.hint</string>
+  <string name="bl_spec_textInputLayoutSetError" formatted="false">%m.textinputlayout એરર સેટ કરો %s.error</string>
+  <string name="bl_spec_textInputLayoutSetErrorEnabled" formatted="false">%m.textinputlayout એરર સક્ષમ સેટ કરો %b.enabled</string>
+  <string name="bl_spec_materialButtonSetText" formatted="false">%m.materialbutton ટેક્સ્ટ સેટ કરો %s.text</string>
+  <string name="bl_spec_materialButtonGetText" formatted="false">%m.materialbutton ટેક્સ્ટ મેળવો</string>
+  <string name="bl_spec_materialButtonSetEnabled" formatted="false">%m.materialbutton સક્ષમ સેટ કરો %b.enabled</string>
+  <string name="bl_spec_lottieSetAnimation" formatted="false">%m.lottieanimationview એનિમેશન સેટ કરો %s.asset</string>
+  <string name="bl_spec_lottiePlayAnimation" formatted="false">%m.lottieanimationview એનિમેશન ચલાવો</string>
+  <string name="bl_spec_lottiePauseAnimation" formatted="false">%m.lottieanimationview એનિમેશન થોભો</string>
+  <string name="bl_spec_lottieCancelAnimation" formatted="false">%m.lottieanimationview એનિમેશન રદ કરો</string>
+  <string name="bl_spec_lottieSetRepeatCount" formatted="false">%m.lottieanimationview રિપીટ કાઉન્ટ સેટ કરો %d.count</string>
+  <string name="bl_spec_lottieSetSpeed" formatted="false">%m.lottieanimationview સ્પીડ સેટ કરો %d.speed</string>
+  <string name="bl_spec_circleImageSetImageResource" formatted="false">%m.circleimageview ઇમેજ રિસોર્સ સેટ કરો %m.resource</string>
+  <string name="bl_spec_imageButtonSetImageResource" formatted="false">%m.imagebutton ઇમેજ રિસોર્સ સેટ કરો %m.resource</string>
+  <string name="bl_spec_nestedScrollSmoothScrollTo" formatted="false">%m.nestedscrollview smoothScrollTo x %d.x y %d.y</string>
+  <string name="bl_spec_scrollViewSmoothScrollTo" formatted="false">%m.scrollview smoothScrollTo x %d.x y %d.y</string>
+  <string name="bl_spec_hScrollSmoothScrollTo" formatted="false">%m.horizontalscrollview smoothScrollTo x %d.x y %d.y</string>
+  <string name="bl_spec_webViewLoadData" formatted="false">%m.webview ડેટા લોડ કરો data %s.data mime %s.mime encoding %s.encoding</string>
+  <string name="bl_spec_webViewEvaluateJavascript" formatted="false">%m.webview જાવાસ્ક્રિપ્ટ એવેલ્યુએટ કરો %s.script</string>
+  <string name="bl_spec_AsyncTaskExecute" formatted="false">%m.asynctask ચલાવો</string>
+  <string name="bl_spec_AsyncTaskPublishProgress" formatted="false">%m.asynctask પ્રોગ્રેસ પ્રકાશિત કરો progress %d.progress</string>
+  <string name="bl_spec_CommandBlockJava" formatted="false">Java Command Block reference %s distance %d frontend %d backend %d command %m.Command</string>
+  <string name="bl_spec_CommandBlockXML" formatted="false">XML Command Block reference %s distance %d frontend %d backend %d command %m.Command</string>
+  <string name="bl_spec_DialogSetIcon" formatted="false">%m.dialog આઇકન સેટ કરો %m.icon</string>
+  <string name="bl_spec_EditTextLines" formatted="false">%m.edittext setLines %d.lines</string>
+  <string name="bl_spec_EditTextSelectAll" formatted="false">%m.edittext બધા પસંદ કરો</string>
+  <string name="bl_spec_EditTextSetMaxLines" formatted="false">%m.edittext મહત્તમ લાઇન્સ સેટ કરો %d.max</string>
+  <string name="bl_spec_EditTextSetSelection" formatted="false">%m.edittext સિલેક્શન સેટ કરો start %d.start end %d.end</string>
+  <string name="bl_spec_EditTextShowError" formatted="false">%m.edittext એરર સેટ કરો %s.error</string>
+  <string name="bl_spec_EditTextSingleLine" formatted="false">%m.edittext સિંગલ લાઇન સેટ કરો %b.single</string>
+  <string name="bl_spec_EditTextdiableSuggestion" formatted="false">%m.edittext સૂચનો અક્ષમ કરો</string>
+  <string name="bl_spec_EdittextGetselectionEnd" formatted="false">%m.edittext સિલેક્શન અંત મેળવો</string>
+  <string name="bl_spec_EdittextGetselectionStart" formatted="false">%m.edittext સિલેક્શન શરૂઆત મેળવો</string>
+  <string name="bl_spec_LightStatusBar" formatted="false">લાઇટ સ્ટેટસ બાર સેટ કરો %b.light</string>
+  <string name="bl_spec_ListViewAddFooter" formatted="false">%m.listview ફૂટર વ્યૂ ઉમેરો %m.view</string>
+  <string name="bl_spec_ListViewAddHeader" formatted="false">%m.listview હેડર વ્યૂ ઉમેરો %m.view</string>
+  <string name="bl_spec_ViewPagerNotifyOnDtatChange" formatted="false">%m.viewpager ડેટાસેટ બદલાયેલ સૂચિત કરો</string>
+  <string name="bl_spec_YTPVLifecycle" formatted="false">%m.youtubeplayer lifecycle</string>
+  <string name="bl_spec_YTPVSetListener" formatted="false">%m.youtubeplayer લિસનર સેટ કરો</string>
+  <string name="bl_spec_addCustomVariable" formatted="false">કસ્ટમ વેરિયેબલ ઉમેરો name %s.name type %s.type</string>
+  <string name="bl_spec_addInitializer" formatted="false">ઇનિશિયલાઇઝર ઉમેરો code %s.code</string>
+  <string name="bl_spec_addPermission" formatted="false">પરમિશન ઉમેરો %s.permission</string>
+  <string name="bl_spec_addTab" formatted="false">%m.tablayout ટેબ ઉમેરો %s.title</string>
+  <string name="bl_spec_addView" formatted="false">%m.viewgroup વ્યૂ ઉમેરો %m.view</string>
+  <string name="bl_spec_addViews" formatted="false">%m.viewgroup વ્યૂઝ ઉમેરો</string>
+  <string name="bl_spec_autoComSetData" formatted="false">%m.autocomplete ડેટા સેટ કરો %m.listMap</string>
+  <string name="bl_spec_bannerAdViewLoadAd" formatted="false">%m.adview એડ લોડ કરો</string>
+  <string name="bl_spec_bottomMenuAddItem" formatted="false">%m.bottomnavigationview આઇટમ ઉમેરો id %d.id title %s.title icon %m.icon</string>
+  <string name="bl_spec_changeStatebarColour" formatted="false">સ્ટેટસ બાર કલર સેટ કરો %m.color</string>
+  <string name="bl_spec_checkViewVisibility" formatted="false">visibility of %m.view equals %m.visible</string>
+  <string name="bl_spec_codeviewApply" formatted="false">%m.codeview લાગુ કરો</string>
+  <string name="bl_spec_codeviewSetCode" formatted="false">%m.codeview કોડ સેટ કરો %s.code</string>
+  <string name="bl_spec_codeviewSetLanguage" formatted="false">%m.codeview ભાષા સેટ કરો %s.language</string>
+  <string name="bl_spec_codeviewSetTheme" formatted="false">%m.codeview થીમ સેટ કરો %s.theme</string>
+  <string name="bl_spec_copyAssetFile" formatted="false">એસેટ ફાઇલ કોપી કરો from %s.name to %s.dest</string>
+  <string name="bl_spec_customImport" formatted="false">customImport %s.import</string>
+  <string name="bl_spec_customImport2" formatted="false">customImport2 %s.import</string>
+  <string name="bl_spec_customToast" formatted="false">કસ્ટમ ટોસ્ટ %s.message textColor %m.color textSize %d.textSize bgColor %m.color radius %d.radius gravity %d.gravity</string>
+  <string name="bl_spec_customToastWithIcon" formatted="false">આઇકન સાથે કસ્ટમ ટોસ્ટ %s.message textColor %m.color textSize %d.textSize bgColor %m.color radius %d.radius gravity %d.gravity icon %m.icon</string>
+  <string name="bl_spec_datePickerDialogShow" formatted="false">%m.datepickerdialog બતાવો</string>
+  <string name="bl_spec_fabIcon" formatted="false">%m.floatingactionbutton ઇમેજ રિસોર્સ સેટ કરો %m.icon</string>
+  <string name="bl_spec_fabSize" formatted="false">%m.floatingactionbutton સાઇઝ સેટ કરો %d.size</string>
+  <string name="bl_spec_fabVisibility" formatted="false">%m.floatingactionbutton વિઝિબિલિટી સેટ કરો %b.visible</string>
+  <string name="bl_spec_fileContainsData" formatted="false">%m.file સમાવે છે %s.key</string>
+  <string name="bl_spec_fileutilcopydir" formatted="false">FileUtil copyDir from %s.src to %s.dest</string>
+  <string name="bl_spec_finishAffinity" formatted="false">એફિનિટી સમાપ્ત કરો</string>
+  <string name="bl_spec_getAssetFile" formatted="false">એસેટ ફાઇલ મેળવો name %s.name</string>
+  <string name="bl_spec_getBadgeCount" formatted="false">%m.badge બેજ કાઉન્ટ મેળવો</string>
+  <string name="bl_spec_getHeight" formatted="false">%m.view ઊંચાઈ મેળવો</string>
+  <string name="bl_spec_getRating" formatted="false">%m.ratingbar રેટિંગ મેળવો</string>
+  <string name="bl_spec_getResStr" formatted="false">getResStr name %s.name</string>
+  <string name="bl_spec_getResString" formatted="false">getResString name %s.name</string>
+  <string name="bl_spec_getWidth" formatted="false">%m.view પહોળાઈ મેળવો</string>
+  <string name="bl_spec_gridSetColumnWidth" formatted="false">%m.gridview setColumnWidth %d.width</string>
+  <string name="bl_spec_gridSetCustomViewData" formatted="false">%m.gridview setCustomViewData listMap %m.listMap customView %m.customview</string>
+  <string name="bl_spec_gridSetHorizontalSpacing" formatted="false">%m.gridview setHorizontalSpacing %d.spacing</string>
+  <string name="bl_spec_gridSetStretchMode" formatted="false">%m.gridview setStretchMode %d.mode</string>
+  <string name="bl_spec_gridSetVerticalSpacing" formatted="false">%m.gridview setVerticalSpacing %d.spacing</string>
+  <string name="bl_spec_hideKeyboard" formatted="false">કીબોર્ડ છુપાવો</string>
+  <string name="bl_spec_imageCrop" formatted="false">imageCrop path %s.path</string>
+  <string name="bl_spec_intentHasExtra" formatted="false">Activity hasExtra key %s</string>
+  <string name="bl_spec_intentRemoveExtra" formatted="false">Intent removeExtra key %s.key</string>
+  <string name="bl_spec_intentSetType" formatted="false">Intent setType %s.type</string>
+  <string name="bl_spec_interstitialAdIsLoaded" formatted="false">%m.interstitialad લોડ થયેલ છે</string>
+  <string name="bl_spec_interstitialAdLoad" formatted="false">%m.interstitialad load</string>
+  <string name="bl_spec_interstitialAdShow" formatted="false">%m.interstitialad બતાવો</string>
+  <string name="bl_spec_isConnected" formatted="false">નેટવર્ક કનેક્ટેડ છે</string>
+  <string name="bl_spec_launchApp" formatted="false">એપ લોન્ચ કરો package %s.package</string>
+  <string name="bl_spec_listAddCustom" formatted="false">%m.listview add %s.item</string>
+  <string name="bl_spec_listGetCheckedCount" formatted="false">%m.listview getCheckedItemCount</string>
+  <string name="bl_spec_listGetCheckedPosition" formatted="false">%m.listview getCheckedItemPosition</string>
+  <string name="bl_spec_listGetCheckedPositions" formatted="false">%m.listview getCheckedItemPositions</string>
+  <string name="bl_spec_listRefresh" formatted="false">%m.listview રિફ્રેશ</string>
+  <string name="bl_spec_listSetCustomViewData" formatted="false">%m.listview setCustomViewData listMap %m.listMap customView %m.customview</string>
+  <string name="bl_spec_listSetData" formatted="false">%m.listview ડેટા સેટ કરો %m.listMap</string>
+  <string name="bl_spec_listSetItemChecked" formatted="false">%m.listview setItemChecked position %d.position checked %b.checked</string>
+  <string name="bl_spec_listSetStackFromBottom" formatted="false">%m.listview setStackFromBottom %b.stack</string>
+  <string name="bl_spec_listSetTranscriptMode" formatted="false">%m.listview setTranscriptMode %d.mode</string>
+  <string name="bl_spec_listSmoothScrollTo" formatted="false">%m.listview સ્થિતિ પર સ્મૂથ સ્ક્રોલ કરો %d.position</string>
+  <string name="bl_spec_listViewRemoveFooter" formatted="false">%m.listview removeFooterView</string>
+  <string name="bl_spec_listViewRemoveHeader" formatted="false">%m.listview removeHeaderView</string>
+  <string name="bl_spec_listViewSetSelection" formatted="false">%m.listview સિલેક્શન સેટ કરો %d.position</string>
+  <string name="bl_spec_lottieSetAnimationFromAsset" formatted="false">%m.lottieanimationview એનિમેશન સેટ કરો %s.asset</string>
+  <string name="bl_spec_lottieSetAnimationFromJson" formatted="false">%m.lottieanimationview setAnimationFromJson %s.json</string>
+  <string name="bl_spec_lottieSetAnimationFromUrl" formatted="false">%m.lottieanimationview setAnimationFromUrl %s.url</string>
+  <string name="bl_spec_multiAutoComSetData" formatted="false">%m.multiautocomplete ડેટા સેટ કરો %m.listMap</string>
+  <string name="bl_spec_onSwipeRefreshLayout" formatted="false">%m.swiperefreshlayout setOnRefreshListener</string>
+  <string name="bl_spec_openResourcesEditor" formatted="false">રિસોર્સેસ એડિટર ખોલો</string>
+  <string name="bl_spec_otpViewGetOTPText" formatted="false">%m.otpview OTP મેળવો</string>
+  <string name="bl_spec_otpViewSetFieldCount" formatted="false">%m.otpview ફીલ્ડ કાઉન્ટ સેટ કરો %d.count</string>
+  <string name="bl_spec_otpViewSetOTPListener" formatted="false">%m.otpview OTP લિસનર સેટ કરો</string>
+  <string name="bl_spec_otpViewSetOTPText" formatted="false">%m.otpview OTP ટેક્સ્ટ સેટ કરો %s.text</string>
+  <string name="bl_spec_pagerGetCurrentItem" formatted="false">%m.viewpager વર્તમાન આઇટમ મેળવો</string>
+  <string name="bl_spec_pagerGetOffscreenPageLimit" formatted="false">%m.viewpager getOffscreenPageLimit</string>
+  <string name="bl_spec_pagerSetCurrentItem" formatted="false">%m.viewpager વર્તમાન આઇટમ સેટ કરો %d.item</string>
+  <string name="bl_spec_pagerSetCustomViewData" formatted="false">%m.viewpager setCustomViewData listMap %m.listMap customView %m.customview</string>
+  <string name="bl_spec_pagerSetFragmentAdapter" formatted="false">%m.viewpager એડેપ્ટર સેટ કરો %m.fragmentadapter</string>
+  <string name="bl_spec_pagerSetOffscreenPageLimit" formatted="false">%m.viewpager setOffscreenPageLimit %d.limit</string>
+  <string name="bl_spec_patternLockClear" formatted="false">%m.patternlockview પેટર્ન સાફ કરો</string>
+  <string name="bl_spec_patternSetCorrectStateColor" formatted="false">%m.patternlockview setCorrectStateColor %m.color</string>
+  <string name="bl_spec_patternSetDotCount" formatted="false">%m.patternlockview setDotCount %d.count</string>
+  <string name="bl_spec_patternSetNormalStateColor" formatted="false">%m.patternlockview setNormalStateColor %m.color</string>
+  <string name="bl_spec_patternSetViewMode" formatted="false">%m.patternlockview setViewMode %d.mode</string>
+  <string name="bl_spec_patternSetWrongStateColor" formatted="false">%m.patternlockview setWrongStateColor %m.color</string>
+  <string name="bl_spec_patternToMD5" formatted="false">%m.patternlockview patternToMD5</string>
+  <string name="bl_spec_patternToSha1" formatted="false">%m.patternlockview patternToSha1</string>
+  <string name="bl_spec_patternToString" formatted="false">%m.patternlockview patternToString</string>
+  <string name="bl_spec_performClick" formatted="false">%m.view ક્લિક કરો</string>
+  <string name="bl_spec_progressdialogCreate" formatted="false">%m.progressdialog = new ProgressDialog</string>
+  <string name="bl_spec_progressdialogDismiss" formatted="false">%m.progressdialog બંધ કરો</string>
+  <string name="bl_spec_progressdialogSetCancelable" formatted="false">%m.progressdialog રદ કરી શકાય તેવું સેટ કરો %b.cancelable</string>
+  <string name="bl_spec_progressdialogSetCanceledOutside" formatted="false">%m.progressdialog setCanceledOnTouchOutside %b.outside</string>
+  <string name="bl_spec_progressdialogSetMax" formatted="false">%m.progressdialog મહત્તમ સેટ કરો %d.max</string>
+  <string name="bl_spec_progressdialogSetMessage" formatted="false">%m.progressdialog મેસેજ સેટ કરો %s.message</string>
+  <string name="bl_spec_progressdialogSetProgress" formatted="false">%m.progressdialog પ્રોગ્રેસ સેટ કરો %d.progress</string>
+  <string name="bl_spec_progressdialogSetStyle" formatted="false">%m.progressdialog પ્રોગ્રેસ સ્ટાઇલ સેટ કરો %d.style</string>
+  <string name="bl_spec_progressdialogSetTitle" formatted="false">%m.progressdialog શીર્ષક સેટ કરો %s.title</string>
+  <string name="bl_spec_progressdialogShow" formatted="false">%m.progressdialog બતાવો</string>
+  <string name="bl_spec_recyclerScrollToPositionWithOffset" formatted="false">%m.recyclerview scrollToPositionWithOffset position %d.position offset %d.offset</string>
+  <string name="bl_spec_recyclerSetLayoutManager" formatted="false">%m.recyclerview setLayoutManager Linear</string>
+  <string name="bl_spec_recyclerSetLayoutManagerHorizontal" formatted="false">%m.recyclerview setLayoutManager Horizontal</string>
+  <string name="bl_spec_refreshingList" formatted="false">%m.listview refreshing</string>
+  <string name="bl_spec_removePermission" formatted="false">પરમિશન દૂર કરો %s.permission</string>
+  <string name="bl_spec_removeView" formatted="false">%m.viewgroup વ્યૂ દૂર કરો %m.view</string>
+  <string name="bl_spec_removeViews" formatted="false">%m.viewgroup બધા વ્યૂ દૂર કરો</string>
+  <string name="bl_spec_renameFile" formatted="false">FileUtil rename from %s.old to %s.new</string>
+  <string name="bl_spec_rewardedVideoAdLoad" formatted="false">%m.rewardedvideoad load</string>
+  <string name="bl_spec_rewardedVideoAdShow" formatted="false">%m.rewardedvideoad બતાવો</string>
+  <string name="bl_spec_sendBroadcast" formatted="false">બ્રોડકાસ્ટ મોકલો</string>
+  <string name="bl_spec_setBadgeBackground" formatted="false">%m.badge બેજ બેકગ્રાઉન્ડ સેટ કરો %m.color</string>
+  <string name="bl_spec_setBadgeNumber" formatted="false">%m.badge બેજ નંબર સેટ કરો %d.number</string>
+  <string name="bl_spec_setBadgeString" formatted="false">%m.badge બેજ સ્ટ્રિંગ સેટ કરો %s.text</string>
+  <string name="bl_spec_setBadgeTextColor" formatted="false">%m.badge બેજ ટેક્સ્ટ કલર સેટ કરો %m.color</string>
+  <string name="bl_spec_setBadgeTextSize" formatted="false">%m.badge બેજ ટેક્સ્ટ સાઇઝ સેટ કરો %d.size</string>
+  <string name="bl_spec_setBgDrawable" formatted="false">%m.view બેકગ્રાઉન્ડ સેટ કરો %m.drawable</string>
+  <string name="bl_spec_setBubbleArrowHeight" formatted="false">%m.bubble setBubbleArrowHeight %d.height</string>
+  <string name="bl_spec_setBubbleArrowPosition" formatted="false">%m.bubble setBubbleArrowPosition %d.position</string>
+  <string name="bl_spec_setBubbleArrowWidth" formatted="false">%m.bubble setBubbleArrowWidth %d.width</string>
+  <string name="bl_spec_setBubbleColor" formatted="false">%m.bubble setBubbleColor %m.color</string>
+  <string name="bl_spec_setBubbleCornerRadius" formatted="false">%m.bubble setBubbleCornerRadius %d.radius</string>
+  <string name="bl_spec_setBubbleStrokeColor" formatted="false">%m.bubble setBubbleStrokeColor %m.color</string>
+  <string name="bl_spec_setBubbleStrokeWidth" formatted="false">%m.bubble setBubbleStrokeWidth %d.width</string>
+  <string name="bl_spec_setCardBackgroundColor" formatted="false">%m.cardview કાર્ડ બેકગ્રાઉન્ડ કલર સેટ કરો %m.color</string>
+  <string name="bl_spec_setCardElevation" formatted="false">%m.cardview કાર્ડ એલિવેશન સેટ કરો %d.elevation</string>
+  <string name="bl_spec_setCardRadius" formatted="false">%m.cardview રેડિયસ સેટ કરો %d.radius</string>
+  <string name="bl_spec_setColorFilterView" formatted="false">%m.view કલર ફિલ્ટર સેટ કરો %m.color</string>
+  <string name="bl_spec_setCornerRadiusView" formatted="false">%m.view કોર્નર રેડિયસ સેટ કરો %d.radius</string>
+  <string name="bl_spec_setCustomLetter" formatted="false">%m.view setCustomLetter %s.letter</string>
+  <string name="bl_spec_setElevation" formatted="false">%m.view એલિવેશન સેટ કરો %d.elevation</string>
+  <string name="bl_spec_setGradientBackground" formatted="false">%m.view setGradient startColor %m.color endColor %m.color</string>
+  <string name="bl_spec_setGravity" formatted="false">%m.view ગ્રેવિટી સેટ કરો %m.gravity</string>
+  <string name="bl_spec_setImageCustomRes" formatted="false">%m.imageview ઇમેજ રિસોર્સ સેટ કરો %m.resource</string>
+  <string name="bl_spec_setImageIdentifier" formatted="false">%m.imageview ઇમેજ સેટ કરો %s.name</string>
+  <string name="bl_spec_setInlineLabel" formatted="false">%m.tablayout setInlineLabel %b.inline</string>
+  <string name="bl_spec_setNumStars" formatted="false">%m.ratingbar સ્ટાર્સની સંખ્યા સેટ કરો %d.stars</string>
+  <string name="bl_spec_setPreventCornerOverlap" formatted="false">%m.cardview setPreventCornerOverlap %b.prevent</string>
+  <string name="bl_spec_setRadiusAndStrokeView" formatted="false">%m.view setRadiusAndStroke radius %d.radius strokeWidth %d.strokeWidth strokeColor %m.color</string>
+  <string name="bl_spec_setRating" formatted="false">%m.ratingbar રેટિંગ સેટ કરો %d.rating</string>
+  <string name="bl_spec_setRecyclerViewLayoutParams" formatted="false">%m.recyclerview setLayoutParams width %d.width height %d.height</string>
+  <string name="bl_spec_setRefreshing" formatted="false">%m.swiperefreshlayout setRefreshing %b.refreshing</string>
+  <string name="bl_spec_setSelectedTabIndicatorColor" formatted="false">%m.tablayout setSelectedTabIndicatorColor %m.color</string>
+  <string name="bl_spec_setSelectedTabIndicatorHeight" formatted="false">%m.tablayout setSelectedTabIndicatorHeight %d.height</string>
+  <string name="bl_spec_setStepSize" formatted="false">%m.ratingbar setStepSize %d.step</string>
+  <string name="bl_spec_setStrokeView" formatted="false">%m.view setStroke width %d.width color %m.color</string>
+  <string name="bl_spec_setTabRippleColor" formatted="false">%m.tablayout setTabRippleColor %m.color</string>
+  <string name="bl_spec_setTabTextColors" formatted="false">%m.tablayout setTabTextColors normal %m.color selected %m.color</string>
+  <string name="bl_spec_setTextSize" formatted="false">%m.view ટેક્સ્ટ સાઇઝ સેટ કરો %d.size</string>
+  <string name="bl_spec_setThreshold" formatted="false">%m.autocomplete setThreshold %d.threshold</string>
+  <string name="bl_spec_setTokenizer" formatted="false">%m.multiautocomplete setTokenizer</string>
+  <string name="bl_spec_setUseCompatPadding" formatted="false">%m.cardview setUseCompatPadding %b.use</string>
+  <string name="bl_spec_setupWithViewPager" formatted="false">%m.tablayout વ્યૂપેજર સાથે સેટઅપ %m.viewpager</string>
+  <string name="bl_spec_showKeyboard" formatted="false">કીબોર્ડ બતાવો %m.view</string>
+  <string name="bl_spec_showSnackbar" formatted="false">Snackbar view %m.view message %s.message duration %d.duration</string>
+  <string name="bl_spec_signInButtonSetColorScheme" formatted="false">%m.signinbutton setColorScheme %m.SignButtonColor</string>
+  <string name="bl_spec_signInButtonSetSize" formatted="false">%m.signinbutton સાઇઝ સેટ કરો %m.SignButtonSize</string>
+  <string name="bl_spec_spnSetCustomViewData" formatted="false">%m.spinner setCustomViewData listMap %m.listMap customView %m.customview</string>
+  <string name="bl_spec_startActivityWithChooser" formatted="false">startActivityWithChooser title %s.title</string>
+  <string name="bl_spec_startService" formatted="false">સર્વિસ શરૂ કરો</string>
+  <string name="bl_spec_stopService" formatted="false">સર્વિસ બંધ કરો</string>
+  <string name="bl_spec_tilGetCounterMaxLength" formatted="false">%m.textinputlayout getCounterMaxLength</string>
+  <string name="bl_spec_tilSetBoxBgColor" formatted="false">%m.textinputlayout setBoxBackgroundColor %m.color</string>
+  <string name="bl_spec_tilSetBoxBgMode" formatted="false">%m.textinputlayout setBoxBackgroundMode %d.mode</string>
+  <string name="bl_spec_tilSetBoxCornerRadii" formatted="false">%m.textinputlayout setBoxCornerRadii topStart %d.topStart topEnd %d.topEnd bottomStart %d.bottomStart bottomEnd %d.bottomEnd</string>
+  <string name="bl_spec_tilSetBoxStrokeColor" formatted="false">%m.textinputlayout setBoxStrokeColor %m.color</string>
+  <string name="bl_spec_tilSetCounterEnabled" formatted="false">%m.textinputlayout setCounterEnabled %b.enabled</string>
+  <string name="bl_spec_tilSetCounterMaxLength" formatted="false">%m.textinputlayout setCounterMaxLength %d.max</string>
+  <string name="bl_spec_tilSetError" formatted="false">%m.textinputlayout એરર સેટ કરો %s.error</string>
+  <string name="bl_spec_tilSetErrorEnabled" formatted="false">%m.textinputlayout એરર સક્ષમ સેટ કરો %b.enabled</string>
+  <string name="bl_spec_timePickerDialogShow" formatted="false">%m.timepickerdialog બતાવો</string>
+  <string name="bl_spec_timepickerSetCurrentHour" formatted="false">%m.timepicker setCurrentHour %d.hour</string>
+  <string name="bl_spec_timepickerSetCurrentMinute" formatted="false">%m.timepicker setCurrentMinute %d.minute</string>
+  <string name="bl_spec_timepickerSetHour" formatted="false">%m.timepicker કલાક સેટ કરો %d.hour</string>
+  <string name="bl_spec_timepickerSetIs24Hour" formatted="false">%m.timepicker setIs24HourView %b.is24Hour</string>
+  <string name="bl_spec_timepickerSetMinute" formatted="false">%m.timepicker મિનિટ સેટ કરો %d.minute</string>
+  <string name="bl_spec_variableAddNew" formatted="false">addVariable name %s.name type %m.type</string>
+  <string name="bl_spec_videoviewCanPause" formatted="false">%m.videoview થોભી શકે છે</string>
+  <string name="bl_spec_videoviewCanSeekBackward" formatted="false">%m.videoview પાછળ સીક કરી શકે છે</string>
+  <string name="bl_spec_videoviewCanSeekForward" formatted="false">%m.videoview આગળ સીક કરી શકે છે</string>
+  <string name="bl_spec_videoviewGetCurrentPosition" formatted="false">%m.videoview વર્તમાન સ્થિતિ મેળવો</string>
+  <string name="bl_spec_videoviewGetDuration" formatted="false">%m.videoview સમયગાળો મેળવો</string>
+  <string name="bl_spec_videoviewIsPlaying" formatted="false">%m.videoview પ્લે થઈ રહ્યું છે</string>
+  <string name="bl_spec_videoviewPause" formatted="false">%m.videoview pause</string>
+  <string name="bl_spec_videoviewSetVideoUri" formatted="false">%m.videoview વિડિયો URI સેટ કરો %s.uri</string>
+  <string name="bl_spec_videoviewStart" formatted="false">%m.videoview start</string>
+  <string name="bl_spec_videoviewStop" formatted="false">%m.videoview પ્લેબેક બંધ કરો</string>
+  <string name="bl_spec_viewGetChildAt" formatted="false">%m.viewgroup ચાઇલ્ડ મેળવો %d.index</string>
+  <string name="bl_spec_viewOnLongClick" formatted="false">%m.view લોંગ ક્લિક લિસનર સેટ કરો</string>
+  <string name="bl_spec_viewOnTouch" formatted="false">%m.view ટચ લિસનર સેટ કરો</string>
+  <string name="bl_spec_webviewGetProgress" formatted="false">%m.webview પ્રોગ્રેસ મેળવો</string>
+  <string name="bl_spec_recyclerSetAdapter" formatted="false">%m.recyclerview એડેપ્ટર સેટ કરો %m.adapter</string>
+</resources>

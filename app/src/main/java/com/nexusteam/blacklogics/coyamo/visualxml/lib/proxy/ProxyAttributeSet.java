@@ -244,7 +244,7 @@ public class ProxyAttributeSet {
         resource = ProxyResources.getInstance();
     }
 
-    public void setTo(final View v) {
+	public void setTo(final View v) {
 
         if (hasAttribute("id")) {
             resource.registerViewId(v, getAttributeValue(AndroidXmlParser.ANDROID_NS, "id"));
@@ -263,282 +263,308 @@ public class ProxyAttributeSet {
 
         }
 
-        for (int i = 0; i < getAttributeCount(); i++) {
-            String name = getAttributeName(i);
-            final String value = getAttributeValue(i);
+		for (int i = 0; i < getAttributeCount(); i++) {
+			String name = getAttributeName(i);
+			final String value = getAttributeValue(i);
+			if (mParser.getAttributeNamespace(i).equals(AndroidXmlParser.ANDROID_NS)) {
+				if (applyAttrGroup0(v, name, value)) continue;
+				if (applyAttrGroup1(v, name, value)) continue;
+				if (applyAttrGroup2(v, name, value)) continue;
+				if (applyAttrGroup3(v, name, value)) continue;
+				if (applyAttrGroup4(v, name, value)) continue;
+				if (applyAttrGroup5(v, name, value)) continue;
+				if (applyAttrGroup6(v, name, value)) continue;
+				if (applyAttrGroup7(v, name, value)) continue;
+			}
+		}
+	}
 
-            if (mParser.getAttributeNamespace(i).equals(AndroidXmlParser.ANDROID_NS))
-                switch (name) {
+	private boolean applyAttrGroup0(final View v, String name, final String value) {
+		switch (name) {
                     case "layout_centerInParent":
                         if (Boolean.parseBoolean(value))
                             Utils.invoke(v.getLayoutParams(), "addRule", new Class[]{int.class}, RelativeLayout.CENTER_IN_PARENT);
-                        continue;
+                        return true;
                     case "layout_centerVertical":
                         if (Boolean.parseBoolean(value))
                             Utils.invoke(v.getLayoutParams(), "addRule", new Class[]{int.class}, RelativeLayout.CENTER_VERTICAL);
-                        continue;
+                        return true;
                     case "layout_centerHorizontal":
                         if (Boolean.parseBoolean(value))
                             Utils.invoke(v.getLayoutParams(), "addRule", new Class[]{int.class}, RelativeLayout.CENTER_HORIZONTAL);
-                        continue;
+                        return true;
                     case "layout_alignEnd":
                         Utils.invoke(v.getLayoutParams(), "addRule", new Class[]{int.class, int.class}, RelativeLayout.ALIGN_END, resource.getId(value));
-                        continue;
+                        return true;
                     case "layout_alignStart":
                         Utils.invoke(v.getLayoutParams(), "addRule", new Class[]{int.class, int.class}, RelativeLayout.ALIGN_START, resource.getId(value));
-                        continue;
+                        return true;
                     case "layout_alignLeft":
                         Utils.invoke(v.getLayoutParams(), "addRule", new Class[]{int.class, int.class}, RelativeLayout.ALIGN_LEFT, resource.getId(value));
-                        continue;
+                        return true;
                     case "layout_alignRight":
                         Utils.invoke(v.getLayoutParams(), "addRule", new Class[]{int.class, int.class}, RelativeLayout.ALIGN_RIGHT, resource.getId(value));
-                        continue;
+                        return true;
                     case "layout_alignTop":
                         Utils.invoke(v.getLayoutParams(), "addRule", new Class[]{int.class, int.class}, RelativeLayout.ALIGN_TOP, resource.getId(value));
-                        continue;
+                        return true;
                     case "layout_alignBottom":
                         Utils.invoke(v.getLayoutParams(), "addRule", new Class[]{int.class, int.class}, RelativeLayout.ALIGN_BOTTOM, resource.getId(value));
-                        continue;
+                        return true;
                     case "layout_alignBaseline":
                         Utils.invoke(v.getLayoutParams(), "addRule", new Class[]{int.class, int.class}, RelativeLayout.ALIGN_BASELINE, resource.getId(value));
-                        continue;
+                        return true;
                     case "layout_toRightOf":
                         Utils.invoke(v.getLayoutParams(), "addRule", new Class[]{int.class, int.class}, RelativeLayout.RIGHT_OF, resource.getId(value));
-                        continue;
+                        return true;
                     case "layout_toLeftOf":
                         Utils.invoke(v.getLayoutParams(), "addRule", new Class[]{int.class, int.class}, RelativeLayout.LEFT_OF, resource.getId(value));
-                        continue;
+                        return true;
                     case "layout_toStartOf":
                         Utils.invoke(v.getLayoutParams(), "addRule", new Class[]{int.class, int.class}, RelativeLayout.START_OF, resource.getId(value));
-                        continue;
+                        return true;
                     case "layout_toEndOf":
                         Utils.invoke(v.getLayoutParams(), "addRule", new Class[]{int.class, int.class}, RelativeLayout.END_OF, resource.getId(value));
-                        continue;
+                        return true;
                     case "layout_above":
                         Utils.invoke(v.getLayoutParams(), "addRule", new Class[]{int.class, int.class}, RelativeLayout.ABOVE, resource.getId(value));
-                        continue;
+                        return true;
                     case "layout_below":
                         Utils.invoke(v.getLayoutParams(), "addRule", new Class[]{int.class, int.class}, RelativeLayout.BELOW, resource.getId(value));
-                        continue;
+                        return true;
                     case "layout_alignParentRight":
                         if (Boolean.parseBoolean(value))
                             Utils.invoke(v.getLayoutParams(), "addRule", new Class[]{int.class}, RelativeLayout.ALIGN_PARENT_RIGHT);
-                        continue;
+                        return true;
                     case "layout_alignParentBottom":
                         if (Boolean.parseBoolean(value))
                             Utils.invoke(v.getLayoutParams(), "addRule", new Class[]{int.class}, RelativeLayout.ALIGN_PARENT_BOTTOM);
-                        continue;
+                        return true;
                     case "layout_alignParentEnd":
                         if (Boolean.parseBoolean(value))
                             Utils.invoke(v.getLayoutParams(), "addRule", new Class[]{int.class}, RelativeLayout.ALIGN_PARENT_END);
-                        continue;
+                        return true;
                     case "layout_alignParentLeft":
                         if (Boolean.parseBoolean(value))
                             Utils.invoke(v.getLayoutParams(), "addRule", new Class[]{int.class}, RelativeLayout.ALIGN_PARENT_LEFT);
-                        continue;
+                        return true;
                     case "layout_alignParentStart":
                         if (Boolean.parseBoolean(value))
                             Utils.invoke(v.getLayoutParams(), "addRule", new Class[]{int.class}, RelativeLayout.ALIGN_PARENT_START);
-                        continue;
+                        return true;
                     case "layout_alignParentTop":
                         if (Boolean.parseBoolean(value))
                             Utils.invoke(v.getLayoutParams(), "addRule", new Class[]{int.class}, RelativeLayout.ALIGN_PARENT_TOP);
-                        continue;
+                        return true;
                     case "layout_margin":
                         int layout_margin = Integer.parseInt(value);
                         Utils.invoke(v.getLayoutParams(), "setMargins", new Class[]{int.class, int.class, int.class, int.class}, layout_margin, layout_margin, layout_margin, layout_margin);
-                        continue;
+                        return true;
                     case "layout_marginStart":
                         if (!hasAttribute("layout_margin"))
                             Utils.invoke(v.getLayoutParams(), "setMarginStart", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "layout_marginEnd":
                         if (!hasAttribute("layout_margin"))
                             Utils.invoke(v.getLayoutParams(), "setMarginEnd", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
+		default:
+			return false;
+		}
+	}
+
+	private boolean applyAttrGroup1(final View v, String name, final String value) {
+		switch (name) {
                     case "layout_marginBottom":
                         if (!hasAttribute("layout_margin"))
                             Utils.setField(v.getLayoutParams(), "bottomMargin", Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "layout_marginTop":
                         if (!hasAttribute("layout_margin"))
                             Utils.setField(v.getLayoutParams(), "topMargin", Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "layout_marginLeft":
                         if (!hasAttribute("layout_margin"))
                             Utils.setField(v.getLayoutParams(), "leftMargin", Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "layout_marginRight":
                         if (!hasAttribute("layout_margin"))
                             Utils.setField(v.getLayoutParams(), "rightMargin", Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "layout_width":
                         Utils.setField(v.getLayoutParams(), "width", Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "layout_height":
                         Utils.setField(v.getLayoutParams(), "height", Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "layout_weight":
                         Utils.setField(v.getLayoutParams(), "weight", Float.parseFloat(value));
-                        continue;
+                        return true;
                     case "id":
-                        continue;
+                        return true;
                     case "src":
                         Utils.invoke(v, "setImageDrawable", new Class[]{Drawable.class}, resource.getDrawable(value));
-                        continue;
+                        return true;
                     case "visibility":
                         Utils.invoke(v, "setVisibility", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "text":
                         Utils.invoke(v, "setText", new Class[]{CharSequence.class}, resource.getString(value));
-                        continue;
+                        return true;
                     case "elevation":
                         Utils.invoke(v, "setElevation", new Class[]{float.class}, Float.parseFloat(value));
-                        continue;
+                        return true;
                     case "gravity":
                         Utils.invoke(v, "setGravity", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "orientation":
                         Utils.invoke(v, "setOrientation", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "width":
                         Utils.invoke(v, "setWidth", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "height":
                         Utils.invoke(v, "setHeight", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "maxEms":
                         Utils.invoke(v, "setMaxEms", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "ems":
                         Utils.invoke(v, "setEms", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "hint":
                         Utils.invoke(v, "setHint", new Class[]{CharSequence.class}, resource.getString(value));
-                        continue;
+                        return true;
                     case "lines":
                         Utils.invoke(v, "setLines", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "maxLines":
                         Utils.invoke(v, "setMaxLines", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "maxWidth":
                         Utils.invoke(v, "setMaxWidth", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "minEms":
                         Utils.invoke(v, "setMinEms", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "minHeight":
                         Utils.invoke(v, "setMinHeight", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "minLines":
                         Utils.invoke(v, "setMinLines", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
+		default:
+			return false;
+		}
+	}
+
+	private boolean applyAttrGroup2(final View v, String name, final String value) {
+		switch (name) {
                     case "minWidth":
                         Utils.invoke(v, "setMinWidth", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "maxHeight":
                         Utils.invoke(v, "setMaxHeight", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "singleLine":
                         Utils.invoke(v, "setSingleLine", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
                     case "textColor":
                         Utils.invoke(v, "setTextColor", new Class[]{int.class}, resource.getColor(value));
-                        continue;
+                        return true;
                     case "textColorHighlight":
                         Utils.invoke(v, "setHighlightColor", new Class[]{int.class}, resource.getColor(value));
-                        continue;
+                        return true;
                     case "textColorHint":
                         Utils.invoke(v, "setHintTextColor", new Class[]{int.class}, resource.getColor(value));
-                        continue;
+                        return true;
                     case "textColorLink":
                         Utils.invoke(v, "setLinkTextColor", new Class[]{int.class}, resource.getColor(value));
-                        continue;
+                        return true;
                     case "textScaleX":
                         Utils.invoke(v, "setTextScaleX", new Class[]{float.class}, Float.parseFloat(value));
-                        continue;
+                        return true;
                     case "textIsSelectable":
                         Utils.invoke(v, "setTextIsSelectable", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
                     case "textSize":
                         Utils.invoke(v, "setTextSize", new Class[]{int.class, float.class}, TypedValue.COMPLEX_UNIT_PX, Float.parseFloat(value));
-                        continue;
+                        return true;
                     case "padding": {
                         int p = Integer.parseInt(value);
                         Utils.invoke(v, "setPadding", new Class[]{int.class, int.class, int.class, int.class}, p, p, p, p);
-                        continue;
+                        return true;
                     }
                     case "paddingLeft": {
-                        if (hasAttribute("padding")) continue;
+                        if (hasAttribute("padding")) return true;
                         int top = (int) Utils.invoke(v, "getPaddingTop", null);
                         int right = (int) Utils.invoke(v, "getPaddingRight", null);
                         int bottom = (int) Utils.invoke(v, "getPaddingBottom", null);
                         Utils.invoke(v, "setPadding", new Class[]{int.class, int.class, int.class, int.class}, Integer.parseInt(value), top, right, bottom);
-                        continue;
+                        return true;
                     }
                     case "paddingStart": {
-                        if (hasAttribute("padding")) continue;
+                        if (hasAttribute("padding")) return true;
                         int top = (int) Utils.invoke(v, "getPaddingTop", null);
                         int bottom = (int) Utils.invoke(v, "getPaddingBottom", null);
                         int end = (int) Utils.invoke(v, "getPaddingEnd", null);
                         Utils.invoke(v, "setPaddingRelative", new Class[]{int.class, int.class, int.class, int.class}, Integer.parseInt(value), top, end, bottom);
-                        continue;
+                        return true;
                     }
                     case "paddingRight": {
-                        if (hasAttribute("padding")) continue;
+                        if (hasAttribute("padding")) return true;
                         int left = (int) Utils.invoke(v, "getPaddingLeft", null);
                         int top = (int) Utils.invoke(v, "getPaddingTop", null);
                         int bottom = (int) Utils.invoke(v, "getPaddingBottom", null);
                         Utils.invoke(v, "setPadding", new Class[]{int.class, int.class, int.class, int.class}, left, top, Integer.parseInt(value), bottom);
-                        continue;
+                        return true;
                     }
                     case "paddingEnd": {
-                        if (hasAttribute("padding")) continue;
+                        if (hasAttribute("padding")) return true;
                         int top = (int) Utils.invoke(v, "getPaddingTop", null);
                         int bottom = (int) Utils.invoke(v, "getPaddingBottom", null);
                         int start = (int) Utils.invoke(v, "getPaddingStart", null);
                         Utils.invoke(v, "setPaddingRelative", new Class[]{int.class, int.class, int.class, int.class}, start, top, Integer.parseInt(value), bottom);
-                        continue;
+                        return true;
                     }
                     case "paddingTop": {
-                        if (hasAttribute("padding")) continue;
+                        if (hasAttribute("padding")) return true;
                         int left = (int) Utils.invoke(v, "getPaddingLeft", null);
                         int right = (int) Utils.invoke(v, "getPaddingRight", null);
                         int bottom = (int) Utils.invoke(v, "getPaddingBottom", null);
                         Utils.invoke(v, "setPadding", new Class[]{int.class, int.class, int.class, int.class}, left, Integer.parseInt(value), right, bottom);
-                        continue;
+                        return true;
                     }
                     case "paddingBottom": {
-                        if (hasAttribute("padding")) continue;
+                        if (hasAttribute("padding")) return true;
                         int left = (int) Utils.invoke(v, "getPaddingLeft", null);
                         int top = (int) Utils.invoke(v, "getPaddingTop", null);
                         int right = (int) Utils.invoke(v, "getPaddingRight", null);
                         Utils.invoke(v, "setPadding", new Class[]{int.class, int.class, int.class, int.class}, left, top, right, Integer.parseInt(value));
-                        continue;
+                        return true;
                     }
                     case "rotation":
                         Utils.invoke(v, "setRotation", new Class[]{float.class}, Float.parseFloat(value));
-                        continue;
+                        return true;
                     case "rotationX":
                         Utils.invoke(v, "setRotationX", new Class[]{float.class}, Float.parseFloat(value));
-                        continue;
+                        return true;
                     case "rotationY":
                         Utils.invoke(v, "setRotationY", new Class[]{float.class}, Float.parseFloat(value));
-                        continue;
+                        return true;
                     case "scaleX":
                         Utils.invoke(v, "setScaleX", new Class[]{float.class}, Float.parseFloat(value));
-                        continue;
+                        return true;
                     case "scaleY":
                         Utils.invoke(v, "setScaleY", new Class[]{float.class}, Float.parseFloat(value));
-                        continue;
+                        return true;
                     case "shadowColor": {
                         int color = resource.getColor(value);
                         float dx = (float) Utils.invoke(v, "getShadowDx", null);
                         float dy = (float) Utils.invoke(v, "getShadowDy", null);
                         float r = (float) Utils.invoke(v, "getShadowRadius", null);
                         Utils.invoke(v, "setShadowLayer", new Class[]{float.class, float.class, float.class, int.class}, r, dx, dy, color);
-                        continue;
+                        return true;
                     }
 
                     case "shadowDx": {
@@ -547,7 +573,7 @@ public class ProxyAttributeSet {
                         float dy = (float) Utils.invoke(v, "getShadowDy", null);
                         float r = (float) Utils.invoke(v, "getShadowRadius", null);
                         Utils.invoke(v, "setShadowLayer", new Class[]{float.class, float.class, float.class, int.class}, r, dx, dy, color);
-                        continue;
+                        return true;
                     }
 
                     case "shadowDy": {
@@ -556,202 +582,223 @@ public class ProxyAttributeSet {
                         float dy = Float.parseFloat(value);
                         float r = (float) Utils.invoke(v, "getShadowRadius", null);
                         Utils.invoke(v, "setShadowLayer", new Class[]{float.class, float.class, float.class, int.class}, r, dx, dy, color);
-                        continue;
+                        return true;
                     }
+		default:
+			return false;
+		}
+	}
+
+	private boolean applyAttrGroup3(final View v, String name, final String value) {
+		switch (name) {
                     case "shadowRadius": {
                         int color = (int) Utils.invoke(v, "getShadowColor", null);
                         float dx = (float) Utils.invoke(v, "getShadowDx", null);
                         float dy = (float) Utils.invoke(v, "getShadowDy", null);
                         float r = Float.parseFloat(value);
                         Utils.invoke(v, "setShadowLayer", new Class[]{float.class, float.class, float.class, int.class}, r, dx, dy, color);
-                        continue;
+                        return true;
                     }
                     case "translationX":
                         Utils.invoke(v, "setTranslationX", new Class[]{float.class}, Float.parseFloat(value));
-                        continue;
+                        return true;
                     case "translationY":
                         Utils.invoke(v, "setTranslationY", new Class[]{float.class}, Float.parseFloat(value));
-                        continue;
+                        return true;
                     case "translationZ":
                         Utils.invoke(v, "setTranslationY", new Class[]{float.class}, Float.parseFloat(value));
-                        continue;
+                        return true;
 
                     case "typeface": {
                         Typeface tf = (Typeface) Utils.getFiledValueFromClass(Typeface.class, value);
                         Utils.invoke(v, "setTypeface", new Class[]{Typeface.class}, tf);
-                        continue;
+                        return true;
                     }
                     case "ellipsize":
                         Utils.invoke(v, "setEllipsize", new Class[]{TextUtils.TruncateAt.class}, TextUtils.TruncateAt.valueOf(value));
-                        continue;
+                        return true;
                     case "inputType":
                         Utils.invoke(v, "setInputType", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "textAlignment":
                         Utils.invoke(v, "setTextAlignment", new Class[]{int.class}, Integer.valueOf(value));
-                        continue;
+                        return true;
                     case "adjustViewBounds":
                         Utils.invoke(v, "setAdjustViewBounds", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
                     case "baseLine":
                         Utils.invoke(v, "setBaseline", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "scaleType":
                         Utils.invoke(v, "setScaleType", new Class[]{ImageView.ScaleType.class}, ImageView.ScaleType.valueOf(value));
-                        continue;
+                        return true;
                     case "checked":
                         Utils.invoke(v, "setChecked", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
                     case "textOff": {
                         Utils.invoke(v, "setTextOff", new Class[]{CharSequence.class}, resource.getString(value));
                         boolean b = (boolean) Utils.invoke(v, "isChecked", null);
                         Utils.invoke(v, "setChecked", new Class[]{boolean.class}, b);
-                        continue;
+                        return true;
                     }
                     case "textOn": {
                         Utils.invoke(v, "setTextOn", new Class[]{CharSequence.class}, resource.getString(value));
                         boolean b = (boolean) Utils.invoke(v, "isChecked", null);
                         Utils.invoke(v, "setChecked", new Class[]{boolean.class}, b);
-                        continue;
+                        return true;
                     }
                     case "enabled":
                         if (!Boolean.parseBoolean(value))
                             Utils.invoke(v, "setEnabled", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
                     case "switchMinWidth":
                         Utils.invoke(v, "setSwitchMinWidth", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "switchPadding":
                         Utils.invoke(v, "setSwitchPadding", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "thumbTextPadding":
                         Utils.invoke(v, "setThumbTextPadding", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "clipChildren":
                         Utils.invoke(v, "setClipChildren", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
                     case "calendarViewShown":
                         Utils.invoke(v, "setCalendarViewShown", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
                     case "clipToPadding":
                         Utils.invoke(v, "setClipToPadding", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
                     case "measureAllChildren":
                         Utils.invoke(v, "setMeasureAllChildren", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
                     case "spinnersShown":
                         Utils.invoke(v, "setSpinnersShown", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
                     case "setClipChildren":
                         Utils.invoke(v, "setClipChildren", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
                     case "baselineAlignBottom":
                         Utils.invoke(v, "setBaselineAlignBottom", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
+		default:
+			return false;
+		}
+	}
+
+	private boolean applyAttrGroup4(final View v, String name, final String value) {
+		switch (name) {
                     case "cropToPadding":
                         Utils.invoke(v, "setCropToPadding", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
                     case "baselineAligned":
                         Utils.invoke(v, "setBaselineAligned", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
                     case "baselineAlignedChildIndex":
                         Utils.invoke(v, "setBaselineAlignedChildIndex", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "weightSum":
                         Utils.invoke(v, "setWeightSum", new Class[]{float.class}, Float.parseFloat(value));
-                        continue;
+                        return true;
                     case "indeterminate":
                         Utils.invoke(v, "setIndeterminate", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
                     case "indeterminateDrawable":
                         Utils.invoke(v, "setIndeterminateDrawable", new Class[]{Drawable.class}, resource.getDrawable(value));
-                        continue;
+                        return true;
                     case "indeterminateOnly":
 
 
-                        continue;
+                        return true;
                     case "progressDrawable":
                         Utils.invoke(v, "setProgressDrawable", new Class[]{Drawable.class}, resource.getDrawable(value));
-                        continue;
+                        return true;
                     case "numStars":
                         Utils.invoke(v, "setNumStars", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "rating":
                         Utils.invoke(v, "setRating", new Class[]{float.class}, Float.parseFloat(value));
-                        continue;
+                        return true;
                     case "isIndicator":
                         Utils.invoke(v, "setIsIndicator", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
                     case "stepSize":
                         Utils.invoke(v, "setStepSize", new Class[]{float.class}, Float.parseFloat(value));
-                        continue;
+                        return true;
                     case "progress":
                         Utils.invoke(v, "setProgress", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "min":
                         Utils.invoke(v, "setMin", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "max":
                         Utils.invoke(v, "setMax", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "fillViewport":
                         Utils.invoke(v, "setFillViewport", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
                     case "alignmentMode":
                         Utils.invoke(v, "setAlignmentMode", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "columnCount":
                         Utils.invoke(v, "setColumnCount", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "columnOrderPreserved":
                         Utils.invoke(v, "setColumnOrderPreserved", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
                     case "rowCount":
                         Utils.invoke(v, "setRowCount", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "rowOrderPreserved":
                         Utils.invoke(v, "setRowOrderPreserved", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
                     case "setUseDefaultMargins":
                         Utils.invoke(v, "setFillViewport", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
                     case "measureWithLargestChild":
                         Utils.invoke(v, "setMeasureWithLargestChildEnabled", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
                     case "textStyle": {
                         int style = Integer.parseInt(value);
                         Typeface tf = (Typeface) Utils.invoke(v, "getTypeface", null);
                         Utils.invoke(v, "setTypeface", new Class[]{Typeface.class, int.class}, tf, style);
-                        continue;
+                        return true;
                     }
                     case "textAppearance": {
                         int attrid = resource.getRes(value);
                         Utils.invoke(v, "setTextAppearance", new Class[]{Context.class, int.class}, ctx, attrid);
-                        continue;
+                        return true;
                     }
 
 
+		default:
+			return false;
+		}
+	}
+
+	private boolean applyAttrGroup5(final View v, String name, final String value) {
+		switch (name) {
                     case "alpha":
                         Utils.invoke(v, "setAlpha", new Class[]{float.class}, Float.parseFloat(value));
-                        continue;
+                        return true;
                     case "background":
                         Utils.invoke(v, "setBackgroundDrawable", new Class[]{Drawable.class}, resource.getDrawable(value));
-                        continue;
+                        return true;
                     case "clickable":
                         Utils.invoke(v, "setClickable", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
                     case "contentDescription":
                         Utils.invoke(v, "setContentDescription", new Class[]{CharSequence.class}, value);
-                        continue;
+                        return true;
                     case "drawingCacheQuality":
                         Utils.invoke(v, "setDrawingCacheQuality", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "duplicateParentState":
                         Utils.invoke(v, "setDuplicateParentStateEnabled", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
                     case "fadeScrollbars":
                         Utils.invoke(v, "setScrollbarFadingEnabled", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
                     case "fadingEdge":
                     case "requiresFadingEdge": {
 
@@ -760,174 +807,189 @@ public class ProxyAttributeSet {
                         Utils.invoke(v, "setVerticalFadingEdgeEnabled", new Class[]{boolean.class}, false);
                         switch (Integer.parseInt(value)) {
                             case 0x00000000:
-                                continue;
+                                return true;
                             case 0x00001000:
                                 Utils.invoke(v, "setHorizontalFadingEdgeEnabled", new Class[]{boolean.class}, true);
-                                continue;
+                                return true;
                             case 0x00002000:
                                 Utils.invoke(v, "setVerticalFadingEdgeEnabled", new Class[]{boolean.class}, true);
-                                continue;
+                                return true;
                             case 0x00003000:
                                 Utils.invoke(v, "setHorizontalFadingEdgeEnabled", new Class[]{boolean.class}, true);
                                 Utils.invoke(v, "setVerticalFadingEdgeEnabled", new Class[]{boolean.class}, true);
-                                continue;
+                                return true;
                         }
-                        continue;
+                        return true;
                     }
 
                     case "fadingEdgeLength":
                         Utils.invoke(v, "setFadingEdgeLength", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "filterTouchesWhenObscured":
                         Utils.invoke(v, "setFilterTouchesWhenObscured", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
                     case "fitsSystemWindows":
                         Utils.invoke(v, "setFitsSystemWindows", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
                     case "focusable":
                         Utils.invoke(v, "setFocusable", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
                     case "focusableInTouchMode":
                         Utils.invoke(v, "setFocusableInTouchMode", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
                     case "foreground":
                         Utils.invoke(v, "setForeground", new Class[]{Drawable.class}, resource.getDrawable(value));
-                        continue;
+                        return true;
                     case "foregroundGravity":
                         Utils.invoke(v, "setForegroundGravity", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "hapticFeedbackEnabled":
                         Utils.invoke(v, "setHapticFeedbackEnabled", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
                     case "importantForAccessibility":
                         Utils.invoke(v, "setImportantForAccessibility", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "isScrollContainer":
                         Utils.invoke(v, "setScrollContainer", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
                     case "keepScreenOn":
                         Utils.invoke(v, "setKeepScreenOn", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
                     case "labelFor":
                         Utils.invoke(v, "setLabelFor", new Class[]{int.class}, resource.getId(value));
-                        continue;
+                        return true;
                     case "layerType":
                         Utils.invoke(v, "setLayerType", new Class[]{int.class, Paint.class}, resource.getId(value), null);
-                        continue;
+                        return true;
                     case "layoutDirection":
                         Utils.invoke(v, "setLayoutDirection", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "layout_gravity":
                         Utils.setField(v.getLayoutParams(), "gravity", Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "longClickable":
                         Utils.invoke(v, "setLongClickable", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
+		default:
+			return false;
+		}
+	}
+
+	private boolean applyAttrGroup6(final View v, String name, final String value) {
+		switch (name) {
                     case "nextFocusDown":
                         Utils.invoke(v, "setNextFocusDownId", new Class[]{int.class}, resource.getId(value));
-                        continue;
+                        return true;
                     case "nextFocusForward":
                         Utils.invoke(v, "setNextFocusForwardId", new Class[]{int.class}, resource.getId(value));
-                        continue;
+                        return true;
                     case "nextFocusLeft":
                         Utils.invoke(v, "setNextFocusLeftId", new Class[]{int.class}, resource.getId(value));
-                        continue;
+                        return true;
                     case "nextFocusRight":
                         Utils.invoke(v, "setNextFocusRightId", new Class[]{int.class}, resource.getId(value));
-                        continue;
+                        return true;
                     case "nextFocusUp":
                         Utils.invoke(v, "setNextFocusUpId", new Class[]{int.class}, resource.getId(value));
-                        continue;
+                        return true;
                     case "onClick":
 
-                        continue;
+                        return true;
                     case "overScrollMode":
                         Utils.invoke(v, "setOverScrollMode", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "saveEnabled":
                         Utils.invoke(v, "setSaveEnabled", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
                     case "scrollX":
                         Utils.invoke(v, "setScrollX", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "scrollY":
                         Utils.invoke(v, "setScrollY", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "scrollbarAlwaysDrawHorizontalTrack":
 
-                        continue;
+                        return true;
                     case "scrollbarAlwaysDrawVerticalTrack":
 
-                        continue;
+                        return true;
                     case "scrollbarDefaultDelayBeforeFade":
                         Utils.invoke(v, "setScrollBarDefaultDelayBeforeFade", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "scrollbarFadeDuration":
                         Utils.invoke(v, "setScrollBarFadeDuration", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "scrollbarSize":
                         Utils.invoke(v, "setScrollBarSize", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "scrollbarStyle":
                         Utils.invoke(v, "setScrollBarStyle", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
                     case "scrollbarThumbHorizontal":
                         Utils.invoke(v, "setHorizontalScrollbarThumbDrawable", new Class[]{Drawable.class}, resource.getDrawable(value));
-                        continue;
+                        return true;
                     case "scrollbarThumbVertical":
                         Utils.invoke(v, "setVerticalScrollbarThumbDrawable", new Class[]{Drawable.class}, resource.getDrawable(value));
-                        continue;
+                        return true;
                     case "scrollbarTrackHorizontal":
                         Utils.invoke(v, "setHorizontalScrollbarTrackDrawable", new Class[]{Drawable.class}, resource.getDrawable(value));
-                        continue;
+                        return true;
                     case "scrollbarTrackVertical":
                         Utils.invoke(v, "setVerticalScrollbarTrackDrawable", new Class[]{Drawable.class}, resource.getDrawable(value));
-                        continue;
+                        return true;
                     case "scrollbars":
                         Utils.invoke(v, "setHorizontalScrollBarEnabled", new Class[]{boolean.class}, false);
                         Utils.invoke(v, "setVerticalScrollBarEnabled", new Class[]{boolean.class}, false);
                         switch (Integer.parseInt(value)) {
                             case 0x00000000:
-                                continue;
+                                return true;
                             case 0x00001000:
                                 Utils.invoke(v, "setHorizontalScrollBarEnabled", new Class[]{boolean.class}, true);
-                                continue;
+                                return true;
                             case 0x00002000:
                                 Utils.invoke(v, "setVerticalScrollBarEnabled", new Class[]{boolean.class}, true);
-                                continue;
+                                return true;
                             case 0x00003000:
                                 Utils.invoke(v, "setHorizontalScrollBarEnabled", new Class[]{boolean.class}, true);
                                 Utils.invoke(v, "setVerticalScrollBarEnabled", new Class[]{boolean.class}, true);
-                                continue;
+                                return true;
                         }
-                        continue;
+                        return true;
                     case "soundEffectsEnabled":
                         Utils.invoke(v, "setSoundEffectsEnabled", new Class[]{boolean.class}, Boolean.parseBoolean(value));
-                        continue;
+                        return true;
                     case "style":
 
-                        continue;
+                        return true;
                     case "tag":
 
-                        continue;
+                        return true;
                     case "textDirection":
                         Utils.invoke(v, "setTextDirection", new Class[]{int.class}, Integer.parseInt(value));
-                        continue;
+                        return true;
 
+		default:
+			return false;
+		}
+	}
+
+	private boolean applyAttrGroup7(final View v, String name, final String value) {
+		switch (name) {
                     case "transformPivotX":
                         Utils.invoke(v, "setPivotX", new Class[]{float.class}, Float.parseFloat(value));
-                        continue;
+                        return true;
                     case "transformPivotY":
                         Utils.invoke(v, "setPivotY", new Class[]{float.class}, Float.parseFloat(value));
-                        continue;
+                        return true;
                     case "verticalScrollbarPosition":
                         Utils.invoke(v, "setVerticalScrollbarPosition", new Class[]{int.class}, Integer.parseInt(value));
 
 
-                }
-        }
+		default:
+			return false;
+		}
+	}
 
-    }
 
     private String parseRowAttributeValue(@NonNull String name, String value) {
 

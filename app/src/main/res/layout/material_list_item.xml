@@ -15,6 +15,6 @@
         android:padding="12dp"
         android:textColor="@color/textColor"
         android:textSize="16sp"
-        android:text="Sample Item" />
+        android:text="@string/hc_0b0daa56e4" />
 
 </com.google.android.material.card.MaterialCardView>

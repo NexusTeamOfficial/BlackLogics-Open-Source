@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mf_title_manager">ફોન્ટ મેનેજર</string>
+    <string name="mf_tab_project">આ પ્રોજેક્ટ</string>
+    <string name="mf_tab_collection">મારું કલેક્શન</string>
+    <string name="mf_title_add">ફોન્ટ ઉમેરો</string>
+    <string name="mf_title_edit">ફોન્ટ સંપાદિત કરો</string>
+    <string name="mf_title_edit_name">ફોન્ટનું નામ સંપાદિત કરો</string>
+    <string name="mf_hint_name">ફોન્ટનું નામ</string>
+    <string name="mf_add_to_collection">કલેક્શનમાં ઉમેરો</string>
+    <string name="mf_preview_sample">ઝડપી ભૂરો શિયાળ આળસુ કૂતરા પર કૂદકો મારે છે</string>
+    <string name="mf_empty_project_title">હજુ કોઈ ફોન્ટ્સ નથી</string>
+    <string name="mf_empty_project_msg">આ પ્રોજેક્ટમાં .ttf અથવા .otf ફોન્ટ ઉમેરો</string>
+    <string name="mf_empty_collection_title">કલેક્શન ખાલી છે</string>
+    <string name="mf_empty_collection_msg">તમે કલેક્શનમાં સાચવેલા ફોન્ટ્સ અહીં દેખાશે</string>
+    <string name="mf_empty_search_title">કોઈ મેચ નથી</string>
+    <string name="mf_empty_search_msg">અલગ નામ અજમાવો</string>
+    <string name="mf_import">આયાત કરો</string>
+    <string name="mf_import_count">આયાત કરો (%d)</string>
+    <string name="mf_change_name">નામ બદલો</string>
+    <string name="mf_same_naming">બધા પર સમાન નામકરણ લાગુ કરો</string>
+    <string name="mf_search_hint">ફોન્ટ્સ શોધો</string>
+    <string name="mf_selected_count">%d પસંદ કરેલ છે</string>
+    <string name="mf_add_fab">ઉમેરો</string>
+</resources>

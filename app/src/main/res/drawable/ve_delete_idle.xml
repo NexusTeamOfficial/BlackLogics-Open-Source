@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <inset
+            android:insetBottom="3dp"
+            android:insetLeft="3dp"
+            android:insetRight="3dp"
+            android:insetTop="3dp">
+            <shape android:shape="oval">
+                <solid android:color="?attr/colorErrorContainer" />
+            </shape>
+        </inset>
+    </item>
+    <item>
+        <inset
+            android:drawable="@drawable/ic_ve_delete_on_container"
+            android:insetBottom="13dp"
+            android:insetLeft="13dp"
+            android:insetRight="13dp"
+            android:insetTop="13dp" />
+    </item>
+</layer-list>

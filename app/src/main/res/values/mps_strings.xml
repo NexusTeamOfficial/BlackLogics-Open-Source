@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mps_seed_title">Seed colour</string>
+    <string name="mps_seed_hint">#RRGGBB</string>
+    <string name="mps_seed_gen">Generate</string>
+    <string name="mps_seed_random">Random</string>
+    <string name="mps_seed_reset">Reset theme</string>
+    <string name="mps_varieties">Material varieties</string>
+    <string name="mps_varieties_hint">Tap to apply</string>
+    <string name="mps_cd_seed">Seed colour</string>
+    <string name="mps_copied">Hex copied</string>
+    <string name="mps_seed_bad">Enter a valid hex colour</string>
+    <string name="mps_seed_done">Theme generated</string>
+    <string name="mps_reset_done">Theme reset</string>
+    <string name="mps_cd_back">Back</string>
+</resources>

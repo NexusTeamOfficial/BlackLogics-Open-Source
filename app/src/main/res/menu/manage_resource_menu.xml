@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <group android:id="@+id/mr_group_normal">
+        <item
+            android:id="@+id/mr_action_search"
+            android:icon="@drawable/ic_mj_search"
+            android:title="@string/mr_search"
+            app:showAsAction="always" />
+        <item
+            android:id="@+id/mr_action_import"
+            android:icon="@drawable/ic_mj_import"
+            android:title="@string/mr_import"
+            app:showAsAction="ifRoom" />
+        <item
+            android:id="@+id/mr_action_sort"
+            android:title="@string/mr_sort_by"
+            app:showAsAction="never">
+            <menu>
+                <group android:checkableBehavior="single">
+                    <item android:id="@+id/mr_sort_name" android:title="@string/mr_sort_name" />
+                    <item android:id="@+id/mr_sort_date" android:title="@string/mr_sort_date" />
+                    <item android:id="@+id/mr_sort_size" android:title="@string/mr_sort_size" />
+                    <item android:id="@+id/mr_sort_type" android:title="@string/mr_sort_type" />
+                </group>
+                <item
+                    android:id="@+id/mr_sort_desc"
+                    android:checkable="true"
+                    android:title="@string/mr_sort_desc" />
+            </menu>
+        </item>
+        <item
+            android:id="@+id/mr_action_folders_first"
+            android:checkable="true"
+            android:title="@string/mr_folders_first"
+            app:showAsAction="never" />
+        <item
+            android:id="@+id/mr_action_search_all"
+            android:checkable="true"
+            android:title="@string/mr_search_subfolders"
+            app:showAsAction="never" />
+        <item
+            android:id="@+id/mr_action_refresh"
+            android:title="@string/mr_refresh"
+            app:showAsAction="never" />
+    </group>
+
+    <group
+        android:id="@+id/mr_group_selection"
+        android:visible="false">
+        <item
+            android:id="@+id/mr_action_select_all"
+            android:icon="@drawable/ic_mj_select_all"
+            android:title="@string/mr_select_all"
+            app:showAsAction="ifRoom" />
+        <item
+            android:id="@+id/mr_action_move_sel"
+            android:icon="@drawable/ic_mj_move"
+            android:title="@string/mr_move"
+            app:showAsAction="ifRoom" />
+        <item
+            android:id="@+id/mr_action_delete_sel"
+            android:icon="@drawable/ic_mj_delete"
+            android:title="@string/mr_delete"
+            app:showAsAction="ifRoom" />
+    </group>
+</menu>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 colour roles (fallbacks; real values come from theme) -->
+    <color name="m3_seed">#6750A4</color>
+    <color name="m3_primary">#6750A4</color>
+    <color name="m3_on_primary">#FFFFFF</color>
+    <color name="m3_primary_container">#EADDFF</color>
+    <color name="m3_on_primary_container">#21005D</color>
+    <color name="m3_surface">#FFFBFE</color>
+    <color name="m3_on_surface">#1C1B1F</color>
+    <color name="m3_surface_variant">#E7E0EC</color>
+    <color name="m3_on_surface_variant">#49454F</color>
+    <color name="m3_outline">#79747E</color>
+    <color name="m3_error">#B3261E</color>
+    <color name="m3_selection_fill">#3D6750A4</color>
+
+    <!-- Night variants -->
+    <color name="m3_surface_night">#1C1B1F</color>
+    <color name="m3_on_surface_night">#E6E1E5</color>
+    <color name="m3_surface_variant_night">#49454F</color>
+    <color name="m3_on_surface_variant_night">#CAC4D0</color>
+    <color name="m3_outline_night">#938F99</color>
+
+    <!-- Shape tokens (dp) -->
+    <dimen name="m3_shape_extra_small">4dp</dimen>
+    <dimen name="m3_shape_small">8dp</dimen>
+    <dimen name="m3_shape_medium">12dp</dimen>
+    <dimen name="m3_shape_large">16dp</dimen>
+    <dimen name="m3_shape_extra_large">28dp</dimen>
+
+    <!-- Type scale (sp) -->
+    <dimen name="m3_type_label_small">11sp</dimen>
+    <dimen name="m3_type_label_medium">12sp</dimen>
+    <dimen name="m3_type_label_large">14sp</dimen>
+    <dimen name="m3_type_body_small">12sp</dimen>
+    <dimen name="m3_type_body_medium">14sp</dimen>
+    <dimen name="m3_type_body_large">16sp</dimen>
+    <dimen name="m3_type_title_small">14sp</dimen>
+    <dimen name="m3_type_title_medium">16sp</dimen>
+    <dimen name="m3_type_title_large">22sp</dimen>
+</resources>

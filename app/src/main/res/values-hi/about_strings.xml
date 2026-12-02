@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings for the Material 3 About screen. -->
+<resources>
+    <string name="about_title">BlackLogics के बारे में</string>
+    <string name="about_tab_team">टीम सदस्य</string>
+    <string name="about_tab_changelog">चेंजलॉग</string>
+    <string name="about_tab_major">मुख्य बदलाव</string>
+
+    <string name="about_join_discord">हमारे Discord से जुड़ें</string>
+    <string name="about_refresh">रीफ़्रेश करें</string>
+    <string name="about_copy_invite">Discord आमंत्रण कॉपी करें</string>
+    <string name="about_updated_on">%1$s को अपडेट किया गया</string>
+
+    <string name="about_loading_title">डेटा लाया जा रहा है</string>
+    <string name="about_loading_desc">चिंता न करें, इसमें एक सेकंड से ज़्यादा नहीं लगेगा…</string>
+    <string name="about_retry">फिर कोशिश करें</string>
+    <string name="about_error_fetch">टीम डेटा लोड नहीं हो सका। अपना कनेक्शन जाँचें और फिर कोशिश करें।</string>
+    <string name="about_error_parse">टीम डेटा पढ़ा नहीं जा सका। कृपया बाद में फिर कोशिश करें।</string>
+    <string name="about_offline">सहेजा गया डेटा दिखाया जा रहा है — सर्वर से संपर्क नहीं हो सका</string>
+
+    <string name="about_empty_team_title">अभी कोई टीम सदस्य नहीं</string>
+    <string name="about_empty_team_msg">प्रकाशित होने पर टीम की जानकारी यहाँ दिखेगी।</string>
+    <string name="about_empty_changelog_title">इस फ़िल्टर में कुछ नहीं</string>
+    <string name="about_empty_changelog_msg">कोई दूसरा फ़िल्टर आज़माएँ या नया डेटा लाएँ।</string>
+
+    <string name="about_filter_all">सभी</string>
+    <string name="about_filter_official">आधिकारिक</string>
+    <string name="about_filter_beta">बीटा</string>
+    <string name="about_variant_beta">बीटा</string>
+    <string name="about_variant_official">आधिकारिक</string>
+
+    <string name="about_major_changes">BlackLogics में हुए मुख्य बदलाव यहाँ दिखेंगे।</string>
+    <string name="about_cd_toggle_details">विवरण दिखाएँ या छिपाएँ</string>
+    <string name="about_discord_unavailable">Discord आमंत्रण लिंक अभी उपलब्ध नहीं है</string>
+    <string name="about_invite_copied">Discord आमंत्रण क्लिपबोर्ड पर कॉपी हो गया</string>
+    <string name="about_invite_missing">कॉपी करने के लिए अभी कोई आमंत्रण लिंक नहीं</string>
+</resources>

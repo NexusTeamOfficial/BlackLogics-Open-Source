@@ -69,7 +69,7 @@ public class AddSoundActivity extends BaseDialogActivity implements View.OnClick
         String strA;
         super.onCreate(bundle);
         a(kq.a().a(this, R.string.design_manager_sound_title_add_sound));
-        setContentView(R.layout.manage_sound_add);
+        setContentView(R.layout.manage_sound_add_m3);
         b(kq.a().a(this, R.string.common_word_save));
         c(kq.a().a(this, R.string.common_word_cancel));
         Intent intent = getIntent();
@@ -155,7 +155,7 @@ public class AddSoundActivity extends BaseDialogActivity implements View.OnClick
         }
         this.p.start();
         g();
-        this.o.setImageResource(R.drawable.ic_pause_circle_outline_black_36dp);
+        this.o.setImageResource(R.drawable.ic_sn_pause);
     }
 
     private void d() {
@@ -164,7 +164,7 @@ public class AddSoundActivity extends BaseDialogActivity implements View.OnClick
         }
         this.q.cancel();
         this.p.pause();
-        this.o.setImageResource(R.drawable.ic_play_circle_outline_black_36dp);
+        this.o.setImageResource(R.drawable.ic_sn_play);
     }
 
     @Override
@@ -315,7 +315,7 @@ public class AddSoundActivity extends BaseDialogActivity implements View.OnClick
                     if (strA == null) {
                         return;
                     }
-                    AddSoundActivity.this.o.setImageResource(R.drawable.ic_pause_circle_outline_black_36dp);
+                    AddSoundActivity.this.o.setImageResource(R.drawable.ic_sn_pause);
                     AddSoundActivity.this.o.setEnabled(true);
                     AddSoundActivity.this.s.setMax(mediaPlayer.getDuration() / 100);
                     AddSoundActivity.this.s.setProgress(0);
@@ -330,7 +330,7 @@ public class AddSoundActivity extends BaseDialogActivity implements View.OnClick
                 @Override
                 public void onCompletion(MediaPlayer mediaPlayer) {
                     AddSoundActivity.this.q.cancel();
-                    AddSoundActivity.this.o.setImageResource(R.drawable.ic_play_circle_outline_black_36dp);
+                    AddSoundActivity.this.o.setImageResource(R.drawable.ic_sn_play);
                     AddSoundActivity.this.s.setProgress(0);
                     AddSoundActivity.this.l.setText("0 : 00");
                 }

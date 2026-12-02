@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cl_cd_back">Back</string>
+    <string name="cl_search_hint">Search log</string>
+    <string name="cl_cd_prev_match">Previous match</string>
+    <string name="cl_cd_next_match">Next match</string>
+    <string name="cl_cd_next_error">Jump to next error</string>
+
+    <string name="cl_chip_all">All</string>
+    <string name="cl_chip_errors">Errors (%1$d)</string>
+    <string name="cl_chip_warnings">Warnings (%1$d)</string>
+    <string name="cl_next_error">Next error</string>
+    <string name="cl_error_position">Error %1$d/%2$d</string>
+
+    <plurals name="cl_errors">
+        <item quantity="one">%1$d error</item>
+        <item quantity="other">%1$d errors</item>
+    </plurals>
+    <plurals name="cl_warnings">
+        <item quantity="one">%1$d warning</item>
+        <item quantity="other">%1$d warnings</item>
+    </plurals>
+    <plurals name="cl_lines">
+        <item quantity="one">%1$d line</item>
+        <item quantity="other">%1$d lines</item>
+    </plurals>
+
+    <string name="cl_search">Search</string>
+    <string name="cl_clear">Clear log</string>
+    <string name="cl_copy">Copy log</string>
+    <string name="cl_copy_errors">Copy errors only</string>
+    <string name="cl_share">Share</string>
+    <string name="cl_save">Save to file</string>
+    <string name="cl_jump_top">Jump to top</string>
+    <string name="cl_jump_bottom">Jump to bottom</string>
+    <string name="cl_display">Display settings</string>
+
+    <string name="cl_display_title">Display</string>
+    <string name="cl_wrap_text">Wrap text</string>
+    <string name="cl_monospaced">Monospaced font</string>
+    <string name="cl_text_size">Text size: %1$d sp</string>
+    <string name="cl_reset">Reset</string>
+
+    <string name="cl_empty_title">No compile log</string>
+    <string name="cl_empty_msg">Build errors and warnings will show up here.</string>
+
+    <string name="cl_count_none">No results</string>
+    <string name="cl_count_pos">%1$d/%2$d</string>
+
+    <string name="cl_clear_title">Clear compile log?</string>
+    <string name="cl_clear_msg">The saved log for this project will be deleted.</string>
+    <string name="cl_cancel">Cancel</string>
+    <string name="cl_clear_confirm">Clear</string>
+
+    <string name="cl_copied">Copied</string>
+    <string name="cl_nothing_to_copy">Nothing to copy</string>
+    <string name="cl_no_errors">No errors found in this log</string>
+    <string name="cl_saved">Saved: %1$s</string>
+    <string name="cl_save_failed">Save failed: %1$s</string>
+    <string name="cl_share_title">Share log</string>
+</resources>

@@ -20,7 +20,6 @@ import android.view.*;
 import android.view.View;
 import android.view.View.*;
 import android.view.animation.*;
-import android.webkit.*;
 import android.widget.*;
 import android.widget.AdapterView;
 import android.widget.ArrayAdapter;
@@ -29,6 +28,7 @@ import android.widget.Button;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.ListView;
+import androidx.activity.EdgeToEdge;
 import androidx.annotation.*;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.constraintlayout.solver.*;
@@ -38,7 +38,6 @@ import androidx.core.app.ActivityCompat;
 import androidx.core.content.ContextCompat;
 import androidx.core.splashscreen.*;
 import androidx.customview.*;
-import androidx.draganddrop.*;
 import androidx.dynamicanimation.*;
 import androidx.fragment.app.DialogFragment;
 import androidx.fragment.app.Fragment;
@@ -47,12 +46,15 @@ import androidx.multidex.*;
 import com.airbnb.viewmodeladapter.*;
 import com.bumptech.glide.*;
 import com.bumptech.glide.gifdecoder.*;
+import com.developer.filepicker.*;
 import com.example.myapp.*;
 import com.github.angads25.filepicker.*;
 import com.google.android.flexbox.*;
 import com.google.android.gms.ads.MobileAds;
+import com.google.android.gms.auth.api.*;
 import com.google.android.material.*;
 import com.google.android.material.floatingactionbutton.FloatingActionButton;
+import com.google.firebase.auth.*;
 import com.google.gson.*;
 import com.google.gson.Gson;
 import com.googlecode.d2j.*;
@@ -74,6 +76,7 @@ import java.util.regex.*;
 import org.antlr.v4.runtime.*;
 import org.benf.cfr.reader.*;
 import org.json.*;
+import q.rorbin.badgeview.*;
 import com.google.gson.reflect.TypeToken;
 
 public class ManagerActivity extends AppCompatActivity {
@@ -107,16 +110,17 @@ public class ManagerActivity extends AppCompatActivity {
 	@Override
 	protected void onCreate(Bundle _savedInstanceState) {
 		super.onCreate(_savedInstanceState);
+		EdgeToEdge.enable(this);
 		setContentView(R.layout.manager);
 		initialize(_savedInstanceState);
 		
+		// It is causing a noticeable decrease in performance! We recommend you do this in the Application instead here if you know how.
 		MobileAds.initialize(this);
 		
 		
 		if (ContextCompat.checkSelfPermission(this, Manifest.permission.READ_EXTERNAL_STORAGE) == PackageManager.PERMISSION_DENIED
 		|| ContextCompat.checkSelfPermission(this, Manifest.permission.WRITE_EXTERNAL_STORAGE) == PackageManager.PERMISSION_DENIED) {
-			ActivityCompat.requestPermissions(this, new String[] {Manifest.permission.READ_EXTERNAL_STORAGE, Manifest.permission.WRITE_EXTERNAL_STORAGE}, 1000);
-		} else {
+			ActivityCompat.requestPermissions(this, new String[] {Manifest.permission.READ_EXTERNAL_STORAGE, Manifest.permission.WRITE_EXTERNAL_STORAGE}, 1000);} else {
 			initializeLogic();
 		}
 	}
@@ -184,11 +188,7 @@ public class ManagerActivity extends AppCompatActivity {
 						map.put("type", type.getText().toString());
 						map.put("id", id.getText().toString());
 						map.put("color", bcolor.getText().toString());
-						if (edit_pos == -1) {
-							blocks.add(map);
-						} else {
-							blocks.set((int)(edit_pos), map);
-						}
+						if (edit_pos == -1) blocks.add(map); else blocks.set((int)(edit_pos), map);
 						edit_pos = -1;
 						listmap.get((int)pos).put("blocks", new Gson().toJson(blocks));
 						FileUtil.writeFile(save_path, new Gson().toJson(listmap));
@@ -334,11 +334,7 @@ public class ManagerActivity extends AppCompatActivity {
 		imageview1.setOnClickListener(new View.OnClickListener() {
 			@Override
 			public void onClick(View _view) {
-				if (edit) {
-					imageview1.setImageResource(R.drawable.edit);
-				} else {
-					imageview1.setImageResource(R.drawable.ic_done_all_white);
-				}
+				if (edit) imageview1.setImageResource(R.drawable.edit); else imageview1.setImageResource(R.drawable.ic_done_all_white);
 				edit = !edit;
 				if (listview1.getVisibility() == View.VISIBLE) {
 					double s1 = scroll1;
@@ -492,9 +488,7 @@ public class ManagerActivity extends AppCompatActivity {
 	public void _refresh() {
 		if (listview1.getVisibility() == View.VISIBLE) {
 			listmap.clear();
-			if (!FileUtil.readFile(save_path).equals("")) {
-				listmap = new Gson().fromJson(FileUtil.readFile(save_path), new TypeToken<ArrayList<HashMap<String, Object>>>(){}.getType());
-			}
+			if (!FileUtil.readFile(save_path).equals("")) listmap = new Gson().fromJson(FileUtil.readFile(save_path), new TypeToken<ArrayList<HashMap<String, Object>>>(){}.getType());
 			double s = scroll1;
 			listview1.setAdapter(new Listview1Adapter(listmap));
 			listview1.setSelection((int)s);
@@ -1527,8 +1521,8 @@ iniColor = "";
 			final TextView name = _view.findViewById(R.id.name);
 			final TextView textview1 = _view.findViewById(R.id.textview1);
 			
-			name.setText(_data.get((int)_position).get("name").toString());
-			textview1.setText(_data.get((int)_position).get("color").toString());
+			name.setText(_data.get((int) _position).get("name").toString());
+			textview1.setText(_data.get((int) _position).get("color").toString());
 			edit_p.setOnClickListener(new View.OnClickListener() {
 				@Override
 				public void onClick(View _view) {
@@ -1723,8 +1717,7 @@ iniColor = "";
 		ArrayList<Double> _result = new ArrayList<Double>();
 		SparseBooleanArray _arr = _list.getCheckedItemPositions();
 		for (int _iIdx = 0; _iIdx < _arr.size(); _iIdx++) {
-			if (_arr.valueAt(_iIdx))
-			_result.add((double)_arr.keyAt(_iIdx));
+			if (_arr.valueAt(_iIdx)) _result.add((double)_arr.keyAt(_iIdx));
 		}
 		return _result;
 	}

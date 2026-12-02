@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mv_delete">Delete</string>
+    <string name="mv_add">Add</string>
+    <string name="mv_add_view">+ Add view</string>
+    <string name="mv_add_custom_view">+ Add custom view</string>
+    <string name="mv_cd_add">Add view</string>
+    <string name="mv_cd_add_view">Add view</string>
+    <string name="mv_cd_delete">Delete</string>
+    <string name="mv_cd_settings">View settings</string>
+    <string name="mv_cd_previous">Previous preset</string>
+    <string name="mv_cd_next">Next preset</string>
+    <string name="mv_cd_preset_preview">Preset preview</string>
+    <string name="mv_cd_thumbnail">Screen thumbnail</string>
+</resources>

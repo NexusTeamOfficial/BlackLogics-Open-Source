@@ -55,7 +55,7 @@ public class ManageSoundCollectionFragment extends BaseFragment implements View.
     @Override
     @Nullable
     public View onCreateView(@NonNull LayoutInflater layoutInflater, @Nullable ViewGroup viewGroup, @Nullable Bundle bundle) {
-        ViewGroup viewGroup2 = (ViewGroup) layoutInflater.inflate(R.layout.fr_manage_sound_list, viewGroup, false);
+        ViewGroup viewGroup2 = (ViewGroup) layoutInflater.inflate(R.layout.fr_manage_sound_list_m3, viewGroup, false);
         this.f1314a = (RecyclerView) viewGroup2.findViewById(R.id.sound_list);
         this.f1314a.setLayoutManager(new LinearLayoutManager(getActivity(), 1, false));
         this.f = new a();
@@ -307,7 +307,7 @@ public class ManageSoundCollectionFragment extends BaseFragment implements View.
 
         @Override
         public C0060a onCreateViewHolder(ViewGroup viewGroup, int i) {
-            return new C0060a(LayoutInflater.from(viewGroup.getContext()).inflate(R.layout.manage_sound_list_item, viewGroup, false));
+            return new C0060a(LayoutInflater.from(viewGroup.getContext()).inflate(R.layout.manage_sound_list_item_m3, viewGroup, false));
         }
 
         @Override
@@ -323,11 +323,16 @@ public class ManageSoundCollectionFragment extends BaseFragment implements View.
             c0060a.e.setText(String.format("%d:%02d", Integer.valueOf(i2 / 60), Integer.valueOf(i2 % 60)));
             c0060a.g.setText(String.format("%d:%02d", Integer.valueOf(i3 / 60), Integer.valueOf(i3 % 60)));
             c0060a.f1321a.setChecked(((ProjectResourceBean) ManageSoundCollectionFragment.this.e.get(i)).isSelected);
+            ((com.google.android.material.card.MaterialCardView) c0060a.itemView).setCardBackgroundColor(
+                    com.google.android.material.color.MaterialColors.getColor(c0060a.itemView,
+                            ((ProjectResourceBean) ManageSoundCollectionFragment.this.e.get(i)).isSelected
+                                    ? com.google.android.material.R.attr.colorSecondaryContainer
+                                    : com.google.android.material.R.attr.colorSurfaceContainerHigh));
             c0060a.c.setText(((ProjectResourceBean) ManageSoundCollectionFragment.this.e.get(i)).resName);
             if (ManageSoundCollectionFragment.this.r == i && ManageSoundCollectionFragment.this.k != null && ManageSoundCollectionFragment.this.k.isPlaying()) {
-                c0060a.d.setImageResource(R.drawable.ic_pause_blue_circle_48dp);
+                c0060a.d.setImageResource(R.drawable.ic_sn_pause);
             } else {
-                c0060a.d.setImageResource(R.drawable.circled_play_96_blue);
+                c0060a.d.setImageResource(R.drawable.ic_sn_play);
             }
             c0060a.f.setMax(((ProjectResourceBean) ManageSoundCollectionFragment.this.e.get(i)).totalSoundDuration / 100);
             c0060a.f.setProgress(((ProjectResourceBean) ManageSoundCollectionFragment.this.e.get(i)).curSoundPosition / 100);
@@ -394,11 +399,9 @@ public class ManageSoundCollectionFragment extends BaseFragment implements View.
                 });
                 } else {
                     imageView.setImageResource(R.drawable.default_album_art_200dp);
-                    imageView.setBackgroundResource(R.drawable.bg_outline_album);
                 }
             } catch (IllegalArgumentException unused) {
                 imageView.setImageResource(R.drawable.default_album_art_200dp);
-                imageView.setBackgroundResource(R.drawable.bg_outline_album);
             }
             try { mediaMetadataRetriever.release(); } catch (Exception ignored) {}
         }

@@ -1,0 +1,2880 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resources>
+    <string
+        name="app_name">BlackLogics</string>
+    <string
+        name="import_icon_title">આઇકન ઇમ્પોર્ટ કરો</string>
+    <string
+        name="select">પસંદ કરો</string>
+    <string
+        name="cancel">રદ કરો</string>
+    <string
+        name="black">કાળો</string>
+    <string
+        name="grey">ગ્રે</string>
+    <string
+        name="white">સફેદ</string>
+    <string
+        name="icon_name_hint">આઇકન નામ</string>
+    <string
+        name="icon_name_required">આઇકનનું નામ જરૂરી છે</string>
+    <string
+        name="select_icon">કૃપા કરીને આઇકન પસંદ કરો</string>
+    <string
+        name="run_button_text">RUN</string>
+    <string
+        name="common_word_run">રન કરો</string>
+    <string
+        name="common_word_save">સેવ કરો</string>
+    <string
+        name="version_name">v1.0.0.1 - (112)</string>
+    <string
+        name="resource">રિસોર્સ</string>
+    <string
+        name="resource_manager">રિસોર્સ મેનેજર</string>
+    <string
+        name="debug">ડિબગ</string>
+    <string
+        name="component_tree">કમ્પોનન્ટ ટ્રી</string>
+    <string
+        name="raw_xml">રો XML</string>
+    <string
+        name="about">વિશે</string>
+    <string
+        name="ok">બરાબર</string>
+    <string
+        name="run">રન કરો</string>
+    <string
+        name="mode">મોડ</string>
+    <string
+        name="design_surface">ડિઝાઇન સરફેસ</string>
+    <string
+        name="view">વ્યુ</string>
+    <string
+        name="design">ડિઝાઇન</string>
+    <string
+        name="blueprint">બ્લુપ્રિન્ટ</string>
+    <string
+        name="sidebar_item_title">આઇટમ 1</string>
+    <string
+        name="block_manager_title">બ્લોક મેનેજર</string>
+    <string
+        name="block_manager_sub_title">લોજિક એડિટરમાં તમારો પોતાનો બ્લોક મેનેજ કરો.</string>
+    <string
+        name="back_button_description">પાછળ</string>
+    <string
+        name="undo_button_description">અનડૂ કરો</string>
+    <string
+        name="redo_button_description">રીડૂ</string>
+    <string
+        name="save_button_description">સેવ કરો</string>
+    <string
+        name="more_options_description">વધુ વિકલ્પો</string>
+    <string
+        name="project_detail_description">પ્રોજેક્ટ વિગતો</string>
+    <string
+        name="design_drawer_menu_resource_encrypt">રિસોર્સ એન્ક્રિપ્ટ મેનેજર</string>
+    <string
+        name="design_drawer_menu_resource_encrypt_subtitle">વધારાના સુરક્ષા માટે એપ રિસોર્સિસ એન્ક્રિપ્ટ કરો</string>
+    <string
+        name="design_drawer_menu_dex_encrypt">Dex પ્રોટેક્શન (AiJiaMi Enterprise)</string>
+    <string
+        name="design_drawer_menu_dex_encrypt_subtitle">એન્ટરપ્રાઇઝ-ગ્રેડ DEX એન્ક્રિપ્શન અને એન્ટી-ટેમ્પર પ્રોટેક્શન</string>
+    <string
+        name="title_vibrator_description">વાઇબ્રેટર કમ્પોનન્ટ પસંદ કરો</string>
+    <string
+        name="title_filter">ફિલ્ટર</string>
+    <string
+        name="title_regex">રેજેક્સ</string>
+    <string
+        name="title_show_time">સમય બતાવો</string>
+    <string
+        name="title_show_tag">TAG બતાવો</string>
+    <string
+        name="title_wrap_log">લોગ રેપ કરો</string>
+    <string
+        name="title_log_copied">લોગ કોપી થઈ ગયો</string>
+    <string
+        name="design_drawer_menu_logcat">Logcat વ્યૂઅર</string>
+    <string
+        name="design_drawer_menu_logcat_subtitle">એપના લોગ રિયલ-ટાઇમમાં જુઓ</string>
+    <string
+        name="ver_control_title">વર્ઝન કંટ્રોલ</string>
+    <string
+        name="restore_project_title">પ્રોજેક્ટ્સ રિસ્ટોર કરો</string>
+    <string
+        name="splash_tag">કલ્પના કરો, બનાવો, શેર કરો</string>
+    <string
+        name="pray_god">Shree Ganeshay Namaha</string>
+    <string
+        name="default_event_name">onCreate</string>
+    <string
+        name="default_event_desc">એક્ટિવિટી બનતી વખતે</string>
+    <string
+        name="about_app_title">એન્વાયર્નમેન્ટ મૂલ્યાંકન</string>
+    <string
+        name="application_environment_desc">તમારું વર્તમાન એન્વાયર્નમેન્ટ મૂલ્યાંકન તપાસો</string>
+    <string
+        name="app_dark_mode_title">ડાર્ક લાઇટ </string>
+    <string
+        name="app_property_title">ગુણધર્મો</string>
+    <string
+        name="block_spec_title">બ્લોક સ્પેક</string>
+    <string
+        name="app_code_title">કોડ</string>
+    <string
+        name="block_preview_title">બ્લોક પ્રિવ્યૂ</string>
+    <string
+        name="common_word_type">પ્રકાર</string>
+    <string
+        name="common_word_type_name">ટાઇપ નામ</string>
+    <string
+        name="app_color_title">રંગ</string>
+    <string
+        name="block_spec2_title">Spec2</string>
+    <string
+        name="select_text_size">ફોન્ટ સાઇઝ પસંદ કરો</string>
+    <string
+        name="app_check_update_title">અપડેટ તપાસો</string>
+    <string
+        name="app_reset_settings">સેટિંગ્સ રીસેટ કરો</string>
+    <string
+        name="developer_name">NexusTeam</string>
+    <string
+        name="app_docs_title">Docs</string>
+    <string
+        name="common_word_unavailable">ઉપલબ્ધ નથી...</string>
+    <string
+        name="app_suggest_idea_title">વિચારો સૂચવો</string>
+    <string
+        name="developer_telegram_url">https://t.me/blacklogics_official</string>
+    <string
+        name="open_source_licenses_title">ઓપન સોર્સ લાઇસન્સ</string>
+    <string
+        name="app_system_information_title">સિસ્ટમ માહિતી</string>
+    <string
+        name="common_word_create">બનાવો</string>
+    <string
+        name="app_export_path_desc">એક્સપોર્ટ પાથ: blacklogics/keystore/release.jks</string>
+    <string
+        name="export_project_source_code_title">સોર્સ કોડ એક્સપોર્ટ કરો</string>
+    <string
+        name="share_exported_source_code_title">સોર્સ કોડ ઝિપ ફાઇલ મોકલો</string>
+    <string
+        name="app_local_path_title">લોકલ પાથ</string>
+    <string
+        name="app_editor_toolbar_title">ટૂલબાર</string>
+    <string
+        name="app_reset_all_settings">બધી સેટિંગ્સ રીસેટ કરો</string>
+    <string
+        name="app_reset_all_settings_and_data">બધી સેટિંગ્સ અને ડેટા રીસેટ કરો</string>
+    <string
+        name="common_reset_word">રિસેટ કરો</string>
+    <string
+        name="common_word_yes">હા</string>
+    <string
+        name="app_create_new_project_title">નવો પ્રોજેક્ટ</string>
+    <string
+        name="word_type_to_change_icon">આઇકન બદલવા ટેપ કરો</string>
+    <string
+        name="project_default_name_hint_text">એપ્લિકેશનનું નામ દાખલ કરો</string>
+    <string
+        name="word_color_accent">colorAccent</string>
+    <string
+        name="word_color_primary">colorPrimary</string>
+    <string
+        name="word_color_primary_dark">colorPrimaryDark</string>
+    <string
+        name="word_color_primary_normal">colorPrimaryNormal</string>
+    <string
+        name="word_color_primary_highlight">colorPrimaryHighlight</string>
+    <string
+        name="project_template_package_name_title">પેકેજ નામ</string>
+    <string
+        name="project_template_package_name_hint">com.my.newproject</string>
+    <string
+        name="project_name_title">NewProject</string>
+    <string
+        name="create_app_word">એપ બનાવો</string>
+    <string
+        name="app_advance_settings_word">એડવાન્સ્ડ સેટિંગ્સ</string>
+    <string
+        name="common_word_convert">કન્વર્ટ કરો</string>
+    <string
+        name="add_component_word">કમ્પોનન્ટ ઉમેરો</string>
+    <string
+        name="component_documentation_word">ડોક્યુમેન્ટેશન</string>
+    <string
+        name="example_component_hint_text">ફીલ્ડ નામ દાખલ કરો (દા.ત., myIntent)</string>
+    <string
+        name="settings_title">સેટિંગ્સ</string>
+    <string
+        name="community_title">કોમ્યુનિટી</string>
+    <string
+        name="legal_title">કાયદાકીય</string>
+    <string
+        name="app_version_footer">વર્ઝન 0.0.5 alpha5 (1459)</string>
+    <!-- Component Icon Content Descriptions -->
+    <string
+        name="component_icon">કમ્પોનન્ટ આઇકન</string>
+    <string
+        name="more_options">વધુ વિકલ્પો</string>
+    <string
+        name="delete">ડિલીટ કરો</string>
+    <!-- Delete Section Text -->
+    <string
+        name="delete_component">કમ્પોનન્ટ ડિલીટ કરો</string>
+    <!-- Component Display Names -->
+    <string
+        name="component_name_default">કમ્પોનન્ટ નામ</string>
+    <string
+        name="field_name_default">field_name</string>
+    <!-- Optional: Additional useful strings for this component -->
+    <string
+        name="component_subtitle">કમ્પોનન્ટ સબટાઇટલ</string>
+    <string
+        name="confirm">કન્ફર્મ</string>
+    <string
+        name="edit">એડિટ</string>
+    <string
+        name="name_hint">નામ દાખલ કરો</string>
+    <string
+        name="error_field_required">આ ફિલ્ડ જરૂરી છે</string>
+    <!-- res/values/strings.xml mein add karo -->
+    <string
+        name="event_on_restart">એક્ટિવિટી ફરી શરૂ થઈ</string>
+    <string
+        name="event_on_save_instance_state">એક્ટિવિટી સ્ટેટ સેવ કરો</string>
+    <string
+        name="event_on_restore_instance_state">એક્ટિવિટી સ્ટેટ રિસ્ટોર કરો</string>
+    <string
+        name="event_on_activity_result">એક્ટિવિટી પરિણામ મળ્યું</string>
+    <string
+        name="event_on_request_permissions_result">પરમિશન પરિણામ મળ્યું</string>
+    <string
+        name="event_on_user_leave_hint">યુઝર એક્ટિવિટી છોડી રહ્યો છે</string>
+    <string
+        name="event_on_trim_memory">સિસ્ટમ મેમરી ટ્રિમ</string>
+    <string
+        name="event_on_low_memory">ઓછી મેમરીની ચેતવણી</string>
+    <string
+        name="event_on_new_intent">નવું ઇન્ટેન્ટ મળ્યું</string>
+    <string
+        name="event_on_configuration_changed">કોન્ફિગરેશન બદલાયું</string>
+    <string
+        name="event_on_post_resume">onResume કૉલ થયા પછી</string>
+    <string
+        name="event_imports">એક્ટિવિટી ઇમ્પોર્ટ્સ</string>
+    <!-- Activity Lifecycle Events -->
+    <string
+        name="root_spec_on_create">onCreate: એક્ટિવિટી બની</string>
+    <string
+        name="root_spec_on_post_resume">onPostResume: એક્ટિવિટી ફરી શરૂ થઈ પૂર્ણ થઈ</string>
+    <string
+        name="root_spec_on_restart">onRestart: એક્ટિવિટી ફરી શરૂ થઈ</string>
+    <string
+        name="root_spec_on_save_instance_state">onSaveInstanceState: સ્ટેટ સેવ થઈ રહ્યું છે</string>
+    <string
+        name="root_spec_on_restore_instance_state">onRestoreInstanceState: સ્ટેટ રિસ્ટોર થઈ રહ્યું છે</string>
+    <string
+        name="root_spec_on_activity_result">onActivityResult: પરિણામ મળ્યું</string>
+    <string
+        name="root_spec_on_request_permissions_result">onRequestPermissionsResult: પરમિશન પરિણામ</string>
+    <string
+        name="root_spec_on_user_leave_hint">onUserLeaveHint: યુઝર એક્ટિવિટી છોડી રહ્યો છે</string>
+    <string
+        name="root_spec_on_trim_memory">onTrimMemory: મેમરી ટ્રિમિંગ</string>
+    <string
+        name="root_spec_on_low_memory">onLowMemory: ઓછી મેમરીની ચેતવણી</string>
+    <string
+        name="root_spec_on_new_intent">onNewIntent: નવું ઇન્ટેન્ટ મળ્યું</string>
+    <string
+        name="root_spec_on_configuration_changed">onConfigurationChanged: કોન્ફિગરેશન બદલાયું</string>
+    <!-- Menu Events -->
+    <string
+        name="root_spec_on_options_item_selected">onOptionsItemSelected: મેનુ આઇટમ પસંદ થઈ</string>
+    <string
+        name="root_spec_on_create_options_menu">onCreateOptionsMenu: ઓપ્શન્સ મેનુ બની રહ્યું છે</string>
+    <!-- Special -->
+    <string
+        name="root_spec_imports">ઇમ્પોર્ટ્સ: ઇમ્પોર્ટ્સ ઉમેરી રહ્યા છે</string>
+    <!-- Component Make Activity - Global -->
+    <string
+        name="component_title_edit_component">કસ્ટમ કમ્પોનન્ટ એડિટ કરો</string>
+    <string
+        name="component_subtitle_edit_component">ગ્લોબલ કસ્ટમ કમ્પોનન્ટ અપડેટ કરો</string>
+    <string
+        name="component_subtitle_add_component">નવું ગ્લોબલ કસ્ટમ કમ્પોનન્ટ ઉમેરો</string>
+    <string
+        name="component_hint_enter_description">વર્ણન</string>
+    <string
+        name="component_hint_enter_icon">આઇકન નામ (દા.ત., widget_custom)</string>
+    <string
+        name="component_hint_enter_type_name">ટાઇપ નામ</string>
+    <string
+        name="component_hint_enter_class_name">ક્લાસ નામ</string>
+    <string
+        name="component_hint_enter_build_class">ક્લાસ બનાવો</string>
+    <string
+        name="component_hint_enter_imports">ઇમ્પોર્ટ્સ (કોમાથી અલગ કરેલા)</string>
+    <string
+        name="component_hint_enter_additional_var">વધારાના વેરિયેબલ્સ</string>
+    <string
+        name="component_hint_enter_define_var">વધારાના વેરિયેબલ્સ વ્યાખ્યાયિત કરો</string>
+    <string
+        name="component_hint_enter_url">ડોક્યુમેન્ટેશન URL</string>
+    <string
+        name="component_hint_enter_properties">પ્રોપર્ટીઝ (JSON ફોર્મેટ)</string>
+    <string
+        name="component_properties_title">ગુણધર્મો</string>
+    <string
+        name="component_icon_picker_title">આઇકન પસંદ કરો</string>
+    <string
+        name="component_delete_confirm_title">કમ્પોનન્ટ ડિલીટ કરો</string>
+    <string
+        name="component_delete_confirm_message">શું તમે \"%s\" કમ્પોનન્ટ ડિલીટ કરવા માંગો છો?nnઆ તેને બધા પ્રોજેક્ટ્સમાંથી દૂર કરશે.</string>
+    <string
+        name="component_delete_success">કમ્પોનન્ટ સફળતાપૂર્વક ડિલીટ થઈ ગયું</string>
+    <string
+        name="component_save_success">કમ્પોનન્ટ સફળતાપૂર્વક સેવ થઈ ગયું</string>
+    <string
+        name="component_update_success">કમ્પોનન્ટ સફળતાપૂર્વક અપડેટ થઈ ગયું</string>
+    <string
+        name="component_create_success">કમ્પોનન્ટ સફળતાપૂર્વક બની ગયું</string>
+    <string
+        name="component_discard_title">ફેરફારો કાઢી નાખવા છે?</string>
+    <string
+        name="component_discard_message">તમારી પાસે સેવ ન કરેલા ફેરફારો છે. શું તમે તેને કાઢી નાખવા માંગો છો?</string>
+    <string
+        name="component_save_error">કમ્પોનન્ટ સેવ કરવામાં ભૂલ</string>
+    <string
+        name="component_loading_error">કમ્પોનન્ટ લોડ કરવામાં ભૂલ</string>
+    <string
+        name="component_invalid_properties">અમાન્ય પ્રોપર્ટીઝ JSON ફોર્મેટ</string>
+    <string
+        name="component_name_required">કમ્પોનન્ટનું નામ જરૂરી છે</string>
+    <string
+        name="component_required_info">જરૂરી માહિતી</string>
+    <string
+        name="component_optional_info">વૈકલ્પિક માહિતી</string>
+    <string
+        name="component_global_tag">(ગ્લોબલ)</string>
+    <string
+        name="component_type_label">કમ્પોનન્ટ ટાઇપ: %d</string>
+    <string
+        name="title_component_manager">કમ્પોનન્ટ મેનેજર</string>
+    <string
+        name="component_manager_desc">કસ્ટમ કમ્પોનન્ટ્સ ઉમેરો </string>
+    <!-- BlackLogics built-in blocks — Sketchware-style (views.json) -->
+    <string
+        name="block_recycler_set_layout_manager_linear_head">લેઆઉટ મેનેજર લીનિયર સેટ કરો</string>
+    <string
+        name="block_recycler_set_layout_manager_linear_tail" />
+    <string
+        name="block_recycler_set_layout_manager_grid_head">લેઆઉટ મેનેજર ગ્રીડ સેટ કરો</string>
+    <string
+        name="block_recycler_set_layout_manager_grid_body_1" />
+    <string
+        name="block_recycler_set_layout_manager_grid_tail" />
+    <string
+        name="block_recycler_set_has_fixed_size_head">હેસ ફિક્સ્ડ સાઇઝ સેટ કરો</string>
+    <string
+        name="block_recycler_set_has_fixed_size_body_1" />
+    <string
+        name="block_recycler_set_has_fixed_size_tail" />
+    <string
+        name="block_recycler_set_adapter_head">એડપ્ટર સેટ કરો</string>
+    <string
+        name="block_recycler_set_adapter_body_1" />
+    <string
+        name="block_recycler_set_adapter_tail" />
+    <string
+        name="block_recycler_notify_data_set_changed_head">ડેટા સેટ બદલાયો હોવાનું જણાવો</string>
+    <string
+        name="block_recycler_notify_data_set_changed_tail" />
+    <string
+        name="block_recycler_notify_item_inserted_head">આઇટમ દાખલ થઈ હોવાનું જણાવો</string>
+    <string
+        name="block_recycler_notify_item_inserted_body_1" />
+    <string
+        name="block_recycler_notify_item_inserted_tail" />
+    <string
+        name="block_recycler_notify_item_removed_head">આઇટમ દૂર થઈ હોવાનું જણાવો</string>
+    <string
+        name="block_recycler_notify_item_removed_body_1" />
+    <string
+        name="block_recycler_notify_item_removed_tail" />
+    <string
+        name="block_recycler_notify_item_changed_head">આઇટમ બદલાયું હોવાનું જણાવો</string>
+    <string
+        name="block_recycler_notify_item_changed_body_1" />
+    <string
+        name="block_recycler_notify_item_changed_tail" />
+    <string
+        name="block_recycler_scroll_to_position_head">પોઝિશન પર સ્ક્રોલ કરો</string>
+    <string
+        name="block_recycler_scroll_to_position_body_1" />
+    <string
+        name="block_recycler_scroll_to_position_tail" />
+    <string
+        name="block_recycler_smooth_scroll_to_position_head">સ્મૂથ સ્ક્રોલ ટુ પોઝિશન</string>
+    <string
+        name="block_recycler_smooth_scroll_to_position_body_1" />
+    <string
+        name="block_recycler_smooth_scroll_to_position_tail" />
+    <string
+        name="block_list_set_selection_head">સિલેક્શન સેટ કરો</string>
+    <string
+        name="block_list_set_selection_body_1" />
+    <string
+        name="block_list_set_selection_tail" />
+    <string
+        name="block_grid_set_num_columns_head">નંબર કૉલમ્સ સેટ કરો</string>
+    <string
+        name="block_grid_set_num_columns_body_1" />
+    <string
+        name="block_grid_set_num_columns_tail" />
+    <string
+        name="block_expandable_expand_group_head">ગ્રુપ વિસ્તૃત કરો</string>
+    <string
+        name="block_expandable_expand_group_body_1" />
+    <string
+        name="block_expandable_expand_group_tail" />
+    <string
+        name="block_expandable_collapse_group_head">ગ્રુપ સંકોચો</string>
+    <string
+        name="block_expandable_collapse_group_body_1" />
+    <string
+        name="block_expandable_collapse_group_tail" />
+    <string
+        name="block_view_pager_set_current_item_head">પેજર સેટ કરન્ટ આઇટમ</string>
+    <string
+        name="block_view_pager_set_current_item_body_1" />
+    <string
+        name="block_view_pager_set_current_item_tail" />
+    <string
+        name="block_view_pager_get_current_item_head">પેજર ગેટ કરન્ટ આઇટમ</string>
+    <string
+        name="block_view_pager_get_current_item_tail" />
+    <string
+        name="block_view_pager2_set_current_item_head">pager2 સેટ કરન્ટ આઇટમ</string>
+    <string
+        name="block_view_pager2_set_current_item_body_1" />
+    <string
+        name="block_view_pager2_set_current_item_tail" />
+    <string
+        name="block_view_pager2_get_current_item_head">pager2 વર્તમાન આઇટમ મેળવો</string>
+    <string
+        name="block_view_pager2_get_current_item_tail" />
+    <string
+        name="block_view_pager2_set_user_input_enabled_head">pager2 યુઝર ઇનપુટ સક્ષમ કરો</string>
+    <string
+        name="block_view_pager2_set_user_input_enabled_body_1" />
+    <string
+        name="block_view_pager2_set_user_input_enabled_tail" />
+    <string
+        name="block_tab_layout_add_tab_head">લેઆઉટ ટૅબ ઉમેરો</string>
+    <string
+        name="block_tab_layout_add_tab_body_1" />
+    <string
+        name="block_tab_layout_add_tab_tail" />
+    <string
+        name="block_tab_layout_get_selected_head">લેઆઉટ પસંદ કરેલ મેળવો</string>
+    <string
+        name="block_tab_layout_get_selected_tail" />
+    <string
+        name="block_tab_layout_remove_all_tabs_head">લેઆઉટ બધા ટૅબ દૂર કરો</string>
+    <string
+        name="block_tab_layout_remove_all_tabs_tail" />
+    <string
+        name="block_tab_layout_select_tab_head">લેઆઉટ ટૅબ પસંદ કરો</string>
+    <string
+        name="block_tab_layout_select_tab_body_1" />
+    <string
+        name="block_tab_layout_select_tab_tail" />
+    <string
+        name="block_bottom_nav_set_selected_item_id_head">nav પસંદ કરેલ આઇટમ ID સેટ કરો</string>
+    <string
+        name="block_bottom_nav_set_selected_item_id_body_1" />
+    <string
+        name="block_bottom_nav_set_selected_item_id_tail" />
+    <string
+        name="block_bottom_nav_get_selected_item_id_head">nav પસંદ કરેલ આઇટમ ID મેળવો</string>
+    <string
+        name="block_bottom_nav_get_selected_item_id_tail" />
+    <string
+        name="block_nav_view_set_checked_item_head">view ચેક કરેલ આઇટમ સેટ કરો</string>
+    <string
+        name="block_nav_view_set_checked_item_body_1" />
+    <string
+        name="block_nav_view_set_checked_item_tail" />
+    <string
+        name="block_card_view_set_radius_head">view રેડિયસ સેટ કરો</string>
+    <string
+        name="block_card_view_set_radius_body_1" />
+    <string
+        name="block_card_view_set_radius_tail" />
+    <string
+        name="block_card_view_set_card_elevation_head">view કાર્ડ એલિવેશન સેટ કરો</string>
+    <string
+        name="block_card_view_set_card_elevation_body_1" />
+    <string
+        name="block_card_view_set_card_elevation_tail" />
+    <string
+        name="block_card_view_set_card_background_color_head">view કાર્ડ બેકગ્રાઉન્ડ કલર સેટ કરો</string>
+    <string
+        name="block_card_view_set_card_background_color_body_1" />
+    <string
+        name="block_card_view_set_card_background_color_tail" />
+    <string
+        name="block_rating_bar_set_rating_head">bar રેટિંગ સેટ કરો</string>
+    <string
+        name="block_rating_bar_set_rating_body_1" />
+    <string
+        name="block_rating_bar_set_rating_tail" />
+    <string
+        name="block_rating_bar_get_rating_head">bar રેટિંગ મેળવો</string>
+    <string
+        name="block_rating_bar_get_rating_tail" />
+    <string
+        name="block_rating_bar_set_num_stars_head">bar સ્ટાર્સની સંખ્યા સેટ કરો</string>
+    <string
+        name="block_rating_bar_set_num_stars_body_1" />
+    <string
+        name="block_rating_bar_set_num_stars_tail" />
+    <string
+        name="block_progress_bar_set_progress_head">bar પ્રોગ્રેસ સેટ કરો</string>
+    <string
+        name="block_progress_bar_set_progress_body_1" />
+    <string
+        name="block_progress_bar_set_progress_tail" />
+    <string
+        name="block_progress_bar_get_progress_head">bar પ્રોગ્રેસ મેળવો</string>
+    <string
+        name="block_progress_bar_get_progress_tail" />
+    <string
+        name="block_progress_bar_set_max_head">bar મેક્સ સેટ કરો</string>
+    <string
+        name="block_progress_bar_set_max_body_1" />
+    <string
+        name="block_progress_bar_set_max_tail" />
+    <string
+        name="block_progress_bar_set_indeterminate_head">bar ઇન્ડિટર્મિનેટ સેટ કરો</string>
+    <string
+        name="block_progress_bar_set_indeterminate_body_1" />
+    <string
+        name="block_progress_bar_set_indeterminate_tail" />
+    <string
+        name="block_seek_bar_set_progress_head">bar પ્રોગ્રેસ સેટ કરો</string>
+    <string
+        name="block_seek_bar_set_progress_body_1" />
+    <string
+        name="block_seek_bar_set_progress_tail" />
+    <string
+        name="block_seek_bar_get_progress_head">bar પ્રોગ્રેસ મેળવો</string>
+    <string
+        name="block_seek_bar_get_progress_tail" />
+    <string
+        name="block_seek_bar_set_max_head">bar મેક્સ સેટ કરો</string>
+    <string
+        name="block_seek_bar_set_max_body_1" />
+    <string
+        name="block_seek_bar_set_max_tail" />
+    <string
+        name="block_switch_set_checked_head">ચેક કરેલ સેટ કરો</string>
+    <string
+        name="block_switch_set_checked_body_1" />
+    <string
+        name="block_switch_set_checked_tail" />
+    <string
+        name="block_switch_get_checked_head">ચેક કરેલ મેળવો</string>
+    <string
+        name="block_switch_get_checked_tail" />
+    <string
+        name="block_check_box_set_checked_head">box ચેક કરેલ સેટ કરો</string>
+    <string
+        name="block_check_box_set_checked_body_1" />
+    <string
+        name="block_check_box_set_checked_tail" />
+    <string
+        name="block_check_box_get_checked_head">box ચેક કરેલ મેળવો</string>
+    <string
+        name="block_check_box_get_checked_tail" />
+    <string
+        name="block_radio_button_set_checked_head">button ચેક કરેલ સેટ કરો</string>
+    <string
+        name="block_radio_button_set_checked_body_1" />
+    <string
+        name="block_radio_button_set_checked_tail" />
+    <string
+        name="block_radio_button_get_checked_head">button ચેક કરેલ મેળવો</string>
+    <string
+        name="block_radio_button_get_checked_tail" />
+    <string
+        name="block_toggle_button_set_checked_head">button ચેક કરેલ સેટ કરો</string>
+    <string
+        name="block_toggle_button_set_checked_body_1" />
+    <string
+        name="block_toggle_button_set_checked_tail" />
+    <string
+        name="block_toggle_button_get_checked_head">button ચેક કરેલ મેળવો</string>
+    <string
+        name="block_toggle_button_get_checked_tail" />
+    <string
+        name="block_video_view_set_path_head">view પાથ સેટ કરો</string>
+    <string
+        name="block_video_view_set_path_body_1" />
+    <string
+        name="block_video_view_set_path_tail" />
+    <string
+        name="block_video_view_start_head">view શરૂ કરો</string>
+    <string
+        name="block_video_view_start_tail" />
+    <string
+        name="block_video_view_pause_head">view પોઝ કરો</string>
+    <string
+        name="block_video_view_pause_tail" />
+    <string
+        name="block_video_view_stop_head">view સ્ટોપ કરો</string>
+    <string
+        name="block_video_view_stop_tail" />
+    <string
+        name="block_video_view_seek_to_head">view સીક ટુ</string>
+    <string
+        name="block_video_view_seek_to_body_1" />
+    <string
+        name="block_video_view_seek_to_tail" />
+    <string
+        name="block_video_view_is_playing_head">view ચાલી રહ્યું છે?</string>
+    <string
+        name="block_video_view_is_playing_tail" />
+    <string
+        name="block_search_view_set_query_head">view ક્વેરી સેટ કરો</string>
+    <string
+        name="block_search_view_set_query_body_1" />
+    <string
+        name="block_search_view_set_query_body_2" />
+    <string
+        name="block_search_view_set_query_tail" />
+    <string
+        name="block_search_view_get_query_head">view ક્વેરી મેળવો</string>
+    <string
+        name="block_search_view_get_query_tail" />
+    <string
+        name="block_search_view_set_iconified_head">view આઇકોનિફાઇડ સેટ કરો</string>
+    <string
+        name="block_search_view_set_iconified_body_1" />
+    <string
+        name="block_search_view_set_iconified_tail" />
+    <string
+        name="block_chip_set_text_head">ટેક્સ્ટ સેટ કરો</string>
+    <string
+        name="block_chip_set_text_body_1" />
+    <string
+        name="block_chip_set_text_tail" />
+    <string
+        name="block_chip_get_text_head">ટેક્સ્ટ મેળવો</string>
+    <string
+        name="block_chip_get_text_tail" />
+    <string
+        name="block_chip_set_checkable_head">ચેકેબલ સેટ કરો</string>
+    <string
+        name="block_chip_set_checkable_body_1" />
+    <string
+        name="block_chip_set_checkable_tail" />
+    <string
+        name="block_chip_set_checked_head">ચેક કરેલ સેટ કરો</string>
+    <string
+        name="block_chip_set_checked_body_1" />
+    <string
+        name="block_chip_set_checked_tail" />
+    <string
+        name="block_chip_is_checked_head">ચેક કરેલ છે?</string>
+    <string
+        name="block_chip_is_checked_tail" />
+    <string
+        name="block_chip_group_set_single_selection_head">group સિંગલ સિલેક્શન સેટ કરો</string>
+    <string
+        name="block_chip_group_set_single_selection_body_1" />
+    <string
+        name="block_chip_group_set_single_selection_tail" />
+    <string
+        name="block_chip_group_clear_check_head">group ચેક સાફ કરો</string>
+    <string
+        name="block_chip_group_clear_check_tail" />
+    <string
+        name="block_text_input_layout_set_hint_head">input Layout હિન્ટ સેટ કરો</string>
+    <string
+        name="block_text_input_layout_set_hint_body_1" />
+    <string
+        name="block_text_input_layout_set_hint_tail" />
+    <string
+        name="block_text_input_layout_set_error_head">input Layout એરર સેટ કરો</string>
+    <string
+        name="block_text_input_layout_set_error_body_1" />
+    <string
+        name="block_text_input_layout_set_error_tail" />
+    <string
+        name="block_text_input_layout_set_error_enabled_head">input Layout એરર સક્ષમ સેટ કરો</string>
+    <string
+        name="block_text_input_layout_set_error_enabled_body_1" />
+    <string
+        name="block_text_input_layout_set_error_enabled_tail" />
+    <string
+        name="block_material_button_set_text_head">button ટેક્સ્ટ સેટ કરો</string>
+    <string
+        name="block_material_button_set_text_body_1" />
+    <string
+        name="block_material_button_set_text_tail" />
+    <string
+        name="block_material_button_get_text_head">button ટેક્સ્ટ મેળવો</string>
+    <string
+        name="block_material_button_get_text_tail" />
+    <string
+        name="block_material_button_set_enabled_head">button સક્ષમ સેટ કરો</string>
+    <string
+        name="block_material_button_set_enabled_body_1" />
+    <string
+        name="block_material_button_set_enabled_tail" />
+    <string
+        name="block_lottie_set_animation_head">એનિમેશન સેટ કરો</string>
+    <string
+        name="block_lottie_set_animation_body_1" />
+    <string
+        name="block_lottie_set_animation_tail" />
+    <string
+        name="block_lottie_play_animation_head">એનિમેશન ચલાવો</string>
+    <string
+        name="block_lottie_play_animation_tail" />
+    <string
+        name="block_lottie_pause_animation_head">એનિમેશન પોઝ કરો</string>
+    <string
+        name="block_lottie_pause_animation_tail" />
+    <string
+        name="block_lottie_cancel_animation_head">એનિમેશન કેન્સલ કરો</string>
+    <string
+        name="block_lottie_cancel_animation_tail" />
+    <string
+        name="block_lottie_set_repeat_count_head">રિપીટ કાઉન્ટ સેટ કરો</string>
+    <string
+        name="block_lottie_set_repeat_count_body_1" />
+    <string
+        name="block_lottie_set_repeat_count_tail" />
+    <string
+        name="block_lottie_set_speed_head">સ્પીડ સેટ કરો</string>
+    <string
+        name="block_lottie_set_speed_body_1" />
+    <string
+        name="block_lottie_set_speed_tail" />
+    <string
+        name="block_circle_image_set_image_resource_head">image ઇમેજ રિસોર્સ સેટ કરો</string>
+    <string
+        name="block_circle_image_set_image_resource_body_1" />
+    <string
+        name="block_circle_image_set_image_resource_tail" />
+    <string
+        name="block_image_button_set_image_resource_head">button ઇમેજ રિસોર્સ સેટ કરો</string>
+    <string
+        name="block_image_button_set_image_resource_body_1" />
+    <string
+        name="block_image_button_set_image_resource_tail" />
+    <string
+        name="block_nested_scroll_smooth_scroll_to_head">scroll સ્મૂથ સ્ક્રોલ કરો</string>
+    <string
+        name="block_nested_scroll_smooth_scroll_to_body_1" />
+    <string
+        name="block_nested_scroll_smooth_scroll_to_body_2" />
+    <string
+        name="block_nested_scroll_smooth_scroll_to_tail" />
+    <string
+        name="block_scroll_view_smooth_scroll_to_head">view સ્મૂથ સ્ક્રોલ કરો</string>
+    <string
+        name="block_scroll_view_smooth_scroll_to_body_1" />
+    <string
+        name="block_scroll_view_smooth_scroll_to_body_2" />
+    <string
+        name="block_scroll_view_smooth_scroll_to_tail" />
+    <string
+        name="block_h_scroll_smooth_scroll_to_head">scroll સ્મૂથ સ્ક્રોલ કરો</string>
+    <string
+        name="block_h_scroll_smooth_scroll_to_body_1" />
+    <string
+        name="block_h_scroll_smooth_scroll_to_body_2" />
+    <string
+        name="block_h_scroll_smooth_scroll_to_tail" />
+    <string
+        name="block_web_view_load_data_head">view ડેટા લોડ કરો</string>
+    <string
+        name="block_web_view_load_data_body_1" />
+    <string
+        name="block_web_view_load_data_body_2" />
+    <string
+        name="block_web_view_load_data_body_3" />
+    <string
+        name="block_web_view_load_data_tail" />
+    <string
+        name="block_web_view_evaluate_javascript_head">view Javascript એવેલ્યુએટ કરો</string>
+    <string
+        name="block_web_view_evaluate_javascript_body_1" />
+    <string
+        name="block_web_view_evaluate_javascript_tail" />
+    <string
+        name="block_import_statement_head">ઇમ્પોર્ટ</string>
+    <string
+        name="block_import_statement_tail">;</string>
+    <string
+        name="block_menu_inflate_head">Menu ફાઇલમાંથી મેનુ મેળવો</string>
+    <string
+        name="block_menu_inflate_tail" />
+    <string
+        name="block_menu_add_head">Menu ID ઉમેરો</string>
+    <string
+        name="block_menu_add_body_1" />
+    <string
+        name="block_menu_add_tail" />
+    <string
+        name="block_menu_add_icon_head">Menu ID ઉમેરો</string>
+    <string
+        name="block_menu_add_icon_body_1" />
+    <string
+        name="block_menu_add_icon_body_2" />
+    <string
+        name="block_menu_add_icon_tail" />
+    <string
+        name="block_menu_add_submenu_head">Menu સબમેનુ ઉમેરો</string>
+    <string
+        name="block_menu_add_submenu_tail" />
+    <string
+        name="block_submenu_add_head">સબમેનુ ID ઉમેરો</string>
+    <string
+        name="block_submenu_add_body_1" />
+    <string
+        name="block_submenu_add_tail" />
+    <string
+        name="block_menu_item_set_visible_head">Menuitem દૃશ્યમાન સેટ કરો</string>
+    <string
+        name="block_menu_item_set_visible_body_1" />
+    <string
+        name="block_menu_item_set_visible_tail" />
+    <string
+        name="block_menu_item_set_enabled_head">Menuitem સક્ષમ સેટ કરો</string>
+    <string
+        name="block_menu_item_set_enabled_body_1" />
+    <string
+        name="block_menu_item_set_enabled_tail" />
+    <string
+        name="block_menu_find_item_head">MenuItem આઇટમ શોધો</string>
+    <string
+        name="block_menu_find_item_tail" />
+    <string
+        name="block_menu_item_get_item_id_head">Menuitem આઇટમ ID મેળવો</string>
+    <string
+        name="block_menu_item_get_item_id_tail" />
+    <string
+        name="block_menu_item_get_title_head">Menuitem ટાઇટલ મેળવો</string>
+    <string
+        name="block_menu_item_get_title_tail" />
+    <string
+        name="block_context_menu_add_head">ContextMenu ID ઉમેરો</string>
+    <string
+        name="block_context_menu_add_body_1" />
+    <string
+        name="block_context_menu_add_tail" />
+    <string
+        name="block_activity_result_get_request_code_head">requestCode</string>
+    <string
+        name="block_activity_result_get_request_code_tail" />
+    <string
+        name="block_activity_result_get_result_code_head">resultCode</string>
+    <string
+        name="block_activity_result_get_result_code_tail" />
+    <string
+        name="block_activity_result_get_intent_head">ઇન્ટેન્ટ ડેટા</string>
+    <string
+        name="block_activity_result_get_intent_tail" />
+    <string
+        name="block_list_bind_get_position_head">પોઝિશન</string>
+    <string
+        name="block_list_bind_get_position_tail" />
+    <string
+        name="block_view_pager_set_adapter_head">setAdapter</string>
+    <string
+        name="block_view_pager_set_adapter_tail" />
+    <string
+        name="block_view_pager_notify_data_set_changed_head">notifyDataSetChanged</string>
+    <string
+        name="block_view_pager_notify_data_set_changed_tail" />
+    <string
+        name="block_view_pager2_set_adapter_head">setAdapter</string>
+    <string
+        name="block_view_pager2_set_adapter_tail" />
+    <string
+        name="block_view_pager2_notify_data_set_changed_head">notifyDataSetChanged</string>
+    <string
+        name="block_view_pager2_notify_data_set_changed_tail" />
+    <string
+        name="block_tab_layout_setup_with_view_pager_head">setupWithViewPager</string>
+    <string
+        name="block_tab_layout_setup_with_view_pager_tail" />
+    <string
+        name="block_material_card_set_radius_head">setRadius</string>
+    <string
+        name="block_material_card_set_radius_tail" />
+    <string
+        name="block_material_card_set_elevation_head">setCardElevation</string>
+    <string
+        name="block_material_card_set_elevation_tail" />
+    <string
+        name="block_material_card_set_bg_head">setCardBackgroundColor</string>
+    <string
+        name="block_material_card_set_bg_tail" />
+    <string
+        name="block_material_switch_set_checked_head">setChecked</string>
+    <string
+        name="block_material_switch_set_checked_tail" />
+    <string
+        name="block_material_switch_get_checked_head">isChecked</string>
+    <string
+        name="block_material_switch_get_checked_tail" />
+    <string
+        name="block_collapsing_toolbar_set_title_head">setTitle</string>
+    <string
+        name="block_collapsing_toolbar_set_title_tail" />
+    <string
+        name="block_collapsing_toolbar_set_expanded_head">setExpanded</string>
+    <string
+        name="block_collapsing_toolbar_set_expanded_tail" />
+    <string
+        name="block_collapsing_toolbar_set_scrim_head">setContentScrimColor</string>
+    <string
+        name="block_collapsing_toolbar_set_scrim_tail" />
+    <string
+        name="block_motion_layout_transition_to_start_head">transitionToStart</string>
+    <string
+        name="block_motion_layout_transition_to_start_tail" />
+    <string
+        name="block_motion_layout_transition_to_end_head">transitionToEnd</string>
+    <string
+        name="block_motion_layout_transition_to_end_tail" />
+    <string
+        name="block_motion_layout_set_progress_head">setProgress</string>
+    <string
+        name="block_motion_layout_set_progress_tail" />
+    <string
+        name="block_motion_layout_get_progress_head">getProgress</string>
+    <string
+        name="block_motion_layout_get_progress_tail" />
+    <string
+        name="block_spinner_set_selection_head">setSelection</string>
+    <string
+        name="block_spinner_set_selection_tail" />
+    <string
+        name="block_spinner_get_selected_item_position_head">getSelectedItemPosition</string>
+    <string
+        name="block_spinner_get_selected_item_position_tail" />
+    <string
+        name="block_spinner_get_selected_item_head">getSelectedItem</string>
+    <string
+        name="block_spinner_get_selected_item_tail" />
+    <string
+        name="block_linear_layout_set_orientation_head">setOrientation</string>
+    <string
+        name="block_linear_layout_set_orientation_tail" />
+    <string
+        name="block_grid_layout_set_column_count_head">setColumnCount</string>
+    <string
+        name="block_grid_layout_set_column_count_tail" />
+    <string
+        name="block_grid_layout_set_row_count_head">setRowCount</string>
+    <string
+        name="block_grid_layout_set_row_count_tail" />
+    <string
+        name="block_nested_scroll_scroll_to_head">scrollTo</string>
+    <string
+        name="block_nested_scroll_scroll_to_tail" />
+    <string
+        name="block_video_view_get_duration_head">getDuration</string>
+    <string
+        name="block_video_view_get_duration_tail" />
+    <string
+        name="block_video_view_get_current_position_head">getCurrentPosition</string>
+    <string
+        name="block_video_view_get_current_position_tail" />
+    <string
+        name="block_chip_group_get_checked_chip_id_head">getCheckedChipId</string>
+    <string
+        name="block_chip_group_get_checked_chip_id_tail" />
+    <string
+        name="block_material_button_set_icon_head">setIconResource</string>
+    <string
+        name="block_material_button_set_icon_tail" />
+    <string
+        name="block_rating_bar_set_is_indicator_head">setIsIndicator</string>
+    <string
+        name="block_rating_bar_set_is_indicator_tail" />
+    <string
+        name="block_text_input_layout_set_helper_head">setHelperText</string>
+    <string
+        name="block_text_input_layout_set_helper_tail" />
+    <string
+        name="block_text_input_layout_get_edit_text_head">getEditText</string>
+    <string
+        name="block_text_input_layout_get_edit_text_tail" />
+    <!-- Lifecycle Events Screen -->
+    <string
+        name="initialize_logic">initializeLogic</string>
+    <string
+        name="on_activity_create">એક્ટિવિટી બનતી વખતે</string>
+    <string
+        name="remove">દૂર કરો</string>
+    <string
+        name="selected_lifecycle_events">પસંદ કરેલ લાઇફસાઇકલ ઇવેન્ટ્સ</string>
+    <string
+        name="no_lifecycle_events_selected">કોઈ લાઇફસાઇકલ ઇવેન્ટ પસંદ કરેલ નથી</string>
+    <string
+        name="tap_plus_to_add_lifecycle_events">લાઇફસાઇકલ ઇવેન્ટ્સ ઉમેરવા + ટેપ કરો</string>
+    <string
+        name="learn_more_about_events">ઇવેન્ટ્સ વિશે વધુ જાણો</string>
+    <string
+        name="quick_event_tips">ઝડપી ઇવેન્ટ ટિપ્સ</string>
+    <string
+        name="tip_lifecycle_events">• લાઇફસાઇકલ ઇવેન્ટ્સ ચોક્કસ સમયે આપમેળે ચાલે છે (onCreate, onResume, વગેરે)</string>
+    <string
+        name="tip_view_events">• વ્યુ ઇવેન્ટ્સ ક્લિક, ટચ અને લોંગ પ્રેસ જેવી યુઝર ક્રિયાઓને પ્રતિસાદ આપે છે</string>
+    <string
+        name="tip_moreblocks">• MoreBlocks તમને તમારો કોડ ગોઠવવા માટે ફરી વાપરી શકાય તેવા ફંક્શન્સ બનાવવા દે છે</string>
+    <string
+        name="tip_chained_events">• જટિલ વર્તન બનાવવા માટે ઇવેન્ટ્સને એકસાથે ચેઇન કરી શકાય છે</string>
+    <!-- View Events Section -->
+    <string
+        name="view_events">ઇવેન્ટ્સ જુઓ</string>
+    <string
+        name="no_views_yet">હજુ સુધી કોઈ વ્યુ નથી</string>
+    <string
+        name="no_views_description">વ્યુ ઇવેન્ટ્સ બનાવવા માટે પહેલા Design ટેબમાં વ્યુ ઉમેરો</string>
+    <!-- MoreBlocks Section -->
+    <string
+        name="moreblocks">MoreBlocks</string>
+    <string
+        name="no_moreblocks_yet">હજુ સુધી કોઈ MoreBlocks નથી</string>
+    <string
+        name="no_moreblocks_description">MoreBlocks નો ઉપયોગ કરીને ફરીથી વાપરી શકાય તેવા ફંક્શન્સ અને પ્રોસિજર્સ બનાવો</string>
+    <!-- New strings -->
+    <string
+        name="common_word_name">નામ</string>
+    <string
+        name="parameters">પેરામીટર્સ</string>
+    <string
+        name="code">કોડ</string>
+    <string
+        name="quick_tips">ઝડપી ટિપ્સ</string>
+    <string
+        name="tip_components_reused">• ઘટકોને બહુવિધ પ્રવૃત્તિઓમાં ફરીથી વાપરી શકાય છે</string>
+    <string
+        name="tip_unique_field_name">• દરેક ઘટકને એક અનન્ય ફિલ્ડ નામની જરૂર છે</string>
+    <string
+        name="tip_event_handlers">• ઘટકોને ઇન્ટરેક્ટિવ બનાવવા માટે ઇવેન્ટ હેન્ડલર્સ ઉમેરો</string>
+    <string
+        name="settings">સેટિંગ્સ</string>
+    <string
+        name="preferences">પસંદગીઓ</string>
+    <string
+        name="language">ભાષા</string>
+    <string
+        name="english">અંગ્રેજી</string>
+    <string
+        name="button">બટન</string>
+    <string
+        name="hi">હાય</string>
+    <string
+        name="enabled">સક્ષમ</string>
+    <string
+        name="appcompat_library_desc">App Compat લાઇબ્રેરીને સક્રિય કરવાથી તમે Activities માં Drawer Layout અને Floating Action Button ઉમેરી શકશો.</string>
+    <string
+        name="appcompat_library_warning">અમુક ઉપકરણો પર લાઇબ્રેરીનો સમાવેશ કરવાથી કમ્પાઇલેશનનો સમય ધીમો પડી શકે છે.</string>
+    <string
+        name="activate_resource_encryption">રિસોર્સ એન્ક્રિપ્શન સક્રિય કરો</string>
+    <string
+        name="resource_encryption_desc">પ્રોજેક્ટ રિસોર્સિસને એન્ક્રિપ્ટ કરવાથી XML, એસેટ્સ અને ડ્રોએબલ ફાઇલોને સુરક્ષિત ફોર્મેટમાં કન્વર્ટ કરીને સુરક્ષિત કરવામાં આવશે.</string>
+    <string
+        name="warning">ચેતવણી</string>
+    <string
+        name="resource_encryption_warning">એકવાર એન્ક્રિપ્શન સક્ષમ થઈ જાય, પછી રિસોર્સિસને મેન્યુઅલી એડિટ કરતા પહેલા ડિક્રિપ્ટ કરવા આવશ્યક છે.</string>
+    <string
+        name="encryption_key">એન્ક્રિપ્શન કી</string>
+    <string
+        name="encryption_key_desc">એન્ક્રિપ્શન કી ખાતરી કરે છે કે તમારા પ્રોજેક્ટ રિસોર્સિસ વાંચી ન શકાય તેવા રહે. તેને સુરક્ષિત રીતે સ્ટોર કરો.</string>
+    <string
+        name="enable_dex_protection">Dex Protection સક્ષમ કરો (AiJiaMi Enterprise)</string>
+    <string
+        name="aijiami_enterprise_desc">AiJiaMi Enterprise રિવર્સ એન્જિનિયરિંગ અને કોડ ચોરી અટકાવવા માટે Dex એન્ક્રિપ્શન અને રનટાઇમ પ્રોટેક્શન પ્રદાન કરે છે.</string>
+    <string
+        name="dex_protection_warning">ચેતવણી: Dex પ્રોટેક્શન સક્ષમ કરવાથી APK નું કદ વધી શકે છે અને ડિબગિંગ મુશ્કેલ બની શકે છે.</string>
+    <string
+        name="benefits">ફાયદા</string>
+    <string
+        name="dex_protection_benefits">• Dex ડિકમ્પાઇલેશન અટકાવે છે
+• સોર્સ કોડ લોજિકનું રક્ષણ કરે છે
+• સ્ટ્રિંગ્સ અને ક્લાસને એન્ક્રિપ્ટ કરે છે
+• એન્ટી-ડિબગ અને એન્ટી-ટેમ્પર ઉમેરે છે
+• એપ્લિકેશન સુરક્ષામાં સુધારો કરે છે</string>
+    <string
+        name="disadvantages">ગેરફાયદા</string>
+    <string
+        name="dex_protection_disadvantages">• APK નું કદ વધે છે
+• એપ સ્ટાર્ટઅપ ધીમું હોઈ શકે છે
+• ક્રેશ ડિબગ કરવું મુશ્કેલ બને છે
+• સંપૂર્ણપણે અનક્રેક કરી શકાય તેવું નથી
+• સાચા કન્ફિગરેશનની જરૂર છે</string>
+    <string
+        name="encryption_configuration">એન્ક્રિપ્શન કન્ફિગરેશન</string>
+    <string
+        name="androidmanifest_manager">AndroidManifest મેનેજર</string>
+    <string
+        name="application">એપ્લિકેશન</string>
+    <string
+        name="application_desc">એપ માટે ડિફોલ્ટ પ્રોપર્ટીઝ</string>
+    <string
+        name="permissions">પરવાનગીઓ</string>
+    <string
+        name="permissions_desc">આ એપમાં કસ્ટમ પરમિશન્સ ઉમેરો</string>
+    <string
+        name="launcher_activity">લોન્ચર એક્ટિવિટી</string>
+    <string
+        name="launcher_activity_desc">ડિફોલ્ટ લોન્ચર એક્ટિવિટી બદલો</string>
+    <string
+        name="all_activities">બધી એક્ટિવિટીઝ</string>
+    <string
+        name="all_activities_desc">બધી એક્ટિવિટીઝ માટે એટ્રિબ્યુટ્સ ઉમેરો</string>
+    <string
+        name="app_components">એપ કમ્પોનન્ટ્સ</string>
+    <string
+        name="app_components_desc">વધારાના કમ્પોનન્ટ્સ ઉમેરો</string>
+    <string
+        name="activities">પ્રવૃત્તિઓ</string>
+    <string
+        name="add_activity">એક્ટિવિટી ઉમેરો</string>
+    <string
+        name="opensource_licenses">OpenSourceLicenses</string>
+    <string
+        name="lightning_emoji">⚡</string>
+    <string
+        name="blacklogics">BlackLogics</string>
+    <string
+        name="nexusteam_smart_india_gaming">NexusTeam · Smart India Gaming</string>
+    <string
+        name="copyright_nexusteam">© 2024–2026 NexusTeam.</string>
+    <string
+        name="blacklogics_license_desc">BlackLogics ડ્યુઅલ-લાઇસન્સ્ડ છે:
+- GNU જનરલ પબ્લિક લાયસન્સ v3.0 (GPL-3.0) — ડિફોલ્ટ
+- કોમર્શિયલ લાયસન્સ — વિનંતી કરવા પર ઉપલબ્ધ
+આ સોફ્ટવેર ફ્રી સોફ્ટવેર છે; તમે GPL-3.0 ની શરતો હેઠળ તેને ફરીથી વિતરિત કરી શકો છો અને/અથવા તેમાં ફેરફાર કરી શકો છો. ઓપન સોર્સ જવાબદારીઓ વિના કોમર્શિયલ ઉપયોગ માટે, કોમર્શિયલ લાયસન્સ જરૂરી છે.</string>
+    <string
+        name="third_party_open_source_components">થર્ડ-પાર્ટી ઓપન સોર્સ કમ્પોનન્ટ્સ</string>
+    <string
+        name="license_compliance">લાયસન્સ પાલન</string>
+    <string
+        name="license_compliance_desc">BlackLogics તમામ ઓપન-સોર્સ લાયસન્સનો સંપૂર્ણ આદર કરે છે. તમામ થર્ડ-પાર્ટી કમ્પોનન્ટ્સ તેમના સંબંધિત લેખકોની વિશિષ્ટ મિલકત રહે છે અને તેમના મૂળ લાયસન્સ શરતો અનુસાર સખત રીતે વિતરિત કરવામાં આવે છે — જેમાં GPL-3.0, Apache 2.0, MIT અને અન્યનો સમાવેશ થાય છે.</string>
+    <string
+        name="project_name_label">પ્રોજેક્ટનું નામ</string>
+    <string
+        name="version_code_default">1</string>
+    <string
+        name="version_name_default">1.0</string>
+    <string
+        name="about_team">ટીમ વિશે</string>
+    <string
+        name="changelog">ચેન્જલોગ</string>
+    <string
+        name="system_settings">સિસ્ટમ સેટિંગ્સ</string>
+    <string
+        name="program_information">પ્રોગ્રામ માહિતી</string>
+    <string
+        name="developer_tools">ડેવલપર ટૂલ્સ</string>
+    <string
+        name="create_release_keystore">રિલીઝ કીસ્ટોર બનાવો</string>
+    <string
+        name="web_to_apk_beta">વેબથી APK (બીટા)</string>
+    <string
+        name="java_to_smali_beta">Java થી Smali (બીટા)</string>
+    <string
+        name="donate">દાન કરો</string>
+    <string
+        name="attr_gravity">ગ્રેવિટી</string>
+    <string
+        name="attr_orientation">ઓરિએન્ટેશન</string>
+    <string
+        name="attr_weight_sum">વેઇટ સમ</string>
+    <string
+        name="attr_baseline_aligned">બેઝલાઇન અલાઇન્ડ</string>
+    <string
+        name="attr_text">ટેક્સ્ટ</string>
+    <string
+        name="attr_text_size">ટેક્સ્ટ સાઇઝ</string>
+    <string
+        name="attr_text_color">ટેક્સ્ટ કલર</string>
+    <string
+        name="attr_max_lines">મહત્તમ લાઇન્સ</string>
+    <string
+        name="attr_min_lines">ન્યૂનતમ લાઇન્સ</string>
+    <string
+        name="attr_lines">લાઇનો</string>
+    <string
+        name="attr_single_line">સિંગલ લાઇન</string>
+    <string
+        name="attr_all_caps">ઓલ કેપ્સ</string>
+    <string
+        name="attr_letter_spacing">લેટર સ્પેસિંગ</string>
+    <string
+        name="attr_hint_color">હિન્ટ કલર</string>
+    <string
+        name="attr_ellipsize">એલિપ્સાઇઝ</string>
+    <string
+        name="attr_set_checked">ચેક કરેલ સેટ કરો</string>
+    <string
+        name="attr_image">ઇમેજ</string>
+    <string
+        name="attr_set_tint">ટિંટ સેટ કરો</string>
+    <string
+        name="attr_scale_type">સ્કેલ ટાઇપ</string>
+    <string
+        name="attr_adjust_view_bounds">વ્યુ બાઉન્ડ્સ એડજસ્ટ કરો</string>
+    <string
+        name="attr_width">પહોળાઈ</string>
+    <string
+        name="attr_height">ઊંચાઈ</string>
+    <string
+        name="attr_background_color">બેકગ્રાઉન્ડ કલર</string>
+    <string
+        name="attr_elevation">એલિવેશન</string>
+    <string
+        name="attr_alpha">આલ્ફા</string>
+    <string
+        name="attr_translation_y">ટ્રાન્સલેશન Y</string>
+    <string
+        name="attr_translation_x">ટ્રાન્સલેશન X</string>
+    <string
+        name="attr_scale_x">સ્કેલ X</string>
+    <string
+        name="attr_scale_y">સ્કેલ Y</string>
+    <string
+        name="attr_convert_widget">કન્વર્ટ વિજેટ</string>
+    <string
+        name="attr_padding_settings">પેડિંગ સેટિંગ્સ</string>
+    <string
+        name="attr_margin_settings">માર્જિન સેટિંગ્સ</string>
+    <string
+        name="attr_visibility">વિઝિબિલિટી</string>
+    <string
+        name="attr_enabled">સક્ષમ</string>
+    <string
+        name="attr_clickable">ક્લિકેબલ</string>
+    <string
+        name="attr_focusable">ફોકસબલ</string>
+    <string
+        name="attr_rotation">રોટેશન</string>
+    <string
+        name="attr_min_width">મિન વિડ્થ</string>
+    <string
+        name="attr_min_height">મિન હાઇટ</string>
+    <string
+        name="attr_hint">હિન્ટ</string>
+    <string
+        name="attr_select_all_on_focus">સિલેક્ટ ઓલ ઓન ફોકસ</string>
+    <string
+        name="attr_fill_viewport">ફિલ વ્યૂપોર્ટ</string>
+    <string
+        name="attr_custom_view">કસ્ટમ વ્યુ</string>
+    <string
+        name="attr_app_title">ટાઇટલ</string>
+    <string
+        name="attr_title">ટાઇટલ</string>
+    <!-- Widget palette display names -->
+    <string
+        name="view_linear_layout">LinearLayout</string>
+    <string
+        name="view_relative_layout">RelativeLayout</string>
+    <string
+        name="view_frame_layout">FrameLayout</string>
+    <string
+        name="view_grid_layout">GridLayout</string>
+    <string
+        name="view_table_layout">TableLayout</string>
+    <string
+        name="view_constraint_layout">ConstraintLayout</string>
+    <string
+        name="view_motion_layout">MotionLayout</string>
+    <string
+        name="view_coordinator_layout">CoordinatorLayout</string>
+    <string
+        name="view_text_view">TextView</string>
+    <string
+        name="view_button">બટન</string>
+    <string
+        name="view_edit_text">EditText</string>
+    <string
+        name="view_image_view">ImageView</string>
+    <string
+        name="view_image_button">ImageButton</string>
+    <string
+        name="view_check_box">CheckBox</string>
+    <string
+        name="view_radio_button">RadioButton</string>
+    <string
+        name="view_toggle_button">ToggleButton</string>
+    <string
+        name="view_switch">સ્વિચ</string>
+    <string
+        name="view_seek_bar">SeekBar</string>
+    <string
+        name="view_progress_bar">ProgressBar</string>
+    <string
+        name="view_rating_bar">RatingBar</string>
+    <string
+        name="view_spinner">સ્પિનર</string>
+    <string
+        name="view_list_view">ListView</string>
+    <string
+        name="view_grid_view">GridView</string>
+    <string
+        name="view_expandable_list_view">ExpandableListView</string>
+    <string
+        name="view_web_view">WebView</string>
+    <string
+        name="view_web_view2">WebView2</string>
+    <string
+        name="view_video_view">VideoView</string>
+    <string
+        name="view_scroll_view">ScrollView</string>
+    <string
+        name="view_horizontal_scroll_view">HorizontalScrollView</string>
+    <string
+        name="view_nested_scroll_view">NestedScrollView</string>
+    <string
+        name="view_recycler_view">RecyclerView</string>
+    <string
+        name="view_view_pager">ViewPager</string>
+    <string
+        name="view_view_pager2">ViewPager2</string>
+    <string
+        name="view_card_view">CardView</string>
+    <string
+        name="view_collapsing_toolbar_layout">CollapsingToolbarLayout</string>
+    <string
+        name="view_material_button">MaterialButton</string>
+    <string
+        name="view_text_input_layout">TextInputLayout</string>
+    <string
+        name="view_bottom_navigation_view">BottomNavigationView</string>
+    <string
+        name="view_navigation_view">NavigationView</string>
+    <string
+        name="view_tab_layout">TabLayout</string>
+    <string
+        name="view_chip">ચિપ</string>
+    <string
+        name="view_chip_group">ChipGroup</string>
+    <string
+        name="view_material_card_view">MaterialCardView</string>
+    <string
+        name="view_material_switch">MaterialSwitch</string>
+    <string
+        name="view_lottie_animation_view">LottieAnimationView</string>
+    <string
+        name="view_circle_image_view">CircleImageView</string>
+    <!-- Lifecycle event descriptions -->
+    <string
+        name="event_desc_on_create">એક્ટિવિટી બનતી વખતે</string>
+    <string
+        name="event_desc_on_post_create">ઓન ક્રિએટ કોલ્ડ પછી</string>
+    <string
+        name="event_desc_on_start">એક્ટિવિટી વિઝિબલ બની રહી છે</string>
+    <string
+        name="event_desc_on_resume">એક્ટિવિટી ફોરગ્રાઉન્ડમાં છે</string>
+    <string
+        name="event_desc_on_post_resume">onResume કૉલ થયા પછી</string>
+    <string
+        name="event_desc_on_pause">એક્ટિવિટી આંશિક રીતે છુપાયેલી છે</string>
+    <string
+        name="event_desc_on_stop">એક્ટિવિટી બંધ થઈ ગઈ છે</string>
+    <string
+        name="event_desc_on_restart">એક્ટિવિટી ફરી શરૂ થઈ</string>
+    <string
+        name="event_desc_on_destroy">ઓન એક્ટિવિટી ડિસ્ટ્રોયડ પર</string>
+    <string
+        name="event_desc_on_back_pressed">ઓન બેક બટન પ્રેસ પર</string>
+    <string
+        name="event_desc_on_save_instance_state">એક્ટિવિટી સ્ટેટ સેવ કરો</string>
+    <string
+        name="event_desc_on_restore_instance_state">એક્ટિવિટી સ્ટેટ રિસ્ટોર કરો</string>
+    <string
+        name="event_desc_on_activity_result">એક્ટિવિટી પરિણામ મળ્યું</string>
+    <string
+        name="event_desc_on_request_permissions_result">પરમિશન પરિણામ મળ્યું</string>
+    <string
+        name="event_desc_on_user_leave_hint">યુઝર એક્ટિવિટી છોડી રહ્યો છે</string>
+    <string
+        name="event_desc_on_trim_memory">સિસ્ટમ મેમરી ટ્રિમ</string>
+    <string
+        name="event_desc_on_low_memory">ઓછી મેમરીની ચેતવણી</string>
+    <string
+        name="event_desc_on_new_intent">નવું ઇન્ટેન્ટ મળ્યું</string>
+    <string
+        name="event_desc_on_configuration_changed">કોન્ફિગરેશન બદલાયું</string>
+    <string
+        name="event_desc_imports">એક્ટિવિટી ઇમ્પોર્ટ્સ</string>
+    <string
+        name="create_new_certificate">નવું સર્ટિફિકેટ બનાવો</string>
+    <string
+        name="certificate_credentials">સર્ટિફિકેટ ક્રેડેન્શિયલ્સ</string>
+    <string
+        name="enter_certificate_name">સર્ટિફિકેટનું નામ દાખલ કરો</string>
+    <string
+        name="enter_new_password">નવો પાસવર્ડ દાખલ કરો</string>
+    <string
+        name="alias">એલિયાસ</string>
+    <string
+        name="validity_years">વેલિડિટી (વર્ષ)</string>
+    <string
+        name="certificate_info">સર્ટિફિકેટ ઇન્ફો</string>
+    <string
+        name="organization">ઓર્ગેનાઇઝેશન</string>
+    <string
+        name="organization_unit">ઓર્ગેનાઇઝેશન યુનિટ</string>
+    <string
+        name="city">શહેર</string>
+    <string
+        name="state">રાજ્ય</string>
+    <string
+        name="country_xx">દેશ (XX)</string>
+    <string
+        name="appcompat_and_design">એપકોમ્પેટ અને ડિઝાઇન</string>
+    <string
+        name="appcompat_and_design_desc">ડ્રોઅરલેઆઉટ, ફ્લોટિંગએક્શનબટન</string>
+    <!-- OX Quiz Statements -->
+    <string
+        name="q_gyroscope_supported">દરેક ડિવાઇસ પર ગાયરોસ્કોપ કમ્પોનન્ટ સપોર્ટેડ છે.</string>
+    <string
+        name="q_index_first_item_one">લિસ્ટમાં પહેલી આઇટમનો ઇન્ડેક્સ 1 છે.</string>
+    <string
+        name="q_sharedpref_remains">જો તમે એપ્લિકેશન ડિલીટ કરો તો પણ સેવ કરેલો શેર્ડપ્રિફરન્સ ડેટા રહે છે.</string>
+    <string
+        name="q_sharedpref_deletes_restart">એપ્લિકેશન રિસ્ટાર્ટ કર્યા પછી સેવ કરેલો શેર્ડપ્રિફરન્સ ડેટા ડિલીટ થઈ જશે.</string>
+    <string
+        name="q_events_only_event_tab">તમે માત્ર \"ઇવેન્ટ\" ટેબમાંથી ઇવેન્ટ્સ એક્સેસ કરી શકો છો.</string>
+    <string
+        name="q_timer_multiple_tasks">તમે એક જ ટાઇમર કમ્પોનન્ટનો ઉપયોગ કરીને બહુવિધ ટાઇમર ટાસ્ક કરી અને કેન્સલ કરી શકો છો.</string>
+    <string
+        name="q_firebase_component_tab">તમે માત્ર \"કમ્પોનન્ટ\" ટેબમાં ઉમેરીને Firebase લાઇબ્રેરીનો ઉપયોગ કરી શકો છો.</string>
+    <string
+        name="q_scroll_multiple_widgets">\"સ્ક્રોલ\" લેઆઉટ વિજેટની અંદર બહુવિધ વિજેટ્સ મૂકવા શક્ય છે.</string>
+    <string
+        name="q_soundpool_any_length">સાઉન્ડપૂલ કમ્પોનન્ટ કોઈપણ લંબાઈની સાઉન્ડ ફાઇલ પ્લે કરી શકે છે.</string>
+    <string
+        name="q_drawer_fab_compile_time">એક્ટિવિટીમાં ડ્રોઅર અથવા FAB ઉમેરવાથી કમ્પાઇલેશન સમય પર કોઈ અસર થતી નથી.</string>
+    <string
+        name="q_onstop_after_ondestroy">એક્ટિવિટીનું લાઇફસાયકલ, \"onStop\" ઇવેન્ટ \"onDestroy\" ઇવેન્ટ પછી થાય છે.</string>
+    <string
+        name="q_delete_blacklogics_removes_projects">બ્લેકલોજિક્સ એપ ડિલીટ કરવાથી બધા સેવ કરેલા પ્રોજેક્ટ્સ દૂર થઈ જશે.</string>
+    <string
+        name="q_blacklogics_autosave">બ્લેકલોજિક્સ તમારા માટે પ્રોજેક્ટ આપમેળે સેવ કરે છે.</string>
+    <string
+        name="q_sharedpref_fileutil_same">SharedPreferences અને FileUtil એક જ કામ કરે છે.</string>
+    <string
+        name="q_update_playstore_diff_key">તમે અલગ રિલીઝ કીનો ઉપયોગ કરીને પ્લે સ્ટોર પર એપ અપડેટ કરી શકો છો.</string>
+    <string
+        name="q_local_project_recover">બેકઅપ ન લીધેલ લોકલ પ્રોજેક્ટ ડિલીટ થઈ જાય તો રિકવર કરી શકાય છે.</string>
+    <string
+        name="q_duplicate_id_widgets">વિજેટ્સ માટે ડુપ્લિકેટ ID હોઈ શકે છે.</string>
+    <string
+        name="q_disable_widgets_enabled_prop">તમે માત્ર તેની \"enabled\" પ્રોપર્ટી દ્વારા જ વિજેટ્સને ડિસેબલ કરી શકો છો.</string>
+    <string
+        name="q_alpha_shadow">\"alpha\" પ્રોપર્ટી વિજેટ પાછળ પડછાયો બનાવે છે.</string>
+    <string
+        name="q_list_only_numbers">\"List\" માત્ર નંબરોનું લિસ્ટ સ્ટોર કરી શકે છે.</string>
+    <string
+        name="q_if_else_one_condition">તમે if-else બ્લોકની અંદર માત્ર એક જ કન્ડિશન ચેક કરી શકો છો.</string>
+    <string
+        name="q_clear_top_removes_uppermost">ઇન્ટેન્ટ કમ્પોનન્ટનું \"CLEAR_TOP\" સૌથી ઉપરની સ્ક્રીન દૂર કરે છે.</string>
+    <string
+        name="q_finishactivity_close_app">\"finishActivity\" બ્લોકનો ઉપયોગ એપ્લિકેશન બંધ કરવા માટે થાય છે.</string>
+    <string
+        name="q_listview_scroll_not_possible">બ્લોકનો ઉપયોગ કરીને ListView ને પ્રોગ્રામમેટિકલી સ્ક્રોલ કરવું શક્ય નથી.</string>
+    <string
+        name="q_open_other_apps_not_possible">ઇન્ટેન્ટ કમ્પોનન્ટનો ઉપયોગ કરીને અન્ય એપ્લિકેશન્સ ખોલવી શક્ય નથી.</string>
+    <string
+        name="q_objectanimator_only_way">વિજેટ્સને એનિમેટ કરવાનો એકમાત્ર રસ્તો ObjectAnimator કમ્પોનન્ટ છે.</string>
+    <string
+        name="q_events_auto_added">તમે કમ્પોનન્ટ ઉમેરો તે પછી, તેની સાથે સંકળાયેલ ઇવેન્ટ્સ આપમેળે ઉમેરાઈ જાય છે.</string>
+    <string
+        name="q_collection_not_shared">મારું \"Project A\" નું કલેક્શન \"Project B\" માંથી એક્સેસ કરી શકાતું નથી.</string>
+    <string
+        name="q_upload_apk_unsigned">સાઇનિંગ કર્યા વિના પ્લે સ્ટોર પર APK ફાઇલ અપલોડ કરવી શક્ય છે.</string>
+    <string
+        name="q_delete_collection_items">તમે ઇમેજ, સાઉન્ડ અને ફોન્ટ મેનેજર્સમાંથી \"My Collection\" આઇટમ્સ ડિલીટ કરી શકો છો.</string>
+    <string
+        name="q_fixed_dp_recommended">વિજેટની વિડ્થ અને હાઇટ પર ફિક્સ dp સેટ કરવાની સામાન્ય રીતે ભલામણ કરવામાં આવે છે.</string>
+    <string
+        name="q_layout_inside_layout_not_possible">તમે લેઆઉટની અંદર બીજું લેઆઉટ વિજેટ વાપરી શકતા નથી.</string>
+    <string
+        name="q_textview_maxlines_not_possible">તમે TextView દર્શાવી શકે તેવી મહત્તમ લાઇનો સેટ કરી શકતા નથી.</string>
+    <string
+        name="q_edittext_disable_not_possible">તમે EditText વિજેટને ડિસેબલ કરી શકતા નથી.</string>
+    <string
+        name="q_redirect_website_not_possible">તમે બ્લોક્સનો ઉપયોગ કરીને યુઝરને વેબસાઇટ પર રીડાયરેક્ટ કરી શકતા નથી.</string>
+    <string
+        name="q_divide_by_zero">તમે સંખ્યાને 0 વડે ભાગી શકો છો.</string>
+    <string
+        name="q_copy_blocks_not_possible">તમે અન્ય એક્ટિવિટીમાં બ્લોક્સ કોપી કરી શકતા નથી.</string>
+    <string
+        name="q_calendar_calendarview_same">કેલેન્ડર અને કેલેન્ડરવ્યુ એક જ વસ્તુ છે.</string>
+    <string
+        name="q_one_component_per_activity">તમે પ્રતિ એક્ટિવિટી માત્ર એક જ કમ્પોનન્ટ ઉમેરી શકો છો.</string>
+    <string
+        name="q_var_case_same">ચલ નામો \"Abc\" અને \"abc\" એ સમાન ચલ છે.</string>
+    <string
+        name="q_duplicate_list_items_not_possible">તમે સૂચિમાં ડુપ્લિકેટ આઇટમ્સ ઉમેરી શકતા નથી.</string>
+    <string
+        name="q_undo_variable_creation">તમે ચલ બનાવવાના કાર્યને UNDO કરી શકો છો.</string>
+    <string
+        name="q_create_widget_duplicate_id">તમે ડુપ્લિકેટ ID સાથે વિજેટ બનાવી શકો છો.</string>
+    <string
+        name="q_lower_version_code">તમે તમારી એપ્લિકેશનનો વર્ઝન કોડ ઘટાડી શકતા નથી.</string>
+    <string
+        name="q_oncreate_deletable">લાઇફસાયકલ ઇવેન્ટ, onCreate, કાઢી શકાય છે.</string>
+    <string
+        name="q_deleted_project_recover">કાઢી નાખેલ પ્રોજેક્ટ પુનઃપ્રાપ્ત કરી શકાય છે.</string>
+    <string
+        name="q_deleted_collection_recover">કાઢી નાખેલ Collection આઇટમ પુનઃપ્રાપ્ત કરી શકાય છે.</string>
+    <string
+        name="q_var_activity_a_to_b">\"Activity A\" માં બનાવેલ ચલનો ઉપયોગ \"Activity B\" માંથી કરી શકાય છે.</string>
+    <string
+        name="q_component_activity_a_to_b">\"Activity A\" માં બનાવેલ કમ્પોનન્ટનો ઉપયોગ \"Activity B\" માંથી કરી શકાય છે.</string>
+    <string
+        name="q_custom_blocks_playstore">તમે Google Play પરથી BlackLogics સાથે બનાવેલા કસ્ટમ Blocks નો BlackLogics માં ઉપયોગ કરી શકો છો.</string>
+    <string
+        name="q_file_blocks_android11">જ્યારે target SDK વર્ઝન 30 અને તેથી વધુ સેટ કરેલ હોય ત્યારે File blocks Android 11 અને નવા વર્ઝન પર કામ કરે છે.</string>
+    <!-- INFO Quiz Statements -->
+    <string
+        name="q_filepicker_choose_file">તમે \"FilePicker\" કમ્પોનન્ટનો ઉપયોગ કરીને ફાઇલ પસંદ કરી શકો છો.</string>
+    <string
+        name="q_finishaffinity_close_app">\"finishAffinity\" બ્લોકનો ઉપયોગ એપ્લિકેશન બંધ કરવા માટે થાય છે.</string>
+    <string
+        name="q_manifest_tags">તમે AndroidManifest મેનેજર માં AndroidManifest માં ટેગ્સ ઉમેરી શકો છો.</string>
+    <string
+        name="q_custom_components">તમે કમ્પોનન્ટ મેનેજર માં તમારા પોતાના કમ્પોનન્ટ્સ બનાવી શકો છો.</string>
+    <string
+        name="q_backup_single_project">તમે તમામ ઉપયોગમાં લેવાયેલ કસ્ટમ બ્લોક્સ અને લાઇબ્રેરીઓ સાથે સિંગલ પ્રોજેક્ટનો બેક અપ લઈ શકો છો.</string>
+    <string
+        name="q_drawer_view_manager">તમે View Manager માં Drawer ઉમેરી શકો છો.</string>
+    <string
+        name="q_imageview_image_and_bg">તમે ImageView પર \"image\" અને \"background resource\" બંને સેટ કરી શકો છો.</string>
+    <string
+        name="q_events_in_property_tab">તમે \"Event\" ટેબનો ઉપયોગ કરીને પ્રોપર્ટી ટેબની અંદર સરળતાથી ઇવેન્ટ્સ ઉમેરી શકો છો.</string>
+    <string
+        name="q_imageview_colorfilter">તમે \"setColorFilter\" બ્લોકનો ઉપયોગ કરીને ImageView નો રંગ બદલી શકો છો.</string>
+    <string
+        name="q_oncreate_first_event">એપ શરૂ થાય ત્યારે કૉલ કરવામાં આવતી પ્રથમ વસ્તુ લાઇફસાયકલ ઇવેન્ટ, onCreate છે.</string>
+    <string
+        name="q_invalid_sharedpref_key_crash">Shared Preference માંથી અમાન્ય કીને ઍક્સેસ કરવાનો પ્રયાસ કરવાથી એપ ક્રેશ થઈ શકે છે.</string>
+    <string
+        name="q_firebase_storage_upload">તમે Firebase Storage નો ઉપયોગ કરીને ફાઇલો અપલોડ અને ડાઉનલોડ કરી શકો છો</string>
+    <string
+        name="q_listview_onbindview">ListView માં લિસ્ટ આઇટમ્સને મૂલ્યો સોંપવા માટે, તમારે \"onBindView\" ઇવેન્ટ ઉમેરવાની જરૂર છે.</string>
+    <string
+        name="q_fileutil_resize_images">તમે FileUtil બ્લોક્સનો ઉપયોગ કરીને તમારા ઉપકરણ પર ચિત્રોનું કદ બદલી શકો છો.</string>
+    <string
+        name="q_statusbar_color_advanced">તમે પ્રોજેક્ટની એડવાન્સ્ડ સેટિંગ્સમાં સ્ટેટસ બારનો ડિફોલ્ટ રંગ બદલી શકો છો.</string>
+    <string
+        name="q_firebase_auth_login">તમે Firebase Auth નો ઉપયોગ કરીને લોગિન ઓથેન્ટિકેશન સિસ્ટમ બનાવી શકો છો.</string>
+    <string
+        name="q_overlap_widgets_translation">તમે ટ્રાન્સલેશન અને રોટેશન પ્રોપર્ટીઝનો ઉપયોગ કરીને વિજેટ્સને ઓવરલેપ કરી શકો છો.</string>
+    <string
+        name="q_firebase_library_settings">Firebase લાઇબ્રેરીનો ઉપયોગ કરવા માટે, તમારે પહેલા લાઇબ્રેરી સેટિંગ્સમાં કન્ફિગરેશન સેટ કરવું પડશે.</string>
+    <string
+        name="q_imageview_scaletype_ratio">ImageView ની \"ScaleType\" પ્રોપર્ટી પ્રદર્શિત થતી ઇમેજનો ગુણોત્તર નક્કી કરે છે.</string>
+    <string
+        name="q_custom_list_item">તમે ListView માટે કસ્ટમ લિસ્ટ આઇટમ બનાવી શકો છો.</string>
+    <string
+        name="q_forever_without_stop_crash">સ્ટોપ બ્લોક વિના forever બ્લોકનો ઉપયોગ કરવાથી એપ્લિકેશન હેંગ અને ક્રેશ થશે.</string>
+    <string
+        name="q_if_then_execute">if-then બ્લોકની અંદરના બ્લોક્સ માત્ર ત્યારે જ એક્ઝિક્યુટ થશે જો શરત સાચી હોય.</string>
+    <string
+        name="q_variables_store_types">તમે \"Variables\" નો ઉપયોગ કરીને વિવિધ પ્રકારના મૂલ્યો સંગ્રહિત કરી શકો છો.</string>
+    <string
+        name="q_intent_transfer_data">એક્ટિવિટીઝ વચ્ચે ડેટા ટ્રાન્સફર કરવા માટે Intent કમ્પોનન્ટનો ઉપયોગ કરી શકાય છે.</string>
+    <string
+        name="q_custom_item_listview">ListView માટે કસ્ટમ આઇટમ બનાવવી શક્ય છે.</string>
+    <string
+        name="q_mycollection_shared">મારું કલેક્શન એ તમામ પ્રોજેક્ટ્સ માટે ડેટાનું શેર કરેલ કલેક્શન છે.</string>
+    <string
+        name="q_save_widgets_blocks">પછીના ઉપયોગ માટે વિજેટ્સ અને બ્લોક્સ સાચવવા શક્ય છે.</string>
+    <string
+        name="q_new_component_blocks_added">જ્યારે તમે કમ્પોનન્ટ ઉમેરો છો ત્યારે નવા કમ્પોનન્ટ બ્લોક્સ ઉમેરવામાં આવે છે.</string>
+    <string
+        name="q_moreblock_purple">MoreBlock એ જાંબલી બ્લોક છે જે તમે પુનરાવર્તિત કાર્યો માટે બનાવી શકો છો.</string>
+    <string
+        name="q_change_font_style">તમે પ્રોગ્રામ દ્વારા ફોન્ટ સ્ટાઇલ બદલી શકો છો.</string>
+    <string
+        name="q_discord_community">એક Discord સમુદાય છે જે તમને મદદ કરી શકે છે.</string>
+    <string
+        name="q_onclick_other_widgets">તમે Button સિવાયના વિજેટ્સ પર onClick ઇવેન્ટ ઉમેરી શકો છો.</string>
+    <string
+        name="q_events_component_tab">તમે \"Component\" ટેબની અંદર પણ ઇવેન્ટ્સ ઉમેરી શકો છો.</string>
+    <string
+        name="q_change_language_blacklogics">તમે BlackLogics માટે ભાષા સેટિંગ્સ બદલી શકો છો.</string>
+    <string
+        name="q_edit_image_after_add">ઇમેજ ફાઇલ ઉમેર્યા પછી તમે તેને એડિટ કરી શકો છો.</string>
+    <string
+        name="q_export_android_studio">તમે Android Studio પર કામ કરવાનું ચાલુ રાખવા માટે પ્રોજેક્ટને એક્સપોર્ટ કરી શકો છો.</string>
+    <string
+        name="q_sign_project_playstore">તમે Play Store પર અપલોડ કરવા માટે પ્રોજેક્ટ પર સાઇન કરી શકો છો.</string>
+    <string
+        name="q_playstore_dev_account">તમારી APK ફાઇલને Play Store પર અપલોડ કરવા માટે તમારે Play Store ડેવલપર એકાઉન્ટની જરૂર છે.</string>
+    <string
+        name="q_center_text_gravity">તમે \"gravity\" પ્રોપર્ટીનો ઉપયોગ કરીને ટેક્સ્ટને કેન્દ્રમાં રાખી શકો છો.</string>
+    <string
+        name="q_view_java_xml">તમે અનુવાદિત Java અને XML સોર્સ ફાઇલ જોઈ શકો છો.</string>
+    <string
+        name="q_upload_pictures_firebase">તમે Firebase Storage પર ચિત્રો અપલોડ કરી શકો છો.</string>
+    <string
+        name="q_swap_two_vars_third">બે ચલોના મૂલ્યને બદલવા માટે, તમારે પ્લેસહોલ્ડર માટે ત્રીજા ચલની જરૂર છે.</string>
+    <string
+        name="q_weight_responsive">જ્યારે તમે તમારા વિજેટનું કદ સ્ક્રીનના કદ માટે પ્રતિભાવશીલ બનાવવા માંગતા હોવ ત્યારે Weight પ્રોપર્ટીનો ઉપયોગ થાય છે.</string>
+    <string
+        name="q_trim_block">Operator ટેબમાં Trim બ્લોક શરૂઆતમાં અને અંતમાં વધારાની ખાલી જગ્યાઓને ટ્રિમ કરે છે.</string>
+    <string
+        name="q_number_string_convert">સંખ્યાને String માં અને તેનાથી વિપરીત બદલવું શક્ય છે.</string>
+    <string
+        name="q_calc_screen_width">તમે બ્લોક્સનો ઉપયોગ કરીને સ્ક્રીનની પહોળાઈની ગણતરી કરી શકો છો.</string>
+    <string
+        name="q_collision_getlocation">તમે \"getLocationX\" અને \"getLocationY\" બ્લોક્સનો ઉપયોગ કરીને વિવિધ વિજેટ્સની અથડામણ શોધી શકો છો.</string>
+    <string
+        name="q_clear_top_removes_all_previous">Intent કમ્પોનન્ટનો \"CLEAR_TOP\" ફ્લેગ નેવિગેશન સ્ટેકમાં અગાઉની તમામ એક્ટિવિટીઝને દૂર કરે છે.</string>
+    <string
+        name="q_single_top_reuse">જો નેવિગેશન સ્ટેકમાં એક્ટિવિટી અસ્તિત્વમાં હોય તો Intent કમ્પોનન્ટનો \"SINGLE_TOP\" ફ્લેગ નવી એક્ટિવિટી બનાવવાને બદલે તેનો ફરીથી ઉપયોગ કરે છે.</string>
+    <string
+        name="q_startactivity_navigate">\"startActivity\" બ્લોકનો ઉપયોગ અન્ય એક્ટિવિટી પર નેવિગેટ કરવા માટે થાય છે.</string>
+    <string
+        name="q_soundpool_max_stream">SoundPool નો ઉપયોગ કરીને અવાજ વગાડવા માટે, તમારે પહેલા મહત્તમ સ્ટ્રીમ કાઉન્ટ સોંપવું આવશ્યક છે.</string>
+    <string
+        name="q_animate_objectanimator">તમે ObjectAnimator કમ્પોનન્ટનો ઉપયોગ કરીને વિજેટને એનિમેટ કરી શકો છો.</string>
+    <string
+        name="q_components_own_events">કેટલાક કમ્પોનન્ટ્સ તેની પોતાની ઇવેન્ટ્સ સાથે આવે છે જે તમે મેન્યુઅલી ઉમેરી શકો છો.</string>
+    <string
+        name="q_dialog_popup">તમે Dialog કમ્પોનન્ટનો ઉપયોગ કરીને પોપ-અપ મેસેજ બનાવી શકો છો.</string>
+    <string
+        name="q_timer_may_not_cancel">જો તમે Timer કમ્પોનન્ટને એક કરતાં વધુ કાર્ય સોંપો છો તો તે રદ ન પણ થાય.</string>
+    <string
+        name="q_moreblocks_develop_quickly">તમે વધુ ઝડપથી અને કાર્યક્ષમ રીતે વિકાસ કરવા માટે MoreBlocks નો ઉપયોગ કરી શકો છો.</string>
+    <string
+        name="q_share_projects_without_app">તમે BlackLogics વિના તૈયાર પ્રોજેક્ટ્સ અન્ય લોકો સાથે શેર કરી શકો છો.</string>
+    <string
+        name="q_verbal_abuse_ban">સમુદાયમાં અન્ય લોકોનું મૌખિક રીતે અપમાન કરવાથી પ્રતિબંધ આવી શકે છે.</string>
+    <string
+        name="q_moreblock_in_moreblock">તમે MoreBlock ની અંદર MoreBlock નો ઉપયોગ કરી શકો છો.</string>
+    <string
+        name="q_custom_hex_color">કસ્ટમ હેક્સ કલર કોડ ઉમેરવો શક્ય છે.</string>
+    <string
+        name="q_imageview_bg_resource">તમે \"background resource\" પ્રોપર્ટીનો ઉપયોગ કરીને ImageView પર ઇમેજનો વધારાનો સેટ સેટ કરી શકો છો.</string>
+    <string
+        name="q_drawer_events_drawer_xml">જ્યારે તમે \"drawer.xml\" ફાઇલ પર વિજેટ ઉમેરો છો ત્યારે \"Drawer\" કેટેગરીમાં ઇવેન્ટ્સ દેખાય છે.</string>
+    <string
+        name="q_firebase_free_small">નાની એપ્લિકેશનો માટે Google ની Firebase સેવા વાપરવા માટે મફત છે.</string>
+    <string
+        name="q_camera_take_pictures">કેમેરા કમ્પોનન્ટનો ઉપયોગ ચિત્રો લેવા માટે થઈ શકે છે.</string>
+    <string
+        name="q_edittext_custom_validator">તમે \"onTextChanged\" ઇવેન્ટને એડિટ કરીને EditText માટે તમારું પોતાનું વેલિડેટર બનાવી શકો છો.</string>
+    <string
+        name="q_programmatic_styling">તમે બ્લોક્સનો ઉપયોગ કરીને વિજેટ્સની સ્ટાઇલિંગ પ્રોગ્રામ દ્વારા બદલી શકો છો.</string>
+    <string
+        name="q_edittext_hint">EditText માટે \"Hint\" પ્રોપર્ટી વપરાશકર્તાને ઇનપુટ તરીકે શું સ્વીકારવું જોઈએ તે માટે સંકેત આપે છે.</string>
+    <string
+        name="q_invisible_takes_space">વિઝિબિલિટી પ્રોપર્ટી માટે \"INVISIBLE\" વિકલ્પ વિજેટને અદૃશ્ય કરે છે, પરંતુ છતાં તે જગ્યા રોકે છે.</string>
+    <string
+        name="q_landscape_app">BlackLogics પર લેન્ડસ્કેપ એપ્લિકેશન બનાવવી શક્ય છે.</string>
+    <string
+        name="q_infinite_loop_sound">સાઉન્ડ ફાઇલને અનંત લૂપ કરવી શક્ય છે.</string>
+    <string
+        name="q_algorithms_blocks">તમે બ્લોક્સ સાથે અલ્ગોરિધમ્સ બનાવી શકો છો, જેમ કે કાર્ડ્સના ડેકને શફલ કરતું અલ્ગોરિધમ.</string>
+    <string
+        name="q_oncreate_first_lifecycle">\"onCreate\" ઇવેન્ટ એ પ્રથમ લાઇફસાઇકલ ઇવેન્ટ છે જે એક્ટિવિટી શરૂ થાય ત્યારે થાય છે.</string>
+    <string
+        name="q_index_out_of_bounds">તમે લિસ્ટની સાઇઝ કરતાં મોટા ઇન્ડેક્સનો ઉપયોગ કરીને લિસ્ટમાંથી આઇટમ મેળવી શકતા નથી.</string>
+    <string
+        name="q_list_ordered_by_save">\"List\" માંની આઇટમ્સ સેવ કરેલા સમય મુજબ ગોઠવાયેલી હોય છે.</string>
+    <!-- Two-option questions -->
+    <string
+        name="q_animate_widgets_component">આ કમ્પોનન્ટનો ઉપયોગ વિજેટ્સને એનિમેટ કરવા માટે થાય છે.</string>
+    <string
+        name="q_play_longer_sound_component">આ કમ્પોનન્ટનો ઉપયોગ લાંબી સાઉન્ડ ફાઇલો વગાડવા માટે થાય છે.</string>
+    <string
+        name="q_fill_parent_space">આ width / height પ્રોપર્ટી વેલ્યુ આપેલા પેરેન્ટની આખી જગ્યા ભરી દે છે.</string>
+    <string
+        name="q_position_children_layout">આ પ્રોપર્ટી તમને લેઆઉટની અંદર ચિલ્ડ્રનને પોઝિશન કરવા દે છે.</string>
+    <string
+        name="q_spacing_around_widget">આ પ્રોપર્ટી તમને વિજેટની આસપાસ સ્પેસિંગ ઉમેરવા દે છે.</string>
+    <string
+        name="q_change_bg_transparency">તમે બેકગ્રાઉન્ડની ટ્રાન્સપરન્સી કેવી રીતે બદલશો?</string>
+    <string
+        name="q_number_keyboard_edittext">તમે EditText માટે નંબર કીબોર્ડ ટાઇપ કેવી રીતે સેટ કરશો?</string>
+    <string
+        name="q_lifecycle_restart">જ્યારે એક્ટિવિટી ફરી શરૂ થાય ત્યારે કઈ લાઇફસાઇકલ ઇવેન્ટ કૉલ થાય છે?</string>
+    <string
+        name="q_singleline_vs_lines">જો તમે EditText પર \"singleLine=true\" અને \"lines=3\" બંને પ્રોપર્ટી લાગુ કરો તો કઈ પ્રોપર્ટી લાગુ થાય છે?</string>
+    <!-- Options -->
+    <string
+        name="opt_mediaplayer">MediaPlayer</string>
+    <string
+        name="opt_objectanimator">ObjectAnimator</string>
+    <string
+        name="opt_soundpool">SoundPool</string>
+    <string
+        name="opt_wrap_content">WRAP_CONTENT</string>
+    <string
+        name="opt_match_parent">MATCH_PARENT</string>
+    <string
+        name="opt_layout_gravity">layout gravity</string>
+    <string
+        name="opt_gravity">gravity</string>
+    <string
+        name="opt_padding">padding</string>
+    <string
+        name="opt_margin">margin</string>
+    <string
+        name="opt_alpha">alpha</string>
+    <string
+        name="opt_bg_color">background color</string>
+    <string
+        name="opt_ime">ime</string>
+    <string
+        name="opt_numberdecimal">numberDecimal</string>
+    <string
+        name="opt_onresume">onResume</string>
+    <string
+        name="opt_onstop">onStop</string>
+    <string
+        name="opt_singleline">singleLine</string>
+    <string
+        name="opt_lines3">lines=3</string>
+    <!-- ManageJavaActivity strings -->
+    <string
+        name="manage_java_no_files">કોઈ ફાઇલો નથી</string>
+    <string
+        name="manage_java_title">%s મેનેજર</string>
+    <string
+        name="manage_java_java_class">Java ક્લાસ</string>
+    <string
+        name="manage_java_java_activity">Java એક્ટિવિટી</string>
+    <string
+        name="manage_java_kotlin_class">Kotlin ક્લાસ</string>
+    <string
+        name="manage_java_kotlin_activity">Kotlin એક્ટિવિટી</string>
+    <string
+        name="manage_java_invalid_file_name">અમાન્ય ફાઇલ નામ</string>
+    <string
+        name="manage_java_select_file_type">ફાઇલ પ્રકાર પસંદ કરો</string>
+    <string
+        name="manage_java_folder_created">ફોલ્ડર સફળતાપૂર્વક બન્યું</string>
+    <string
+        name="manage_java_file_created">ફાઇલ સફળતાપૂર્વક બની</string>
+    <string
+        name="manage_java_kotlin_unsupported">દુર્ભાગ્યે તમે Kotlin નો ઉપયોગ કરી શકતા નથી કારણ કે kotlinc ફક્ત Android 8 અને તેનાથી ઉપરના ઉપકરણો પર જ કામ કરે છે, અસુવિધા માટે માફ કરશો!</string>
+    <string
+        name="manage_java_kotlin_unsupported_skip">દુર્ભાગ્યે તમે Kotlin નો ઉપયોગ કરી શકતા નથી કારણ કે kotlinc ફક્ત Android 8 અને તેનાથી ઉપરના ઉપકરણો પર જ કામ કરે છે, %s સ્કીપ કરી રહ્યા છીએ!</string>
+    <string
+        name="manage_java_select_files_title">Java/Kotlin ફાઇલો પસંદ કરો</string>
+    <string
+        name="manage_java_rename_occurrences">Rename occurrences of \"%s\" in file</string>
+    <string
+        name="manage_java_renamed_successfully">નામ સફળતાપૂર્વક બદલાયું</string>
+    <string
+        name="manage_java_removed_activity_manifest">નોંધ: મેનિફેસ્ટમાંથી એક્ટિવિટી દૂર કરી</string>
+    <string
+        name="manage_java_delete_title">%s</string>
+    <string
+        name="manage_java_delete_message_folder">શું તમે ખાતરી કરો છો કે તમે આ ફોલ્ડર ડિલીટ કરવા માંગો છો? આ ક્રિયાને પાછી ફેરવી શકાશે નહીં!</string>
+    <string
+        name="manage_java_delete_message_file">શું તમે ખાતરી કરો છો કે તમે આ ફાઇલ ડિલીટ કરવા માંગો છો? આ ક્રિયાને પાછી ફેરવી શકાશે નહીં!</string>
+    <string
+        name="manage_java_delete_message_file_manifest">શું તમે ખાતરી કરો છો કે તમે આ ફાઇલ ડિલીટ કરવા માંગો છો? આ તેને AndroidManifest માંથી પણ દૂર કરશે. આ ક્રિયાને પાછી ફેરવી શકાશે નહીં!</string>
+    <string
+        name="manage_java_delete_message_folder_manifest">શું તમે ખાતરી કરો છો કે તમે આ ફોલ્ડર ડિલીટ કરવા માંગો છો? આ તેને AndroidManifest માંથી પણ દૂર કરશે. આ ક્રિયાને પાછી ફેરવી શકાશે નહીં!</string>
+    <string
+        name="manage_java_deleted_successfully">સફળતાપૂર્વક કાઢી નાખ્યું</string>
+    <string
+        name="manage_java_add_activity_manifest">મેનિફેસ્ટમાં Activity તરીકે ઉમેરો</string>
+    <string
+        name="manage_java_remove_activity_manifest">મેનિફેસ્ટમાંથી પ્રવૃત્તિ દૂર કરો</string>
+    <string
+        name="manage_java_add_service_manifest">મેનિફેસ્ટમાં Service તરીકે ઉમેરો</string>
+    <string
+        name="manage_java_remove_service_manifest">મેનિફેસ્ટમાંથી સેવા દૂર કરો</string>
+    <string
+        name="manage_java_edit">એડિટ</string>
+    <string
+        name="manage_java_edit_with">આનાથી એડિટ કરો...</string>
+    <string
+        name="manage_java_rename">નામ બદલો</string>
+    <string
+        name="manage_java_delete">ડિલીટ કરો</string>
+    <string
+        name="manage_java_added_activity_manifest">%s ને AndroidManifest માં Activity તરીકે ઉમેર્યું</string>
+    <string
+        name="manage_java_activity_not_in_manifest">AndroidManifest માં Activity વ્યાખ્યાયિત નહોતી.</string>
+    <string
+        name="manage_java_added_service_manifest">%s ને AndroidManifest માં Service તરીકે ઉમેર્યું</string>
+    <string
+        name="manage_java_removed_service_manifest">Service %s AndroidManifest માંથી દૂર કરી</string>
+    <string
+        name="manage_java_service_not_in_manifest">AndroidManifest માં Service વ્યાખ્યાયિત નહોતી.</string>
+    <!-- Refactor Dialog -->
+    <string
+        name="refactor_title">પેકેજ રિફેક્ટર કરો</string>
+    <string
+        name="refactor_old_package">જૂનું પેકેજ</string>
+    <string
+        name="refactor_new_package">નવું પેકેજ</string>
+    <string
+        name="refactor_dry_run">ડ્રાય રન (ફક્ત પ્રિવ્યૂ)</string>
+    <string
+        name="refactor_update_imports">ઇમ્પોર્ટ્સ અપડેટ કરો</string>
+    <string
+        name="refactor_move_files">ફાઇલો ખસેડો</string>
+    <string
+        name="refactor_preview">પૂર્વાવલોકન</string>
+    <string
+        name="refactor_execute">એક્ઝિક્યુટ કરો</string>
+    <string
+        name="refactor_cancel">રદ કરો</string>
+    <string
+        name="refactor_enter_both_packages">Please enter both package names</string>
+    <string
+        name="refactor_preview_header">ફેરફારોનું પ્રિવ્યૂ</string>
+    <string
+        name="refactor_old_pkg_label">જૂનું પેકેજ: %s</string>
+    <string
+        name="refactor_new_pkg_label">નવું પેકેજ: %s</string>
+    <string
+        name="refactor_separator">================================</string>
+    <string
+        name="refactor_files_affected">અસર થનારી ફાઇલો:</string>
+    <string
+        name="refactor_no_files_found">કોઈ ફાઇલો મળી નથી</string>
+    <string
+        name="refactor_no_files_with_pkg">⚠ %s પેકેજ સાથે કોઈ ફાઇલો મળી નથી</string>
+    <string
+        name="refactor_starting_dry_run">રિફેક્ટર શરૂ કરી રહ્યા છીએ (DRY RUN)...</string>
+    <string
+        name="refactor_starting">રિફેક્ટર શરૂ કરી રહ્યા છીએ...</string>
+    <string
+        name="refactor_completed_success">✅ રિફેક્ટર સફળતાપૂર્વક પૂર્ણ થયું!</string>
+    <string
+        name="refactor_failed">❌ રિફેક્ટર નિષ્ફળ: %s</string>
+    <string
+        name="refactor_dry_run_results">ડ્રાય રન પરિણામો</string>
+    <string
+        name="refactor_completed_results">✅ રિફેક્ટર પૂર્ણ</string>
+    <!-- ManageResourceActivity -->
+    <string
+        name="manage_resource_title">રિસોર્સ મેનેજર</string>
+    <string
+        name="manage_resource_create_folder">નવું ફોલ્ડર બનાવો</string>
+    <string
+        name="manage_resource_create_file">નવી ફાઇલ બનાવો</string>
+    <string
+        name="manage_resource_invalid_name">અમાન્ય નામ</string>
+    <string
+        name="manage_resource_file_exists">ફાઇલ પહેલેથી અસ્તિત્વમાં છે</string>
+    <string
+        name="manage_resource_created_success">ફાઇલ સફળતાપૂર્વક બની</string>
+    <string
+        name="manage_resource_select_file">રિસોર્સ ફાઇલ પસંદ કરો</string>
+    <string
+        name="manage_resource_import_error">રિસોર્સ ઇમ્પોર્ટ કરી શકાયો નહીં! [%s]</string>
+    <string
+        name="manage_resource_renamed_success">નામ સફળતાપૂર્વક બદલાયું</string>
+    <string
+        name="manage_resource_rename_failed">નામ બદલવામાં નિષ્ફળ</string>
+    <string
+        name="manage_resource_delete_message_folder">શું તમે આ ફોલ્ડર ડિલીટ કરવા માંગો છો? આ ક્રિયાને પાછી ખેંચી શકાશે નહીં!</string>
+    <string
+        name="manage_resource_delete_message_file">શું તમે આ ફાઇલ ડિલીટ કરવા માંગો છો? આ ક્રિયાને પાછી ખેંચી શકાશે નહીં!</string>
+    <string
+        name="manage_resource_delete">ડિલીટ કરો</string>
+    <string
+        name="manage_resource_cancel">રદ કરો</string>
+    <string
+        name="manage_resource_deleted">ડિલીટ થઈ ગયું</string>
+    <string
+        name="manage_resource_only_xml_editable">ફક્ત XML ફાઇલો એડિટ કરી શકાય છે</string>
+    <string
+        name="manage_resource_edit">એડિટ</string>
+    <string
+        name="manage_resource_edit_with">આનાથી એડિટ કરો…</string>
+    <string
+        name="manage_resource_rename">નામ બદલો</string>
+    <!-- Add these new strings to your existing strings.xml -->
+    <string
+        name="project_setup_subtitle">તમારી એપ આઇડેન્ટિટી અને વર્કસ્પેસ સેટ કરો</string>
+    <string
+        name="word_version_code_label">વર્ઝન કોડ</string>
+    <string
+        name="word_version_name_label">વર્ઝન નામ</string>
+    <string
+        name="theme_title">થીમ પસંદ કરો</string>
+    <string
+        name="theme_light">લાઇટ</string>
+    <string
+        name="theme_dark">ડાર્ક</string>
+    <string
+        name="theme_system_default">સિસ્ટમ ડિફોલ્ટ</string>
+    <string
+        name="language_title">ભાષા પસંદ કરો</string>
+    <string
+        name="canvas_empty">કેનવાસ ખાલી છે. ડાબી પેલેટમાંથી કોઈ વિજેટ પર લાંબુ દબાવો અને તેને અહીં ખેંચી લાવો</string>
+    <string
+        name="application_name">એપ્લિકેશનનું નામ</string>
+    <string
+        name="package_name">પેકેજ નામ</string>
+    <string
+        name="version_code">સંસ્કરણ કોડ</string>
+    <string
+        name="app_url_optional">એપ URL (વૈકલ્પિક)</string>
+    <string
+        name="developer_options">ડેવલપર વિકલ્પો</string>
+    <string
+        name="enable_splash_screen">સ્પ્લૅશ સ્ક્રીન સક્ષમ કરો</string>
+    <string
+        name="min_sdk_hint">મિનિમમ SDK (દા.ત. 21)</string>
+    <string
+        name="target_sdk_hint">ટાર્ગેટ SDK (દા.ત. 34)</string>
+    <string
+        name="additional_options">વધારાના વિકલ્પો</string>
+    <string
+        name="debuggable">ડીબગેબલ</string>
+    <string
+        name="enable_proguard">પ્રોગાર્ડ સક્ષમ કરો</string>
+    <string
+        name="allow_cleartext">ક્લિયરટેક્સ્ટ ટ્રાફિકની મંજૂરી આપો</string>
+    <string
+        name="build_apk">APK બનાવો</string>
+    <!-- Welcome onboarding -->
+    <string
+        name="welcome_skip">સ્કીપ કરો</string>
+    <string
+        name="welcome_next">આગળનું</string>
+    <string
+        name="welcome_get_started">શરૂઆત કરો</string>
+    <string
+        name="welcome_dont_show_again">ફરી બતાવશો નહીં</string>
+    <!-- Page 1 -->
+    <string
+        name="welcome_page1_title">વિઝ્યુઅલી એપ્સ બનાવો</string>
+    <string
+        name="welcome_page1_desc">લાઇવ કેનવાસ પર UI કમ્પોનન્ટ્સને ખેંચો અને છોડો — રિયલ ટાઇમમાં તમારા માટે જનરેટ થયેલ XML જુઓ.</string>
+    <string
+        name="welcome_feature_drag_drop">ડ્રેગ એન્ડ ડ્રોપ UI બિલ્ડર</string>
+    <string
+        name="welcome_feature_xml_preview">લાઇવ XML પ્રિવ્યૂ</string>
+    <string
+        name="welcome_feature_live_preview">રિયલ-ટાઇમ ડિવાઇસ પ્રિવ્યૂ</string>
+    <!-- Page 2 -->
+    <string
+        name="welcome_page2_title">ઓટો Java અને XML કોડ</string>
+    <string
+        name="welcome_page2_desc">દરેક ટેપ પાછળથી ક્લીન Java અને XML જનરેટ કરે છે. કોઈપણ સમયે કોડ એડિટ કરો — કંઈપણ છુપાયેલું નથી.</string>
+    <string
+        name="welcome_feature_java_gen">ઓટો-જનરેટેડ Java</string>
+    <string
+        name="welcome_feature_xml_gen">ઓટો-જનરેટેડ XML</string>
+    <string
+        name="welcome_feature_live_edit">લાઇવ કોડ એડિટ કરો</string>
+    <!-- Page 3 -->
+    <string
+        name="welcome_page3_title">સમાવિષ્ટ લાઇબ્રેરીઓ</string>
+    <string
+        name="welcome_page3_desc">AppCompat, Firebase, AdMob, Google Maps અને વધુ — ઇન-બિલ્ટ. કોઈ Gradle કન્ફિગરેશનની જરૂર નથી.</string>
+    <string
+        name="welcome_feature_builtin_libs">ઇન-બિલ્ટ: AppCompat, Firebase, AdMob</string>
+    <string
+        name="welcome_feature_local_libs">લોકલ AAR/JAR લાઇબ્રેરીઓ ઉમેરો</string>
+    <string
+        name="welcome_feature_native_libs">નેટિવ (JNI) લાઇબ્રેરી સપોર્ટ</string>
+    <!-- Page 4 -->
+    <string
+        name="welcome_page4_title">સિક્યોર અને શિપેબલ</string>
+    <string
+        name="welcome_page4_desc">પ્રોગાર્ડ, રિસોર્સ એન્ક્રિપ્શન અને DEX એન્ક્રિપ્શન જેથી જ્યારે તમે એક્સપોર્ટ કરો ત્યારે તમારો કોડ સુરક્ષિત રહે.</string>
+    <string
+        name="welcome_feature_proguard">પ્રોગાર્ડ / R8 ઓબ્ફસ્કેશન</string>
+    <string
+        name="welcome_feature_resource_encrypt">રિસોર્સ એન્ક્રિપ્શન</string>
+    <string
+        name="welcome_feature_dex_encrypt">DEX એન્ક્રિપ્શન</string>
+    <string
+        name="welcome_feature_apk_export">APK / AAB એક્સપોર્ટ કરો</string>
+    <string
+        name="welcome_dont_show">ફરી બતાવશો નહીં</string>
+    <!-- New built-in components (30-33) -->
+    <string
+        name="component_description_rewarded_video_ad">AdMob તરફથી રિવોર્ડેડ વિડિયો જાહેરાતો. વપરાશકર્તાઓ ઇન-એપ રિવોર્ડના બદલામાં ફુલ-સ્ક્રીન જાહેરાત જુએ છે.</string>
+    <string
+        name="component_description_download_manager">બેકગ્રાઉન્ડમાં ફાઇલો ડાઉનલોડ કરવા અને પૂર્ણતાની નોટિફિકેશન મેળવવા માટે સિસ્ટમ DownloadManager.</string>
+    <string
+        name="component_description_torch">CameraManager નો ઉપયોગ કરીને ડિવાઇસની ફ્લેશલાઇટ (ટોર્ચ) ને કંટ્રોલ કરે છે. પ્રોગ્રામ દ્વારા LED ચાલુ અથવા બંધ કરો.</string>
+    <string
+        name="component_description_battery_manager">BatteryManager દ્વારા બેટરી સ્ટેટસ જેમ કે લેવલ, ચાર્જિંગ સ્ટેટ, હેલ્થ, તાપમાન અને વોલ્ટેજ વાંચે છે.</string>
+    <string
+        name="design_library_firebase_hint_project_id">પ્રોજેક્ટ ID</string>
+    <string
+        name="design_library_firebase_hint_app_id">એપ ID</string>
+    <string
+        name="design_library_firebase_hint_api_key">API કી</string>
+    <string
+        name="design_drawer_menu_aab">એપ બંડલ (AAB)</string>
+    <string
+        name="design_drawer_menu_aab_subtitle">પ્લે સ્ટોર માટે તૈયાર .aab ફાઇલો જનરેટ કરો</string>
+    <string
+        name="design_drawer_menu_keystore">કીસ્ટોર મેનેજર</string>
+    <string
+        name="design_drawer_menu_keystore_subtitle">તમારા પોતાના કીસ્ટોર સાથે તમારા એપ બંડલ પર સાઇન કરો</string>
+    <!-- ===== UI texts moved out of Java/layout files (hardcoded -> string resources) ===== -->
+    <string
+        name="ui_format_feature_coming_soon">ફોર્મેટ ફીચર ટૂંક સમયમાં આવી રહ્યું છે</string>
+    <string
+        name="ui_custom_manifest_attributes">કસ્ટમ મેનિફેસ્ટ એટ્રિબ્યુટ્સ</string>
+    <string
+        name="ui_error_loading_attributes">એટ્રિબ્યુટ્સ લોડ કરવામાં ભૂલ: %1$s</string>
+    <string
+        name="ui_error">ભૂલ: %1$s</string>
+    <string
+        name="ui_saved_to_app_components_txt">app_components.txt માં સેવ થઈ ગયું</string>
+    <string
+        name="ui_save_failed">સેવ નિષ્ફળ: %1$s</string>
+    <string
+        name="ui_androidmanifest_xml_preview">AndroidManifest.xml પ્રિવ્યૂ</string>
+    <string
+        name="ui_close">બંધ કરો</string>
+    <string
+        name="ui_preview_error">પ્રિવ્યૂ ભૂલ: %1$s</string>
+    <string
+        name="ui_crashed">%1$s ક્રેશ થઈ ગયું</string>
+    <string
+        name="ui_apk_doesn_t_exist_anymore">APK હવે અસ્તિત્વમાં નથી</string>
+    <string
+        name="ui_exit">એક્ઝિટ</string>
+    <string
+        name="ui_save_exit">સેવ કરો અને બહાર નીકળો</string>
+    <string
+        name="ui_project_saved">પ્રોજેક્ટ સેવ થઈ ગયો!</string>
+    <string
+        name="ui_no_blocks_selected">કોઈ બ્લોક્સ પસંદ કર્યા નથી</string>
+    <string
+        name="ui_custom_blocks_imported_successfully">કસ્ટમ બ્લોક્સ સફળતાપૂર્વક ઇમ્પોર્ટ થઈ ગયા</string>
+    <string
+        name="ui_error_importing_blocks">બ્લોક્સ ઇમ્પોર્ટ કરવામાં ભૂલ: %1$s</string>
+    <string
+        name="ui_apk_not_found">APK મળ્યું નથી</string>
+    <string
+        name="ui_done_cleaning_temporary_files">કામચલાઉ ફાઇલો સાફ કરવાનું પૂરું થયું!</string>
+    <string
+        name="ui_show_compile_log">કમ્પાઇલ લોગ બતાવો</string>
+    <string
+        name="ui_event">ઇવેન્ટ</string>
+    <string
+        name="ui_component">કમ્પોનન્ટ</string>
+    <string
+        name="ui_project_saved_2">પ્રોજેક્ટ સેવ થઈ ગયો</string>
+    <string
+        name="ui_project_save_failed">પ્રોજેક્ટ સેવ કરવામાં નિષ્ફળ: %1$s</string>
+    <string
+        name="ui_layout_export_failed">લેઆઉટ એક્સપોર્ટ કરવામાં નિષ્ફળ: %1$s</string>
+    <string
+        name="ui_import_failed">ઇમ્પોર્ટ નિષ્ફળ: %1$s</string>
+    <string
+        name="ui_ad_loaded">એડ લોડ થઈ ગઈ!</string>
+    <string
+        name="ui_ad_failed">એડ નિષ્ફળ: %1$s</string>
+    <string
+        name="ui_delete_project">પ્રોજેક્ટ ડિલીટ કરો</string>
+    <string
+        name="ui_are_you_sure_you_want_to">શું તમે \"%1$s\" ડિલીટ કરવા માંગો છો? આ ક્રિયા પાછી ખેંચી શકાશે નહીં.</string>
+    <string
+        name="ui_project_deleted_successfully">પ્રોજેક્ટ સફળતાપૂર્વક ડિલીટ થઈ ગયો</string>
+    <string
+        name="ui_failed_to_delete_project">પ્રોજેક્ટ ડિલીટ કરવામાં નિષ્ફળ</string>
+    <string
+        name="ui_storage_permission_is_required_to_refresh">પ્રોજેક્ટ્સ રિફ્રેશ કરવા માટે સ્ટોરેજ પરવાનગી જરૂરી છે.</string>
+    <string
+        name="ui_no_files_found_for_project_id">પ્રોજેક્ટ ID માટે કોઈ ફાઇલો મળી નથી: %1$s</string>
+    <string
+        name="ui_no_file_manager_found">કોઈ ફાઇલ મેનેજર મળ્યું નથી</string>
+    <string
+        name="ui_could_not_get_image_path">ઇમેજ પાથ મેળવી શકાયો નથી</string>
+    <string
+        name="ui_app_icon_selected">એપ આઇકન પસંદ થઈ ગયું</string>
+    <string
+        name="ui_splash_image_selected">સ્પ્લેશ ઇમેજ પસંદ થઈ ગઈ</string>
+    <string
+        name="ui_web_to_apk_advanced">Web to APK • Advanced</string>
+    <string
+        name="ui_enter_package_name">પેકેજ નામ દાખલ કરો!</string>
+    <string
+        name="ui_enter_app_name">એપનું નામ દાખલ કરો!</string>
+    <string
+        name="ui_enter_web_url">વેબ URL દાખલ કરો!</string>
+    <string
+        name="ui_project_generated_at">પ્રોજેક્ટ અહીં જનરેટ થયો છે:\n%1$s</string>
+    <string
+        name="ui_build_failed">બિલ્ડ નિષ્ફળ: %1$s</string>
+    <string
+        name="ui_icon_copy_failed">આઇકન કોપી કરવામાં નિષ્ફળ: %1$s</string>
+    <string
+        name="ui_blacklogics_v">BlackLogics v%1$s</string>
+    <string
+        name="ui_oops_something_went_wrong">ઉપ્સ! કંઈક ખોટું થયું</string>
+    <string
+        name="ui_loading_team_data">ટીમ ડેટા લોડ થઈ રહ્યો છે</string>
+    <string
+        name="ui_fetching_latest_information">નવીનતમ માહિતી મેળવી રહ્યા છીએ...</string>
+    <string
+        name="ui_major_changes_to_blacklogics_will_appear">BlackLogics માં મુખ્ય ફેરફારો અહીં દેખાશે.</string>
+    <string
+        name="ui_released_on">અહીં રિલીઝ થયું: %1$s</string>
+    <string
+        name="ui_asset_manager">એસેટ મેનેજર</string>
+    <string
+        name="ui_file">ફાઇલ</string>
+    <string
+        name="ui_select_an_asset_file">એસેટ ફાઇલ પસંદ કરો</string>
+    <string
+        name="ui_switch_theme">થીમ બદલો</string>
+    <string
+        name="ui_xml_formatted_successfully">XML સફળતાપૂર્વક ફોર્મેટ થઈ ગયું</string>
+    <string
+        name="ui_java_pretty_print_not_implemented_yet">Java પ્રીટી પ્રિન્ટ હજુ અમલમાં મુકાયું નથી</string>
+    <string
+        name="ui_only_java_and_xml_files_can">ફક્ત Java અને XML ફાઇલો ફોર્મેટ કરી શકાય છે</string>
+    <string
+        name="ui_word_wrap">વર્ડ રેપ %1$s</string>
+    <string
+        name="ui_auto_complete">ઓટો કમ્પ્લીટ %1$s</string>
+    <string
+        name="ui_symbol_pair_auto_complete">સિમ્બોલ પેર ઓટો કમ્પ્લીટ %1$s</string>
+    <string
+        name="ui_saved">સેવ થઈ ગયું</string>
+    <string
+        name="ui_you_have_unsaved_changes_are_you">તમારી પાસે સેવ ન કરેલા ફેરફારો છે. શું તમે બહાર નીકળવા માંગો છો?</string>
+    <string
+        name="ui_saved_canvas_updated">સેવ થઈ ગયું અને કેનવાસ અપડેટ થઈ ગયું!</string>
+    <string
+        name="ui_xml_content_is_empty">XML કન્ટેન્ટ ખાલી છે!</string>
+    <string
+        name="ui_invalid_xml_format_please_check_the">અમાન્ય XML ફોર્મેટ! કૃપા કરીને સિન્ટેક્સ તપાસો.</string>
+    <string
+        name="ui_missing_project_id_sc_id">પ્રોજેક્ટ ID (sc_id) ખૂટે છે</string>
+    <string
+        name="ui_save_error">સેવ એરર: %1$s</string>
+    <string
+        name="ui_code_formatted">કોડ ફોર્મેટ થઈ ગયો!</string>
+    <string
+        name="ui_formatting_error">ફોર્મેટિંગ એરર: %1$s</string>
+    <string
+        name="ui_layout_preview_not_available">લેઆઉટ પ્રિવ્યુ ઉપલબ્ધ નથી</string>
+    <string
+        name="ui_app_crashed">એપ ક્રેશ થઈ ગઈ</string>
+    <string
+        name="ui_app_has_stopped">એપ બંધ થઈ ગઈ છે</string>
+    <string
+        name="ui_blacklogics_encountered_an_unexpected_error_details">BlackLogics ને અણધારી ભૂલનો સામનો કરવો પડ્યો. વિગતો નીચે છે.</string>
+    <string
+        name="ui_error_type">એરરનો પ્રકાર</string>
+    <string
+        name="ui_exception_class">એક્સેપ્શન ક્લાસ</string>
+    <string
+        name="ui_stack_trace">સ્ટેક ટ્રેસ</string>
+    <string
+        name="ui_copy">કોપી</string>
+    <string
+        name="ui_error_report_copied_to_clipboard">એરર રિપોર્ટ ક્લિપબોર્ડ પર કોપી થઈ ગયો</string>
+    <string
+        name="ui_block_manager">બ્લોક મેનેજર</string>
+    <string
+        name="ui_palette_name">પેલેટનું નામ</string>
+    <string
+        name="ui_color_rrggbb">કલર (#RRGGBB)</string>
+    <string
+        name="ui_palette_name_is_required">પેલેટનું નામ જરૂરી છે!</string>
+    <string
+        name="ui_hex_code_must_be_3_or">હેક્સ કોડ 3 અથવા 6 અક્ષરો લાંબો હોવો જોઈએ!</string>
+    <string
+        name="ui_palettes">%1$s પેલેટ્સ</string>
+    <string
+        name="ui_blocks">%1$s બ્લોક્સ</string>
+    <string
+        name="ui_create_palette">પેલેટ બનાવો</string>
+    <string
+        name="ui_compilation_error">કમ્પાઇલેશન એરર</string>
+    <string
+        name="ui_close_2">CLOSE</string>
+    <string
+        name="ui_starting_build">બિલ્ડ શરૂ કરી રહ્યા છીએ...</string>
+    <string
+        name="ui_cancelling_build">બિલ્ડ રદ કરી રહ્યા છીએ...</string>
+    <string
+        name="ui_select_custom_blocks">કસ્ટમ બ્લોક્સ પસંદ કરો</string>
+    <string
+        name="ui_select_all">બધા પસંદ કરો</string>
+    <string
+        name="ui_ok">ઓકે</string>
+    <string
+        name="ui_please_enter_a_font_name">કૃપા કરીને ફોન્ટનું નામ દાખલ કરો</string>
+    <string
+        name="ui_font_name_already_exists">ફોન્ટનું નામ પહેલેથી જ અસ્તિત્વમાં છે!</string>
+    <string
+        name="ui_error_loading_font">ફોન્ટ લોડ કરવામાં ભૂલ: %1$s</string>
+    <string
+        name="ui_font_file_not_found">ફોન્ટ ફાઇલ મળી નથી</string>
+    <string
+        name="ui_no_valid_font_files_selected_only">કોઈ માન્ય ફોન્ટ ફાઇલ પસંદ કરવામાં આવી નથી (ફક્ત .ttf અથવા .otf)</string>
+    <string
+        name="ui_error_getting_font_path">ફોન્ટ પાથ મેળવવામાં ભૂલ: %1$s</string>
+    <string
+        name="ui_font_added_to_collection">કલેક્શનમાં ફોન્ટ ઉમેરવામાં આવ્યો</string>
+    <string
+        name="ui_error_saving_collection">કલેક્શન સેવ કરવામાં ભૂલ: %1$s</string>
+    <string
+        name="ui_skipping_invalid_font_file">અમાન્ય ફોન્ટ ફાઇલ સ્કીપ કરી રહ્યા છીએ: %1$s</string>
+    <string
+        name="ui_font_already_exists">ફોન્ટ %1$s પહેલેથી જ અસ્તિત્વમાં છે</string>
+    <string
+        name="ui_font_imported_successfully">ફોન્ટ સફળતાપૂર્વક ઇમ્પોર્ટ થઈ ગયો</string>
+    <string
+        name="ui_error_importing_font">ફોન્ટ ઇમ્પોર્ટ કરવામાં ભૂલ: %1$s</string>
+    <string
+        name="ui_font_manager">ફોન્ટ મેનેજર</string>
+    <string
+        name="ui_error_loading_collections">કલેક્શન લોડ કરવામાં ભૂલ</string>
+    <string
+        name="ui_activity_type">એક્ટિવિટીનો પ્રકાર</string>
+    <string
+        name="ui_backup_options">બેકઅપ વિકલ્પો</string>
+    <string
+        name="ui_back_up">બેક અપ</string>
+    <string
+        name="ui_creating_backup">બેકઅપ બનાવી રહ્યા છીએ...</string>
+    <string
+        name="ui_backup_saved">બેકઅપ સેવ થયું: %1$s</string>
+    <string
+        name="ui_restoring">Restoring...</string>
+    <string
+        name="ui_restored_successfully">સફળતાપૂર્વક રિસ્ટોર થયું</string>
+    <string
+        name="ui_import_project">પ્રોજેક્ટ ઇમ્પોર્ટ કરો</string>
+    <string
+        name="ui_choose_backup_type_to_import">ઇમ્પોર્ટ કરવા માટે બેકઅપનો પ્રકાર પસંદ કરો:</string>
+    <string
+        name="ui_sketchware_swb">Sketchware (.swb)</string>
+    <string
+        name="ui_blacklogics_blb">BlackLogics (.blb)</string>
+    <string
+        name="ui_importing_from_sketchware">Sketchware માંથી ઇમ્પોર્ટ કરી રહ્યા છીએ...</string>
+    <string
+        name="ui_storage_permission_required">સ્ટોરેજ પરવાનગી જરૂરી છે</string>
+    <string
+        name="ui_to_browse_all_files_and_folders">બધી ફાઇલો અને ફોલ્ડર્સ જોવા માટે, કૃપા કરીને આ એપ માટે બધી ફાઇલોને ઍક્સેસ કરવાની મંજૂરી આપો.</string>
+    <string
+        name="ui_open_settings">સેટિંગ્સ ખોલો</string>
+    <string
+        name="ui_select_backup_file">બેકઅપ ફાઇલ પસંદ કરો</string>
+    <string
+        name="ui_this_backup_contains_local_libraries_copy">આ બેકઅપમાં લોકલ લાઇબ્રેરીઓ છે. શું તમે તેની નકલ કરવા માંગો છો?</string>
+    <string
+        name="ui_don_t_copy">નકલ કરશો નહીં</string>
+    <string
+        name="ui_permission_manager">પરવાનગી મેનેજર</string>
+    <string
+        name="ui_reset_permissions">પરવાનગીઓ રીસેટ કરો</string>
+    <string
+        name="ui_are_you_sure_you_want_to_2">શું તમે ખાતરી કરો છો કે તમે બધી પરવાનગીઓ રીસેટ કરવા માંગો છો? આ ક્રિયા પાછી ખેંચી શકાશે નહીં!</string>
+    <string
+        name="ui_an_error_occurred_while_running_application">એપ્લિકેશન ચલાવતી વખતે ભૂલ આવી.\nશું તમે આ એરર લોગ મોકલવા માંગો છો?</string>
+    <string
+        name="ui_send">મોકલો</string>
+    <string
+        name="ui_no">ના</string>
+    <string
+        name="ui_last_compile_log">છેલ્લો કમ્પાઇલ લોગ</string>
+    <string
+        name="ui_compile_log">કમ્પાઇલ લોગ</string>
+    <string
+        name="ui_compile_logs_have_been_cleared">કમ્પાઇલ લોગ્સ ક્લિયર કરવામાં આવ્યા છે.</string>
+    <string
+        name="ui_no_compile_logs_found">કોઈ કમ્પાઇલ લોગ્સ મળ્યા નથી.</string>
+    <string
+        name="ui_build_settings">બિલ્ડ સેટિંગ્સ</string>
+    <string
+        name="ui_build_settings_saved_applied">બિલ્ડ સેટિંગ્સ સેવ થયા — લાગુ પડ્યા</string>
+    <string
+        name="ui_crashlog_notice">ક્રેશલોગ નોટિસ</string>
+    <string
+        name="ui_agree">સંમત</string>
+    <string
+        name="ui_disagree">અસંમત</string>
+    <string
+        name="ui_report_developer">ડેવલપરને રિપોર્ટ કરો</string>
+    <string
+        name="ui_sdk_values_can_t_be_empty">SDK મૂલ્યો ખાલી ન હોઈ શકે</string>
+    <string
+        name="ui_sdk_values_must_be_valid_numbers">SDK મૂલ્યો માન્ય નંબરો હોવા જોઈએ</string>
+    <string
+        name="ui_invalid_input">અમાન્ય ઇનપુટ!</string>
+    <string
+        name="ui_edit_code">કોડ એડિટ કરો</string>
+    <string
+        name="ui_are_you_sure_you_want_to_3">શું તમે ખાતરી કરો છો કે તમે આ %1$s ડિલીટ કરવા માંગો છો? આ ક્રિયા પાછી ખેંચી શકાશે નહીં!</string>
+    <string
+        name="ui_include_used_local_libraries">ઉપયોગમાં લેવાયેલી લોકલ લાઇબ્રેરીઓ સામેલ કરો</string>
+    <string
+        name="ui_include_used_custom_blocks">ઉપયોગમાં લેવાયેલા કસ્ટમ બ્લોક્સ સામેલ કરો</string>
+    <string
+        name="ui_backup_created_successfully">બેકઅપ સફળતાપૂર્વક બન્યું</string>
+    <string
+        name="ui_restoration_failed">રિસ્ટોરેશન નિષ્ફળ ગયું: %1$s</string>
+    <string
+        name="ui_couldn_t_unzip_the_backup">બેકઅપ અનઝિપ કરી શક્યા નથી</string>
+    <string
+        name="ui_config_enc_not_found_in_backup">બેકઅપમાં config.enc મળ્યું નથી</string>
+    <string
+        name="ui_your_device_doesn_t_support_the">તમારું ડિવાઇસ ક્રોપ એક્શનને સપોર્ટ કરતું નથી</string>
+    <string
+        name="ui_don_t_forget_to_enable_d8">Java 8 કોડ કમ્પાઇલ કરવા માટે D8 સક્ષમ કરવાનું ભૂલશો નહીં</string>
+    <string
+        name="ui_your_android_version_isn_t_compatible">તમારું Android વર્ઝન D8 સાથે સુસંગત નથી (Android 8+ જરૂરી છે).\nજો તમે તેનો ઉપયોગ કરવાનું ચાલુ રાખશો, તો કમ્પાઇલેશન નિષ્ફળ જશે</string>
+    <string
+        name="ui_your_android_version_isn_t_compatible_2">તમારું Android વર્ઝન R8 સાથે સુસંગત નથી (Android 8+ જરૂરી છે).\nજો તમે તેનો ઉપયોગ કરવાનું ચાલુ રાખશો, તો કમ્પાઇલેશન નિષ્ફળ જશે</string>
+    <string
+        name="ui_note_that_this_option_may_cause">નોંધ લો કે જો RequestNetwork કમ્પોનન્ટનો ઉપયોગ કરવામાં આવે તો આ વિકલ્પ સમસ્યાઓ ઊભી કરી શકે છે</string>
+    <string
+        name="ui_source_code">સોર્સ કોડ</string>
+    <string
+        name="ui_type_tags">પ્રકાર, ટેગ્સ...</string>
+    <string
+        name="ui_format_pattern">ફોર્મેટ પેટર્ન</string>
+    <string
+        name="ui_custom_pattern">કસ્ટમ પેટર્ન</string>
+    <string
+        name="ui_custom_dp">કસ્ટમ (dp)</string>
+    <string
+        name="ui_time_zone">ટાઇમ ઝોન</string>
+    <string
+        name="ui_e_g_asia_kolkata">દા.ત. Asia/Kolkata</string>
+    <string
+        name="ui_no_blocks_to_insert">ઇન્સર્ટ કરવા માટે કોઈ બ્લોક્સ નથી</string>
+    <string
+        name="ui_inserted_blocks">%1$s બ્લોક્સ ઇન્સર્ટ થયા</string>
+    <string
+        name="ui_please_enter_list_name">કૃપા કરીને લિસ્ટનું નામ દાખલ કરો</string>
+    <string
+        name="ui_list_added_successfully">લિસ્ટ \'%1$s\' સફળતાપૂર્વક ઉમેરાયું!</string>
+    <string
+        name="ui_list_already_exists">લિસ્ટ પહેલેથી જ અસ્તિત્વમાં છે!</string>
+    <string
+        name="ui_list_removed_successfully">લિસ્ટ \'%1$s\' સફળતાપૂર્વક દૂર થયું</string>
+    <string
+        name="ui_paste_java_code_below_matched_code">નીચે Java કોડ પેસ્ટ કરો.\nમેળ ખાતો કોડ → વિઝ્યુઅલ બ્લોક્સ\nમેળ ન ખાતો → સીધો સોર્સ ઉમેરો</string>
+    <string
+        name="ui_paste_java_code_here">અહીં Java કોડ પેસ્ટ કરો...</string>
+    <string
+        name="ui_code_to_block">કોડ ટુ બ્લોક</string>
+    <string
+        name="ui_please_paste_some_java_code">કૃપા કરીને થોડો Java કોડ પેસ્ટ કરો</string>
+    <string
+        name="ui_source_only">માત્ર સોર્સ</string>
+    <string
+        name="ui_no_code">કોઈ કોડ નથી</string>
+    <string
+        name="ui_could_not_convert_code">કોડ કન્વર્ટ કરી શક્યા નથી: %1$s</string>
+    <string
+        name="ui_error_2">ભૂલ: %1$s</string>
+    <string
+        name="ui_save_component">કમ્પોનન્ટ સેવ કરો</string>
+    <string
+        name="ui_update_component">કમ્પોનન્ટ અપડેટ કરો</string>
+    <string
+        name="ui_create_custom_component">કસ્ટમ કમ્પોનન્ટ બનાવો</string>
+    <string
+        name="ui_component_type_global">કમ્પોનન્ટનો પ્રકાર: %1$s (ગ્લોબલ)</string>
+    <string
+        name="ui_new_component_will_have_type_global">નવા કમ્પોનન્ટનો પ્રકાર હશે: %1$s (ગ્લોબલ)</string>
+    <string
+        name="ui_error_saving_component">કમ્પોનન્ટ સેવ કરવામાં ભૂલ: %1$s</string>
+    <string
+        name="ui_component_file_not_found">કમ્પોનન્ટ ફાઇલ મળી નથી</string>
+    <string
+        name="ui_error_reading_component_file">કમ્પોનન્ટ ફાઇલ વાંચવામાં ભૂલ</string>
+    <string
+        name="ui_error_deleting_component">કમ્પોનન્ટ ડિલીટ કરવામાં ભૂલ: %1$s</string>
+    <string
+        name="ui_are_you_sure_you_want_to_4">શું તમે ખાતરી કરો છો કે તમે \"%1$s\" કમ્પોનન્ટ ડિલીટ કરવા માંગો છો?\n\nઆ તેને તમામ પ્રોજેક્ટ્સમાંથી દૂર કરશે.</string>
+    <string
+        name="ui_discard">કાઢી નાખો</string>
+    <string
+        name="ui_stay">રહો</string>
+    <string
+        name="ui_activity">પ્રવૃત્તિ</string>
+    <string
+        name="ui_error_saving_function_already_exists">ફંક્શન સેવ કરવામાં ભૂલ: પહેલેથી જ અસ્તિત્વમાં છે</string>
+    <string
+        name="ui_function_saved_successfully">ફંક્શન \'%1$s\' સફળતાપૂર્વક સેવ થઈ ગયું!</string>
+    <string
+        name="ui_error_saving_function">ફંક્શન સેવ કરવામાં ભૂલ: %1$s</string>
+    <string
+        name="ui_admob_app_id">AdMob App ID</string>
+    <string
+        name="ui_not_set_google_test_app_id">સેટ કરેલ નથી (Google ટેસ્ટ App ID નો ઉપયોગ થશે) — સેટ કરવા માટે ટેપ કરો</string>
+    <string
+        name="ui_in_the_admob_console_app_settings">AdMob કન્સોલ &gt; App સેટિંગ્સમાં, તમારો App ID (ca-app-pub-...~...) શોધો. ટેસ્ટ App ID નો ઉપયોગ કરવા માટે તેને ખાલી છોડી દો.</string>
+    <string
+        name="ui_invalid_format_ca_app_pub_xxxxxxxxxxxxxxxx">અમાન્ય ફોર્મેટ: ca-app-pub-XXXXXXXXXXXXXXXX~XXXXXXXXXX</string>
+    <string
+        name="ui_googlemap_settings">GoogleMap સેટિંગ્સ</string>
+    <string
+        name="ui_shared_view">શેર્ડ વ્યૂ</string>
+    <string
+        name="ui_layouts">લેઆઉટ્સ</string>
+    <string
+        name="ui_widgets">વિજેટ્સ</string>
+    <string
+        name="ui_version">વર્ઝન %1$s</string>
+    <string
+        name="ui_invalid_hex_color">અમાન્ય હેક્સ કલર</string>
+    <string
+        name="ui_unknown_color">અજાણ્યો કલર</string>
+    <string
+        name="ui_error_loading_font_2">ફોન્ટ લોડ કરવામાં ભૂલ</string>
+    <string
+        name="ui_save_failed_check_logs">સેવ કરવામાં નિષ્ફળ. લોગ્સ તપાસો.</string>
+    <string
+        name="ui_storage_permission_required_2">સ્ટોરેજ પરવાનગી જરૂરી છે</string>
+    <string
+        name="ui_grant">ગ્રાન્ટ</string>
+    <string
+        name="ui_are_you_sure_you_want_to_5">શું તમે \"%1$s\" ડિલીટ કરવા માંગો છો? આ અનડૂ કરી શકાશે નહીં.</string>
+    <string
+        name="ui_save_changes">ફેરફારો સેવ કરવા છે?</string>
+    <string
+        name="ui_do_you_want_to_save_your">શું તમે તમારા ફેરફારો સેવ કરવા માંગો છો? જો નહીં, તો ફાઇલ પાછી પહેલા જેવી થઈ જશે.</string>
+    <string
+        name="ui_file_saved">ફાઇલ સેવ થઈ ગઈ</string>
+    <string
+        name="ui_app_bundle_aab_manager">App Bundle (AAB) મેનેજર</string>
+    <string
+        name="ui_currently_not_supported_sorry">હાલમાં સપોર્ટેડ નથી, માફ કરશો!</string>
+    <string
+        name="ui_switch_theme_2">થીમ બદલો</string>
+    <string
+        name="ui_no_keystore_set">કોઈ કીસ્ટોર સેટ કરેલ નથી</string>
+    <string
+        name="ui_import_an_existing_keystore_jks_keystore">હાલનો કીસ્ટોર (.jks, .keystore, .p12) ઇમ્પોર્ટ કરો અથવા નવો બનાવો.</string>
+    <string
+        name="ui_backup_saved_2">બેકઅપ સેવ થઈ ગયું</string>
+    <string
+        name="ui_export_failed">એક્સપોર્ટ નિષ્ફળ: %1$s</string>
+    <string
+        name="ui_import">%1$s ઇમ્પોર્ટ કરો</string>
+    <string
+        name="ui_import_2">આયાત કરો</string>
+    <string
+        name="ui_required">જરૂરી</string>
+    <string
+        name="ui_keystore_imported_alias">કીસ્ટોર ઇમ્પોર્ટ થઈ ગયું (એલિયાસ: %1$s)</string>
+    <string
+        name="ui_create_new_keystore">નવો કીસ્ટોર બનાવો</string>
+    <string
+        name="ui_at_least_6_characters">ઓછામાં ઓછા 6 અક્ષરો</string>
+    <string
+        name="ui_passwords_do_not_match">પાસવર્ડ મેચ થતા નથી</string>
+    <string
+        name="ui_2_letters_e_g_in">2 અક્ષરો, દા.ત. IN</string>
+    <string
+        name="ui_number">નંબર</string>
+    <string
+        name="ui_keystore_created">કીસ્ટોર બની ગયું</string>
+    <string
+        name="ui_use_export_backup_now_and_keep">હવે \"એક્સપોર્ટ બેકઅપ\" નો ઉપયોગ કરો અને ફાઇલ તથા તમારો પાસવર્ડ સુરક્ષિત રાખો. જો તમે તેને ગુમાવશો તો તમે આ જ કી સાથે Google Play પર આ એપ અપડેટ કરી શકશો નહીં.</string>
+    <string
+        name="ui_remove_keystore">કીસ્ટોર દૂર કરવું છે?</string>
+    <string
+        name="ui_this_deletes_the_keystore_and_its">આ કીસ્ટોર અને તેના સેવ કરેલા પાસવર્ડને આ પ્રોજેક્ટમાંથી ડિલીટ કરે છે. ખાતરી કરો કે તમે પહેલા બેકઅપ એક્સપોર્ટ કર્યો છે.</string>
+    <string
+        name="ui_no_repositories_configured">કોઈ રિપોઝીટરી કન્ફિગર કરેલ નથી</string>
+    <string
+        name="ui_download_paused">ડાઉનલોડ પોઝ થયેલ છે</string>
+    <string
+        name="ui_downloaded_file_missing">ડાઉનલોડ કરેલી ફાઇલ ખૂટે છે</string>
+    <string
+        name="ui_download_finished_running">ડાઉનલોડ પૂરું થયું. %1$s રન થઈ રહ્યું છે...</string>
+    <string
+        name="ui_library_contains_java_8_classes_major">લાઇબ્રેરીમાં Java 8+ ક્લાસીસ છે (major &gt; 51). Dx માત્ર Java 7 સુધી સપોર્ટ કરે છે. કાં તો D8 સક્ષમ કરો અથવા Java-7-કમ્પાઈલ્ડ લાઇબ્રેરીનો ઉપયોગ કરો.</string>
+    <string
+        name="ui_no_classes_jar_found_inside_the">લાઇબ્રેરીની અંદર કોઈ classes.jar મળ્યું નથી</string>
+    <string
+        name="ui_library_not_found_in_any_configured">કોઈ કન્ફિગર કરેલી રિપોઝીટરીમાં લાઇબ્રેરી મળી નથી</string>
+    <string
+        name="ui_download_failed_network_error">ડાઉનલોડ નિષ્ફળ: નેટવર્ક એરર</string>
+    <string
+        name="ui_download_failed">ડાઉનલોડ નિષ્ફળ</string>
+    <string
+        name="ui_trying_jar_on">%1$s પર JAR ટ્રાય કરી રહ્યા છીએ...</string>
+    <string
+        name="ui_searching">%1$s/%2$s શોધી રહ્યા છીએ [%3$s]</string>
+    <string
+        name="ui_please_wait">કૃપા કરીને રાહ જુઓ</string>
+    <string
+        name="ui_is_running">%1$s રન થઈ રહ્યું છે...</string>
+    <string
+        name="ui_library_downloaded_and_imported_successfully">લાઇબ્રેરી સફળતાપૂર્વક ડાઉનલોડ અને ઇમ્પોર્ટ થઈ ગઈ</string>
+    <string
+        name="ui_local_library_manager">લોકલ લાઇબ્રેરી મેનેજર</string>
+    <string
+        name="ui_would_you_like_to_use_dx">શું તમે લાઇબ્રેરીને ડેક્સ કરવા માટે Dx અથવા D8 નો ઉપયોગ કરવા માંગો છો?\nD8 Java 8 ને સપોર્ટ કરે છે, જ્યારે Dx કરતું નથી. મર્યાદા: D8 માત્ર Android 8 અને તેથી ઉપર કામ કરે છે.</string>
+    <string
+        name="ui_native_library_manager">નેટિવ લાઇબ્રેરી મેનેજર</string>
+    <string
+        name="ui_folder_name">ફોલ્ડરનું નામ</string>
+    <string
+        name="ui_invalid_folder_name">અમાન્ય ફોલ્ડર નામ</string>
+    <string
+        name="ui_folder_already_exists">ફોલ્ડર પહેલેથી જ અસ્તિત્વમાં છે</string>
+    <string
+        name="ui_created_folder_successfully">ફોલ્ડર સફળતાપૂર્વક બની ગયું</string>
+    <string
+        name="ui_new_filename">નવું ફાઇલનામ</string>
+    <string
+        name="ui_enter_a_name">નામ દાખલ કરો</string>
+    <string
+        name="ui_select_local_libraries">લોકલ લાઇબ્રેરીઓ પસંદ કરો</string>
+    <string
+        name="ui_proguard_manager">ProGuard મેનેજર</string>
+    <string
+        name="ui_string_encryption">સ્ટ્રિંગ એન્ક્રિપ્શન</string>
+    <string
+        name="ui_random_key_generated_saved">રેન્ડમ કી જનરેટ અને સેવ થઈ ગઈ</string>
+    <string
+        name="ui_mod_settings">મોડ સેટિંગ્સ</string>
+    <string
+        name="ui_backup_directory">બેકઅપ ડિરેક્ટરી</string>
+    <string
+        name="ui_directory_inside_internal_storage_e_g">/Internal સ્ટોરેજ/ ની અંદર ડિરેક્ટરી, દા.ત. sketchware/backups</string>
+    <string
+        name="ui_to_browse_all_files_please_allow">બધી ફાઇલો બ્રાઉઝ કરવા માટે, કૃપા કરીને આ એપ માટે બધી ફાઇલોને એક્સેસ કરવાની મંજૂરી આપો.</string>
+    <string
+        name="ui_status_bar">સ્ટેટસ બાર</string>
+    <string
+        name="ui_drawer">ડ્રોઅર</string>
+    <string
+        name="ui_fab">FAB</string>
+    <string
+        name="ui_fragment">ફ્રેગમેન્ટ</string>
+    <string
+        name="ui_dialog">ડાયલોગ</string>
+    <string
+        name="ui_screen_orientation">સ્ક્રીન ઓરિએન્ટેશન</string>
+    <string
+        name="ui_portrait">પોટ્રેટ</string>
+    <string
+        name="ui_landscape">લેન્ડસ્કેપ</string>
+    <string
+        name="ui_both">બંને</string>
+    <string
+        name="ui_new_project">નવો પ્રોજેક્ટ</string>
+    <string
+        name="ui_app_name">એપ નામ</string>
+    <string
+        name="ui_activity_template">એક્ટિવિટી ટેમ્પલેટ</string>
+    <string
+        name="ui_basic_toolbar_same_chrome_as_layout">બેઝિક · ટૂલબાર — લેઆઉટ એડિટર જેવું જ ક્રોમ</string>
+    <string
+        name="ui_activity_preview">એક્ટિવિટી પ્રિવ્યૂ</string>
+    <string
+        name="ui_color_theme">કલર થીમ</string>
+    <string
+        name="ui_custom_colors">કસ્ટમ કલર્સ</string>
+    <string
+        name="ui_what_you_get">તમને શું મળશે</string>
+    <string
+        name="ui_mainactivity_main_xml">• MainActivity + main.xml</string>
+    <string
+        name="ui_sdk_platform">SDK અને પ્લેટફોર્મ</string>
+    <string
+        name="ui_target_sdk">ટાર્ગેટ SDK</string>
+    <string
+        name="ui_androidx_recommended">AndroidX (ભલામણ કરેલ)</string>
+    <string
+        name="ui_remember_theme_template">થીમ અને ટેમ્પલેટ યાદ રાખો</string>
+    <string
+        name="ui_primary_color_may_be_hard_to">સફેદ ટૂલબાર ટેક્સ્ટ સાથે પ્રાઇમરી કલર વાંચવામાં મુશ્કેલ હોઈ શકે છે</string>
+    <string
+        name="ui_package_version">પેકેજ અને વર્ઝન</string>
+    <string
+        name="ui_version_name">સંસ્કરણ નામ</string>
+    <string
+        name="ui_create_project">પ્રોજેક્ટ બનાવો</string>
+    <string
+        name="ui_function_name_eg_settext">ફંક્શનનું નામ દા.ત : setText</string>
+    <string
+        name="ui_attribute_value_eg_1_0_5">એટ્રિબ્યુટ વેલ્યુ દા.ત : 1 , 0.5 ,abc , @color/backgroundColor</string>
+    <string
+        name="ui_field">ફીલ્ડ</string>
+    <string
+        name="ui_layoutparams">LayoutParams</string>
+    <string
+        name="ui_apply">લાગુ કરો</string>
+    <string
+        name="ui_old_package">જૂનું પેકેજ:</string>
+    <string
+        name="ui_new_package">નવું પેકેજ:</string>
+    <string
+        name="ui_update_import_statements">ઇમ્પોર્ટ સ્ટેટમેન્ટ્સ અપડેટ કરો</string>
+    <string
+        name="ui_move_files_to_new_directory_structure">ફાઇલોને નવી ડિરેક્ટરી સ્ટ્રક્ચરમાં ખસેડો</string>
+    <string
+        name="ui_preview_changes">&#128269; Preview Changes</string>
+    <string
+        name="ui_execute">✅ એક્ઝિક્યુટ કરો</string>
+    <string
+        name="ui_cancel">❌ કેન્સલ કરો</string>
+    <string
+        name="ui_refactor_results">રિફેક્ટર પરિણામો</string>
+    <string
+        name="ui_dimension_settings">ડાયમેન્શન સેટિંગ્સ</string>
+    <string
+        name="ui_all_sides">બધી બાજુઓ</string>
+    <string
+        name="ui_left">ડાબે</string>
+    <string
+        name="ui_top">ટોચ</string>
+    <string
+        name="ui_right">જમણે</string>
+    <string
+        name="ui_bottom">તળિયે</string>
+    <string
+        name="ui_name_this_icon">આ આઇકનનું નામ આપો</string>
+    <string
+        name="ui_blocks_2">બ્લોક્સ</string>
+    <string
+        name="ui_block_name">બ્લોકનું નામ</string>
+    <string
+        name="ui_add_elements">એલિમેન્ટ્સ ઉમેરો</string>
+    <string
+        name="ui_enter_boolean">બુલિયન દાખલ કરો</string>
+    <string
+        name="ui_add_boolean">બુલિયન ઉમેરો</string>
+    <string
+        name="ui_enter_number">નંબર દાખલ કરો</string>
+    <string
+        name="ui_add_number">નંબર ઉમેરો</string>
+    <string
+        name="ui_enter_string">સ્ટ્રિંગ દાખલ કરો</string>
+    <string
+        name="ui_add_string">સ્ટ્રિંગ ઉમેરો</string>
+    <string
+        name="ui_enter_label">લેબલ દાખલ કરો</string>
+    <string
+        name="ui_add_label">લેબલ ઉમેરો</string>
+    <string
+        name="ui_add_sound">સાઉન્ડ ઉમેરો</string>
+    <string
+        name="ui_disabled">અક્ષમ</string>
+    <string
+        name="ui_encrypts_hardcoded_strings_in_your_apk">તમારી APK માં હાર્ડકોડેડ સ્ટ્રિંગ્સને એન્ક્રિપ્ટ કરે છે જેથી તેને ડીકમ્પાઇલર્સમાં વાંચી ન શકાય. BlackLogics રનટાઇમ પર તેમને ડિક્રિપ્ટ કરે છે.</string>
+    <string
+        name="ui_encryption_engine">એન્ક્રિપ્શન એન્જિન</string>
+    <string
+        name="ui_xor_recommended_blacklogics_native_fast_no">\"XOR  ·  ભલામણ કરેલ\nBlackLogics નેટિવ, ઝડપી, કોઈ વધારાના પ્લગિનની જરૂર નથી\"</string>
+    <string
+        name="ui_aes_128_stronger_encryption_slightly_heavier">AES-128\nવધુ મજબૂત એન્ક્રિપ્શન, રનટાઇમ પર થોડું ભારે</string>
+    <string
+        name="ui_base64_lightweight_obfuscation_only_not_real">Base64\nમાત્ર હળવું ઓબ્ફસ્કેશન, વાસ્તવિક એન્ક્રિપ્શન નથી</string>
+    <string
+        name="ui_official_stringfog_megatronking_plugin">ઓફિશિયલ StringFog\nmegatronking પ્લગિન</string>
+    <string
+        name="ui_encryption_key">એન્ક્રિપ્શન કી</string>
+    <string
+        name="ui_random_auto">રેન્ડમ / ઓટો</string>
+    <string
+        name="ui_custom_key">કસ્ટમ કી</string>
+    <string
+        name="ui_xor_8_16_bytes_aes_16">\"XOR: 8–16 બાઇટ્સ  ·  AES: 16 / 24 / 32 બાઇટ્સ (હેક્સ ભલામણ કરેલ)\"</string>
+    <string
+        name="ui_generate_strong_random_key">મજબૂત રેન્ડમ કી જનરેટ કરો</string>
+    <string
+        name="ui_advanced">ADVANCED</string>
+    <string
+        name="ui_skip_r_buildconfig_classes">R અને BuildConfig ક્લાસને સ્કીપ કરો</string>
+    <string
+        name="ui_recommended_on_prevents_breaking_resource_ids">ભલામણ કરેલ ON. રિસોર્સ IDs તૂટતા અટકાવે છે.</string>
+    <string
+        name="ui_minimum_string_length">ન્યૂનતમ સ્ટ્રિંગ લંબાઈ</string>
+    <string
+        name="ui_strings_shorter_than_this_are_left">આનાથી ટૂંકી સ્ટ્રિંગ્સને એવી જ રહેવા દો (1–64)</string>
+    <string
+        name="ui_how_it_works">તે કેવી રીતે કામ કરે છે</string>
+    <string
+        name="ui_build_time_strings_in_class_files">\"•  બિલ્ડ ટાઇમ: .class ફાઇલોમાં સ્ટ્રિંગ્સ એન્ક્રિપ્ટ થયેલ છે (XOR / AES / Base64 / StringFog).\n•  રનટાઇમ: BlackLogics એક નાનું ડિકોડર દાખલ કરે છે જેથી તમારી એપ્લિકેશન સ્ટ્રિંગ્સને તરત જ ડિક્રિપ્ટ કરે છે.\n•  ઓફિશિયલ એન્જિન megatronking StringFog નો ઉપયોગ કરે છે. XOR એ BlackLogics નેટિવ છે અને વધારાની પ્લગિન જાર વિના કામ કરે છે.\"</string>
+    <string
+        name="ui_edit_properties">પ્રોપર્ટીઝ એડિટ કરો</string>
+    <string
+        name="ui_word_disabled">અક્ષમ</string>
+    <string
+        name="ui_word_enabled">સક્ષમ</string>
+    <string
+        name="ui_word_file">ફાઇલ</string>
+    <string
+        name="ui_word_folder">ફોલ્ડર</string>
+    <string
+        name="design_drawer_menu_title">કોન્ફિગરેશન</string>
+    <string
+        name="design_drawer_menu_bottom_title">ટૂલ્સ</string>
+    <string
+        name="design_drawer_menu_title_collection">કલેક્શન</string>
+    <string
+        name="design_drawer_menu_description_collection">પ્રોજેક્ટ્સમાં વપરાતા સામાન્ય કમ્પોનન્ટ્સનું સંચાલન કરો</string>
+    <string
+        name="design_drawer_menu_title_library">લાઇબ્રેરી</string>
+    <string
+        name="design_drawer_menu_description_library">Firebase, AdMob, Google Map અને અન્ય લાઇબ્રેરીઓનું સંચાલન કરો</string>
+    <string
+        name="design_drawer_menu_title_view">વ્યુ</string>
+    <string
+        name="design_drawer_menu_description_view">એક્ટિવિટીઝ અને કસ્ટમ વ્યૂઝનું સંચાલન કરો</string>
+    <string
+        name="design_drawer_menu_title_image">ઇમેજ</string>
+    <string
+        name="design_drawer_menu_description_image">ઇમેજ રિસોર્સિસનું સંચાલન કરો</string>
+    <string
+        name="design_drawer_menu_title_sound">સાઉન્ડ</string>
+    <string
+        name="design_drawer_menu_description_sound">સાઉન્ડ રિસોર્સિસનું સંચાલન કરો</string>
+    <string
+        name="design_drawer_menu_title_font">ફોન્ટ</string>
+    <string
+        name="design_drawer_menu_description_font">ફોન્ટ રિસોર્સિસનું સંચાલન કરો</string>
+    <string
+        name="text_title_menu_java">જાવા મેનેજર</string>
+    <string
+        name="text_subtitle_menu_java">જાવા ફાઇલો ઉમેરો અથવા એડિટ કરો</string>
+    <string
+        name="text_title_menu_resource">રિસોર્સ મેનેજર</string>
+    <string
+        name="text_subtitle_menu_resource">એપ રિસોર્સિસ (સ્ટ્રિંગ્સ, કલર્સ…) નું સંચાલન કરો</string>
+    <string
+        name="text_title_menu_assets">એસેટ્સ મેનેજર</string>
+    <string
+        name="text_subtitle_menu_assets">assets ફોલ્ડરની ફાઇલો મેનેજ કરો</string>
+    <string
+        name="text_title_menu_permission">પરવાનગી મેનેજર</string>
+    <string
+        name="text_subtitle_menu_permission">AndroidManifest પરમિશન્સ મેનેજ કરો</string>
+    <string
+        name="design_drawer_menu_injection">AppCompat Injection</string>
+    <string
+        name="design_drawer_menu_injection_subtitle">AppCompat / Material થીમ સેટિંગ્સ ઇન્જેક્ટ કરો</string>
+    <string
+        name="design_drawer_menu_androidmanifest">AndroidManifest</string>
+    <string
+        name="design_drawer_menu_androidmanifest_subtitle">AndroidManifest.xml એડિટ કરો</string>
+    <string
+        name="design_drawer_menu_customblocks">કસ્ટમ બ્લોક્સ</string>
+    <string
+        name="design_drawer_menu_customblocks_subtitle">કસ્ટમ બ્લોક્સ મેનેજ કરો</string>
+    <string
+        name="text_title_menu_local_library">લોકલ લાઇબ્રેરી</string>
+    <string
+        name="text_subtitle_menu_local_library">લોકલ jar/aar લાઇબ્રેરીઓ મેનેજ કરો</string>
+    <string
+        name="design_drawer_menu_nativelibs">નેટિવ લાઇબ્રેરીઓ</string>
+    <string
+        name="design_drawer_menu_nativelibs_subtitle">.so નેટિવ લાઇબ્રેરીઓ મેનેજ કરો</string>
+    <string
+        name="design_drawer_menu_proguard">ProGuard / R8</string>
+    <string
+        name="design_drawer_menu_proguard_subtitle">કોડ શ્રિંકિંગ અને ઓબ્ફસ્કેશન કન્ફિગર કરો</string>
+    <string
+        name="design_drawer_menu_stringfog">StringFog</string>
+    <string
+        name="design_drawer_menu_stringfog_subtitle">APK માં સ્ટ્રિંગ્સ એન્ક્રિપ્ટ કરો</string>
+    <string
+        name="design_drawer_menu_title_source_code">સોર્સ કોડ</string>
+    <string
+        name="design_drawer_menu_description_source_code">જનરેટ થયેલ પ્રોજેક્ટ સોર્સ કોડ જુઓ</string>
+    <string
+        name="mm_title">મટિરિયલ મેનેજર</string>
+    <string
+        name="mm_subtitle">થીમ્સ, કલર્સ અને સ્ટાઇલ્સ</string>
+    <!-- Screen title / header -->
+    <string
+        name="aab_screen_title">Android App Bundle</string>
+    <string
+        name="aab_screen_description">પરંપરાગત APKs ને બદલે (અથવા તેની સાથે) આધુનિક .aab ફાઇલો જનરેટ કરો. Google Play Store માટે ભલામણ કરેલ છે.</string>
+    <!-- Enable switch -->
+    <string
+        name="aab_enable_title">App Bundle જનરેશન સક્ષમ કરો</string>
+    <string
+        name="aab_enable_description">જ્યારે સક્ષમ હોય, ત્યારે BlackLogics Google ના સત્તાવાર bundletool નો ઉપયોગ કરીને .aab ફાઇલો બનાવી શકે છે. આ ફોર્મેટ Google Play પસંદ કરે છે અને ઘણા કિસ્સાઓમાં નવી એપ્સ માટે જરૂરી છે.</string>
+    <!-- Why use card -->
+    <string
+        name="aab_why_title">App Bundle શા માટે વાપરવું?</string>
+    <string
+        name="aab_why_description">• યુઝર્સ માટે નાના ડાઉનલોડ્સ (Play ફક્ત ડિવાઇસને જે જોઈએ તે જ આપે છે)\n• અલગ-અલગ સ્ક્રીન ડેન્સિટી, ભાષાઓ અને CPU આર્કિટેક્ચર માટે વધુ સારો સપોર્ટ\n• નવી એપ્સ માટે Google Play દ્વારા જરૂરી / સખત ભલામણ કરાયેલ\n• ડાયનેમિક ફીચર મોડ્યુલ્સ માટે ફ્યુચર-પ્રૂફ ફોર્મેટ</string>
+    <!-- Build Options -->
+    <string
+        name="aab_build_options_title">બિલ્ડ વિકલ્પો</string>
+    <!-- Also generate with APK -->
+    <string
+        name="aab_generate_with_apk_title">APK બિલ્ડ કરતી વખતે AAB પણ જનરેટ કરો</string>
+    <string
+        name="aab_generate_with_apk_description">જો ચાલુ હોય, તો દર વખતે જ્યારે તમે APK બિલ્ડ કરો ત્યારે સિસ્ટમ આપમેળે App Bundle પણ બનાવશે. જ્યારે તમને વધારાના સ્ટેપ્સ વિના બંને ફોર્મેટ જોઈતા હોય ત્યારે ઉપયોગી છે.</string>
+    <!-- Sign AAB -->
+    <string
+        name="aab_sign_title">જનરેટ થયેલ AAB ને સાઇન કરો</string>
+    <string
+        name="aab_sign_description">ભલામણ કરેલ છે. AAB એ જ કી સાથે સાઇન કરવામાં આવશે જેનો ઉપયોગ APKs માટે થાય છે, તેથી તે ટેસ્ટિંગ અથવા Play Console અપલોડ માટે તૈયાર છે (તમે પછીથી તમારી રિલીઝ કી સાથે ફરીથી સાઇન કરી શકો છો).</string>
+    <!-- Warning note -->
+    <string
+        name="aab_warning_note">નોંધ: App Bundle જનરેટ કરવામાં સામાન્ય APK કરતાં વધુ સમય અને ટેમ્પરરી ડિસ્ક સ્પેસ લાગે છે. ઝડપી ટેસ્ટિંગ દરમિયાન આ વિકલ્પ બંધ રાખો અને જ્યારે તમને Play Store માટે .aab ફાઇલની જરૂર હોય ત્યારે જ તેને સક્ષમ કરો.</string>
+    <!-- ===== Main card ===== -->
+    <string name="str_enc_title">સ્ટ્રિંગ એન્ક્રિપ્શન</string>
+    <string name="str_enc_status_disabled">અક્ષમ</string>
+    <string name="str_enc_status_enabled">સક્ષમ</string>
+    <string name="str_enc_description">તમારી APK માં હાર્ડકોડેડ સ્ટ્રિંગ્સને એન્ક્રિપ્ટ કરે છે જેથી તેને ડીકમ્પાઇલર્સમાં વાંચી ન શકાય. BlackLogics રનટાઇમ પર તેમને ડિક્રિપ્ટ કરે છે.</string>
+
+    <!-- ===== Section headers ===== -->
+    <string name="str_enc_section_engine">એન્ક્રિપ્શન એન્જિન</string>
+    <string name="str_enc_section_key">એન્ક્રિપ્શન કી</string>
+    <string name="str_enc_section_advanced">ADVANCED</string>
+
+    <!-- ===== Engine options ===== -->
+    <string name="str_enc_engine_xor">XOR  ·  ભલામણ કરેલ\nBlackLogics નેટિવ, ઝડપી, કોઈ વધારાના પ્લગિનની જરૂર નથી</string>
+    <string name="str_enc_engine_aes">AES-128\nવધુ મજબૂત એન્ક્રિપ્શન, રનટાઇમ પર થોડું ભારે</string>
+    <string name="str_enc_engine_base64">Base64\nમાત્ર હળવું ઓબ્ફસ્કેશન, વાસ્તવિક એન્ક્રિપ્શન નથી</string>
+    <string name="str_enc_engine_official">ઓફિશિયલ StringFog\nmegatronking પ્લગિન</string>
+
+    <!-- ===== Key section ===== -->
+    <string name="str_enc_key_random">રેન્ડમ / ઓટો</string>
+    <string name="str_enc_key_custom">કસ્ટમ કી</string>
+    <string name="str_enc_key_helper">XOR: 8–16 બાઇટ્સ · AES: 16/24/32 બાઇટ્સ (hex ભલામણ કરેલ છે)</string>
+    <string name="str_enc_generate_key">મજબૂત રેન્ડમ કી જનરેટ કરો</string>
+
+    <!-- ===== Advanced section ===== -->
+    <string name="str_enc_skip_r_title">R અને BuildConfig ક્લાસને સ્કીપ કરો</string>
+    <string name="str_enc_skip_r_summary">ભલામણ કરેલ ON. રિસોર્સ IDs તૂટતા અટકાવે છે.</string>
+    <string name="str_enc_min_len_helper">આનાથી ટૂંકી સ્ટ્રિંગ્સને એવી જ રહેવા દો (1–64)</string>
+
+    <!-- ===== How it works ===== -->
+    <string name="str_enc_how_title">તે કેવી રીતે કામ કરે છે</string>
+    <string name="str_enc_how_body">•  બિલ્ડ સમય: .class ફાઇલોમાં સ્ટ્રિંગ્સ એન્ક્રિપ્ટ થયેલ છે (XOR / AES / Base64 / StringFog).\n•  રનટાઇમ: BlackLogics એક નાનું ડીકોડર ઇન્જેક્ટ કરે છે જેથી તમારી એપ ફ્લાય પર સ્ટ્રિંગ્સ ડિક્રિપ્ટ કરે છે.\n•  સત્તાવાર એન્જિન megatronking StringFog નો ઉપયોગ કરે છે. XOR એ BlackLogics નેટિવ છે અને વધારાના પ્લગિન jars વિના કામ કરે છે.</string>
+    <string name="ui_default_min_len">3</string>
+</resources>

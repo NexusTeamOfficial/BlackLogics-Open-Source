@@ -45,7 +45,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="6dp"
-            android:text="Indigo"
+            android:text="@string/hc_8b7b9806e7"
             android:textAppearance="?attr/textAppearanceLabelSmall"
             android:gravity="center"
             android:maxLines="1"

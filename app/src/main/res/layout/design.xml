@@ -16,7 +16,7 @@
 			android:layout_height="0dp"
 			android:theme="@style/AppTheme.AppBarOverlay"
 			android:visibility="gone">
-			<androidx.appcompat.widget.Toolbar
+			<com.google.android.material.appbar.MaterialToolbar
 				android:id="@+id/_toolbar"
 				android:layout_width="0dp"
 				android:layout_height="0dp"
@@ -26,153 +26,165 @@
 				android:paddingTop="0dp" />
 		</com.google.android.material.appbar.AppBarLayout>
 		<RelativeLayout
-			android:fitsSystemWindows="true"
 			android:id="@+id/main_container"
 			android:layout_width="match_parent"
 			android:layout_height="match_parent"
-			android:background="?attr/colorSurface"
-			tools:context=".DesignActivity"
+			android:fitsSystemWindows="true"
 			app:layout_behavior="@string/appbar_scrolling_view_behavior">
-			<com.google.android.material.appbar.MaterialToolbar
-				android:id="@+id/designToolbar"
-				android:layout_width="match_parent"
-				android:background="?attr/colorSurface"
-				android:layout_height="?attr/actionBarSize"
-				android:elevation="0dp"
-				app:navigationIcon="@drawable/tb_ic_back"
-				app:navigationIconTint="?attr/colorOnSurface"
-				app:navigationContentDescription="@string/back_button_description"
-				app:titleTextAppearance="?attr/textAppearanceTitleMedium"
-				app:subtitleTextAppearance="?attr/textAppearanceBodySmall"
-				app:titleTextColor="?attr/colorOnSurface"
-				app:subtitleTextColor="?attr/colorOnSurfaceVariant"
-				app:menu="@menu/design_toolbar_actions"
-				android:layout_alignParentTop="true" />
-			<androidx.appcompat.widget.LinearLayoutCompat
-				android:id="@+id/toolbar_improved"
-				android:layout_width="0dp"
-				android:layout_height="0dp"
-				android:visibility="gone" />
-			<com.google.android.material.tabs.TabLayout
-				android:id="@+id/tab_layout"
-				android:layout_width="match_parent"
-				android:layout_height="wrap_content"
-				android:background="?attr/colorSurface"
-				style="@style/Widget.Material3.TabLayout"
-				app:tabGravity="fill"
-				app:tabMode="fixed"
-				app:tabIndicatorFullWidth="false"
-				android:layout_below="@id/designToolbar" />
-			<androidx.viewpager.widget.ViewPager
-				android:id="@+id/customViewPager"
+			<LinearLayout
+				android:id="@+id/layout_main"
 				android:layout_width="match_parent"
 				android:layout_height="match_parent"
-				android:background="?attr/colorSurface"
-				android:layout_above="@id/controlPanelCard"
-				android:layout_below="@id/tab_layout" />
+				android:orientation="vertical">
+				<com.google.android.material.appbar.MaterialToolbar
+					android:id="@+id/designToolbar"
+					android:layout_width="match_parent"
+					android:background="?attr/colorSurface"
+					android:layout_height="?attr/actionBarSize"
+					android:elevation="0dp"
+					app:navigationIcon="@drawable/tb_ic_back"
+					app:navigationIconTint="?attr/colorOnSurface"
+					app:navigationContentDescription="@string/back_button_description"
+					app:titleTextAppearance="?attr/textAppearanceTitleMedium"
+					app:subtitleTextAppearance="?attr/textAppearanceBodySmall"
+					app:titleTextColor="?attr/colorOnSurface"
+					app:subtitleTextColor="?attr/colorOnSurfaceVariant"
+					app:menu="@menu/design_toolbar_actions" />
+				<com.google.android.material.tabs.TabLayout
+					android:id="@+id/tab_layout"
+					android:layout_width="match_parent"
+					android:layout_height="48dp"
+					android:background="?attr/colorSurface"
+					style="@style/Widget.Material3.TabLayout"
+					app:tabGravity="fill"
+					app:tabMode="fixed"
+					app:tabIndicatorFullWidth="false"
+					app:tabIndicatorHeight="3dp"
+					app:tabIndicatorColor="?attr/colorPrimary"
+					app:tabSelectedTextColor="?attr/colorPrimary"
+					app:tabTextColor="?attr/colorOnSurfaceVariant"
+					app:tabTextAppearance="?attr/textAppearanceTitleSmall" />
+				<androidx.viewpager.widget.ViewPager
+					android:id="@+id/customViewPager"
+					android:layout_width="match_parent"
+					android:layout_height="0dp"
+					android:background="?attr/colorSurface"
+					android:layout_weight="1" />
+				<View
+					android:id="@+id/view14"
+					android:layout_width="match_parent"
+					android:layout_height="1dp"
+					android:background="?attr/colorOutlineVariant" />
+				<LinearLayout
+					android:id="@+id/compile_panel"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:background="?attr/colorSurfaceContainer"
+					android:orientation="vertical"
+					android:visibility="gone">
+					<com.google.android.material.progressindicator.LinearProgressIndicator
+						android:id="@+id/compile_progress"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content" />
+					<LinearLayout
+						android:id="@+id/linear2"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:gravity="center_vertical"
+						android:orientation="horizontal"
+						android:minHeight="48dp"
+						android:paddingStart="16dp"
+						android:paddingEnd="8dp">
+						<TextView
+							android:id="@+id/compile_status"
+							android:layout_width="0dp"
+							android:layout_height="wrap_content"
+							android:text="@string/hc_6ab1588fa7"
+							android:textSize="12sp"
+							android:layout_weight="1"
+							android:maxLines="1"
+							android:ellipsize="end"
+							android:textAppearance="?attr/textAppearanceBodyMedium" />
+						<com.google.android.material.button.MaterialButton
+							android:id="@+id/compile_cancel"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							android:text="@string/hc_ea4788705e"
+							android:textSize="12sp"
+							style="@style/Widget.Material3.Button.TextButton" />
+					</LinearLayout>
+				</LinearLayout>
+				<com.google.android.material.card.MaterialCardView
+					android:id="@+id/controlPanelCard"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					app:cardBackgroundColor="?attr/colorSurfaceContainer"
+					style="@style/Widget.Material3.CardView.Filled"
+					app:cardElevation="0dp"
+					app:cardCornerRadius="0dp"
+					app:strokeWidth="0dp">
+					<androidx.appcompat.widget.LinearLayoutCompat
+						android:id="@+id/control_panel"
+						android:layout_width="match_parent"
+						android:layout_height="56dp"
+						android:gravity="center_vertical"
+						android:orientation="horizontal"
+						android:paddingStart="12dp"
+						android:paddingEnd="12dp">
+						<com.nexusteam.internal.editor.view.ProjectFileSelector
+							android:id="@+id/file_selector"
+							android:layout_width="0dp"
+							android:layout_height="40dp"
+							android:background="@drawable/bg_file_selector_m3"
+							android:layout_weight="1"
+							android:layout_marginEnd="8dp"
+							android:paddingStart="12dp"
+							android:paddingEnd="8dp" />
+						<ImageView
+							android:id="@+id/project_detail"
+							android:layout_width="48dp"
+							android:layout_height="48dp"
+							android:padding="12dp"
+							android:background="?attr/selectableItemBackgroundBorderless"
+							android:src="@drawable/ic_ve_build"
+							android:scaleType="fitCenter"
+							android:layout_marginEnd="4dp"
+							android:contentDescription="@string/project_detail_description"
+							android:tooltipText="@string/project_detail_description"
+							app:tint="?attr/colorOnSurfaceVariant"
+							android:focusable="true" />
+						<com.google.android.material.button.MaterialButton
+							android:id="@+id/execute_button"
+							android:layout_width="wrap_content"
+							android:layout_height="40dp"
+							android:insetTop="0dp"
+							android:insetBottom="0dp"
+							android:minHeight="0dp"
+							android:text="@string/run_button_text"
+							android:textSize="14sp"
+							app:icon="@drawable/ic_ve_play"
+							app:iconSize="20dp"
+							style="@style/Widget.Material3.Button" />
+					</androidx.appcompat.widget.LinearLayoutCompat>
+				</com.google.android.material.card.MaterialCardView>
+			</LinearLayout>
+			<com.nexusteam.internal.editor.view.ViewProperty
+				android:id="@+id/view_property"
+				android:layout_width="match_parent"
+				android:layout_height="156dp"
+				android:translationY="156.0dp"
+				android:layout_alignParentBottom="true" />
 			<androidx.recyclerview.widget.RecyclerView
 				android:id="@+id/ah"
 				android:layout_width="match_parent"
 				android:layout_height="0dp"
-				android:padding="8dp"
-				android:visibility="gone"
-				android:layout_alignBottom="@id/ll_properties" />
+				android:visibility="gone" />
 			<androidx.appcompat.widget.LinearLayoutCompat
 				android:id="@+id/anchor"
 				android:layout_width="match_parent"
 				android:layout_height="wrap_content"
-				android:padding="8dp"
 				android:orientation="horizontal"
-				android:layout_above="@id/controlPanelCard" />
-			<com.google.android.material.card.MaterialCardView
-				android:id="@+id/controlPanelCard"
-				android:layout_width="match_parent"
-				android:layout_height="wrap_content"
-				app:cardBackgroundColor="?attr/colorSurfaceContainerHigh"
-				style="@style/Widget.Material3.CardView.Filled"
-				app:cardElevation="0dp"
-				app:cardCornerRadius="0dp"
-				app:strokeWidth="0dp"
-				android:layout_alignParentBottom="true">
-				<androidx.appcompat.widget.LinearLayoutCompat
-					android:id="@+id/control_panel"
-					android:layout_width="match_parent"
-					android:layout_height="wrap_content"
-					android:gravity="center_vertical"
-					android:orientation="horizontal"
-					android:padding="@dimen/control_panel_padding">
-					<com.nexusteam.internal.editor.view.ProjectFileSelector
-						android:id="@+id/file_selector"
-						android:layout_width="0dp"
-						android:layout_height="48dp"
-						android:background="@drawable/bg_file_selector_m3"
-						android:layout_weight="1"
-						android:layout_marginEnd="12dp"
-						android:paddingStart="8dp"
-						android:paddingEnd="8dp" />
-					<ImageView
-						android:id="@+id/project_detail"
-						android:layout_width="48dp"
-						android:layout_height="48dp"
-						android:padding="10dp"
-						android:background="?attr/selectableItemBackgroundBorderless"
-						android:src="@drawable/ic_detail_setting_48dp"
-						android:scaleType="fitCenter"
-						android:layout_marginEnd="8dp"
-						android:contentDescription="@string/project_detail_description"
-						android:tooltipText="@string/project_detail_description"
-						android:tint="?attr/colorOnSurface"
-						android:focusable="true" />
-					<com.google.android.material.button.MaterialButton
-						android:id="@+id/execute_button"
-						android:layout_width="wrap_content"
-						android:layout_height="wrap_content"
-						android:text="@string/run_button_text"
-						android:textSize="12sp"
-						style="@style/Widget.Material3.Button"
-						android:layout_marginEnd="@dimen/button_margin_end" />
-				</androidx.appcompat.widget.LinearLayoutCompat>
-			</com.google.android.material.card.MaterialCardView>
-			<com.google.android.material.card.MaterialCardView
-				android:id="@+id/propertiesCard"
-				android:layout_width="match_parent"
-				android:layout_height="wrap_content"
-				app:contentPadding="20dp"
-				app:cardBackgroundColor="?attr/colorSurfaceContainerHigh"
-				android:visibility="gone"
-				style="@style/Widget.Material3.CardView.Filled"
-				app:cardElevation="0dp"
-				app:cardCornerRadius="28dp"
-				app:strokeWidth="0dp"
-				android:layout_alignParentBottom="true"
-				android:layout_toEndOf="@id/controlPanelCard">
-				<androidx.appcompat.widget.LinearLayoutCompat
-					android:id="@+id/ll_properties"
-					android:layout_width="match_parent"
-					android:layout_height="wrap_content"
-					android:orientation="vertical" />
-			</com.google.android.material.card.MaterialCardView>
-			<de.hdodenhof.circleimageview.CircleImageView
-				android:id="@+id/circleimageview1"
-				android:layout_width="0dp"
-				android:layout_height="0dp"
-				android:src="@drawable/default_image"
-				android:layout_marginEnd="16dp"
-				app:civ_border_color="?attr/colorPrimary"
-				app:civ_border_overlay="true"
-				app:civ_border_width="2dp"
-				app:civ_circle_background_color="?attr/colorSurface"
-				android:layout_alignTop="@id/designToolbar"
-				android:layout_alignBottom="@id/designToolbar"
-				android:layout_alignParentEnd="true"
-				android:layout_centerVertical="true" />
-			<LinearLayout
-				android:id="@+id/linear18"
-				android:layout_width="match_parent"
-				android:layout_height="0dp"
-				android:padding="8dp"
-				android:orientation="horizontal"
-				android:visibility="gone" />
+				android:layout_alignParentBottom="true" />
 		</RelativeLayout>
 	</androidx.coordinatorlayout.widget.CoordinatorLayout>
 	<LinearLayout

@@ -75,20 +75,7 @@ public final class LayoutLoader {
         Map<String, String> result = new LinkedHashMap<String, String>();
         if (isBlank(layoutDirPath)) return result;
 
-        File binFile = new File(layoutDirPath, BIN_FILE_NAME);
-        if (binFile.exists()) {
-            try {
-                ArrayList<LayoutData> layouts = readBinaryLayouts(binFile);
-                for (LayoutData data : layouts) {
-                    if (data != null && !isBlank(data.name) && !isBlank(data.xml)) {
-                        result.put(data.name, data.xml);
-                    }
-                }
-            } catch (Exception e) {
-                Log.w(TAG, "getAllLayoutXmls: binary read failed — " + e.getMessage());
-            }
-        }
-
+        // layoutstore = source of truth
         File storeFile = new File(layoutDirPath, STORE_FILE_NAME);
         if (storeFile.exists()) {
             try {
@@ -106,6 +93,23 @@ public final class LayoutLoader {
             }
         }
 
+        // layout.bin sirf legacy fallback: tab jab store ne kuch diya hi nahi
+        if (result.isEmpty()) {
+            File binFile = new File(layoutDirPath, BIN_FILE_NAME);
+            if (binFile.exists()) {
+                try {
+                    ArrayList<LayoutData> layouts = readBinaryLayouts(binFile);
+                    for (LayoutData data : layouts) {
+                        if (data != null && !isBlank(data.name) && !isBlank(data.xml)) {
+                            result.put(data.name, data.xml);
+                        }
+                    }
+                } catch (Exception e) {
+                    Log.w(TAG, "getAllLayoutXmls: binary read failed — " + e.getMessage());
+                }
+            }
+        }
+
         return result;
     }
 
@@ -114,8 +118,8 @@ public final class LayoutLoader {
 
         File storeFile = new File(layoutDirPath, STORE_FILE_NAME);
         if (storeFile.exists()) {
-            String xml = lookupXmlInStore(storeFile, activityName);
-            if (!isBlank(xml)) return xml;
+            // store hai to wahi final answer; purane layout.bin pe fallback nahi
+            return lookupXmlInStore(storeFile, activityName);
         }
 
         File binFile = new File(layoutDirPath, BIN_FILE_NAME);
@@ -162,7 +166,7 @@ public final class LayoutLoader {
         try {
             byte[] raw = new byte[(int) storeFile.length()];
             fis = new FileInputStream(storeFile);
-            fis.read(raw);
+            new DataInputStream(fis).readFully(raw);
 
             byte[] plain = applyMask(raw);
             in = new DataInputStream(new ByteArrayInputStream(plain));
@@ -331,24 +335,7 @@ public final class LayoutLoader {
             snake.append(Character.toLowerCase(c));
         }
 
-        String[] tokens = snake.toString().split("_");
-
-        for (int i = 1; i < tokens.length; i++) {
-            String key = tokens[i];
-            int j = i - 1;
-            while (j >= 0 && tokens[j].compareTo(key) > 0) {
-                tokens[j + 1] = tokens[j];
-                j--;
-            }
-            tokens[j + 1] = key;
-        }
-
-        StringBuilder result = new StringBuilder();
-        for (int i = 0; i < tokens.length; i++) {
-            if (i > 0) result.append('_');
-            result.append(tokens[i]);
-        }
-        return result.toString();
+        return snake.toString();
     }
 
     private static boolean namesEquivalent(String a, String b) {

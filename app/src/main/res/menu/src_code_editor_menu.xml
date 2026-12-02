@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/ce_action_undo"
+        android:icon="@drawable/ic_ed_undo"
+        android:title="@string/ce_undo"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/ce_action_redo"
+        android:icon="@drawable/ic_ed_redo"
+        android:title="@string/ce_redo"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/ce_action_save"
+        android:icon="@drawable/ic_ed_save"
+        android:title="@string/ce_save"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/ce_action_find"
+        android:title="@string/ce_find_replace"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/ce_action_goto"
+        android:title="@string/ce_goto_line"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/ce_action_format"
+        android:title="@string/ce_format"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/ce_action_save_keep"
+        android:title="@string/ce_save_keep"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/ce_action_readonly"
+        android:checkable="true"
+        android:title="@string/ce_readonly"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/ce_action_settings"
+        android:title="@string/ce_settings"
+        app:showAsAction="never" />
+</menu>

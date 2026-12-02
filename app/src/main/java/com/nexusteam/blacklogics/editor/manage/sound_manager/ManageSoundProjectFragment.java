@@ -1,6 +1,6 @@
 package com.nexusteam.blacklogics.editor.manage.sound_manager;
 
-import com.nexusteam.internal.ke;
+import com.google.android.material.snackbar.Snackbar;
 import com.nexusteam.internal.ki;
 import com.nexusteam.internal.kk;
 import com.nexusteam.internal.kq;
@@ -83,7 +83,7 @@ public class ManageSoundProjectFragment extends BaseFragment implements View.OnC
     @Override
     @Nullable
     public View onCreateView(@NonNull LayoutInflater layoutInflater, @Nullable ViewGroup viewGroup, @Nullable Bundle bundle) {
-        ViewGroup viewGroup2 = (ViewGroup) layoutInflater.inflate(R.layout.fr_manage_sound_list, viewGroup, false);
+        ViewGroup viewGroup2 = (ViewGroup) layoutInflater.inflate(R.layout.fr_manage_sound_list_m3, viewGroup, false);
         setHasOptionsMenu(true);
         this.d = (LinearLayout) viewGroup2.findViewById(R.id.layout_btn_group);
         this.e = (Button) viewGroup2.findViewById(R.id.btn_delete);
@@ -151,7 +151,7 @@ public class ManageSoundProjectFragment extends BaseFragment implements View.OnC
         this.u.cancel();
         if (this.h != null && this.h.isPlaying()) {
             this.h.pause();
-            this.j.setImageResource(R.drawable.ic_play_circle_outline_black_36dp);
+            this.j.setImageResource(R.drawable.ic_sn_play);
         }
         if (this.E != -1) {
             this.C.get(this.E).curSoundPosition = 0;
@@ -225,7 +225,7 @@ public class ManageSoundProjectFragment extends BaseFragment implements View.OnC
     @Override
     public void onCreateOptionsMenu(Menu menu, MenuInflater menuInflater) {
         super.onCreateOptionsMenu(menu, menuInflater);
-        menuInflater.inflate(R.menu.manage_sound_menu, menu);
+        menuInflater.inflate(R.menu.manage_sound_menu_m3, menu);
         if (this.b) {
             menu.findItem(R.id.menu_sound_delete).setVisible(false);
         } else {
@@ -266,8 +266,14 @@ public class ManageSoundProjectFragment extends BaseFragment implements View.OnC
         if (this.b) {
             a();
             this.d.setVisibility(0);
+            if (this.H != null) {
+                this.H.hide();
+            }
         } else {
             this.d.setVisibility(8);
+            if (this.H != null) {
+                this.H.show();
+            }
         }
         this.g.notifyDataSetChanged();
     }
@@ -358,9 +364,9 @@ public class ManageSoundProjectFragment extends BaseFragment implements View.OnC
                 }
                 str2 = str2 + str3;
             }
-            ke.a(getActivity(), strA + "\n[" + str2 + "]", 1).show();
+            snack(strA + "\n[" + str2 + "]");
         } else {
-            ke.a(getActivity(), kq.a().a(getActivity(), R.string.design_manager_message_import_complete), 1).show();
+            snack(kq.a().a(getActivity(), R.string.design_manager_message_import_complete));
             b(arrayList2);
             this.g.notifyDataSetChanged();
         }
@@ -408,7 +414,7 @@ public class ManageSoundProjectFragment extends BaseFragment implements View.OnC
                     this.D = -1;
                     a(false);
                     f();
-                    ke.a(getActivity(), kq.a().a(getActivity(), R.string.common_message_complete_delete), 1).show();
+                    snack(kq.a().a(getActivity(), R.string.common_message_complete_delete));
                     this.H.show();
                     return;
                 }
@@ -475,7 +481,7 @@ public class ManageSoundProjectFragment extends BaseFragment implements View.OnC
                     } else {
                         return;
                     }
-                    ke.a(getActivity(), kq.a().a(getActivity(), R.string.design_manager_message_add_complete), 1).show();
+                    snack(kq.a().a(getActivity(), R.string.design_manager_message_add_complete));
                     this.g.notifyDataSetChanged();
                     f();
                     ((ManageSoundActivity) getActivity()).b().c();
@@ -489,7 +495,7 @@ public class ManageSoundProjectFragment extends BaseFragment implements View.OnC
                     } else {
                         return;
                     }
-                    ke.a(getActivity(), kq.a().a(getActivity(), R.string.design_manager_message_edit_complete), 1).show();
+                    snack(kq.a().a(getActivity(), R.string.design_manager_message_edit_complete));
                     this.g.notifyDataSetChanged();
                     f();
                     ((ManageSoundActivity) getActivity()).b().c();
@@ -589,7 +595,7 @@ public class ManageSoundProjectFragment extends BaseFragment implements View.OnC
 
         @Override
         public C0062a onCreateViewHolder(ViewGroup viewGroup, int i) {
-            return new C0062a(LayoutInflater.from(viewGroup.getContext()).inflate(R.layout.manage_sound_list_item, viewGroup, false));
+            return new C0062a(LayoutInflater.from(viewGroup.getContext()).inflate(R.layout.manage_sound_list_item_m3, viewGroup, false));
         }
 
         @Override
@@ -610,9 +616,9 @@ public class ManageSoundProjectFragment extends BaseFragment implements View.OnC
                 c0062a.j.setVisibility(0);
             }
             if (((ProjectResourceBean) ManageSoundProjectFragment.this.C.get(i)).isSelected) {
-                c0062a.f.setImageResource(R.drawable.ic_checkmark_green_48dp);
+                c0062a.f.setImageResource(R.drawable.ic_sn_checked);
             } else {
-                c0062a.f.setImageResource(R.drawable.ic_trashcan_white_48dp);
+                c0062a.f.setImageResource(R.drawable.ic_sn_unchecked);
             }
             int i2 = ((ProjectResourceBean) ManageSoundProjectFragment.this.C.get(i)).curSoundPosition / 1000;
             if (((ProjectResourceBean) ManageSoundProjectFragment.this.C.get(i)).totalSoundDuration == 0) {
@@ -622,11 +628,16 @@ public class ManageSoundProjectFragment extends BaseFragment implements View.OnC
             c0062a.g.setText(String.format("%d:%02d", Integer.valueOf(i2 / 60), Integer.valueOf(i2 % 60)));
             c0062a.i.setText(String.format("%d:%02d", Integer.valueOf(i3 / 60), Integer.valueOf(i3 % 60)));
             c0062a.b.setChecked(((ProjectResourceBean) ManageSoundProjectFragment.this.C.get(i)).isSelected);
+            ((com.google.android.material.card.MaterialCardView) c0062a.f1347a).setCardBackgroundColor(
+                    com.google.android.material.color.MaterialColors.getColor(c0062a.itemView,
+                            bean.isSelected && ManageSoundProjectFragment.this.b
+                                    ? com.google.android.material.R.attr.colorSecondaryContainer
+                                    : com.google.android.material.R.attr.colorSurfaceContainerHigh));
             c0062a.d.setText(((ProjectResourceBean) ManageSoundProjectFragment.this.C.get(i)).resName);
             if (ManageSoundProjectFragment.this.E == i && ManageSoundProjectFragment.this.w != null && ManageSoundProjectFragment.this.w.isPlaying()) {
-                c0062a.e.setImageResource(R.drawable.ic_pause_blue_circle_48dp);
+                c0062a.e.setImageResource(R.drawable.ic_sn_pause);
             } else {
-                c0062a.e.setImageResource(R.drawable.circled_play_96_blue);
+                c0062a.e.setImageResource(R.drawable.ic_sn_play);
             }
             c0062a.h.setMax(((ProjectResourceBean) ManageSoundProjectFragment.this.C.get(i)).totalSoundDuration / 100);
             c0062a.h.setProgress(((ProjectResourceBean) ManageSoundProjectFragment.this.C.get(i)).curSoundPosition / 100);
@@ -735,16 +746,20 @@ public class ManageSoundProjectFragment extends BaseFragment implements View.OnC
                 });
                 } else {
                     imageView.setImageResource(R.drawable.default_album_art_200dp);
-                    imageView.setBackgroundResource(R.drawable.bg_outline_album);
                 }
             } catch (IllegalArgumentException unused) {
                 imageView.setImageResource(R.drawable.default_album_art_200dp);
-                imageView.setBackgroundResource(R.drawable.bg_outline_album);
             } catch (RuntimeException unused2) {
                 imageView.setImageResource(R.drawable.default_album_art_200dp);
-                imageView.setBackgroundResource(R.drawable.bg_outline_album);
             }
             try { mediaMetadataRetriever.release(); } catch (Exception ignored) {}
+        }
+    }
+
+    private void snack(String message) {
+        View root = getView();
+        if (root != null && message != null) {
+            Snackbar.make(root, message, Snackbar.LENGTH_LONG).show();
         }
     }
 }

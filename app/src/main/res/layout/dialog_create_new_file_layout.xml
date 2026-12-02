@@ -2,7 +2,6 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
-	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="wrap_content"
 	android:orientation="vertical"
@@ -43,6 +42,7 @@
 					android:layout_height="wrap_content"
 					android:text="Create a new file"
 					android:textSize="12sp"
+					android:textColor="?attr/colorOnSurface"
 					android:textAppearance="?attr/textAppearanceHeadlineSmall"
 					android:focusable="false" />
 			</LinearLayout>
@@ -58,6 +58,7 @@
 					android:layout_height="wrap_content"
 					android:text="Folder"
 					android:textSize="12sp"
+					android:textColor="?attr/colorOnSurface"
 					android:checked="true"
 					android:textAppearance="?attr/textAppearanceBodyLarge"
 					android:focusable="false" />
@@ -67,6 +68,7 @@
 					android:layout_height="wrap_content"
 					android:text="Class"
 					android:textSize="12sp"
+					android:textColor="?attr/colorOnSurface"
 					android:textAppearance="?attr/textAppearanceBodyLarge"
 					android:focusable="false" />
 				<RadioButton
@@ -75,6 +77,7 @@
 					android:layout_height="wrap_content"
 					android:text="Activity"
 					android:textSize="12sp"
+					android:textColor="?attr/colorOnSurface"
 					android:textAppearance="?attr/textAppearanceBodyLarge"
 					android:focusable="false" />
 			</RadioGroup>

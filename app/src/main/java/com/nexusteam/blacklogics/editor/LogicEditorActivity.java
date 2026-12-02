@@ -1,13 +1,13 @@
-
 package com.nexusteam.blacklogics.editor;
+import com.nexusteam.internal.StringResourceManager;
 
 
 import com.nexusteam.blacklogics.R;
 import com.nexusteam.blacklogics.development.Complex;
 import com.nexusteam.blacklogics.custom_blocks.CustomBlocksDialog;
 
-import com.nexusteam.blacklogics.SketchwareUtil;
-import com.nexusteam.blacklogics.FileUtil;
+import com.nexusteam.blacklogics.utils.BlackLogicsUtil;
+import com.nexusteam.blacklogics.utils.FileUtil;
 
 import android.app.Activity;
 import android.app.*;
@@ -217,7 +217,7 @@ public class LogicEditorActivity extends Activity {
                     dialog.setMessage(log);
                     dialog.create().show();
                     dialog.setCancelable(false);
-                    dialog.setPositiveButton("OK", new DialogInterface.OnClickListener() {
+                    dialog.setPositiveButton(StringResourceManager.a().a(LogicEditorActivity.this, R.string.ui_ok), new DialogInterface.OnClickListener() {
                         @Override
                         public void onClick(DialogInterface _dialog, int _which) {
                             
@@ -486,12 +486,12 @@ public class LogicEditorActivity extends Activity {
                     name.setText((t8888.list).get((int)_position).get("name").toString());
                     linear.setBackground(new GradientDrawable() { public GradientDrawable getIns(int a, int b, int c) { this.setStroke(a, b); this.setColor(c); return this; } }.getIns((int)2, 0xFF263238, 0xFFFFFFFF));
                 } catch (Exception e) {
-                    SketchwareUtil.showMessage(getApplicationContext(), "getting name eror!");
+                    BlackLogicsUtil.showMessage(getApplicationContext(), "getting name eror!");
                 }
                 try {
                     clr.setBackgroundColor(Color.parseColor((t8888.list).get((int)_position).get("color").toString()));
                 } catch (Exception e) {
-                    SketchwareUtil.showMessage(getApplicationContext(), "getting color eror!");
+                    BlackLogicsUtil.showMessage(getApplicationContext(), "getting color eror!");
                 }
                 linear.getLayoutParams().width = ViewGroup.LayoutParams.MATCH_PARENT;
                 linear.setOnClickListener(new View.OnClickListener(){
@@ -556,8 +556,8 @@ public class LogicEditorActivity extends Activity {
         }
         
         try {
-            pl_LM.getLayoutParams().height = ((int)(SketchwareUtil.getDisplayHeightPixels(getApplicationContext()) / 2.3d));
-            blocksV.getLayoutParams().height = ((int)(SketchwareUtil.getDisplayHeightPixels(getApplicationContext()) / 2.3d));
+            pl_LM.getLayoutParams().height = ((int)(BlackLogicsUtil.getDisplayHeightPixels(getApplicationContext()) / 2.3d));
+            blocksV.getLayoutParams().height = ((int)(BlackLogicsUtil.getDisplayHeightPixels(getApplicationContext()) / 2.3d));
         } catch (Exception e) {
         }
         ((ViewGroup)palletes.getParent()).setBackground(new GradientDrawable() { public GradientDrawable getIns(int a, int b, int c, int d) { this.setCornerRadius(a); this.setStroke(b, c); this.setColor(d); return this; } }.getIns((int)0, (int)2, 0xFF263238, Color.TRANSPARENT));
@@ -1261,17 +1261,17 @@ public class LogicEditorActivity extends Activity {
         super.onConfigurationChanged(_configuration);
         if(_configuration.orientation == Configuration.ORIENTATION_LANDSCAPE) {
             ((LinearLayout) B_andPsL).setOrientation(LinearLayout.HORIZONTAL);
-            blocksV.getLayoutParams().width = ((int)(SketchwareUtil.getDisplayWidthPixels(getApplicationContext()) * (2 / 3)));
-            pl_LM.getLayoutParams().width = ((int)(SketchwareUtil.getDisplayWidthPixels(getApplicationContext()) * (1 / 3)));
-            blocksV.getLayoutParams().height = ((int)(SketchwareUtil.getDisplayHeightPixels(getApplicationContext()) - ddd.getHeight()));
-            pl_LM.getLayoutParams().height = ((int)(SketchwareUtil.getDisplayHeightPixels(getApplicationContext()) - ddd.getHeight()));
+            blocksV.getLayoutParams().width = ((int)(BlackLogicsUtil.getDisplayWidthPixels(getApplicationContext()) * (2 / 3)));
+            pl_LM.getLayoutParams().width = ((int)(BlackLogicsUtil.getDisplayWidthPixels(getApplicationContext()) * (1 / 3)));
+            blocksV.getLayoutParams().height = ((int)(BlackLogicsUtil.getDisplayHeightPixels(getApplicationContext()) - ddd.getHeight()));
+            pl_LM.getLayoutParams().height = ((int)(BlackLogicsUtil.getDisplayHeightPixels(getApplicationContext()) - ddd.getHeight()));
         } else {
             ((LinearLayout) B_andPsL).setOrientation(LinearLayout.VERTICAL);
             blocksV.getLayoutParams().width = ViewGroup.LayoutParams.MATCH_PARENT;
             blocksV.getLayoutParams().width = ViewGroup.LayoutParams.MATCH_PARENT;
             pl_LM.getLayoutParams().width = ViewGroup.LayoutParams.MATCH_PARENT;
-            blocksV.getLayoutParams().height = ((int)((SketchwareUtil.getDisplayHeightPixels(getApplicationContext()) - ddd.getHeight()) / 2));
-            pl_LM.getLayoutParams().height = ((int)((SketchwareUtil.getDisplayHeightPixels(getApplicationContext()) - ddd.getHeight()) / 2));
+            blocksV.getLayoutParams().height = ((int)((BlackLogicsUtil.getDisplayHeightPixels(getApplicationContext()) - ddd.getHeight()) / 2));
+            pl_LM.getLayoutParams().height = ((int)((BlackLogicsUtil.getDisplayHeightPixels(getApplicationContext()) - ddd.getHeight()) / 2));
         }
     }
     
@@ -1547,7 +1547,7 @@ public class LogicEditorActivity extends Activity {
             this.setBackgroundResource(R.drawable.empty);
             this.setTextColor(0xFF000000);
             this.getBackground().setColorFilter(0xFFE0F7FA, PorterDuff.Mode.MULTIPLY);
-            this.setMinimumWidth((int)SketchwareUtil.getDip(LogicEditorActivity.this,40));
+            this.setMinimumWidth((int)BlackLogicsUtil.getDip(LogicEditorActivity.this,40));
             
             
             this.setPadding((int) 10,(int) 8,(int) 10,(int) 8);
@@ -1618,7 +1618,7 @@ public class LogicEditorActivity extends Activity {
                     return false;
                 }
             });
-            this.setMinimumWidth((int)SketchwareUtil.getDip(LogicEditorActivity.this,40));
+            this.setMinimumWidth((int)BlackLogicsUtil.getDip(LogicEditorActivity.this,40));
             
             
             this.setPadding((int) 10,(int) 8,(int) 10,(int) 8);
@@ -1881,7 +1881,7 @@ public class LogicEditorActivity extends Activity {
         public TextViewN(Context ctx)  {
             super(ctx);
             this.setBackgroundResource(R.drawable.empty);
-            this.setMinimumWidth((int)SketchwareUtil.getDip(LogicEditorActivity.this,40));
+            this.setMinimumWidth((int)BlackLogicsUtil.getDip(LogicEditorActivity.this,40));
             
             
             this.setPadding((int) 10,(int) 8,(int) 10,(int) 8);
@@ -2006,7 +2006,7 @@ public class LogicEditorActivity extends Activity {
                 }
             } catch(Exception ex654) {}
             this.setBackgroundResource(R.drawable.empty);
-            this.setMinimumWidth((int)SketchwareUtil.getDip(LogicEditorActivity.this,40));
+            this.setMinimumWidth((int)BlackLogicsUtil.getDip(LogicEditorActivity.this,40));
             
             
             this.setPadding((int) 10,(int) 8,(int) 10,(int) 8);
@@ -2156,7 +2156,7 @@ public class LogicEditorActivity extends Activity {
                         _textview.setText(value.getText().toString());
                     }
                     di.dismiss();
-                    SketchwareUtil.hideKeyboard(getApplicationContext());
+                    BlackLogicsUtil.hideKeyboard(getApplicationContext());
                     ArrayList<HashMap<String, Object>> lm = new ArrayList<>();
                     main.setId((int)0);
                     r_id = 0;
@@ -2190,7 +2190,7 @@ public class LogicEditorActivity extends Activity {
                 @Override
                 public void onClick(View _view){
                     di.dismiss();
-                    SketchwareUtil.hideKeyboard(getApplicationContext());
+                    BlackLogicsUtil.hideKeyboard(getApplicationContext());
                 }
             });
             code_editor.setOnClickListener(new View.OnClickListener(){
@@ -2218,8 +2218,8 @@ public class LogicEditorActivity extends Activity {
                     code_editor.setVisibility(View.GONE);
                     ((View)choices.getParent()).setVisibility(View.GONE);
                     value.setText(cc);
-                    con.getLayoutParams().height = ((int)(SketchwareUtil.getDisplayHeightPixels(getApplicationContext()) - 80));
-                    value.getLayoutParams().height = ((int)(SketchwareUtil.getDisplayHeightPixels(getApplicationContext()) - 200));
+                    con.getLayoutParams().height = ((int)(BlackLogicsUtil.getDisplayHeightPixels(getApplicationContext()) - 80));
+                    value.getLayoutParams().height = ((int)(BlackLogicsUtil.getDisplayHeightPixels(getApplicationContext()) - 200));
                     save.setOnClickListener(new View.OnClickListener(){
                         @Override
                         public void onClick(View _view){
@@ -2234,7 +2234,7 @@ public class LogicEditorActivity extends Activity {
                                 _textview.setText(value.getText().toString());
                             }
                             di.dismiss();
-                            SketchwareUtil.hideKeyboard(getApplicationContext());
+                            BlackLogicsUtil.hideKeyboard(getApplicationContext());
                             ArrayList<HashMap<String, Object>> lm = new ArrayList<>();
                             main.setId((int)0);
                             r_id = 0;
@@ -2268,7 +2268,7 @@ public class LogicEditorActivity extends Activity {
                         @Override
                         public void onClick(View _view){
                             di.dismiss();
-                            SketchwareUtil.hideKeyboard(getApplicationContext());
+                            BlackLogicsUtil.hideKeyboard(getApplicationContext());
                         }
                     });
                 }
@@ -2319,7 +2319,7 @@ public class LogicEditorActivity extends Activity {
                 public void onClick(View _view){
                     _textview.setText(value.getText().toString());
                     di.dismiss();
-                    SketchwareUtil.hideKeyboard(getApplicationContext());
+                    BlackLogicsUtil.hideKeyboard(getApplicationContext());
                     ArrayList<HashMap<String, Object>> lm = new ArrayList<>();
                     main.setId((int)0);
                     r_id = 0;
@@ -2353,7 +2353,7 @@ public class LogicEditorActivity extends Activity {
                 @Override
                 public void onClick(View _view){
                     di.dismiss();
-                    SketchwareUtil.hideKeyboard(getApplicationContext());
+                    BlackLogicsUtil.hideKeyboard(getApplicationContext());
                 }
             });
             value.setText(_textview.getText().toString());

@@ -2,7 +2,6 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
-	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="match_parent"
 	android:orientation="vertical">
@@ -18,7 +17,6 @@
 		android:layout_margin="8dp"
 		android:text="Search"
 		android:textSize="12sp"
-		android:textColor="@color/textColor"
 		android:layout_gravity="end" />
 	<LinearLayout
 		android:id="@+id/search_container"
@@ -36,9 +34,7 @@
 				android:focusable="false"
 				android:layout_width="match_parent"
 				android:layout_height="wrap_content"
-				android:textSize="12sp"
-				android:textColor="@color/textColor"
-				android:textColorHint="#607D8B" />
+				android:textSize="12sp" />
 		</com.google.android.material.textfield.TextInputLayout>
 	</LinearLayout>
 	<LinearLayout
@@ -53,7 +49,6 @@
 			android:layout_height="wrap_content"
 			android:text="Black"
 			android:textSize="12sp"
-			android:textColor="@color/textColor"
 			android:layout_weight="1"
 			android:layout_marginEnd="4dp" />
 		<Button
@@ -62,7 +57,6 @@
 			android:layout_height="wrap_content"
 			android:text="White"
 			android:textSize="12sp"
-			android:textColor="@color/textColor"
 			android:layout_weight="1"
 			android:layout_marginEnd="4dp" />
 		<Button
@@ -71,7 +65,6 @@
 			android:layout_height="wrap_content"
 			android:text="Grey"
 			android:textSize="12sp"
-			android:textColor="@color/textColor"
 			android:layout_weight="1" />
 	</LinearLayout>
 	<GridView
@@ -95,7 +88,6 @@
 			android:layout_height="wrap_content"
 			android:text="Cancel"
 			android:textSize="12sp"
-			android:textColor="#000000"
 			android:layout_weight="1"
 			android:layout_marginEnd="4dp" />
 		<Button
@@ -104,7 +96,6 @@
 			android:layout_height="wrap_content"
 			android:text="Import"
 			android:textSize="12sp"
-			android:textColor="#000000"
 			android:layout_weight="1" />
 	</LinearLayout>
 </LinearLayout>

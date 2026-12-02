@@ -1,5 +1,6 @@
 package com.nexusteam.blacklogics.editor.manage.image_manager;
 
+import com.google.android.material.color.DynamicColors;
 import com.nexusteam.internal.ek;
 import com.nexusteam.internal.jj;
 import com.nexusteam.internal.jq;
@@ -41,14 +42,14 @@ public class ManageImageActivity extends BaseAppCompatActivity implements ViewPa
 	
 	@Override
 	public void onCreate(Bundle bundle) {
+		DynamicColors.applyToActivityIfAvailable(this);
 		super.onCreate(bundle);
-		setContentView(R.layout.manage_image_ac);
+		setContentView(R.layout.manage_image_m3);
 		if (!super.n()) {
 			finish();
 		}
 		this.e = (Toolbar) findViewById(R.id.toolbar);
 		setSupportActionBar(this.e);
-		findViewById(R.id.layout_main_logo).setVisibility(8);
 		getSupportActionBar().setTitle(kq.a().a(getApplicationContext(), R.string.design_actionbar_title_manager_image));
 		getSupportActionBar().setHomeButtonEnabled(true);
 		getSupportActionBar().setDisplayHomeAsUpEnabled(true);

@@ -12,6 +12,8 @@ import com.nexusteam.blacklogics.logic.ProjectLogicRepository;
 import com.nexusteam.blacklogics.generator.source.model.ActivityType;
 import com.nexusteam.blacklogics.generator.source.model.ActivityTypeRegistry;
 import com.nexusteam.blacklogics.editor.layout.LayoutLoader;
+import com.nexusteam.blacklogics.editor.layout.parser.ViewParser;
+import com.nexusteam.internal.beans.ViewBean;
 
 public class JavaCodeImporter {
 	
@@ -616,15 +618,10 @@ public class JavaCodeImporter {
 					}
 					break;
 					case "FragmentAdapter":
-					if (!javaCode.toString().contains("import androidx.fragment.app.FragmentManager")) {
-						javaCode.append("import androidx.fragment.app.FragmentManager;\n");
-					}
-					if (!javaCode.toString().contains("import androidx.fragment.app.Fragment")) {
-						javaCode.append("import androidx.fragment.app.Fragment;\n");
-					}
-					if (!javaCode.toString().contains("import androidx.fragment.app.FragmentStatePagerAdapter")) {
-						javaCode.append("import androidx.fragment.app.FragmentStatePagerAdapter;\n");
-					}
+					addImportIfNotExists(javaCode, "import androidx.fragment.app.FragmentManager;\n");
+					addImportIfNotExists(javaCode, "import androidx.fragment.app.Fragment;\n");
+					addImportIfNotExists(javaCode, "import androidx.fragment.app.FragmentStatePagerAdapter;\n");
+					addImportIfNotExists(javaCode, "import androidx.viewpager.widget.ViewPager;\n");
 					break;    
 				}
 			}
@@ -708,8 +705,19 @@ public class JavaCodeImporter {
 					addImportIfNotExists(javaCode, "import androidx.recyclerview.widget.LinearLayoutManager;\n");
 					break;
 					
+					case "ViewPager":
+					addImportIfNotExists(javaCode, "import androidx.viewpager.widget.ViewPager;\n");
+					addImportIfNotExists(javaCode, "import androidx.fragment.app.FragmentPagerAdapter;\n");
+					addImportIfNotExists(javaCode, "import androidx.fragment.app.FragmentStatePagerAdapter;\n");
+					addImportIfNotExists(javaCode, "import androidx.fragment.app.FragmentManager;\n");
+					addImportIfNotExists(javaCode, "import androidx.fragment.app.Fragment;\n");
+					break;
+					
 					case "ViewPager2":
 					addImportIfNotExists(javaCode, "import androidx.viewpager2.widget.ViewPager2;\n");
+					addImportIfNotExists(javaCode, "import androidx.viewpager2.adapter.FragmentStateAdapter;\n");
+					addImportIfNotExists(javaCode, "import androidx.fragment.app.FragmentManager;\n");
+					addImportIfNotExists(javaCode, "import androidx.fragment.app.Fragment;\n");
 					break;
 					
 					case "ConstraintLayout":
@@ -764,7 +772,9 @@ public class JavaCodeImporter {
 					widgetType.equals("CollapsingToolbarLayout") ||
 					widgetType.equals("CoordinatorLayout") ||
 					widgetType.equals("ConstraintLayout") ||
-					widgetType.equals("RecyclerView")
+					widgetType.equals("RecyclerView") ||
+					widgetType.equals("ViewPager") ||
+					widgetType.equals("ViewPager2")
 					)) {
 						needsMaterial = true;
 						break;
@@ -817,8 +827,314 @@ public class JavaCodeImporter {
 				javaCode.append("import android.content.Context;\n");
 			}
 		}
+
+		// Primary source of truth: real XML tags from ViewParser
+		addImportsFromViewParser(javaCode, activityName, projectPath);
 		
 		javaCode.append("\n");
+	}
+
+	/**
+	 * Resolve every view in the layout via ViewParser (real XML tag / class name)
+	 * and emit the correct import. More reliable than LayoutLoader type names.
+	 */
+	public static void addImportsFromViewParser(StringBuilder javaCode,
+			String activityName, String projectPath) {
+		if (activityName == null || activityName.trim().isEmpty()) return;
+
+		String scId = extractProjectIdFromPath(projectPath);
+		if (scId == null && projectPath != null) {
+			String p = projectPath.replace('\\', '/');
+			int idx = p.lastIndexOf('/');
+			if (idx >= 0 && idx < p.length() - 1) scId = p.substring(idx + 1);
+		}
+		if (scId == null || scId.isEmpty()) return;
+
+		String baseName = activityName;
+		if (baseName.endsWith(".java")) {
+			baseName = baseName.substring(0, baseName.length() - 5);
+		}
+		String snakeName = toSnakeCaseLayout(baseName);
+
+		try {
+			ViewParser parser = ViewParser.getInstance();
+			String resolvedXmlName = baseName;
+
+			parser.init(scId, baseName);
+			ArrayList<ViewBean> beans = parser.getAllBeans(baseName);
+			if (beans == null || beans.isEmpty()) {
+				beans = parser.loadBeanData(baseName);
+			}
+			if ((beans == null || beans.isEmpty()) && snakeName != null && !snakeName.equals(baseName)) {
+				parser.init(scId, snakeName);
+				beans = parser.getAllBeans(snakeName);
+				if (beans == null || beans.isEmpty()) {
+					beans = parser.loadBeanData(snakeName);
+				}
+				if (beans != null && !beans.isEmpty()) {
+					resolvedXmlName = snakeName;
+				}
+			}
+			if (beans == null || beans.isEmpty()) return;
+
+			Set<String> seenTags = new LinkedHashSet<String>();
+
+			for (ViewBean bean : beans) {
+				if (bean == null) continue;
+				String tag = null;
+
+				if (bean.id != null && !bean.id.isEmpty()) {
+					try {
+						tag = parser.getViewXmlTag(resolvedXmlName, bean.id);
+					} catch (Throwable ignored) {}
+				}
+
+				if ((tag == null || tag.isEmpty()) && bean.name != null && !bean.name.isEmpty()) {
+					String n = bean.name.trim();
+					if (n.contains(".") || Character.isUpperCase(n.charAt(0))) {
+						tag = n;
+					}
+				}
+
+				if (tag == null || tag.isEmpty()) {
+					try {
+						String tn = ViewBean.getViewTypeName(bean.type);
+						if (tn != null && !tn.isEmpty() && !"View".equals(tn)) {
+							tag = tn;
+						}
+					} catch (Throwable ignored) {}
+				}
+
+				if (tag == null || tag.isEmpty()) continue;
+				tag = tag.trim();
+				if (!seenTags.add(tag)) continue;
+
+				addImportForViewTag(javaCode, tag);
+			}
+		} catch (Throwable t) {
+			android.util.Log.w("JavaCodeImporter", "addImportsFromViewParser failed", t);
+		}
+	}
+
+	/**
+	 * Map an XML tag or short class name to its fully-qualified import.
+	 */
+	private static void addImportForViewTag(StringBuilder javaCode, String tag) {
+		if (tag == null || tag.isEmpty()) return;
+
+		if (tag.contains(".")) {
+			String fqcn = tag;
+			if (fqcn.startsWith("android.widget.")
+					|| fqcn.startsWith("android.view.")
+					|| fqcn.startsWith("android.app.")
+					|| fqcn.startsWith("java.")) {
+				return;
+			}
+			addImportIfNotExists(javaCode, "import " + fqcn + ";\n");
+			addCompanionImportsForFqcn(javaCode, fqcn);
+			return;
+		}
+
+		String shortName = tag;
+		if (shortName.contains(".")) {
+			shortName = shortName.substring(shortName.lastIndexOf('.') + 1);
+		}
+
+		switch (shortName) {
+			case "MaterialButton":
+				addImportIfNotExists(javaCode, "import com.google.android.material.button.MaterialButton;\n");
+				break;
+			case "MaterialCardView":
+				addImportIfNotExists(javaCode, "import com.google.android.material.card.MaterialCardView;\n");
+				break;
+			case "MaterialTextView":
+				addImportIfNotExists(javaCode, "import com.google.android.material.textview.MaterialTextView;\n");
+				break;
+			case "MaterialEditText":
+				addImportIfNotExists(javaCode, "import com.google.android.material.textfield.MaterialEditText;\n");
+				break;
+			case "TextInputLayout":
+				addImportIfNotExists(javaCode, "import com.google.android.material.textfield.TextInputLayout;\n");
+				break;
+			case "TextInputEditText":
+				addImportIfNotExists(javaCode, "import com.google.android.material.textfield.TextInputEditText;\n");
+				break;
+			case "FloatingActionButton":
+				addImportIfNotExists(javaCode, "import com.google.android.material.floatingactionbutton.FloatingActionButton;\n");
+				break;
+			case "TabLayout":
+				addImportIfNotExists(javaCode, "import com.google.android.material.tabs.TabLayout;\n");
+				break;
+			case "TabItem":
+				addImportIfNotExists(javaCode, "import com.google.android.material.tabs.TabItem;\n");
+				break;
+			case "BottomNavigationView":
+				addImportIfNotExists(javaCode, "import com.google.android.material.bottomnavigation.BottomNavigationView;\n");
+				break;
+			case "NavigationView":
+				addImportIfNotExists(javaCode, "import com.google.android.material.navigation.NavigationView;\n");
+				break;
+			case "AppBarLayout":
+				addImportIfNotExists(javaCode, "import com.google.android.material.appbar.AppBarLayout;\n");
+				break;
+			case "CollapsingToolbarLayout":
+				addImportIfNotExists(javaCode, "import com.google.android.material.appbar.CollapsingToolbarLayout;\n");
+				break;
+			case "MaterialToolbar":
+				addImportIfNotExists(javaCode, "import com.google.android.material.appbar.MaterialToolbar;\n");
+				break;
+			case "Toolbar":
+				addImportIfNotExists(javaCode, "import androidx.appcompat.widget.Toolbar;\n");
+				break;
+			case "Chip":
+			case "InputChip":
+			case "FilterChip":
+			case "SuggestionChip":
+				addImportIfNotExists(javaCode, "import com.google.android.material.chip.Chip;\n");
+				break;
+			case "ChipGroup":
+				addImportIfNotExists(javaCode, "import com.google.android.material.chip.ChipGroup;\n");
+				break;
+			case "BottomSheetDialog":
+				addImportIfNotExists(javaCode, "import com.google.android.material.bottomsheet.BottomSheetDialog;\n");
+				break;
+			case "BottomSheetDialogFragment":
+				addImportIfNotExists(javaCode, "import com.google.android.material.bottomsheet.BottomSheetDialogFragment;\n");
+				break;
+			case "BottomAppBar":
+				addImportIfNotExists(javaCode, "import com.google.android.material.bottomappbar.BottomAppBar;\n");
+				break;
+			case "SwitchMaterial":
+				addImportIfNotExists(javaCode, "import com.google.android.material.switchmaterial.SwitchMaterial;\n");
+				break;
+			case "Slider":
+			case "MaterialSlider":
+				addImportIfNotExists(javaCode, "import com.google.android.material.slider.Slider;\n");
+				break;
+			case "CircularProgressIndicator":
+				addImportIfNotExists(javaCode, "import com.google.android.material.progressindicator.CircularProgressIndicator;\n");
+				break;
+			case "LinearProgressIndicator":
+				addImportIfNotExists(javaCode, "import com.google.android.material.progressindicator.LinearProgressIndicator;\n");
+				break;
+			case "ShapeableImageView":
+				addImportIfNotExists(javaCode, "import com.google.android.material.imageview.ShapeableImageView;\n");
+				break;
+			case "MaterialCheckBox":
+				addImportIfNotExists(javaCode, "import com.google.android.material.checkbox.MaterialCheckBox;\n");
+				break;
+			case "MaterialRadioButton":
+				addImportIfNotExists(javaCode, "import com.google.android.material.radiobutton.MaterialRadioButton;\n");
+				break;
+			case "RecyclerView":
+				addImportIfNotExists(javaCode, "import androidx.recyclerview.widget.RecyclerView;\n");
+				addImportIfNotExists(javaCode, "import androidx.recyclerview.widget.LinearLayoutManager;\n");
+				break;
+			case "ViewPager":
+				addImportIfNotExists(javaCode, "import androidx.viewpager.widget.ViewPager;\n");
+				addImportIfNotExists(javaCode, "import androidx.fragment.app.FragmentPagerAdapter;\n");
+				addImportIfNotExists(javaCode, "import androidx.fragment.app.FragmentStatePagerAdapter;\n");
+				addImportIfNotExists(javaCode, "import androidx.fragment.app.FragmentManager;\n");
+				addImportIfNotExists(javaCode, "import androidx.fragment.app.Fragment;\n");
+				break;
+			case "ViewPager2":
+				addImportIfNotExists(javaCode, "import androidx.viewpager2.widget.ViewPager2;\n");
+				addImportIfNotExists(javaCode, "import androidx.viewpager2.adapter.FragmentStateAdapter;\n");
+				addImportIfNotExists(javaCode, "import androidx.fragment.app.FragmentManager;\n");
+				addImportIfNotExists(javaCode, "import androidx.fragment.app.Fragment;\n");
+				break;
+			case "ConstraintLayout":
+				addImportIfNotExists(javaCode, "import androidx.constraintlayout.widget.ConstraintLayout;\n");
+				break;
+			case "CoordinatorLayout":
+				addImportIfNotExists(javaCode, "import androidx.coordinatorlayout.widget.CoordinatorLayout;\n");
+				break;
+			case "CardView":
+				addImportIfNotExists(javaCode, "import androidx.cardview.widget.CardView;\n");
+				break;
+			case "SwipeRefreshLayout":
+				addImportIfNotExists(javaCode, "import androidx.swiperefreshlayout.widget.SwipeRefreshLayout;\n");
+				break;
+			case "NestedScrollView":
+				addImportIfNotExists(javaCode, "import androidx.core.widget.NestedScrollView;\n");
+				break;
+			case "DrawerLayout":
+				addImportIfNotExists(javaCode, "import androidx.drawerlayout.widget.DrawerLayout;\n");
+				break;
+			case "SwitchCompat":
+				addImportIfNotExists(javaCode, "import androidx.appcompat.widget.SwitchCompat;\n");
+				break;
+			case "AppCompatButton":
+				addImportIfNotExists(javaCode, "import androidx.appcompat.widget.AppCompatButton;\n");
+				break;
+			case "AppCompatTextView":
+				addImportIfNotExists(javaCode, "import androidx.appcompat.widget.AppCompatTextView;\n");
+				break;
+			case "AppCompatEditText":
+				addImportIfNotExists(javaCode, "import androidx.appcompat.widget.AppCompatEditText;\n");
+				break;
+			case "AppCompatImageView":
+				addImportIfNotExists(javaCode, "import androidx.appcompat.widget.AppCompatImageView;\n");
+				break;
+			case "AppCompatImageButton":
+				addImportIfNotExists(javaCode, "import androidx.appcompat.widget.AppCompatImageButton;\n");
+				break;
+			case "AppCompatCheckBox":
+				addImportIfNotExists(javaCode, "import androidx.appcompat.widget.AppCompatCheckBox;\n");
+				break;
+			case "AppCompatRadioButton":
+				addImportIfNotExists(javaCode, "import androidx.appcompat.widget.AppCompatRadioButton;\n");
+				break;
+			case "AppCompatSpinner":
+				addImportIfNotExists(javaCode, "import androidx.appcompat.widget.AppCompatSpinner;\n");
+				break;
+			case "SearchView":
+				addImportIfNotExists(javaCode, "import androidx.appcompat.widget.SearchView;\n");
+				break;
+			case "MotionLayout":
+				addImportIfNotExists(javaCode, "import androidx.constraintlayout.motion.widget.MotionLayout;\n");
+				break;
+			case "LottieAnimationView":
+			case "Lottie":
+				addImportIfNotExists(javaCode, "import com.airbnb.lottie.LottieAnimationView;\n");
+				break;
+			case "CircleImageView":
+				addImportIfNotExists(javaCode, "import de.hdodenhof.circleimageview.CircleImageView;\n");
+				break;
+			case "YouTubePlayerView":
+			case "YoutubePlayerView":
+				addImportIfNotExists(javaCode, "import com.pierfrancescosoffritti.androidyoutubeplayer.core.player.views.YouTubePlayerView;\n");
+				break;
+			case "ExoPlayerView":
+			case "PlayerView":
+				addImportIfNotExists(javaCode, "import com.google.android.exoplayer2.ui.PlayerView;\n");
+				break;
+			case "MaterialCalendarView":
+				addImportIfNotExists(javaCode, "import com.prolificinteractive.materialcalendarview.MaterialCalendarView;\n");
+				break;
+			case "PatternLockView":
+				addImportIfNotExists(javaCode, "import com.andrognito.patternlockview.PatternLockView;\n");
+				break;
+			default:
+				break;
+		}
+	}
+
+	private static void addCompanionImportsForFqcn(StringBuilder javaCode, String fqcn) {
+		if (fqcn == null) return;
+		if (fqcn.contains("RecyclerView")) {
+			addImportIfNotExists(javaCode, "import androidx.recyclerview.widget.LinearLayoutManager;\n");
+		}
+		if (fqcn.contains("ViewPager2")) {
+			addImportIfNotExists(javaCode, "import androidx.viewpager2.adapter.FragmentStateAdapter;\n");
+			addImportIfNotExists(javaCode, "import androidx.fragment.app.Fragment;\n");
+			addImportIfNotExists(javaCode, "import androidx.fragment.app.FragmentManager;\n");
+		}
+		if (fqcn.contains("viewpager.widget.ViewPager") && !fqcn.contains("ViewPager2")) {
+			addImportIfNotExists(javaCode, "import androidx.fragment.app.FragmentStatePagerAdapter;\n");
+			addImportIfNotExists(javaCode, "import androidx.fragment.app.FragmentManager;\n");
+			addImportIfNotExists(javaCode, "import androidx.fragment.app.Fragment;\n");
+		}
 	}
 	
 	public static void addAndroidXImports(StringBuilder javaCode, com.nexusteam.blacklogics.development.Complex complex) {
@@ -882,6 +1198,25 @@ public class JavaCodeImporter {
 		if (!javaCode.toString().contains(importStatement.trim())) {
 			javaCode.append(importStatement);
 		}
+	}
+
+	/** MainActivity / mainActivity → main_activity */
+	private static String toSnakeCaseLayout(String name) {
+		if (name == null || name.isEmpty()) return name;
+		String n = name.trim();
+		if (n.endsWith("Activity") && n.length() > 8) {
+			n = n.substring(0, n.length() - 8);
+		}
+		if (n.endsWith("Fragment") && n.length() > 8) {
+			n = n.substring(0, n.length() - 8);
+		}
+		StringBuilder sb = new StringBuilder();
+		for (int i = 0; i < n.length(); i++) {
+			char c = n.charAt(i);
+			if (Character.isUpperCase(c) && i > 0) sb.append('_');
+			sb.append(Character.toLowerCase(c));
+		}
+		return sb.length() > 0 ? sb.toString() : name.toLowerCase();
 	}
 	
 	private static String extractProjectIdFromPath(String projectPath) {

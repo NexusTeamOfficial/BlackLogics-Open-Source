@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ve_edit_properties">इस विजेट की सभी प्रॉपर्टीज़</string>
+    <string name="ve_select_widget">संपादित करने के लिए किसी विजेट पर टैप करें</string>
+    <string name="ve_save_to_favorite">पसंदीदा में सहेजें</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- property rows of the new widgets (ha.e) -->
+    <string name="property_card_corner_radius">cardCornerRadius</string>
+    <string name="property_card_elevation">cardElevation</string>
+    <string name="property_slider_value_from">valueFrom</string>
+    <string name="property_slider_value_to">valueTo</string>
+    <string name="property_slider_value">value</string>
+</resources>

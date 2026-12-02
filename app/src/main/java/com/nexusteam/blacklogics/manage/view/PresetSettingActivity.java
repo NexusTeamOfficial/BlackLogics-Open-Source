@@ -1,19 +1,41 @@
 package com.nexusteam.blacklogics.manage.view;
 
 import com.nexusteam.internal.ez;
-import com.nexusteam.internal.kd;
 import com.nexusteam.internal.kq;
 import android.content.Intent;
 import android.os.Bundle;
+import android.content.res.Configuration;
+import androidx.core.graphics.Insets;
+import androidx.core.view.OnApplyWindowInsetsListener;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowCompat;
+import androidx.core.view.WindowInsetsCompat;
+import androidx.core.view.WindowInsetsControllerCompat;
+import com.google.android.material.appbar.AppBarLayout;
+import com.google.android.material.appbar.MaterialToolbar;
+import com.google.android.material.color.DynamicColors;
+import com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton;
+import com.google.android.material.snackbar.Snackbar;
+
+import androidx.annotation.NonNull;
 import android.view.View;
 import android.widget.ImageView;
 import android.widget.TextView;
 import com.nexusteam.blacklogics.R;
 import com.nexusteam.internal.beans.ProjectFileBean;
-import com.nexusteam.internal.lib.base.BaseDialogActivity;
+import com.nexusteam.internal.lib.base.BaseAppCompatActivity;
 import java.util.ArrayList;
 
-public class PresetSettingActivity extends BaseDialogActivity implements View.OnClickListener {
+public class PresetSettingActivity extends BaseAppCompatActivity implements View.OnClickListener {
+
+
+    /** Set false to always use the static palette. */
+    private static final boolean USE_DYNAMIC_COLORS = true;
+
+    private View root;
+    private AppBarLayout appBar;
+    private View vscroll;
+    private ExtendedFloatingActionButton fab;
 
     ImageView f1379a;
     ImageView b;
@@ -26,9 +48,19 @@ public class PresetSettingActivity extends BaseDialogActivity implements View.On
 
     @Override
     public void onCreate(Bundle bundle) {
+        if (USE_DYNAMIC_COLORS) DynamicColors.applyToActivityIfAvailable(this);
         super.onCreate(bundle);
-        setContentView(R.layout.manage_screen_activity_add_view_preset_setting);
-        a(kq.a().a(getApplicationContext(), R.string.preset_setting_title));
+
+        WindowCompat.setDecorFitsSystemWindows(getWindow(), false);
+        boolean night = (getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK)
+                == Configuration.UI_MODE_NIGHT_YES;
+        WindowInsetsControllerCompat bars =
+                WindowCompat.getInsetsController(getWindow(), getWindow().getDecorView());
+        bars.setAppearanceLightStatusBars(!night);
+        bars.setAppearanceLightNavigationBars(!night);
+        setContentView(R.layout.manage_screen_activity_add_view_preset_setting_m3);
+        setupShell();
+        setBarTitle(kq.a().a(getApplicationContext(), R.string.preset_setting_title));
         this.e = getIntent().getIntExtra("request_code", -1);
         if (getIntent().hasExtra("edit_mode")) {
             this.h = true;
@@ -46,12 +78,9 @@ public class PresetSettingActivity extends BaseDialogActivity implements View.On
         } else {
             this.g = ez.c();
         }
-        b(kq.a().a(getApplicationContext(), R.string.common_word_import));
-        c(kq.a().a(getApplicationContext(), R.string.common_word_cancel));
-        View okBtn = findViewById(R.id.common_dialog_ok_button);
-        View cancelBtn = findViewById(R.id.common_dialog_cancel_button);
+        setSaveLabel(kq.a().a(getApplicationContext(), R.string.common_word_import));
+        View okBtn = findViewById(R.id.fab_save);
         if (okBtn != null) okBtn.setOnClickListener(this);
-        if (cancelBtn != null) cancelBtn.setOnClickListener(this);
         e(this.g.get(this.f).presetName);
     }
 
@@ -80,7 +109,7 @@ public class PresetSettingActivity extends BaseDialogActivity implements View.On
             setResult(0);
             finish();
         } else {
-            if (id != R.id.common_dialog_ok_button) {
+            if (id != R.id.fab_save) {
                 return;
             }
             if (!this.h) {
@@ -92,24 +121,20 @@ public class PresetSettingActivity extends BaseDialogActivity implements View.On
     }
 
     private void c() {
-        final kd kdVar = new kd(this);
-        kdVar.a(kq.a().a(getApplicationContext(), R.string.preset_setting_title));
-        kdVar.a(R.drawable.ic_detail_setting_48dp);
-        kdVar.setCancelable(false);
-        kdVar.b(kq.a().a(getApplicationContext(), R.string.preset_setting_edit_warning));
-        kdVar.a(kq.a().a(getApplicationContext(), R.string.common_word_ok), new View.OnClickListener() {
-            @Override
-            public void onClick(View view) {
-                PresetSettingActivity.this.d();
-            }
-        });
-        kdVar.b(kq.a().a(getApplicationContext(), R.string.common_word_cancel), new View.OnClickListener() {
-            @Override
-            public void onClick(View view) {
-                kdVar.dismiss();
-            }
-        });
-        kdVar.show();
+        new com.google.android.material.dialog.MaterialAlertDialogBuilder(this)
+                .setTitle(kq.a().a(getApplicationContext(), R.string.preset_setting_title))
+                .setIcon(R.drawable.ic_detail_setting_48dp)
+                .setCancelable(false)
+                .setMessage(kq.a().a(getApplicationContext(), R.string.preset_setting_edit_warning))
+                .setNegativeButton(R.string.common_word_cancel, null)
+                .setPositiveButton(R.string.common_word_ok,
+                        new android.content.DialogInterface.OnClickListener() {
+                            @Override
+                            public void onClick(android.content.DialogInterface dialog, int which) {
+                                PresetSettingActivity.this.d();
+                            }
+                        })
+                .show();
     }
 
     public void d() {
@@ -138,4 +163,57 @@ public class PresetSettingActivity extends BaseDialogActivity implements View.On
         this.c.setImageResource(iD);
         this.d.setText(str);
     }
+
+    // ------------------------------------------------------------------
+    // Full-activity chrome
+    // ------------------------------------------------------------------
+
+    private void setupShell() {
+        this.root = findViewById(R.id.root);
+        this.appBar = (AppBarLayout) findViewById(R.id.app_bar);
+        this.vscroll = findViewById(R.id.vscroll);
+        this.fab = (ExtendedFloatingActionButton) findViewById(R.id.fab_save);
+        applyInsets();
+
+        MaterialToolbar toolbar = (MaterialToolbar) findViewById(R.id.toolbar);
+        if (toolbar != null) {
+            toolbar.setNavigationOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View view) {
+                    setResult(0);
+                    finish();
+                }
+            });
+        }
+    }
+
+    private void applyInsets() {
+        if (this.root == null || this.appBar == null || this.vscroll == null) return;
+        ViewCompat.setOnApplyWindowInsetsListener(this.root, new OnApplyWindowInsetsListener() {
+            @NonNull
+            @Override
+            public WindowInsetsCompat onApplyWindowInsets(@NonNull View v,
+                                                          @NonNull WindowInsetsCompat insets) {
+                Insets sb = insets.getInsets(WindowInsetsCompat.Type.systemBars()
+                        | WindowInsetsCompat.Type.displayCutout());
+                appBar.setPadding(sb.left, sb.top, sb.right, 0);
+                vscroll.setPadding(0, 0, 0, sb.bottom);
+                return insets;
+            }
+        });
+    }
+
+    private void setBarTitle(String title) {
+        MaterialToolbar toolbar = (MaterialToolbar) findViewById(R.id.toolbar);
+        if (toolbar != null) toolbar.setTitle(title);
+    }
+
+    private void setSaveLabel(String label) {
+        if (this.fab != null) this.fab.setText(label);
+    }
+
+    private void snack(String message) {
+        if (this.root != null) Snackbar.make(this.root, message, Snackbar.LENGTH_SHORT).show();
+    }
+
 }

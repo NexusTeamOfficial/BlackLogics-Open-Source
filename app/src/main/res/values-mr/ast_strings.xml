@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ast_cd_back">मागे</string>
+    <string name="ast_cd_next">उघडा</string>
+    <string name="ast_cd_icon">विभाग चिन्ह</string>
+    <string name="ast_events">कस्टम इव्हेंट</string>
+    <string name="ast_events_sub">स्वतःचे इव्हेंट जोडा</string>
+    <string name="ast_listeners">कस्टम लिसनर</string>
+    <string name="ast_listeners_sub">स्वतःचे लिसनर जोडा</string>
+</resources>

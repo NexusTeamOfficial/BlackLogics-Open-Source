@@ -1,6 +1,8 @@
 package com.nexusteam.blacklogics.font_manager;
+import com.nexusteam.internal.StringResourceManager;
+import android.content.Context;
 
-import static mod.SketchwareUtil.dpToPx;
+import static com.nexusteam.blacklogics.utils.BlackLogicsUtil.dpToPx;
 
 import android.Manifest;
 import android.content.Intent;
@@ -36,7 +38,7 @@ import androidx.recyclerview.widget.RecyclerView;
 import androidx.viewpager.widget.ViewPager;
 
 import com.nexusteam.blacklogics.R;
-import com.nexusteam.blacklogics.FileUtil;
+import com.nexusteam.blacklogics.utils.FileUtil;
 import com.google.android.material.floatingactionbutton.FloatingActionButton;
 import com.google.android.material.tabs.TabLayout;
 import com.google.gson.Gson;
@@ -53,6 +55,7 @@ import java.util.HashMap;
 import java.util.List;
 
 import com.nexusteam.blacklogics.utils.Helper;
+import com.nexusteam.blacklogics.utils.BlackLogicsUtil;
 
 public class ManageFontActivity extends AppCompatActivity {
     public final int REQ_CD_FONT_PICKER = 102;
@@ -169,7 +172,7 @@ public class ManageFontActivity extends AppCompatActivity {
             public void onClick(View v) {
                 String name = fontName.getText().toString().trim();
                 if (name.isEmpty()) {
-                    showMessage("Please enter a font name");
+                    showMessage(StringResourceManager.a().a(ManageFontActivity.this, R.string.ui_please_enter_a_font_name));
                     return;
                 }
                 
@@ -177,7 +180,7 @@ public class ManageFontActivity extends AppCompatActivity {
                 ".blacklogics/resources/fonts/" + sc_id);
                 File destFile = new File(resourceDir, name + ".ttf");
                 if (destFile.exists()) {
-                    showMessage("Font name already exists!");
+                    showMessage(StringResourceManager.a().a(ManageFontActivity.this, R.string.ui_font_name_already_exists));
                     return;
                 }
                 
@@ -204,11 +207,11 @@ public class ManageFontActivity extends AppCompatActivity {
                     fontPreview.setTypeface(typeface);
                     fontName.setText(fontFile.getName().replaceFirst("[.][^.]+$", ""));
                 } catch (Exception e) {
-                    showMessage("Error loading font: " + e.getMessage());
+                    showMessage(StringResourceManager.a().a((Context) this, R.string.ui_error_loading_font, e.getMessage()));
                     fontPreview.setTypeface(Typeface.DEFAULT);
                 }
             } else {
-                showMessage("Font file not found");
+                showMessage(StringResourceManager.a().a((Context) this, R.string.ui_font_file_not_found));
                 fontPreview.setTypeface(Typeface.DEFAULT);
             }
         } else {
@@ -265,7 +268,7 @@ public class ManageFontActivity extends AppCompatActivity {
                 currentFontPath = selectedFontPaths.get(0);
                 _FontPickerDialog(true, currentFontPath);
             } else {
-                showMessage("No valid font files selected (only .ttf or .otf)");
+                showMessage(StringResourceManager.a().a((Context) this, R.string.ui_no_valid_font_files_selected_only));
             }
         }
     }
@@ -285,7 +288,7 @@ public class ManageFontActivity extends AppCompatActivity {
             outputStream.close();
             path = file.getAbsolutePath();
         } catch (Exception e) {
-            showMessage("Error getting font path: " + e.getMessage());
+            showMessage(StringResourceManager.a().a((Context) this, R.string.ui_error_getting_font_path, e.getMessage()));
         }
         return path;
     }
@@ -312,9 +315,9 @@ public class ManageFontActivity extends AppCompatActivity {
             FileWriter writer = new FileWriter(collectionFile);
             gson.toJson(collections, writer);
             writer.close();
-            showMessage("Font added to collection");
+            showMessage(StringResourceManager.a().a((Context) this, R.string.ui_font_added_to_collection));
         } catch (Exception e) {
-            showMessage("Error saving collection: " + e.getMessage());
+            showMessage(StringResourceManager.a().a((Context) this, R.string.ui_error_saving_collection, e.getMessage()));
         }
     }
     
@@ -323,7 +326,7 @@ public class ManageFontActivity extends AppCompatActivity {
         for (String path : fontPaths) {
             try {
                 if (!isValidFontFile(path)) {
-                    showMessage("Skipping invalid font file: " + path);
+                    showMessage(StringResourceManager.a().a((Context) this, R.string.ui_skipping_invalid_font_file, path));
                     continue;
                 }
                 File sourceFile = new File(path);
@@ -336,13 +339,13 @@ public class ManageFontActivity extends AppCompatActivity {
                 }
                 File destFile = new File(resourceDir, name);
                 if (destFile.exists()) {
-                    showMessage("Font " + name + " already exists");
+                    showMessage(StringResourceManager.a().a((Context) this, R.string.ui_font_already_exists, name));
                     continue;
                 }
                 FileUtil.copyFile(sourceFile.getAbsolutePath(), destFile.getAbsolutePath());
-                showMessage("Font imported successfully");
+                showMessage(StringResourceManager.a().a((Context) this, R.string.ui_font_imported_successfully));
             } catch (Exception e) {
-                showMessage("Error importing font: " + e.getMessage());
+                showMessage(StringResourceManager.a().a((Context) this, R.string.ui_error_importing_font, e.getMessage()));
             }
         }
     }
@@ -375,7 +378,7 @@ public class ManageFontActivity extends AppCompatActivity {
         
         Helper.applyRippleToToolbarView(back);
         back.setOnClickListener(Helper.getBackPressedClickListener(this));
-        title.setText("Font manager");
+        title.setText(StringResourceManager.a().a((Context) this, R.string.ui_font_manager));
         
         loadFile.setVisibility(View.VISIBLE);
         Helper.applyRippleToToolbarView(loadFile);
@@ -516,7 +519,7 @@ public class ManageFontActivity extends AppCompatActivity {
                         collections = new ArrayList<>();
                     }
                 } catch (Exception e) {
-                    ((ManageFontActivity) getActivity()).showMessage("Error loading collections");
+                    ((ManageFontActivity) getActivity()).showMessage(StringResourceManager.a().a(this.requireContext(), R.string.ui_error_loading_collections));
                 }
             }
         }

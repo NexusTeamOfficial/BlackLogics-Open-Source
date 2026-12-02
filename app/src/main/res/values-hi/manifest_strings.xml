@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<!-- titles -->
+	<string name="mf_permissions_title">अनुमतियाँ</string>
+	<string name="mf_application_title">एप्लिकेशन</string>
+	<string name="mf_activity_attrs_title">%1$s की विशेषताएँ</string>
+	<string name="mf_source_code">मैनिफ़ेस्ट सोर्स देखें</string>
+
+	<!-- counts / summaries -->
+	<string name="mf_perm_count">%1$d अनुमतियाँ</string>
+	<string name="mf_attr_count">%1$d विशेषताएँ</string>
+	<string name="mf_perm_summary">%1$d अनुमतियाँ जोड़ी गईं</string>
+	<string name="mf_attr_summary">%1$d कस्टम विशेषताएँ</string>
+	<string name="mf_act_attr_summary">%1$d विशेषताएँ</string>
+	<string name="mf_act_no_attrs">विशेषताएँ संपादित करने के लिए टैप करें</string>
+	<string name="mf_act_summary">%1$d एक्टिविटी</string>
+
+	<!-- actions -->
+	<string name="mf_add_permission">अनुमति जोड़ें</string>
+	<string name="mf_add_attribute">विशेषता जोड़ें</string>
+	<string name="mf_add_activity">एक्टिविटी जोड़ें</string>
+	<string name="mf_cancel">रद्द करें</string>
+	<string name="mf_save">सहेजें</string>
+	<string name="mf_add">जोड़ें</string>
+	<string name="mf_delete">हटाएँ</string>
+	<string name="mf_undo">पूर्ववत करें</string>
+	<string name="mf_removed">%1$s हटाया गया</string>
+	<string name="mf_save_failed">सहेजना विफल: %1$s</string>
+
+	<!-- dialogs -->
+	<string name="mf_dialog_add_permission">अनुमति जोड़ें</string>
+	<string name="mf_dialog_edit_permission">अनुमति संपादित करें</string>
+	<string name="mf_dialog_add_attr">एप्लिकेशन विशेषता जोड़ें</string>
+	<string name="mf_dialog_edit_attr">एप्लिकेशन विशेषता संपादित करें</string>
+	<string name="mf_dialog_add_activity">एक्टिविटी जोड़ें</string>
+	<string name="mf_hint_permission">अनुमति</string>
+	<string name="mf_hint_activity">एक्टिविटी नाम</string>
+	<string name="mf_helper_permission">एक चुनें या नाम टाइप करें (INTERNET या पूरा नाम)</string>
+	<string name="mf_helper_activity">जैसे Second, SecondActivity या .SecondActivity</string>
+	<string name="mf_error_permission">अमान्य अनुमति नाम</string>
+	<string name="mf_error_activity">मान्य एक्टिविटी नाम दर्ज करें</string>
+	<string name="mf_error_duplicate">पहले से जोड़ा गया है</string>
+	<string name="mf_error_attr_name">बिना स्पेस वाला नाम दर्ज करें, जैसे android:allowBackup</string>
+
+	<!-- empty states -->
+	<string name="mf_empty_perm_title">अभी कोई अनुमति नहीं</string>
+	<string name="mf_empty_perm_msg">एक घोषित करने के लिए अनुमति जोड़ें पर टैप करें</string>
+	<string name="mf_empty_attr_title">कोई कस्टम विशेषता नहीं</string>
+	<string name="mf_empty_attr_msg">allowBackup, largeHeap, theme और अन्य सेट करने के लिए विशेषता जोड़ें पर टैप करें</string>
+	<string name="mf_empty_act_title">कोई एक्टिविटी सूचीबद्ध नहीं</string>
+	<string name="mf_empty_act_msg">एक घोषित करने और विशेषताएँ सेट करने के लिए एक्टिविटी जोड़ें पर टैप करें</string>
+	<string name="mf_empty_act_attr_title">अभी कोई विशेषता नहीं</string>
+	<string name="mf_empty_act_attr_msg">exported, theme, launchMode, orientation और अन्य के लिए विशेषता जोड़ें पर टैप करें</string>
+
+	<!-- launcher / generate -->
+	<string name="mf_launcher_title">लॉन्चर एक्टिविटी सेट करें</string>
+	<string name="mf_launcher_hint">लॉन्चर एक्टिविटी</string>
+	<string name="mf_launcher_enter">कृपया एक्टिविटी नाम दर्ज करें</string>
+	<string name="mf_launcher_updated">लॉन्चर एक्टिविटी अपडेट हुई: %1$s</string>
+	<string name="mf_generating">मैनिफ़ेस्ट बनाया जा रहा है…</string>
+	<string name="mf_activity_added">एक्टिविटी जोड़ी गई: %1$s</string>
+</resources>

@@ -20,7 +20,7 @@
 			android:padding="8dp"
 			android:textSize="12sp"
 			android:textColor="@color/textColor"
-			android:hint="Function name eg : setText"
+			android:hint="@string/ui_function_name_eg_settext"
 			android:textColorHint="@color/textColorSecondary" />
 		<EditText
 			android:id="@+id/et_function_value"
@@ -30,7 +30,7 @@
 			android:padding="8dp"
 			android:textSize="12sp"
 			android:textColor="@color/textColor"
-			android:hint="Attribute value eg : 1 , 0.5 ,abc , @color/backgroundColor"
+			android:hint="@string/ui_attribute_value_eg_1_0_5"
 			android:textColorHint="@color/textColorSecondary" />
 		<LinearLayout
 			android:id="@+id/linear3"
@@ -45,7 +45,7 @@
 				android:layout_height="wrap_content"
 				android:padding="8dp"
 				android:gravity="center_horizontal|center_vertical"
-				android:text="Field"
+				android:text="@string/ui_field"
 				android:textSize="12sp"
 				android:textColor="@color/textColor"
 				android:layout_weight="1" />
@@ -56,7 +56,7 @@
 				android:layout_height="wrap_content"
 				android:padding="8dp"
 				android:gravity="center_horizontal|center_vertical"
-				android:text="LayoutParams"
+				android:text="@string/ui_layoutparams"
 				android:textSize="12sp"
 				android:textColor="@color/textColor"
 				android:layout_weight="1" />
@@ -72,7 +72,7 @@
 			android:layout_width="wrap_content"
 			android:layout_height="wrap_content"
 			android:padding="8dp"
-			android:text="Apply"
+			android:text="@string/ui_apply"
 			android:textSize="12sp"
 			android:textColor="@color/textColor"
 			android:layout_gravity="center_horizontal" />

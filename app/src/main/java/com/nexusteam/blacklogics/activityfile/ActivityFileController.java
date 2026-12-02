@@ -70,66 +70,7 @@ public class ActivityFileController {
     }
 
     public void syncFromComplex() {
-        if (complex == null) return;
-        ensureProjectFileListBootstrapped();
-        ly ly = files();
-        if (ly == null) return;
-        try {
-            String joined = null;
-            try {
-                joined = complex.getAllJavaActivity();
-            } catch (Throwable ignore) {}
-            if (joined == null || joined.trim().isEmpty()) {
-                try {
-                    java.util.List names = complex.getAllJavaAndXmlNames();
-                    if (names != null) {
-                        StringBuilder sb = new StringBuilder();
-                        for (Object o : names) {
-                            String s = String.valueOf(o);
-                            if (s.endsWith(".java")) {
-                                if (sb.length() > 0) sb.append(',');
-                                sb.append(s.substring(0, s.length() - 5));
-                            }
-                        }
-                        joined = sb.toString();
-                    }
-                } catch (Throwable ignore) {}
-            }
-            if (joined == null || joined.trim().isEmpty()) return;
-
-            for (String part : joined.split(",")) {
-                if (part == null) continue;
-                String act = part.trim();
-                if (act.isEmpty()) continue;
-                if (act.endsWith(".java")) act = act.substring(0, act.length() - 5);
-                String layout = ActivitySyncBridge.toJavaName(act).equals(act)
-                        ? ActivitySyncBridge.stripXml(act.replace("Activity", "").toLowerCase())
-                        : ActivitySyncBridge.stripXml(
-                                Character.toLowerCase(act.charAt(0))
-                                        + (act.endsWith("Activity") && act.length() > 8
-                                        ? act.substring(1, act.length() - 8)
-                                        : act.substring(1)));
-                layout = act.endsWith("Activity") && act.length() > 8
-                        ? Character.toLowerCase(act.charAt(0)) + act.substring(1, act.length() - 8)
-                        : act.toLowerCase();
-                if ("mainactivity".equalsIgnoreCase(act) || "MainActivity".equals(act)) {
-                    layout = "main";
-                }
-                boolean exists = false;
-                for (ProjectFileBean p : ly.a()) {
-                    if (p != null && layout.equals(p.fileName) && p.fileType == 0) {
-                        exists = true;
-                        break;
-                    }
-                }
-                if (!exists) {
-                    ly.a(new ProjectFileBean(ProjectFileBean.PROJECT_FILE_TYPE_ACTIVITY, layout));
-                }
-            }
-            ly.e();
-        } catch (Throwable t) {
-            Log.w(TAG, "syncFromComplex", t);
-        }
+// TUDO: this feture was disabled by author 
     }
 
     public boolean handleActivityResult(int requestCode, int resultCode, Intent data) {

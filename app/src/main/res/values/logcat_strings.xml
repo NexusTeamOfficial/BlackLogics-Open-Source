@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lc_title">Logcat</string>
+    <string name="lc_cd_back">Back</string>
+    <string name="lc_cd_scroll_end">Scroll to latest log</string>
+    <string name="lc_search_hint">Search logs</string>
+
+    <string name="lc_level_v">Verbose</string>
+    <string name="lc_level_d">Debug</string>
+    <string name="lc_level_i">Info</string>
+    <string name="lc_level_w">Warn</string>
+    <string name="lc_level_e">Error</string>
+
+    <string name="lc_pause">Pause</string>
+    <string name="lc_resume">Resume</string>
+    <string name="lc_search">Search</string>
+    <string name="lc_clear">Clear</string>
+    <string name="lc_only_project">Only this project</string>
+    <string name="lc_expand_all">Expand long lines</string>
+    <string name="lc_show_time">Show time</string>
+    <string name="lc_copy">Copy logs</string>
+    <string name="lc_share">Share logs</string>
+    <string name="lc_save">Save to file</string>
+    <string name="lc_share_title">Share logs</string>
+
+    <string name="lc_count">%1$d logs</string>
+    <string name="lc_paused">Paused</string>
+    <string name="lc_cleared">Logs cleared</string>
+    <string name="lc_copied">Copied %1$d lines</string>
+    <string name="lc_line_copied">Line copied</string>
+    <string name="lc_saved">Saved: %1$s</string>
+    <string name="lc_save_failed">Save failed: %1$s</string>
+
+    <string name="lc_empty_title">No logs yet</string>
+    <string name="lc_empty_msg">Run your app and its logs will show up here.</string>
+    <string name="lc_empty_filtered_title">Nothing matches</string>
+    <string name="lc_empty_filtered_msg">Try a lower log level or a different search.</string>
+</resources>

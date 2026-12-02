@@ -1,73 +1,91 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/layout_item"
-    android:background="@color/transparent"
+    style="@style/Widget.Material3.CardView.Filled"
     android:layout_width="match_parent"
-    android:layout_height="64dp"
-    android:layout_marginLeft="4dp"
-    android:layout_marginTop="2dp"
-    android:layout_marginRight="4dp"
-    android:layout_marginBottom="2dp">
+    android:layout_height="wrap_content"
+    android:layout_marginStart="12dp"
+    android:layout_marginTop="4dp"
+    android:layout_marginEnd="12dp"
+    android:layout_marginBottom="4dp"
+    app:cardBackgroundColor="?attr/colorSurfaceContainer"
+    app:cardCornerRadius="20dp"
+    app:cardElevation="0dp"
+    app:strokeWidth="0dp">
+
     <LinearLayout
-        android:gravity="center"
-        android:orientation="horizontal"
-        android:background="?attr/selectableItemBackground"
         android:layout_width="match_parent"
-        android:layout_height="match_parent">
-        <CheckBox
+        android:layout_height="wrap_content"
+        android:background="?attr/selectableItemBackground"
+        android:gravity="center_vertical"
+        android:minHeight="72dp"
+        android:orientation="horizontal">
+
+        <com.google.android.material.checkbox.MaterialCheckBox
             android:id="@+id/chk_select"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginLeft="16dp"
-            android:contentDescription="@null"/>
+            android:layout_marginStart="8dp"
+            android:contentDescription="@null" />
+
         <LinearLayout
-            android:gravity="center"
             android:id="@+id/delete_img_container"
-            android:background="@drawable/circle_bg_dark_grey_alpha"
-            android:visibility="gone"
-            android:layout_width="36dp"
-            android:layout_height="36dp"
-            android:layout_marginLeft="16dp"
-            android:layout_marginRight="12dp"
-            android:alpha="0.8">
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="12dp"
+            android:background="@drawable/mv_delete_bg"
+            android:gravity="center"
+            android:visibility="gone">
+
             <ImageView
-                android:layout_gravity="center"
                 android:id="@+id/img_delete"
-                android:layout_width="18dp"
-                android:layout_height="18dp"
-                android:src="@drawable/ic_trashcan_white_48dp"/>
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_mv_trash" />
         </LinearLayout>
+
         <ImageView
             android:id="@+id/img_activity"
-            android:background="@color/backgroundColor"
-            android:paddingLeft="8dp"
-            android:paddingRight="8dp"
             android:layout_width="48dp"
             android:layout_height="52dp"
-            android:layout_marginLeft="8dp"
-            android:layout_marginTop="8dp"
-            android:layout_marginBottom="8dp"/>
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/mv_thumb_bg"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp" />
+
         <LinearLayout
-            android:orientation="vertical"
-            android:layout_width="match_parent"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_marginLeft="16dp"
-            android:layout_marginRight="16dp"
-            android:layout_weight="1">
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="8dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
             <TextView
-                android:textSize="16sp"
-                android:textColor="@color/textColor"
-                android:gravity="center_vertical"
                 android:id="@+id/tv_screen_name"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"/>
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:gravity="center_vertical"
+                android:maxLines="1"
+                android:textAppearance="?attr/textAppearanceTitleMedium"
+                android:textColor="?attr/colorOnSurface" />
         </LinearLayout>
+
         <ImageView
             android:id="@+id/img_preset_setting"
-            android:visibility="gone"
-            android:layout_width="24dp"
-            android:layout_height="24dp"
-            android:layout_marginRight="16dp"
-            android:src="@drawable/ic_detail_setting_48dp"/>
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginEnd="8dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@null"
+            android:padding="8dp"
+            android:src="@drawable/ic_mv_settings"
+            android:visibility="gone" />
     </LinearLayout>
-</androidx.cardview.widget.CardView>
+</com.google.android.material.card.MaterialCardView>

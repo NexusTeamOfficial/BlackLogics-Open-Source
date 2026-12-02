@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ps_section_theme">Theme colors</string>
+    <string name="ps_label_version_code">Version code</string>
+    <string name="ps_label_version_name">Version name</string>
+    <string name="ps_cd_icon_edit">Change app icon</string>
+    <string name="ps_cd_help">Color guide</string>
+</resources>

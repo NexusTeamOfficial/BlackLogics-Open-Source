@@ -2,11 +2,11 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
-	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="match_parent"
 	android:orientation="vertical"
-	android:background="?attr/colorSurface">
+	android:background="?attr/colorSurface"
+	android:id="@+id/_main">
 	<ScrollView
 		android:id="@+id/vscroll"
 		android:layout_width="match_parent"
@@ -31,6 +31,7 @@
 				android:layout_marginBottom="4dp"
 				android:text="@string/create_new_certificate"
 				android:textSize="12sp"
+				android:textColor="?attr/colorOnSurface"
 				android:textAppearance="?attr/textAppearanceHeadlineSmall"
 				android:focusable="false" />
 			<TextView
@@ -40,6 +41,7 @@
 				android:layout_marginBottom="20dp"
 				android:text="@string/app_export_path_desc"
 				android:textSize="12sp"
+				android:textColor="?attr/colorOnSurfaceVariant"
 				android:textAppearance="?attr/textAppearanceBodyMedium"
 				android:focusable="false" />
 			<TextView
@@ -49,6 +51,7 @@
 				android:layout_marginBottom="12dp"
 				android:text="@string/certificate_credentials"
 				android:textSize="12sp"
+				android:textColor="?attr/colorPrimary"
 				android:textAppearance="?attr/textAppearanceTitleMedium"
 				android:focusable="false" />
 			<com.google.android.material.textfield.TextInputLayout
@@ -62,6 +65,7 @@
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
 					android:textSize="12sp"
+					android:textColor="?attr/colorOnSurface"
 					android:inputType="textCapWords"
 					android:textAppearance="?attr/textAppearanceBodyLarge"
 					android:maxLines="1" />
@@ -78,6 +82,7 @@
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
 					android:textSize="12sp"
+					android:textColor="?attr/colorOnSurface"
 					android:inputType="textPassword"
 					android:textAppearance="?attr/textAppearanceBodyLarge"
 					android:maxLines="1" />
@@ -93,6 +98,7 @@
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
 					android:textSize="12sp"
+					android:textColor="?attr/colorOnSurface"
 					android:textAppearance="?attr/textAppearanceBodyLarge"
 					android:maxLines="1" />
 			</com.google.android.material.textfield.TextInputLayout>
@@ -107,6 +113,7 @@
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
 					android:textSize="12sp"
+					android:textColor="?attr/colorOnSurface"
 					android:inputType="number"
 					android:textAppearance="?attr/textAppearanceBodyLarge"
 					android:maxLines="1" />
@@ -118,6 +125,7 @@
 				android:layout_marginBottom="12dp"
 				android:text="@string/certificate_info"
 				android:textSize="12sp"
+				android:textColor="?attr/colorPrimary"
 				android:textAppearance="?attr/textAppearanceTitleMedium"
 				android:focusable="false" />
 			<LinearLayout
@@ -138,6 +146,7 @@
 						android:layout_width="match_parent"
 						android:layout_height="wrap_content"
 						android:textSize="12sp"
+						android:textColor="?attr/colorOnSurface"
 						android:inputType="textCapWords"
 						android:textAppearance="?attr/textAppearanceBodyLarge"
 						android:maxLines="1" />
@@ -154,6 +163,7 @@
 						android:layout_width="match_parent"
 						android:layout_height="wrap_content"
 						android:textSize="12sp"
+						android:textColor="?attr/colorOnSurface"
 						android:inputType="textCapWords"
 						android:textAppearance="?attr/textAppearanceBodyLarge"
 						android:maxLines="1" />
@@ -177,6 +187,7 @@
 						android:layout_width="match_parent"
 						android:layout_height="wrap_content"
 						android:textSize="12sp"
+						android:textColor="?attr/colorOnSurface"
 						android:inputType="textCapWords"
 						android:textAppearance="?attr/textAppearanceBodyLarge"
 						android:maxLines="1" />
@@ -193,6 +204,7 @@
 						android:layout_width="match_parent"
 						android:layout_height="wrap_content"
 						android:textSize="12sp"
+						android:textColor="?attr/colorOnSurface"
 						android:inputType="textCapWords"
 						android:textAppearance="?attr/textAppearanceBodyLarge"
 						android:maxLines="1" />
@@ -209,6 +221,7 @@
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
 					android:textSize="12sp"
+					android:textColor="?attr/colorOnSurface"
 					android:inputType="textCapCharacters"
 					android:textAppearance="?attr/textAppearanceBodyLarge"
 					android:maxLength="2"

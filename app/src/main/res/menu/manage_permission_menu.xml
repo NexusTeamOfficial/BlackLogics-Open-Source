@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_reset"
+        android:icon="@drawable/ic_m3_reset"
+        android:title="@string/mp_reset"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_selected_first"
+        android:checkable="true"
+        android:title="@string/mp_selected_first"
+        app:showAsAction="never" />
+</menu>

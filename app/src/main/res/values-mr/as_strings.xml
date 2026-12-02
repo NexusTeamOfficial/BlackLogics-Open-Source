@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="as_cd_back">मागे</string>
+    <string name="as_cd_more">अधिक पर्याय</string>
+    <string name="as_new">नवीन</string>
+    <string name="as_search">शोधा</string>
+    <string name="as_search_hint">अॅसेट्स शोधा</string>
+    <string name="as_import">फाइली आयात करा</string>
+    <string name="as_sort_by">यानुसार क्रमवारी</string>
+    <string name="as_sort_name">नाव</string>
+    <string name="as_sort_date">सुधारित तारीख</string>
+    <string name="as_sort_size">आकार</string>
+    <string name="as_sort_type">प्रकार</string>
+    <string name="as_sort_desc">उतरत्या क्रमाने</string>
+    <string name="as_folders_first">फोल्डर आधी</string>
+    <string name="as_refresh">रिफ्रेश करा</string>
+
+    <string name="as_filter_all">सर्व</string>
+    <string name="as_filter_images">प्रतिमा</string>
+    <string name="as_filter_files">फाइली</string>
+
+    <plurals name="as_items">
+        <item quantity="one">%1$d आयटम</item>
+        <item quantity="other">%1$d आयटम्स</item>
+    </plurals>
+
+    <string name="as_no_results_title">कोणतेही जुळणारे नाही</string>
+    <string name="as_no_results_msg">वेगळा शोध किंवा फिल्टर वापरून पहा.</string>
+    <string name="as_clear_filters">फिल्टर साफ करा</string>
+    <string name="as_empty_action">नवीन फाइल किंवा फोल्डर</string>
+
+    <string name="as_edit">उघडा / संपादित करा</string>
+    <string name="as_rename">नाव बदला</string>
+    <string name="as_duplicate">प्रत बनवा</string>
+    <string name="as_copy_path">पथ कॉपी करा</string>
+    <string name="as_share">शेअर करा</string>
+    <string name="as_properties">गुणधर्म</string>
+    <string name="as_delete">हटवा</string>
+    <string name="as_copied">कॉपी झाले</string>
+    <string name="as_no_app">ही फाइल शेअर करण्यासाठी कोणतेही अॅप सापडले नाही</string>
+
+    <string name="as_create_title">नवीन तयार करा</string>
+    <string name="as_create">तयार करा</string>
+    <string name="as_cancel">रद्द करा</string>
+    <string name="as_save">जतन करा</string>
+    <string name="as_type_file">फाइल</string>
+    <string name="as_type_folder">फोल्डर</string>
+    <string name="as_name">नाव</string>
+    <string name="as_err_empty">नाव प्रविष्ट करा</string>
+    <string name="as_err_invalid">नावात / असू शकत नाही</string>
+    <string name="as_err_exists">%1$s आधीच अस्तित्वात आहे</string>
+    <string name="as_created">%1$s तयार केले</string>
+    <string name="as_create_failed">%1$s तयार करता आले नाही</string>
+
+    <string name="as_rename_title">नाव बदला</string>
+    <string name="as_renamed">%1$s असे नाव बदलले</string>
+    <string name="as_rename_failed">नाव बदलता आले नाही</string>
+    <string name="as_duplicate_title">प्रत बनवा</string>
+    <string name="as_duplicated">%1$s म्हणून प्रत बनवली</string>
+
+    <string name="as_conflict_title">आधीच अस्तित्वात आहे</string>
+    <string name="as_conflict_msg">%1$d आयटम(्स) या फोल्डरमध्ये आधीच अस्तित्वात आहेत.</string>
+    <string name="as_overwrite">ओव्हरराइट करा</string>
+    <string name="as_skip_existing">सध्याचे सोडा</string>
+    <string name="as_imported">%1$d आयटम(्स) आयात केले</string>
+    <string name="as_skipped">%1$d वगळले</string>
+
+    <string name="as_delete_title">हटवायचे?</string>
+    <string name="as_delete_msg_file">%1$s हटवले जाईल.</string>
+    <string name="as_delete_msg_folder">%1$s आणि त्यातील सर्व काही हटवले जाईल.</string>
+    <string name="as_deleted">%1$s हटवले</string>
+    <string name="as_undo">पूर्वपदावर आणा</string>
+    <string name="as_restored">पुनर्संचयित केले</string>
+
+    <string name="as_prop_name">नाव</string>
+    <string name="as_prop_type">प्रकार</string>
+    <string name="as_prop_path">पथ</string>
+    <string name="as_prop_size">आकार</string>
+    <string name="as_prop_modified">सुधारित</string>
+    <string name="as_prop_contents">सामग्री</string>
+    <string name="as_prop_folder">फोल्डर</string>
+    <string name="as_prop_image">प्रतिमा</string>
+    <string name="as_prop_file">फाइल</string>
+    <string name="as_prop_calculating">गणना करत आहे…</string>
+    <string name="as_prop_contents_value">%1$d फाइली, %2$d फोल्डर</string>
+    <string name="as_ok">ठीक आहे</string>
+    <string name="as_error">त्रुटी: %1$s</string>
+</resources>

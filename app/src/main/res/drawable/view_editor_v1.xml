@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:fitsSystemWindows="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurface">
+
+    <!-- Navigation-rail style palette -->
+    <LinearLayout
+        android:id="@+id/layout_palette"
+        android:orientation="vertical"
+        android:background="@drawable/ve_palette_bg"
+        android:layout_width="@dimen/ve_palette_width"
+        android:layout_height="match_parent"
+        android:elevation="2dp">
+
+        <!-- Top group (favourites / recent toggle) -->
+        <LinearLayout
+            android:id="@+id/palette_group"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="?attr/colorSurfaceContainerHigh"
+            android:padding="4dp" />
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <com.nexusteam.internal.editor.view.palette.PaletteWidget
+                android:id="@+id/palette_widget"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+
+            <com.nexusteam.internal.editor.view.palette.PaletteFavorite
+                android:id="@+id/palette_favorite"
+                android:visibility="gone"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+        </FrameLayout>
+    </LinearLayout>
+
+    <!-- Design canvas (phone frame lives inside ViewPane) -->
+    <FrameLayout
+        android:id="@+id/shape"
+        android:background="?attr/colorSurfaceContainerLow"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_toRightOf="@+id/layout_palette"
+        android:layout_toEndOf="@+id/layout_palette" />
+
+    <com.nexusteam.internal.editor.view.ViewDummy
+        android:id="@+id/dummy"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Properties bottom sheet (28 dp top radius) -->
+    <com.nexusteam.internal.editor.view.ViewProperties
+        android:id="@+id/properties"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginLeft="0dp"
+        android:layout_marginRight="0dp"
+        android:translationY="0dp"
+        android:elevation="8dp" />
+
+    <ImageView
+        android:id="@+id/icon_delete"
+        android:paddingBottom="8dp"
+        android:layout_width="50dp"
+        android:layout_height="58dp"
+        android:layout_marginLeft="8dp"
+        android:layout_marginStart="8dp"
+        android:src="@drawable/icon_delete"
+        android:scaleType="fitXY"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentBottom="true"
+        android:contentDescription="@null"
+        android:translationY="66dp" />
+</RelativeLayout>

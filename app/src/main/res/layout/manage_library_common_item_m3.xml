@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Generic library row (Compat / AdMob / Google Map). Root stays a LinearLayout because fv
+    inflates this layout into itself; the card look comes from the background drawable.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="4dp"
+    android:layout_marginTop="4dp"
+    android:layout_marginEnd="4dp"
+    android:layout_marginBottom="4dp"
+    android:background="@drawable/ml_item_bg"
+    android:orientation="vertical">
+
+    <include layout="@layout/manage_library_base_item_m3" />
+</LinearLayout>

@@ -43,7 +43,7 @@ public class ManageViewFragment extends BaseFragment {
     @Override
     @Nullable
     public View onCreateView(@NonNull LayoutInflater layoutInflater, @Nullable ViewGroup viewGroup, @Nullable Bundle bundle) {
-        ViewGroup viewGroup2 = (ViewGroup) layoutInflater.inflate(R.layout.fr_manage_view_list, viewGroup, false);
+        ViewGroup viewGroup2 = (ViewGroup) layoutInflater.inflate(R.layout.fr_manage_view_list_m3, viewGroup, false);
         this.d = new ArrayList<>();
         this.f1372a = (RecyclerView) viewGroup2.findViewById(R.id.list_activities);
         this.f1372a.setHasFixedSize(true);
@@ -174,6 +174,7 @@ public class ManageViewFragment extends BaseFragment {
         if (arrayListA == null) {
             return;
         }
+        this.d.clear();
         boolean z = false;
         for (ProjectFileBean projectFileBean : arrayListA) {
             if (projectFileBean.fileName.equals("main")) {
@@ -216,7 +217,7 @@ public class ManageViewFragment extends BaseFragment {
 
         @Override
         public C0064a onCreateViewHolder(ViewGroup viewGroup, int i) {
-            return new C0064a(LayoutInflater.from(viewGroup.getContext()).inflate(R.layout.manage_view_list_item, viewGroup, false));
+            return new C0064a(LayoutInflater.from(viewGroup.getContext()).inflate(R.layout.manage_view_list_item_m3, viewGroup, false));
         }
 
         @Override
@@ -239,9 +240,11 @@ public class ManageViewFragment extends BaseFragment {
             c0064a.d.setText(projectFileBean.getXmlName());
             c0064a.e.setText(projectFileBean.getJavaName());
             if (projectFileBean.isSelected) {
-                c0064a.g.setImageResource(R.drawable.ic_checkmark_green_48dp);
+                c0064a.f.setBackgroundResource(R.drawable.mv_select_bg);
+                c0064a.g.setImageResource(R.drawable.ic_mv_check);
             } else {
-                c0064a.g.setImageResource(R.drawable.ic_trashcan_white_48dp);
+                c0064a.f.setBackgroundResource(R.drawable.mv_delete_bg);
+                c0064a.g.setImageResource(R.drawable.ic_mv_trash);
             }
         }
 
@@ -294,6 +297,7 @@ public class ManageViewFragment extends BaseFragment {
                         Intent intent = new Intent(ManageViewFragment.this.getContext(), (Class<?>) AddViewActivity.class);
                         intent.putExtra("project_file", (Parcelable) ManageViewFragment.this.d.get(a.this.f1373a));
                         intent.putExtra("request_code", 265);
+                        intent.putExtra("sc_id", ManageViewFragment.this.b); 
                         ManageViewFragment.this.startActivityForResult(intent, 265);
                     }
                 });

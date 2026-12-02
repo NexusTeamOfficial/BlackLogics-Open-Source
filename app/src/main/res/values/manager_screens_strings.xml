@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- permission manager -->
+    <string name="mp_cd_back">Back</string>
+    <string name="mp_search_hint">Search permissions</string>
+    <string name="mp_chip_all">All</string>
+    <string name="mp_chip_on">Selected (%1$d)</string>
+    <string name="mp_chip_off">Not selected</string>
+    <string name="mp_subtitle">%1$d selected \u00B7 %2$d total</string>
+    <string name="mp_reset">Reset</string>
+    <string name="mp_selected_first">Selected first</string>
+    <string name="mp_empty_title">No permissions found</string>
+    <string name="mp_empty_search">Nothing matches \"%1$s\".</string>
+    <string name="mp_empty_filter">No permissions in this filter.</string>
+    <string name="mp_copied">Copied</string>
+
+    <!-- local library manager -->
+    <string name="ml_cd_back">Back</string>
+    <string name="ml_search_hint">Search libraries</string>
+    <string name="ml_chip_all">All</string>
+    <string name="ml_chip_on">Enabled (%1$d)</string>
+    <string name="ml_chip_off">Disabled</string>
+    <plurals name="ml_libraries">
+        <item quantity="one">%1$d library</item>
+        <item quantity="other">%1$d libraries</item>
+    </plurals>
+    <string name="ml_enabled_count">%1$d enabled</string>
+    <string name="ml_import">Import</string>
+    <string name="ml_menu_import">Import library</string>
+    <string name="ml_enabled_first">Enabled first</string>
+    <string name="ml_more">More options</string>
+    <string name="ml_delete">Delete</string>
+    <string name="ml_delete_title">Delete library?</string>
+    <string name="ml_delete_msg">\"%1$s\" will be removed from storage and from this project.</string>
+    <string name="ml_deleted">Deleted successfully</string>
+    <string name="ml_empty_title">No local libraries</string>
+    <string name="ml_empty_msg">Import a library to use it in your projects.</string>
+    <string name="ml_empty_search_title">Nothing matches</string>
+    <string name="ml_empty_search_msg">No library matches \"%1$s\".</string>
+    <string name="ml_empty_filter_title">Nothing here</string>
+    <string name="ml_empty_filter_msg">No libraries in this filter.</string>
+    <string name="ml_dexer_title">Dexer</string>
+    <string name="ml_dexer_d8">D8</string>
+    <string name="ml_dexer_dx">Dx</string>
+</resources>

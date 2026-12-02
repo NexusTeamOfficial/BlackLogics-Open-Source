@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<resources>
+    <string name="ps_section_theme">थीमचे रंग</string>
+    <string name="ps_label_version_code">आवृत्ती कोड</string>
+    <string name="ps_label_version_name">आवृत्तीचे नाव</string>
+    <string name="ps_cd_icon_edit">अॅपचे आयकॉन बदला</string>
+    <string name="ps_cd_help">रंगांचे मार्गदर्शन</string>
+</resources>

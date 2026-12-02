@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ps_section_theme">થીમ રંગો</string>
+    <string name="ps_label_version_code">સંસ્કરણ કોડ</string>
+    <string name="ps_label_version_name">સંસ્કરણ નામ</string>
+    <string name="ps_cd_icon_edit">એપ આઇકન બદલો</string>
+    <string name="ps_cd_help">કલર માર્ગદર્શિકા</string>
+</resources>

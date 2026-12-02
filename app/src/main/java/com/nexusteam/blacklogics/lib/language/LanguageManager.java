@@ -13,7 +13,9 @@ public class LanguageManager {
     public static void setLanguage(Context context, String lang) {
         SharedPreferences sp =
                 context.getSharedPreferences(PREF_NAME, Context.MODE_PRIVATE);
-        sp.edit().putString(KEY_LANG, lang).apply();
+        // Must use commit() — changeLanguage() kills the process immediately after.
+        // apply() is async and the write often never reaches disk before Process.killProcess.
+        sp.edit().putString(KEY_LANG, lang).commit();
     }
 
     public static String getLanguage(Context context) {
@@ -28,6 +30,7 @@ public class LanguageManager {
     }
 
     public static void changeLanguage(Context context, String lang) {
+        // Persist synchronously before killing the process
         setLanguage(context, lang);
 
         Intent intent = context.getPackageManager()
@@ -42,6 +45,10 @@ public class LanguageManager {
             context.startActivity(intent);
         }
 
+        // Give the system a moment to schedule the new task, then kill
+        try {
+            Thread.sleep(80);
+        } catch (InterruptedException ignored) {}
         android.os.Process.killProcess(android.os.Process.myPid());
         System.exit(0);
     }

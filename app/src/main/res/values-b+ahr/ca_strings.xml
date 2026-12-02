@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<resources>
+    <!-- Component Add (Material 3) – English only; translate later -->
+    <string name="ca_title_add_component">घटक जोडा</string>
+    <string name="ca_hint_component_name">घटकाचे नाव</string>
+    <string name="ca_hint_file_name">फाईलचे नाव</string>
+    <string name="ca_hint_firebase_path">डेटाचे स्थान / मार्ग</string>
+    <string name="ca_hint_mime_type">MIME प्रकार</string>
+    <string name="ca_btn_add">जोडा</string>
+    <string name="ca_btn_docs">डॉक्युमेंट्स</string>
+    <string name="ca_btn_back">मागे</string>
+    <string name="ca_msg_component_added">घटक ब्लॉक जोडला गेला</string>
+    <string name="ca_msg_docs_soon">डॉक्युमेंटेशन लवकरच अद्यतनित केले जाईल</string>
+    <string name="ca_msg_setup_library_first">कृपा करून आधी लायब्ररी सेट करा</string>
+    <string name="ca_msg_device_not_support">हे उपकरण या घटकाला सपोर्ट करत नाही</string>
+    <string name="ca_msg_chrome_title">क्रोमची शिफारस केली आहे</string>
+    <string name="ca_msg_chrome_body">समदोत्तम सुसंगततेसाठी कृपा करून Google Chrome इन्स्टॉल करा किंवा उघड.</string>
+    <string name="ca_msg_ok">ठीक शे</string>
+    <string name="ca_msg_cancel">रद्द कर</string>
+    <string name="ca_desc_firebase_path_example">उदाहरण: /users/uid किंवा projects/demo</string>
+    <string name="ca_desc_file_picker_mime_example">उदाहरण: image/* किंवा application/pdf</string>
+    <string name="ca_search_hint">घटक शोधा</string>
+    <string name="ca_empty_no_components">कोणतेही घटक उपलब्ध नाहीत</string>
+    <string name="ca_empty_no_results">जुळणारे घटक नाहीत</string>
+    <string name="ca_custom_component">कस्टम घटक</string>
+</resources>

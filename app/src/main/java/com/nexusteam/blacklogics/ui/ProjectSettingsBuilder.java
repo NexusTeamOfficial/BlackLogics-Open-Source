@@ -1,4 +1,6 @@
 package com.nexusteam.blacklogics.ui;
+import com.nexusteam.internal.StringResourceManager;
+import com.nexusteam.blacklogics.R;
 
 import android.content.Context;
 import android.content.res.ColorStateList;
@@ -90,9 +92,9 @@ public class ProjectSettingsBuilder extends MaterialAlertDialogBuilder {
         cbDeprecated = createCheckBox(context, "Remove old deprecated methods");
         cbMaterial = createCheckBox(context, "Use MaterialComponents");
 
-        cbViewBinding.setChecked(settings.isEnableLogging());
-        cbDeprecated.setChecked(settings.isObfuscateCode());
-        cbMaterial.setChecked(settings.isResourceEncrypt());
+        cbViewBinding.setChecked(settings.isViewBinding());
+        cbDeprecated.setChecked(settings.isRemoveDeprecated());
+        cbMaterial.setChecked(settings.isMaterialComponents());
 
         root.addView(cbViewBinding);
         root.addView(cbDeprecated);
@@ -109,10 +111,10 @@ public class ProjectSettingsBuilder extends MaterialAlertDialogBuilder {
         MaterialButton btnCancel = new MaterialButton(
                 context, null,
                 com.google.android.material.R.attr.materialButtonOutlinedStyle);
-        btnCancel.setText("Cancel");
+        btnCancel.setText(StringResourceManager.a().a(context, R.string.cancel));
 
         MaterialButton btnSave = new MaterialButton(context);
-        btnSave.setText("Save");
+        btnSave.setText(StringResourceManager.a().a(context, R.string.common_word_save));
 
         LinearLayout.LayoutParams cancelParams = new LinearLayout.LayoutParams(
                 LayoutParams.WRAP_CONTENT, LayoutParams.WRAP_CONTENT);
@@ -141,7 +143,7 @@ public class ProjectSettingsBuilder extends MaterialAlertDialogBuilder {
 
                     if (minStr.isEmpty() || targetStr.isEmpty()) {
                         Toast.makeText(context,
-                                "SDK values can't be empty", Toast.LENGTH_SHORT).show();
+                                StringResourceManager.a().a(v.getContext(), R.string.ui_sdk_values_can_t_be_empty), Toast.LENGTH_SHORT).show();
                         return;
                     }
 
@@ -154,18 +156,22 @@ public class ProjectSettingsBuilder extends MaterialAlertDialogBuilder {
                             .setMinSdk(minSdk)
                             .setTargetSdk(targetSdk)
                             .setApplicationClassName(appClassName)
-                            .setEnableLogging(cbViewBinding.isChecked())
-                            .setObfuscateCode(cbDeprecated.isChecked())
-                            .setResourceEncrypt(cbMaterial.isChecked())
+                            // each checkbox writes its OWN setting: they used to write
+                            // enable_logging / obfuscate_code / resource_encrypt, so ticking
+                            // "Use MaterialComponents" turned on resource encryption and
+                            // "Enable ViewBinding" turned on logging in the build.
+                            .setViewBinding(cbViewBinding.isChecked())
+                            .setRemoveDeprecated(cbDeprecated.isChecked())
+                            .setMaterialComponents(cbMaterial.isChecked())
                             .save(context);
 
                     dismissDialog();
                 } catch (NumberFormatException e) {
                     Toast.makeText(context,
-                            "SDK values must be valid numbers", Toast.LENGTH_SHORT).show();
+                            StringResourceManager.a().a(v.getContext(), R.string.ui_sdk_values_must_be_valid_numbers), Toast.LENGTH_SHORT).show();
                 } catch (Exception e) {
                     Toast.makeText(context,
-                            "Invalid input!", Toast.LENGTH_SHORT).show();
+                            StringResourceManager.a().a(v.getContext(), R.string.ui_invalid_input), Toast.LENGTH_SHORT).show();
                 }
             }
         });

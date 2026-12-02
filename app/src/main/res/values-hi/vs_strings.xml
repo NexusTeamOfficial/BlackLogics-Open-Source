@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="vs_search_hint">व्यू खोजें</string>
+    <string name="vs_no_views">अभी कोई व्यू नहीं</string>
+</resources>

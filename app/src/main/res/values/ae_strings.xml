@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ae_title">Add event</string>
+    <string name="ae_cd_close">Close</string>
+    <string name="ae_search_hint">Search events</string>
+    <string name="ae_no_matches">No events match your search</string>
+    <string name="ae_select_all">Select all shown</string>
+    <string name="ae_clear_selection">Clear selection</string>
+    <string name="ae_nothing_selected">Select at least one event</string>
+    <string name="ae_finish_block">Finish the more block first (name and valid blocks)</string>
+    <string name="ae_discard_title">Discard changes?</string>
+    <string name="ae_discard_message">The events you selected will not be added.</string>
+    <string name="ae_discard">Discard</string>
+    <string name="ae_keep_editing">Keep editing</string>
+</resources>

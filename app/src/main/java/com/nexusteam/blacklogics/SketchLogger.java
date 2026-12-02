@@ -8,8 +8,17 @@ import java.io.BufferedReader;
 import java.io.IOException;
 import java.io.InputStreamReader;
 
-import com.apk.builder.ApplicationLoader;
+import com.nexusteam.blacklogics.builder.ApplicationLoader;
 
+/**
+ * This class provides a mechanism to read and broadcast logcat messages to a designated receiver.
+ * It utilizes a dedicated thread to continuously read logcat output and send it via a broadcast intent.
+ *
+ * Usage:
+ * - Call `SketchLogger.startLogging()` to begin logging.
+ * - Call `SketchLogger.stopLogging()` to stop logging.
+ * - Use `SketchLogger.broadcastLog(String)` to manually send a debug log message.
+ */
 public class SketchLogger {
     private static volatile boolean isRunning = false;
     private static Thread loggerThread = new Thread() {

@@ -1,6 +1,6 @@
 package com.nexusteam.blacklogics.editor.manage.image_manager;
 
-import com.nexusteam.internal.ke;
+import com.google.android.material.snackbar.Snackbar;
 import com.nexusteam.internal.kh;
 import com.nexusteam.internal.ki;
 import com.nexusteam.internal.kk;
@@ -60,7 +60,7 @@ public class ManageImageProjectFragment extends BaseFragment implements View.OnC
 
     @Override
     public View onCreateView(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
-        ViewGroup viewGroup2 = (ViewGroup) layoutInflater.inflate(R.layout.fr_manage_image_list, viewGroup, false);
+        ViewGroup viewGroup2 = (ViewGroup) layoutInflater.inflate(R.layout.fr_manage_image_list_m3, viewGroup, false);
         setHasOptionsMenu(true);
         this.f = new ArrayList<>();
         this.e = (RecyclerView) viewGroup2.findViewById(R.id.image_list);
@@ -111,7 +111,7 @@ public class ManageImageProjectFragment extends BaseFragment implements View.OnC
     @Override
     public void onCreateOptionsMenu(Menu menu, MenuInflater menuInflater) {
         super.onCreateOptionsMenu(menu, menuInflater);
-        menuInflater.inflate(R.menu.manage_image_menu, menu);
+        menuInflater.inflate(R.menu.manage_image_menu_m3, menu);
         if (this.f1220a) {
             menu.findItem(R.id.menu_image_delete).setVisible(false);
         } else {
@@ -191,9 +191,9 @@ public class ManageImageProjectFragment extends BaseFragment implements View.OnC
                 }
                 str2 = str2 + str3;
             }
-            ke.a(getActivity(), strA + "\n[" + str2 + "]", 1).show();
+            snack(strA + "\n[" + str2 + "]");
         } else {
-            ke.a(getActivity(), kq.a().a(getActivity(), R.string.design_manager_message_import_complete), 1).show();
+            snack(kq.a().a(getActivity(), R.string.design_manager_message_import_complete));
         }
         this.g.notifyDataSetChanged();
         e();
@@ -220,7 +220,7 @@ public class ManageImageProjectFragment extends BaseFragment implements View.OnC
                 d();
                 a(false);
                 e();
-                ke.a(getActivity(), kq.a().a(getActivity(), R.string.common_message_complete_delete), 1).show();
+                snack(kq.a().a(getActivity(), R.string.common_message_complete_delete));
                 this.l.show();
                 return;
             }
@@ -381,7 +381,7 @@ public class ManageImageProjectFragment extends BaseFragment implements View.OnC
                 projectResourceBean.savedPos = 2;
                 projectResourceBean.isNew = true;
                 a(projectResourceBean, true);
-                ke.a(getActivity(), kq.a().a(getActivity(), R.string.design_manager_message_add_complete), 0).show();
+                snack(kq.a().a(getActivity(), R.string.design_manager_message_add_complete));
             }
             return;
         }
@@ -398,7 +398,7 @@ public class ManageImageProjectFragment extends BaseFragment implements View.OnC
                     this.g.notifyItemRangeInserted(this.f.size() - parcelableArrayListExtra.size(), parcelableArrayListExtra.size());
                     e();
                     ((ManageImageActivity) getActivity()).b().b();
-                    ke.a(getActivity(), kq.a().a(getActivity(), R.string.design_manager_message_add_complete), 0).show();
+                    snack(kq.a().a(getActivity(), R.string.design_manager_message_add_complete));
                 }
                 break;
             case 268:
@@ -418,7 +418,7 @@ public class ManageImageProjectFragment extends BaseFragment implements View.OnC
                     }
                     e();
                     ((ManageImageActivity) getActivity()).b().b();
-                    ke.a(getActivity(), kq.a().a(getActivity(), R.string.design_manager_message_edit_complete), 0).show();
+                    snack(kq.a().a(getActivity(), R.string.design_manager_message_edit_complete));
                 }
                 break;
         }
@@ -451,7 +451,7 @@ public class ManageImageProjectFragment extends BaseFragment implements View.OnC
 
         @Override
         public C0058a onCreateViewHolder(ViewGroup viewGroup, int i) {
-            return new C0058a(LayoutInflater.from(viewGroup.getContext()).inflate(R.layout.manage_image_list_item, viewGroup, false));
+            return new C0058a(LayoutInflater.from(viewGroup.getContext()).inflate(R.layout.manage_image_list_item_m3, viewGroup, false));
         }
 
         @Override
@@ -467,33 +467,77 @@ public class ManageImageProjectFragment extends BaseFragment implements View.OnC
                 c0058a.e.setVisibility(8);
             }
             if (((ProjectResourceBean) ManageImageProjectFragment.this.f.get(i)).isSelected) {
-                c0058a.d.setImageResource(R.drawable.ic_checkmark_green_48dp);
+                c0058a.d.setImageResource(R.drawable.ic_im_checked);
             } else {
-                c0058a.d.setImageResource(R.drawable.ic_trashcan_white_48dp);
+                c0058a.d.setImageResource(R.drawable.ic_im_unchecked);
             }
             c0058a.f1225a.setChecked(((ProjectResourceBean) ManageImageProjectFragment.this.f.get(i)).isSelected);
+            ((com.google.android.material.card.MaterialCardView) c0058a.itemView).setCardBackgroundColor(
+                    com.google.android.material.color.MaterialColors.getColor(c0058a.itemView,
+                            ((ProjectResourceBean) ManageImageProjectFragment.this.f.get(i)).isSelected
+                                    && ManageImageProjectFragment.this.f1220a
+                                    ? com.google.android.material.R.attr.colorSecondaryContainer
+                                    : com.google.android.material.R.attr.colorSurfaceContainerHigh));
             c0058a.b.setText(((ProjectResourceBean) ManageImageProjectFragment.this.f.get(i)).resName);
-            if (((ProjectResourceBean) ManageImageProjectFragment.this.f.get(i)).savedPos == 0) {
-                final int i2 = ((ProjectResourceBean) ManageImageProjectFragment.this.f.get(i)).rotate;
-                final int i3 = ((ProjectResourceBean) ManageImageProjectFragment.this.f.get(i)).flipVertical;
-                final int i4 = ((ProjectResourceBean) ManageImageProjectFragment.this.f.get(i)).flipHorizontal;
-                Glide.with(ManageImageProjectFragment.this.getActivity()).asBitmap().load(ManageImageProjectFragment.this.c + File.separator + ((ProjectResourceBean) ManageImageProjectFragment.this.f.get(i)).resFullName).centerCrop().signature((Key) mb.b()).error(R.drawable.ic_remove_grey600_24dp).into(new BitmapImageViewTarget(c0058a.c) {
-                    @Override
-                    public void onResourceReady(Bitmap bitmap, Transition<? super Bitmap> glideAnimation) {
-                        super.onResourceReady(kh.a(bitmap, i2, i4, i3), glideAnimation);
-                    }
-                });
+
+            ProjectResourceBean bean = (ProjectResourceBean) ManageImageProjectFragment.this.f.get(i);
+            final int rot = bean.rotate;
+            final int flipV = bean.flipVertical;
+            final int flipH = bean.flipHorizontal;
+            // Resolve path: savedPos 0 = project dir file name; else full path (import/cache)
+            String path;
+            if (bean.savedPos == 0) {
+                path = ManageImageProjectFragment.this.c + File.separator + bean.resFullName;
+            } else {
+                path = bean.resFullName;
+            }
+            // Same decoder as Edit Image (kh) — Glide alone was showing X for imported icons
+            bindProjectImage(c0058a.c, path, rot, flipH, flipV);
+        }
+
+        /**
+         * Load thumbnail like AddImageActivity edit screen (kh), with Glide as secondary.
+         * Fixes imported icons showing ic_remove error placeholder in the grid.
+         */
+        private void bindProjectImage(final ImageView imageView, final String path,
+                                      final int rotate, final int flipH, final int flipV) {
+            if (imageView == null) return;
+            if (path == null || path.length() == 0) {
+                imageView.setImageResource(R.drawable.ic_remove_grey600_24dp);
                 return;
             }
-            final int i5 = ((ProjectResourceBean) ManageImageProjectFragment.this.f.get(i)).rotate;
-            final int i6 = ((ProjectResourceBean) ManageImageProjectFragment.this.f.get(i)).flipVertical;
-            final int i7 = ((ProjectResourceBean) ManageImageProjectFragment.this.f.get(i)).flipHorizontal;
-            Glide.with(ManageImageProjectFragment.this.getActivity()).asBitmap().load(((ProjectResourceBean) ManageImageProjectFragment.this.f.get(i)).resFullName).centerCrop().signature((Key) mb.b()).error(R.drawable.ic_remove_grey600_24dp).into(new BitmapImageViewTarget(c0058a.c) {
-                @Override
-                public void onResourceReady(Bitmap bitmap, Transition<? super Bitmap> glideAnimation) {
-                    super.onResourceReady(kh.a(bitmap, i5, i7, i6), glideAnimation);
+            // 1) Direct decode (works for PNG/JPG from import + project folder)
+            try {
+                Bitmap raw = kh.a(path, 512, 512);
+                if (raw != null && !raw.isRecycled()) {
+                    Bitmap shown = kh.a(raw, rotate, flipH, flipV);
+                    imageView.setImageBitmap(shown != null ? shown : raw);
+                    return;
                 }
-            });
+            } catch (Throwable ignored) {}
+            // 2) File-based Glide (better than bare String on some devices)
+            try {
+                File file = new File(path);
+                Object model = file.exists() ? file : path;
+                Glide.with(ManageImageProjectFragment.this.getActivity())
+                        .asBitmap()
+                        .load(model)
+                        .centerCrop()
+                        .signature((Key) mb.b())
+                        .error(R.drawable.ic_remove_grey600_24dp)
+                        .into(new BitmapImageViewTarget(imageView) {
+                            @Override
+                            public void onResourceReady(Bitmap bitmap, Transition<? super Bitmap> glideAnimation) {
+                                Bitmap shown = bitmap;
+                                try {
+                                    shown = kh.a(bitmap, rotate, flipH, flipV);
+                                } catch (Throwable ignored) {}
+                                super.onResourceReady(shown != null ? shown : bitmap, glideAnimation);
+                            }
+                        });
+            } catch (Throwable t) {
+                imageView.setImageResource(R.drawable.ic_remove_grey600_24dp);
+            }
         }
 
         @Override
@@ -542,6 +586,13 @@ public class ManageImageProjectFragment extends BaseFragment implements View.OnC
                     }
                 });
             }
+        }
+    }
+
+    private void snack(String message) {
+        View root = getView();
+        if (root != null && message != null) {
+            Snackbar.make(root, message, Snackbar.LENGTH_LONG).show();
         }
     }
 }

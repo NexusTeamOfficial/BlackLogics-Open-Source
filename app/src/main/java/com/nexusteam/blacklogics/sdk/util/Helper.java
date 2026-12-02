@@ -1,6 +1,6 @@
 package com.nexusteam.sdk.util;
 
-import static com.apk.builder.ApplicationLoader.getContext;
+import static com.nexusteam.blacklogics.builder.ApplicationLoader.getContext;
 
 import android.app.Activity;
 import android.app.Dialog;
@@ -24,8 +24,8 @@ import androidx.annotation.Nullable;
 import com.google.android.material.color.MaterialColors;
 import com.google.gson.reflect.TypeToken;
 
-import mod.SketchwareUtil;
-import com.nexusteam.sdk.lib.FileUtil;
+import com.nexusteam.blacklogics.utils.BlackLogicsUtil;
+import com.nexusteam.blacklogics.utils.FileUtil;
 
 import java.lang.reflect.Type;
 import java.util.ArrayList;
@@ -224,9 +224,9 @@ public class Helper {
         private void hideKeyboard() {
             if (hideKeyboard) {
                 if (hideKeyboardView == null) {
-                    SketchwareUtil.hideKeyboard();
+                    BlackLogicsUtil.hideKeyboard();
                 } else {
-                    SketchwareUtil.hideKeyboard(hideKeyboardView);
+                    BlackLogicsUtil.hideKeyboard(hideKeyboardView);
                 }
             }
         }

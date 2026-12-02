@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palette width. ViewEditor and view_editor_v1.xml both read this one value.
+         Sketchware uses ~120dp; lower it (e.g. 104dp) for a bigger canvas, long names then wrap to 2 lines. -->
+    <dimen name="ve_palette_width_m3">112dp</dimen>
+</resources>

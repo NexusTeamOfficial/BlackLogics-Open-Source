@@ -1,0 +1,542 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Advanced Web-to-APK Layout
+    Recommended structure. You can adjust IDs to match existing or expand.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0F0F0F">
+
+   	<include layout="@layout/toolbar_improved" />
+
+    <ScrollView
+        android:id="@+id/vscroll2"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:id="@+id/linear1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+
+            <!-- ==================== APP ICON ==================== -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="App Icon &amp; Splash Image"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="12dp">
+
+                <ImageView
+                    android:id="@+id/img_app_icon"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
+                    android:scaleType="centerCrop"
+                    android:background="#333333"
+                    android:contentDescription="App Icon"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_pick_icon"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:text="Pick App Icon"
+                    style="@style/Widget.Material3.Button.OutlinedButton"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+
+                <ImageView
+                    android:id="@+id/img_splash_preview"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
+                    android:scaleType="centerCrop"
+                    android:background="#333333"
+                    android:contentDescription="Splash Image"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_pick_splash"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:text="Pick Splash Image"
+                    style="@style/Widget.Material3.Button.OutlinedButton"/>
+            </LinearLayout>
+
+            <!-- ==================== APP INFO ==================== -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="App Information"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp"/>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/textinputlayout8"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="App Name"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/appName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="text"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/textinputlayout9"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Package Name"
+                android:layout_marginTop="8dp"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/pkgName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="text"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="8dp">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:hint="Version Code"
+                    style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/edittext3"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="number"
+                        android:text="1"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="8dp"
+                    android:hint="Version Name"
+                    style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/edittext4"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="text"
+                        android:text="1.0"/>
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/textinputlayout10"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Website URL"
+                android:layout_marginTop="8dp"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edittext5"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textUri"
+                    android:hint="https://example.com"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="8dp">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:hint="Min SDK"
+                    style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/minSdkInput"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="number"
+                        android:text="21"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="8dp"
+                    android:hint="Target SDK"
+                    style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/targetSdkInput"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="number"
+                        android:text="34"/>
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+
+            <!-- ==================== SPLASH ==================== -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Splash Screen"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="8dp"/>
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_splash"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Enable Splash Screen"
+                android:textColor="#EEEEEE"/>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Splash Duration (ms)"
+                android:layout_marginTop="8dp"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/splashDurationInput"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="number"
+                    android:text="2500"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Splash Background Color (#FFFFFF)"
+                android:layout_marginTop="8dp"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/splashBgColorInput"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="text"
+                    android:text="#FFFFFF"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- ==================== THEME & UI ==================== -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Theme &amp; UI"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="8dp"/>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Primary Color"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/primaryColorInput"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="#2196F3"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Status Bar Color"
+                android:layout_marginTop="8dp"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/statusBarColorInput"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="#1976D2"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_light_status"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Light Status Bar Icons"
+                android:textColor="#EEEEEE"
+                android:layout_marginTop="4dp"/>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Navigation Bar Color"
+                android:layout_marginTop="8dp"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/navBarColorInput"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="#000000"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_edge_to_edge"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Edge-to-Edge (Modern)"
+                android:textColor="#EEEEEE"
+                android:checked="true"/>
+
+            <!-- Orientation can be RadioGroup -->
+            <RadioGroup
+                android:id="@+id/orientationGroup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="8dp">
+                <!-- Add RadioButtons: Portrait / Landscape / Sensor later -->
+            </RadioGroup>
+
+            <!-- ==================== WEBVIEW SETTINGS ==================== -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="WebView Settings"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="8dp"/>
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_javascript"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="JavaScript"
+                android:textColor="#EEEEEE"
+                android:checked="true"/>
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_dom_storage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="DOM Storage"
+                android:textColor="#EEEEEE"
+                android:checked="true"/>
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_database"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Web Database"
+                android:textColor="#EEEEEE"
+                android:checked="true"/>
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_app_cache"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="App Cache"
+                android:textColor="#EEEEEE"
+                android:checked="true"/>
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_zoom"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Zoom Support"
+                android:textColor="#EEEEEE"
+                android:checked="true"/>
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_builtin_zoom"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Built-in Zoom Controls"
+                android:textColor="#EEEEEE"
+                android:checked="true"/>
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_file_access"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="File Access"
+                android:textColor="#EEEEEE"
+                android:checked="true"/>
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_content_access"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Content Access"
+                android:textColor="#EEEEEE"
+                android:checked="true"/>
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_geolocation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Geolocation"
+                android:textColor="#EEEEEE"/>
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_media_autoplay"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Media Autoplay"
+                android:textColor="#EEEEEE"/>
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_mixed_content"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Allow Mixed Content"
+                android:textColor="#EEEEEE"
+                android:checked="true"/>
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_desktop_mode"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Desktop Mode (User-Agent)"
+                android:textColor="#EEEEEE"/>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Custom User Agent (optional)"
+                android:layout_marginTop="8dp"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/userAgentInput"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="text"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_hardware"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Hardware Acceleration"
+                android:textColor="#EEEEEE"
+                android:checked="true"/>
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_pull_refresh"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pull to Refresh"
+                android:textColor="#EEEEEE"
+                android:checked="true"/>
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_progress_bar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Top Progress Bar"
+                android:textColor="#EEEEEE"
+                android:checked="true"/>
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_exit_dialog"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Exit Confirmation Dialog"
+                android:textColor="#EEEEEE"
+                android:checked="true"/>
+
+            <!-- ==================== BUILD OPTIONS ==================== -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Build Options"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="8dp"/>
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_debuggable"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Debuggable"
+                android:textColor="#EEEEEE"/>
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_proguard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ProGuard / R8"
+                android:textColor="#EEEEEE"/>
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_cleartext"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Allow Cleartext Traffic (HTTP)"
+                android:textColor="#EEEEEE"
+                android:checked="true"/>
+
+            <!-- Build Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_build_apk"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="16dp"
+                android:text="Build APK"
+                android:textSize="16sp"
+                app:cornerRadius="12dp"/>
+
+            <!-- Log RecyclerView -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerview1"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:layout_marginTop="8dp"/>
+
+            <!-- Ad -->
+            <com.nexusteam.blacklogics.widget.AdLayout
+                android:id="@+id/adLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

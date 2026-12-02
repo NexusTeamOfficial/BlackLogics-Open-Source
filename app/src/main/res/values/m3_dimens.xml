@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- View Editor specific -->
+    <dimen name="ve_palette_width">120dp</dimen>
+    <dimen name="ve_palette_item_height">48dp</dimen>
+    <dimen name="ve_palette_icon">24dp</dimen>
+    <dimen name="ve_selection_stroke">2dp</dimen>
+    <dimen name="ve_selection_handle">8dp</dimen>
+    <dimen name="ve_properties_radius">28dp</dimen>
+    <dimen name="ve_properties_handle_width">32dp</dimen>
+    <dimen name="ve_properties_handle_height">4dp</dimen>
+    <dimen name="ve_touch_target_min">48dp</dimen>
+    <dimen name="ve_phone_frame_stroke">8dp</dimen>
+</resources>

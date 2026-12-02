@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_import"
+        android:icon="@drawable/ic_m3_download"
+        android:title="@string/ml_menu_import"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_enabled_first"
+        android:checkable="true"
+        android:title="@string/ml_enabled_first"
+        app:showAsAction="never" />
+</menu>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings for the Material 3 About screen.
+     Merge into res/values/strings.xml (mirror in res/values-*/ if you localise). -->
+<resources>
+    <string name="about_title">ब्लॅकलोजीक्स बद्दल</string>
+    <string name="about_tab_team">टीम सदस्य</string>
+    <string name="about_tab_changelog">चेंजलॉग</string>
+    <string name="about_tab_major">मोठे बदल</string>
+
+    <string name="about_join_discord">आमच्या डिस्कॉर्डमध्ये सामील व्हा</string>
+    <string name="about_refresh">रिफ्रेश</string>
+    <string name="about_copy_invite">डिस्कॉर्ड आमंत्रण कॉपी करा</string>
+    <string name="about_updated_on">अद्यतनित %1$s</string>
+
+    <string name="about_loading_title">डेटा मिळवत आहे</string>
+    <string name="about_loading_desc">काळजी करू नका, याला एका सेकंदापेक्षा जास्त वेळ लागणार नाही...</string>
+    <string name="about_retry">पुन्हा प्रयत्न करा</string>
+    <string name="about_error_fetch">टीमचा डेटा लोड होऊ शकला नाही. तुमचे कनेक्शन तपासा आणि पुन्हा प्रयत्न करा.</string>
+    <string name="about_error_parse">टीमचा डेटा वाचता आला नाही. कृपया नंतर पुन्हा प्रयत्न करा.</string>
+    <string name="about_offline">सेव्ह केलेला डेटा दाखवत आहे — सर्व्हरशी संपर्क होऊ शकला नाही</string>
+
+    <string name="about_empty_team_title">अद्याप कोणतेही टीम सदस्य नाहीत</string>
+    <string name="about_empty_team_msg">टीमची माहिती प्रकाशित झाल्यावर ती येथे दिसेल.</string>
+    <string name="about_empty_changelog_title">या फिल्टरमध्ये काहीही नाही</string>
+    <string name="about_empty_changelog_msg">वेगळा फिल्टर वापरून पहा किंवा नवीन डेटा मिळवा.</string>
+
+    <string name="about_filter_all">सर्व</string>
+    <string name="about_filter_official">अधिकृत</string>
+    <string name="about_filter_beta">बेटा</string>
+    <string name="about_variant_beta">बेटा</string>
+    <string name="about_variant_official">अधिकृत</string>
+
+    <string name="about_major_changes">ब्लॅकलोजीक्समधील मोठे बदल येथे दिसतील.</string>
+    <string name="about_cd_toggle_details">तपशील टॉगल करा</string>
+    <string name="about_discord_unavailable">डिस्कॉर्ड आमंत्रण लिंक अद्याप उपलब्ध नाही</string>
+    <string name="about_invite_copied">डिस्कॉर्ड आमंत्रण क्लिपबोर्डवर कॉपी केले आहे</string>
+    <string name="about_invite_missing">कॉपी करण्यासाठी अद्याप कोणतीही आमंत्रण लिंक नाही</string>
+</resources>

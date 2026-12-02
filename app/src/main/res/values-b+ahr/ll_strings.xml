@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<resources>
+    <string name="ll_search_hint">इव्हेंट्स शोधा</string>
+    <string name="ll_no_matches">तुमच्या शोधाशी जुळणारे कोणतेही इव्हेंट्स नाहीत</string>
+    <string name="ll_add_event">इव्हेंट जोडा</string>
+    <string name="ll_cd_expand">इव्हेंट ॲक्शन्स दाखवा</string>
+
+    <string name="ll_favorite">फेव्हरेट</string>
+    <string name="ll_reset">रीसेट करा</string>
+    <string name="ll_delete">काढ</string>
+
+    <string name="ll_reset_title">ब्लॉक्स रीसेट करायचे शेत का?</string>
+    <string name="ll_reset_message">%1$s मधील समद ब्लॉक्स काढून टाकले जातील. इव्हेंट स्वतः तसाच राहील.</string>
+    <string name="ll_delete_title">डिलीट करायचे आहे का?</string>
+    <string name="ll_delete_message_event">%1$s आणि त्याचे समद ब्लॉक्स डिलीट केले जातील.</string>
+    <string name="ll_delete_message_block">अधिक ब्लॉक %1$s डिलीट केला जाईल.</string>
+</resources>

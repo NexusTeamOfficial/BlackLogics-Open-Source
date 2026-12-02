@@ -1,7 +1,7 @@
 package com.nexusteam.sdk.project.proguard;
 
 import com.google.gson.Gson;
-import com.nexusteam.sdk.lib.FileUtil;
+import com.nexusteam.blacklogics.utils.FileUtil;
 import com.nexusteam.sdk.util.Helper;
 import java.lang.reflect.Type;
 import java.util.ArrayList;

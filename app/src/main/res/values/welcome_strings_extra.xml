@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Only the strings this redesign adds; the existing welcome_* strings are reused.
+     Merge into res/values/strings.xml. -->
+<resources>
+    <string name="welcome_back">Back</string>
+    <string name="welcome_page_of">%1$d of %2$d</string>
+</resources>

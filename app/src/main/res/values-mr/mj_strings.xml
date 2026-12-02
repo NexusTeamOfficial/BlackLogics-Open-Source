@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- general -->
+    <string name="mj_cd_back">मागे</string>
+    <string name="mj_cd_more">अधिक पर्याय</string>
+    <string name="mj_root">java</string>
+    <string name="mj_new">नवीन</string>
+    <string name="mj_cancel">रद्द करा</string>
+    <string name="mj_create">तयार करा</string>
+    <string name="mj_save">सेव्ह करा</string>
+    <string name="mj_loading">लोड होत आहे…</string>
+    <string name="mj_error">एरर: %1$s</string>
+    <string name="mj_selected">%1$d निवडले</string>
+    <plurals name="mj_items">
+        <item quantity="one">%1$d आयटम</item>
+        <item quantity="other">%1$d आयटम्स</item>
+    </plurals>
+
+    <!-- toolbar / menu -->
+    <string name="mj_search">शोध</string>
+    <string name="mj_search_hint">फाईल्स शोधा</string>
+    <string name="mj_import">फाईल्स इम्पोर्ट करा</string>
+    <string name="mj_refactor">पॅकेज रिफॅक्टर करा</string>
+    <string name="mj_sort_by">यानुसार क्रमवारी लावा</string>
+    <string name="mj_sort_name">नाव</string>
+    <string name="mj_sort_date">बदललेली तारीख</string>
+    <string name="mj_sort_size">आकार</string>
+    <string name="mj_sort_type">प्रकार</string>
+    <string name="mj_sort_desc">उतरता क्रम</string>
+    <string name="mj_folders_first">आधी फोल्डर्स</string>
+    <string name="mj_search_subfolders">सबफोल्डर्समध्ये शोधा</string>
+    <string name="mj_copy_package">सध्याचे पॅकेज कॉपी करा</string>
+    <string name="mj_refresh">रिफ्रेश</string>
+    <string name="mj_select_all">सर्व निवडा</string>
+    <string name="mj_package_copied">कॉपी केले: %1$s</string>
+    <string name="mj_copied">कॉपी केले</string>
+
+    <!-- filters / badges -->
+    <string name="mj_filter_all">सर्व</string>
+    <string name="mj_filter_java">Java</string>
+    <string name="mj_filter_kotlin">Kotlin</string>
+    <string name="mj_filter_activities">अॅक्टिव्हिटीज</string>
+    <string name="mj_filter_services">सर्व्हिसेस</string>
+    <string name="mj_badge_activity">अॅक्टिव्हिटी</string>
+    <string name="mj_badge_service">सर्व्हिस</string>
+
+    <!-- empty states -->
+    <string name="mj_empty_title">अद्याप कोणतेही सोर्स फाईल्स नाहीत</string>
+    <string name="mj_empty_msg">एक क्लास तयार करा किंवा विद्यमान .java आणि .kt फाईल्स इम्पोर्ट करा.</string>
+    <string name="mj_empty_action">नवीन फाईल</string>
+    <string name="mj_no_results_title">कोणतेही मॅचेस नाहीत</string>
+    <string name="mj_no_results_msg">वेगळा शोध किंवा फिल्टर वापरून पहा.</string>
+    <string name="mj_clear_filters">फिल्टर्स क्लिअर करा</string>
+
+    <!-- item menu -->
+    <string name="mj_open">उघडा</string>
+    <string name="mj_open_with">यासह उघडा…</string>
+    <string name="mj_add_activity_manifest">मॅनिफेस्टमध्ये अॅक्टिव्हिटी म्हणून जोडा</string>
+    <string name="mj_remove_activity_manifest">मॅनिफेस्टमधून अॅक्टिव्हिटी काढा</string>
+    <string name="mj_add_service_manifest">मॅनिफेस्टमध्ये सर्व्हिस म्हणून जोडा</string>
+    <string name="mj_remove_service_manifest">मॅनिफेस्टमधून सर्व्हिस काढा</string>
+    <string name="mj_rename">नाव बदला</string>
+    <string name="mj_duplicate">डुप्लिकेट करा</string>
+    <string name="mj_move">इथे हलवा…</string>
+    <string name="mj_copy_class_name">क्लासचे नाव कॉपी करा</string>
+    <string name="mj_copy_path">पाथ कॉपी करा</string>
+    <string name="mj_share">सामायिक करा</string>
+    <string name="mj_properties">प्रॉपर्टीज</string>
+    <string name="mj_delete">काढून टाका</string>
+    <string name="mj_no_app">ही फाईल उघडण्यासाठी कोणतेही अ‍ॅप सापडले नाही</string>
+    <string name="mj_manifest_added">मॅनिफेस्टमध्ये %1$s जोडले गेले</string>
+    <string name="mj_manifest_removed">मॅनिफेस्टमधून %1$s काढून टाकले</string>
+
+    <!-- create -->
+    <string name="mj_create_title">नवीन</string>
+    <string name="mj_lang_java">Java</string>
+    <string name="mj_lang_kotlin">Kotlin</string>
+    <string name="mj_type">प्रकार</string>
+    <string name="mj_name">नाव</string>
+    <string name="mj_folder_name">फोल्डरचे नाव (a.b.c मुळे नेस्टेड फोल्डर्स तयार होतात)</string>
+    <string name="mj_type_class">क्लास</string>
+    <string name="mj_type_activity">अॅक्टिव्हिटी</string>
+    <string name="mj_type_service">सर्व्हिस</string>
+    <string name="mj_type_interface">इंटरफेस</string>
+    <string name="mj_type_enum">एनम</string>
+    <string name="mj_type_object">ऑब्जेक्ट</string>
+    <string name="mj_type_folder">फोल्डर</string>
+    <string name="mj_package_in">पॅकेज: %1$s</string>
+    <string name="mj_default_package">(डिफॉल्ट पॅकेज)</string>
+    <string name="mj_open_after">तयार केल्यानंतर एडिटरमध्ये उघडा</string>
+    <string name="mj_err_empty">नाव टाका</string>
+    <string name="mj_err_invalid">हे वैध Java आयडेंटिफायर नाही</string>
+    <string name="mj_err_invalid_pkg">फोल्डरची नावे वैध पॅकेज सेगमेंट्स असली पाहिजेत</string>
+    <string name="mj_err_exists">%1$s आधीच अस्तित्वात आहे</string>
+    <string name="mj_created">%1$s तयार केले</string>
+    <string name="mj_create_failed">%1$s तयार करता आले नाही</string>
+    <string name="mj_kotlin_unsupported">Kotlin साठी Android 8.0 किंवा त्याहून नवीन आवृत्ती आवश्यक आहे</string>
+
+    <!-- import -->
+    <string name="mj_import_title">सोर्स फाईल्स निवडा</string>
+    <string name="mj_conflict_title">फाईल्स आधीच अस्तित्वात आहेत</string>
+    <string name="mj_conflict_msg">या फोल्डरमध्ये %1$d फाईल(्स) आधीच अस्तित्वात आहेत.</string>
+    <string name="mj_overwrite">ओव्हरराइट करा</string>
+    <string name="mj_skip_existing">अस्तित्वात असलेले सोडून द्या</string>
+    <string name="mj_imported">%1$d फाईल(्स) आयात केल्या</string>
+    <string name="mj_skipped">%1$d सोडून दिले</string>
+
+    <!-- rename / duplicate -->
+    <string name="mj_rename_title">नाव बदला</string>
+    <string name="mj_duplicate_title">डुप्लिकेट करा</string>
+    <string name="mj_rename_refs">फाईलमधील क्लासचे संदर्भ बदला</string>
+    <string name="mj_rename_folder_pkgs">आतील पॅकेज डिक्लेरेशन्स अपडेट करा</string>
+    <string name="mj_renamed">%1$s असे नाव बदलले</string>
+    <string name="mj_renamed_manifest_dropped">नाव बदलले. क्लासचे नाव बदलल्यामुळे मॅनिफेस्टमधील एंट्री काढून टाकली.</string>
+    <string name="mj_duplicated">%1$s म्हणून डुप्लिकेट केले</string>
+
+    <!-- delete / undo -->
+    <string name="mj_delete_title">डिलीट करायचे आहे का?</string>
+    <string name="mj_delete_msg_file">%1$s डिलीट केले जाईल.</string>
+    <string name="mj_delete_msg_folder">%1$s आणि त्यातील सर्व काही डिलीट केले जाईल.</string>
+    <string name="mj_delete_msg_multi">%1$d आयटम्स डिलीट केले जातील.</string>
+    <string name="mj_delete_manifest_note">डिलीट केलेल्या क्लासेससाठीच्या मॅनिफेस्ट एंट्रीज देखील काढून टाकल्या जातात.</string>
+    <string name="mj_deleted_n">%1$d आयटम(्स) डिलीट केले</string>
+    <string name="mj_delete_failed">%1$d आयटम(्स) डिलीट करता आले नाहीत</string>
+    <string name="mj_undo">अनडू करा</string>
+    <string name="mj_restored">रिस्टोअर केले</string>
+
+    <!-- move -->
+    <string name="mj_move_to">पॅकेजमध्ये हलवा</string>
+    <string name="mj_root_suffix">%1$s (रूट)</string>
+    <string name="mj_moved">%1$d आयटम(्स) हलवले</string>
+    <string name="mj_move_note">पॅकेज डिक्लेरेशन्स अपडेट केले. इतर फाईल्समधील इम्पोर्ट्स बदलले नाहीत; गरज असल्यास रिफॅक्टर वापरा.</string>
+
+    <!-- properties -->
+    <string name="mj_prop_name">नाव</string>
+    <string name="mj_prop_type">प्रकार</string>
+    <string name="mj_prop_path">मार्ग</string>
+    <string name="mj_prop_class">क्लास</string>
+    <string name="mj_prop_size">आकार</string>
+    <string name="mj_prop_modified">सुधारित</string>
+    <string name="mj_prop_lines">ओळी</string>
+    <string name="mj_prop_contents">आशय</string>
+    <string name="mj_prop_manifest">मॅनिफेस्ट</string>
+    <string name="mj_prop_folder">फोल्डर</string>
+    <string name="mj_prop_file">फाईल</string>
+    <string name="mj_prop_none">नोंदणीकृत नाही</string>
+    <string name="mj_prop_contents_value">%1$d फाईल्स, %2$d फोल्डर्स</string>
+
+    <!-- refactor -->
+    <string name="mj_refactor_title">पॅकेज रिफॅक्टर करा</string>
+    <string name="mj_refactor_hint">संपूर्ण प्रोजेक्टमधील पॅकेजचे नाव बदलते. आधी प्रिव्ह्यू वापरा.</string>
+    <string name="mj_old_package">जुने पॅकेज</string>
+    <string name="mj_new_package">नवीन पॅकेज</string>
+    <string name="mj_dry_run">ड्राय रन (काहीही बदलणार नाही)</string>
+    <string name="mj_preview">पूर्वावलोकन</string>
+    <string name="mj_run">रन</string>
+    <string name="mj_refactor_invalid">वैध पॅकेजचे नाव टाका</string>
+    <string name="mj_refactor_same">जुने आणि नवीन पॅकेज एकच आहेत</string>
+    <string name="mj_refactor_confirm">हे तुमच्या प्रोजेक्टमधील पॅकेज डिक्लेरेशन्स पुन्हा लिहिते. पुढे चालू ठेवायचे?</string>
+    <string name="mj_refactor_preview_header">%1$d फाईल(्स) पॅकेज डिक्लेअर करते, %2$d त्याचा संदर्भ घेते.</string>
+    <string name="mj_refactor_nothing">कोणत्याही फाईल्स या पॅकेजचा वापर करत नाहीत.</string>
+    <string name="mj_refactor_declares">डिक्लेअर करते</string>
+    <string name="mj_refactor_imports">इम्पोर्ट करते</string>
+    <string name="mj_refactor_dry_results">ड्राय रनचे निकाल</string>
+    <string name="mj_refactor_done">रिफॅक्टर पूर्ण झाले</string>
+    <string name="mj_refactor_manifest_fixed">मॅनिफेस्ट एंट्रीज अपडेट झाल्या: %1$d</string>
+</resources>

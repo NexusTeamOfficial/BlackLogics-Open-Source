@@ -2,7 +2,6 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
-	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="wrap_content"
 	android:orientation="vertical"
@@ -15,7 +14,6 @@
 		android:paddingBottom="8dp"
 		android:textSize="18sp"
 		android:textStyle="bold"
-		android:textColor="#000000"
 		android:focusable="false" />
 	<TextView
 		android:id="@+id/dialog_description"
@@ -23,7 +21,6 @@
 		android:layout_height="wrap_content"
 		android:paddingBottom="16dp"
 		android:textSize="14sp"
-		android:textColor="#000000"
 		android:focusable="false" />
 	<EditText
 		android:id="@+id/field_name_input"
@@ -31,9 +28,7 @@
 		android:layout_height="wrap_content"
 		android:padding="8dp"
 		android:textSize="12sp"
-		android:textColor="@color/textColor"
 		android:hint="@string/example_component_hint_text"
-		android:textColorHint="#607D8B"
 		android:focusable="false" />
 	<LinearLayout
 		android:id="@+id/linear2"

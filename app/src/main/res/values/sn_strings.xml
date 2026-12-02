@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sn_add">Add</string>
+    <string name="sn_delete">Delete</string>
+    <string name="sn_cd_back">Back</string>
+    <string name="sn_cd_play">Play or pause</string>
+    <string name="sn_cd_album">Album art</string>
+</resources>
