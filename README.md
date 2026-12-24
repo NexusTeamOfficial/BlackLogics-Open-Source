@@ -3,13 +3,29 @@
 **An open-source, no-code Android IDE that runs entirely on your phone.**  
 Design professional user interfaces with drag & drop, build complex logic using visual blocks, and export fully functional Android applications — without writing a single line of code.
 
-![Version](https://img.shields.io/badge/version-0.2.0-blueviolet)
+![Version](https://img.shields.io/badge/version-0.2.4-blueviolet)
 ![Platform](https://img.shields.io/badge/platform-Android%205.0%2B-3DDC84)
 ![Language](https://img.shields.io/badge/language-Java-orange)
 ![Build](https://img.shields.io/badge/build-Gradle-02303A)
+![License](https://img.shields.io/badge/license-GPL--3.0-blue)
 [![XERJ Corpus Hub](https://hub.xerj.org/contributors/NexusTeamOfficial/badge.svg)](https://hub.xerj.org/contributors/NexusTeamOfficial)
 
 [Releases](https://github.com/NexusTeamOfficial/BlackLogics-Open-Source/releases) · [Changelog](CHANGELOG.md) · [Telegram](https://t.me/blacklogics) · [Report a Bug](https://github.com/NexusTeamOfficial/BlackLogics-Open-Source/issues)
+
+---
+
+## Table of Contents
+
+- [What is BlackLogics?](#what-is-blacklogics)
+- [Features](#features)
+- [What's New in v0.2.4](#whats-new-in-v024)
+- [Screenshots](#screenshots)
+- [Getting Started](#getting-started)
+- [Project Structure](#project-structure)
+- [Contributing](#contributing)
+- [Credits](#credits)
+- [License](#license)
+- [Community](#community)
 
 ---
 
@@ -27,41 +43,61 @@ BlackLogics is actively developed by **NexusTeam (SmartIndiaGaming)** with contr
 
 ## Features
 
-### Design & Logic
+### 🎨 Design & Logic
 - Intuitive drag-and-drop layout editor with real-time preview
 - Advanced block-based logic editor with support for custom blocks
 - Custom attributes editor for fine-grained widget control
 - Full AndroidX and Material Components support
-- Built-in Java source code viewer
-- AndroidManifest editor
+- Built-in Java source code viewer (full-screen, Sora editor)
+- AndroidManifest editor with activity-name suggestions
 - Multi-style icon importer (Outline, Filled, Round, Sharp)
+- New palette widgets: TextClock, ToggleButton
+- **Resource Managers** — Colour, String, Dimension, Integer, Boolean, Array, Plurals and Style managers, each with lossless XML editing, search, filter chips, multi-language folders and bulk edit
+- **Material Color Guide** — live swatches and copy-ready `?attr/...` references, plus a "Color attributes" toggle for theme-aware layout XML
 
-### Build & Export
+### 📦 Build & Export
 - Export projects as standard APK
 - Android App Bundle (AAB) support
 - Automatic keystore creation and APK signing
+- **Incremental build** — only changed sources are recompiled
+- Full-screen **Build Settings** — custom android.jar, classpath, dexer, Java version, Logcat toggle
+- Full-screen **Project Settings** — min/target SDK, Application class, ViewBinding, encrypt, obfuscate, logging, compress, backup, auto save
 - Web-to-APK converter
 - Java to Smali conversion tool
-- Integrated library manager with downloader
+- Integrated library manager with downloader — supports **AAR**, flat **.jar** and prebuilt **.dex** libraries
+- Gradle export with `implementation` dependencies generated automatically
 
-### Security & Protection
+### 🔐 Security & Protection
 - ProGuard support for code obfuscation
 - DEX encryption
 - Resource encryption
 
-### Developer Tools
+### 🛠️ Developer Tools
 - Package refactor tool (renames packages and updates imports)
 - Batch find & replace across project files
 - Real-time Logcat viewer with filtering capabilities
+- Firebase integration — import `google-services.json` directly
 
-### What's New in v0.2.0
-- Complete **Material 3** redesign of the entire IDE interface
-- Major workflows converted from dialogs to dedicated Activities for better usability
-- Full **Java 16** language support (including Lambda expressions)
-- Native integration for **Firebase**, **AdMob**, and **MapView**
-- Ability to import projects from both original **Sketchware** and **Sketchware Pro**
-- Multi-language interface support: Hindi, English, Gujarati, Marathi, and Ahirani
-- Dark, Light, and System theme support
+### 🌐 Languages & Themes
+- Interface languages: English, Hindi, Marathi, Gujarati, Khandeshi, Tamil, Telugu, Malayalam, Assamese and Haryanvi
+- Dark, Light and System theme support
+- Dynamic Colors (Material You) on Android 12+
+- Christmas snow theme with a Snow toggle in App Settings
+
+---
+
+## What's New in v0.2.4
+
+- **Full Resource Managers** in the Design module — Colour, String, Dimension, Integer, Boolean, Array, Plurals and Style
+- **Material Color Guide** and a "Color attributes" toggle for theme-aware layout XML
+- **Build Settings** and **Project Settings** are now full-screen Material 3 activities
+- **Incremental build** — AAPT2 resource cache plus step-wise input signatures
+- **Faster D8** — cached merged library dex, only app classes are dexed per build
+- **Smarter libraries** — AAR / JAR / DEX support and automatic Gradle dependencies on export
+- **Firebase** — import `google-services.json`, improved project list and version detection
+- **Christmas Snow theme** with a Snow toggle in App Settings
+- Full-screen **language picker** with 10 languages
+- Rebuilt navigation drawer, redesigned splash screen, new palette widgets
 
 ---
 
@@ -69,8 +105,14 @@ BlackLogics is actively developed by **NexusTeam (SmartIndiaGaming)** with contr
 
 | | | |
 |:---:|:---:|:---:|
-| <img src="screenshots/Screenshot_20261202_175106.jpg" width="200"> | <img src="screenshots/Screenshot_20261202_175610.jpg" width="200"> | <img src="screenshots/Screenshot_20261202_175935.jpg" width="200"> |
-| <img src="screenshots/Screenshot_20261202_180309.jpg" width="200"> | <img src="screenshots/Screenshot_20261202_180544.jpg" width="200"> | <img src="screenshots/Screenshot_20261202_180534.jpg" width="200"> |
+| <img src="screenshots/Screenshot_20261225_004210.jpg" width="200"> | <img src="screenshots/Screenshot_20261225_004217.jpg" width="200"> | <img src="screenshots/Screenshot_20261225_004224.jpg" width="200"> |
+| Settings — Block Manager, Component Manager, Snowfall | App language picker | Navigation drawer |
+| <img src="screenshots/Screenshot_20261225_004302.jpg" width="200"> | <img src="screenshots/Screenshot_20261225_004316.jpg" width="200"> | <img src="screenshots/Screenshot_20261225_004734.jpg" width="200"> |
+| Design — Configuration drawer with all Resource Managers | Material Manager — colors, seed palette, color guide | Logic Editor — Add new variable |
+| <img src="screenshots/Screenshot_20261225_004739.jpg" width="200"> | <img src="screenshots/Screenshot_20261225_004806.jpg" width="200"> | <img src="screenshots/Screenshot_20261225_004824.jpg" width="200"> |
+| Logic Editor — blocks and variable palette | Logic Editor — Duplicate variable | Source Code viewer |
+| <img src="screenshots/Screenshot_20261225_004836.jpg" width="200"> | <img src="screenshots/Screenshot_20261225_004850.jpg" width="200"> | |
+| Build Settings — dexer, Java version, Incremental | Export Project | |
 
 ---
 
@@ -167,4 +209,7 @@ For commercial licensing options, see [COMMERCIAL.md](COMMERCIAL.md).
 
 Join the official community on [Telegram](https://t.me/blacklogics) to discuss development, report issues, or share your projects.  
 You can also open an [issue](https://github.com/NexusTeamOfficial/BlackLogics-Open-Source/issues) directly on GitHub.
-```
+
+---
+
+<p align="center"><b>Built with ❤️ by NexusTeam</b></p>
