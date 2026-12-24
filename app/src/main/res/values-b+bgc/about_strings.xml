@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_title">BlackLogics कै बारै म्हं</string>
+    <string name="about_tab_team">टीम कै सदस्य</string>
+    <string name="about_tab_changelog">बदलावां की लिस्ट</string>
+    <string name="about_tab_major">बड्डे बदलाव</string>
+    <string name="about_join_discord">म्हारे Discord म्हं जुड़</string>
+    <string name="about_refresh">रिफ्रेश</string>
+    <string name="about_copy_invite">Discord न्योता कॉपी कर</string>
+    <string name="about_updated_on">%1$s नै अपडेट होया</string>
+    <string name="about_loading_title">डेटा ले रह्या सै</string>
+    <string name="about_loading_desc">फिकर ना कर, एक सेकंड तै ज्यादा ना लागै…</string>
+    <string name="about_retry">फेर कोशिश कर</string>
+    <string name="about_error_fetch">टीम का डेटा लोड कोनी हो सक्या। अपणा कनेक्शन देख कै फेर कोशिश कर।</string>
+    <string name="about_error_parse">टीम का डेटा पढ़ कोनी सक्या। कृपा करकै पाछै फेर कोशिश कर।</string>
+    <string name="about_offline">सेव करया होया डेटा दिखा रह्या सै — सर्वर तक कोनी पहोंच सक्या</string>
+    <string name="about_empty_team_title">इब तक कोये टीम सदस्य कोनी</string>
+    <string name="about_empty_team_msg">टीम की जानकारी छपण कै बाद उरै दिखैगी।</string>
+    <string name="about_empty_changelog_title">इस फिल्टर म्हं कुछ कोनी</string>
+    <string name="about_empty_changelog_msg">दूसरा फिल्टर आजमा ले या नया डेटा ले।</string>
+    <string name="about_filter_all">सारे</string>
+    <string name="about_filter_official">आधिकारिक</string>
+    <string name="about_filter_beta">बीटा</string>
+    <string name="about_variant_beta">बीटा</string>
+    <string name="about_variant_official">आधिकारिक</string>
+    <string name="about_major_changes">BlackLogics कै बड्डे बदलाव उरै दिखैंगे।</string>
+    <string name="about_cd_toggle_details">ब्योरा खोल/बंद कर</string>
+    <string name="about_discord_unavailable">Discord न्योते का लिंक इब तक कोनी मिल्या</string>
+    <string name="about_invite_copied">Discord न्योता क्लिपबोर्ड म्हं कॉपी होग्या</string>
+    <string name="about_invite_missing">कॉपी करण खात्तर न्योते का लिंक इब तक कोनी</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ve_edit_properties">এই widget ৰ সকলো বৈশিষ্ট্য</string>
+    <string name="ve_select_widget">সম্পাদনা কৰিবলৈ widget এটা টিপক</string>
+    <string name="ve_save_to_favorite">প্ৰিয়ত ছেভ কৰক</string>
+</resources>

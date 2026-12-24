@@ -14,6 +14,20 @@ import android.content.Context;
 import android.content.Intent;
 import android.net.Uri;
 import android.os.Bundle;
+import android.content.res.Configuration;
+import androidx.annotation.NonNull;
+import androidx.core.graphics.Insets;
+import androidx.core.view.OnApplyWindowInsetsListener;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowCompat;
+import androidx.core.view.WindowInsetsCompat;
+import androidx.core.view.WindowInsetsControllerCompat;
+import com.google.android.material.appbar.AppBarLayout;
+import com.google.android.material.appbar.MaterialToolbar;
+import com.google.android.material.color.DynamicColors;
+import com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton;
+import com.google.android.material.snackbar.Snackbar;
+
 import android.os.Handler;
 import android.provider.MediaStore;
 import android.view.View;
@@ -26,14 +40,14 @@ import android.widget.TextView;
 import com.android.dx.io.Opcodes;
 import com.nexusteam.blacklogics.R;
 import com.nexusteam.internal.beans.ProjectResourceBean;
-import com.nexusteam.internal.lib.base.BaseDialogActivity;
+import com.nexusteam.internal.lib.base.BaseAppCompatActivity;
 import com.nexusteam.internal.lib.ui.EasyDeleteEditText;
 import com.google.android.gms.analytics.HitBuilders;
 import java.io.File;
 import java.util.ArrayList;
 import java.util.Iterator;
 
-public class AddImageCollectionActivity extends BaseDialogActivity implements View.OnClickListener {
+public class AddImageCollectionActivity extends BaseAppCompatActivity implements View.OnClickListener {
     private int A;
     TextView d;
     TextView e;
@@ -65,10 +79,20 @@ public class AddImageCollectionActivity extends BaseDialogActivity implements Vi
 
     @Override
     public void onCreate(Bundle bundle) {
-        super.onCreate(bundle);
-        a(kq.a().a(this, R.string.design_manager_image_title_add_image));
-        b(kq.a().a(getApplicationContext(), R.string.common_word_save));
+    	DynamicColors.applyToActivityIfAvailable(this);
+    	super.onCreate(bundle);
+    	
+    	WindowCompat.setDecorFitsSystemWindows(getWindow(), false);
+    	boolean night = (getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK)
+    	== Configuration.UI_MODE_NIGHT_YES;
+    	WindowInsetsControllerCompat bars =
+    	WindowCompat.getInsetsController(getWindow(), getWindow().getDecorView());
+    	bars.setAppearanceLightStatusBars(!night);
+    	bars.setAppearanceLightNavigationBars(!night);
+        setBarTitle(kq.a().a(this, R.string.design_manager_image_title_add_image));
+        setSaveLabel(kq.a().a(getApplicationContext(), R.string.common_word_save));
         setContentView(R.layout.manage_image_add_m3);
+        setupShell();
         Intent intent = getIntent();
         this.p = intent.getParcelableArrayListExtra("images");
         this.o = intent.getStringExtra("sc_id");
@@ -100,8 +124,6 @@ public class AddImageCollectionActivity extends BaseDialogActivity implements Vi
         this.f.setOnClickListener(this);
         this.g.setOnClickListener(this);
         this.h.setOnClickListener(this);
-        this.Q.setOnClickListener(this);
-        this.ABC.setOnClickListener(this);
         this.q = false;
         this.s = 0;
         this.u = 1;
@@ -113,7 +135,7 @@ public class AddImageCollectionActivity extends BaseDialogActivity implements Vi
         super.onPostCreate(bundle);
         if (this.x) {
             this.y.isEdited = true;
-            a(kq.a().a(this, R.string.design_manager_image_title_edit_image_name));
+            setBarTitle(kq.a().a(this, R.string.design_manager_image_title_edit_image_name));
             this.w = new lh(this, this.k.getTextInputLayout(), fc.b, e(), this.y.resName);
             this.w.a(1);
             this.j.setText(this.y.resName);
@@ -142,7 +164,7 @@ public class AddImageCollectionActivity extends BaseDialogActivity implements Vi
             case R.id.common_dialog_cancel_button :
                 finish();
                 break;
-            case R.id.common_dialog_ok_button :
+            case R.id.fab_save :
                 c();
                 break;
             case R.id.img_horizontal :
@@ -222,9 +244,9 @@ public class AddImageCollectionActivity extends BaseDialogActivity implements Vi
         @Override
         public void b() {
             if (AddImageCollectionActivity.this.x) {
-                ke.a(AddImageCollectionActivity.this.getApplicationContext(), kq.a().a(AddImageCollectionActivity.this.getApplicationContext(), R.string.design_manager_message_edit_complete), 0).show();
+                snack(kq.a().a(AddImageCollectionActivity.this.getApplicationContext(), R.string.design_manager_message_edit_complete));
             } else {
-                ke.a(AddImageCollectionActivity.this.getApplicationContext(), kq.a().a(AddImageCollectionActivity.this.getApplicationContext(), R.string.design_manager_message_add_complete), 0).show();
+                snack(kq.a().a(AddImageCollectionActivity.this.getApplicationContext(), R.string.design_manager_message_add_complete));
             }
             AddImageCollectionActivity.this.o();
             AddImageCollectionActivity.this.finish();
@@ -338,4 +360,66 @@ public class AddImageCollectionActivity extends BaseDialogActivity implements Vi
     private String a(ProjectResourceBean projectResourceBean) {
         return fe.w() + File.separator + "image" + File.separator + "data" + File.separator + projectResourceBean.resFullName;
     }
+
+	// ------------------------------------------------------------------ Material You chrome
+
+	private void setupShell() {
+		final View root = findViewById(R.id.root);
+		final AppBarLayout appBar = (AppBarLayout) findViewById(R.id.app_bar);
+		final View vscroll = findViewById(R.id.vscroll);
+		final ExtendedFloatingActionButton fab =
+				(ExtendedFloatingActionButton) findViewById(R.id.fab_save);
+
+		MaterialToolbar toolbar = (MaterialToolbar) findViewById(R.id.toolbar);
+		if (toolbar != null) {
+			toolbar.setNavigationOnClickListener(new View.OnClickListener() {
+				@Override
+				public void onClick(View view) {
+					setResult(0);
+					finish();
+				}
+			});
+		}
+		if (fab != null) fab.setOnClickListener(this);
+
+		if (root == null || appBar == null || vscroll == null) return;
+		ViewCompat.setOnApplyWindowInsetsListener(root, new OnApplyWindowInsetsListener() {
+			@NonNull
+			@Override
+			public WindowInsetsCompat onApplyWindowInsets(@NonNull View v, @NonNull WindowInsetsCompat insets) {
+				Insets sb = insets.getInsets(WindowInsetsCompat.Type.systemBars()
+				| WindowInsetsCompat.Type.displayCutout());
+				appBar.setPadding(sb.left, sb.top, sb.right, 0);
+				vscroll.setPadding(0, 0, 0, sb.bottom);
+				if (fab != null) {
+					androidx.coordinatorlayout.widget.CoordinatorLayout.LayoutParams lp =
+					(androidx.coordinatorlayout.widget.CoordinatorLayout.LayoutParams) fab.getLayoutParams();
+					lp.bottomMargin = dp(16) + sb.bottom;
+					lp.rightMargin = dp(16) + sb.right;
+					fab.setLayoutParams(lp);
+				}
+				return insets;
+			}
+		});
+	}
+
+	private void setBarTitle(String title) {
+		MaterialToolbar toolbar = (MaterialToolbar) findViewById(R.id.toolbar);
+		if (toolbar != null) toolbar.setTitle(title);
+	}
+
+	private void setSaveLabel(String label) {
+		ExtendedFloatingActionButton fab =
+				(ExtendedFloatingActionButton) findViewById(R.id.fab_save);
+		if (fab != null) fab.setText(label);
+	}
+
+	private void snack(String message) {
+		View root = findViewById(R.id.root);
+		if (root != null) Snackbar.make(root, message, Snackbar.LENGTH_SHORT).show();
+	}
+
+	private int dp(int value) {
+		return Math.round(value * getResources().getDisplayMetrics().density);
+	}
 }

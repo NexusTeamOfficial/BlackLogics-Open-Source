@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ast_cd_back">బ్యాక్</string>
+    <string name="ast_cd_next">ఓపెన్</string>
+    <string name="ast_cd_icon">సెక్షన్ ఐకాన్</string>
+    <string name="ast_events">కస్టమ్ ఈవెంట్స్</string>
+    <string name="ast_events_sub">మీ స్వంత ఈవెంట్లను జోడించండి</string>
+    <string name="ast_listeners">కస్టమ్ లిజనర్లు</string>
+    <string name="ast_listeners_sub">మీ స్వంత లిజనర్‌లను జోడించండి</string>
+</resources>

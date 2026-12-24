@@ -200,6 +200,7 @@ public class GradleConfigManager {
         gradle.append("        targetSdk ").append(buildConfig.get("targetSdk")).append("\n");
         gradle.append("        versionCode ").append(buildConfig.get("versionCode")).append("\n");
         gradle.append("        versionName \"").append(buildConfig.get("versionName")).append("\"\n");
+        gradle.append("        multiDexEnabled true\n");
         gradle.append("    }\n\n");
 
         gradle.append("    buildTypes {\n");
@@ -216,6 +217,31 @@ public class GradleConfigManager {
         gradle.append("}\n\n");
 
         gradle.append("dependencies {\n");
+
+        // app/libs me rakhi jars (export me project ki libraries wahin copy hoti hain).
+        // Pehle ye line nahi thi, isliye Android Studio me libs compile hi nahi hoti thin.
+        boolean hasLibsTree = false;
+        for (String dependency : finalDeps) {
+            if (dependency != null && dependency.contains("fileTree") && dependency.contains("libs")) {
+                hasLibsTree = true;
+                break;
+            }
+        }
+        if (!hasLibsTree) {
+            gradle.append("    implementation fileTree(dir: 'libs', include: ['*.jar', '*.aar'])\n");
+        }
+
+        // minSdk 21 se neeche multidex support library zaroori hai.
+        try {
+            int minSdk = 21;
+            Object value = buildConfig.get("minSdk");
+            if (value != null) minSdk = Integer.parseInt(String.valueOf(value).trim());
+            if (minSdk < 21) {
+                gradle.append("    implementation 'androidx.multidex:multidex:2.0.1'\n");
+            }
+        } catch (Throwable ignored) {
+        }
+
         for (String dependency : finalDeps) {
             gradle.append("    ").append(dependency).append("\n");
         }

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- BlackLogics: Firebase event labels (root_label_<specKey>).
+     Alag file hai, tumhari strings.xml ko chhoota nahi. Android ise merge kar leta hai.
+     formatted="false" zaroori hai kyunki label me %b.success jaise slot tokens hain. -->
+<resources>
+	<string name="root_label_on_auth_state_changed" formatted="false">Firebase Auth state changed logged in %b.isLoggedIn uid %s.uid email %s.email</string>
+	<string name="root_label_on_child_moved" formatted="false">Firebase DB child moved key %s.childKey value %m.varMap.childValue</string>
+	<string name="root_label_on_create_user_complete" formatted="false">Firebase Auth create user complete success %b.success error %s.errorMessage</string>
+	<string name="root_label_on_create_user_failed" formatted="false">Firebase Auth create user failed error %s.errorMessage</string>
+	<string name="root_label_on_data_cancelled" formatted="false">Firebase DB data cancelled error %s.errorMessage code %d.errorCode</string>
+	<string name="root_label_on_data_changed" formatted="false">Firebase DB data changed key %s.key value %m.varMap.value</string>
+	<string name="root_label_on_delete_failed" formatted="false">Firebase Storage delete failed error %s.errorMessage</string>
+	<string name="root_label_on_download_failed" formatted="false">Firebase Storage download failed error %s.errorMessage</string>
+	<string name="root_label_on_email_verification_sent" formatted="false">Firebase Auth verification email sent success %b.success error %s.errorMessage</string>
+	<string name="root_label_on_id_token_changed" formatted="false">Firebase Auth id token changed logged in %b.isLoggedIn uid %s.uid email %s.email</string>
+	<string name="root_label_on_phone_sign_in_failed" formatted="false">Firebase Phone sign in failed success %b.success error %s.errorMessage</string>
+	<string name="root_label_on_phone_sign_in_success" formatted="false">Firebase Phone sign in complete success %b.success error %s.errorMessage</string>
+	<string name="root_label_on_profile_updated" formatted="false">Firebase Auth profile updated success %b.success error %s.errorMessage</string>
+	<string name="root_label_on_reset_password_email_sent" formatted="false">Firebase Auth reset password email sent success %b.success</string>
+	<string name="root_label_on_reset_password_failed" formatted="false">Firebase Auth reset password failed error %s.errorMessage</string>
+	<string name="root_label_on_sign_in_anonymously_complete" formatted="false">Firebase Auth sign in anonymously complete success %b.success error %s.errorMessage uid %s.uid</string>
+	<string name="root_label_on_sign_in_failed" formatted="false">Firebase Auth sign in failed error %s.errorMessage</string>
+	<string name="root_label_on_sign_in_user_complete" formatted="false">Firebase Auth sign in complete success %b.success error %s.errorMessage</string>
+	<string name="root_label_on_update_email_complete" formatted="false">Firebase Auth email updated success %b.success error %s.errorMessage</string>
+	<string name="root_label_on_update_password_complete" formatted="false">Firebase Auth password updated success %b.success error %s.errorMessage</string>
+	<string name="root_label_on_upload_failed" formatted="false">Firebase Storage upload failed error %s.errorMessage</string>
+	<string name="root_label_on_user_deleted" formatted="false">Firebase Auth user deleted success %b.success error %s.errorMessage</string>
+</resources>

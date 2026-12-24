@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mv_delete">ഇല്ലാതാക്കുക</string>
+    <string name="mv_add">ചേർക്കുക</string>
+    <string name="mv_add_view">+ View ചേർക്കുക</string>
+    <string name="mv_add_custom_view">+ ഇഷ്ടാനുസൃത view ചേർക്കുക</string>
+    <string name="mv_cd_add">View ചേർക്കുക</string>
+    <string name="mv_cd_add_view">View ചേർക്കുക</string>
+    <string name="mv_cd_delete">ഇല്ലാതാക്കുക</string>
+    <string name="mv_cd_settings">View ക്രമീകരണങ്ങൾ</string>
+    <string name="mv_cd_previous">മുൻ preset</string>
+    <string name="mv_cd_next">അടുത്ത preset</string>
+    <string name="mv_cd_preset_preview">Preset പ്രിവ്യൂ</string>
+    <string name="mv_cd_thumbnail">സ്ക്രീൻ ലഘുചിത്രം</string>
+</resources>

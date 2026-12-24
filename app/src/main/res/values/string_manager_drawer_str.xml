@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    String Manager drawer entry.
+    Ye block apne res/values/strings.xml ke <resources> ... </resources> ke andar merge karo.
+-->
+<resources>
+
+    <string name="design_drawer_menu_string_manager">String Manager</string>
+    <string name="design_drawer_menu_string_manager_subtitle">Edit strings.xml for every language</string>
+
+</resources>

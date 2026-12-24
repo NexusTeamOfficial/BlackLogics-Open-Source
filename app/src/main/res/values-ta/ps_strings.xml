@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ps_section_theme">தீம் நிறங்கள்</string>
+    <string name="ps_label_version_code">பதிப்புக் குறியீடு</string>
+    <string name="ps_label_version_name">பதிப்புப் பெயர்</string>
+    <string name="ps_cd_icon_edit">ஆப் ஐகானை மாற்று</string>
+    <string name="ps_cd_help">நிற வழிகாட்டி</string>
+</resources>

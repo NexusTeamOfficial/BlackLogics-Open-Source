@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sc_title">सोर्स कोड</string>
+    <string name="sc_cd_back">मागे</string>
+    <string name="sc_copy">कोड कॉपी करा</string>
+    <string name="sc_copied">कोड कॉपी झाला</string>
+    <string name="sc_wrap">वर्ड रॅप</string>
+    <string name="sc_size_up">मोठा मजकूर</string>
+    <string name="sc_size_down">लहान मजकूर</string>
+    <string name="sc_lines">%1$d ओळी</string>
+    <string name="sc_close">बंद करा</string>
+</resources>

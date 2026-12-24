@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ve_edit_properties">இந்த widget-இன் அனைத்துப் பண்புகள்</string>
+    <string name="ve_select_widget">திருத்த ஒரு widget-ஐத் தட்டவும்</string>
+    <string name="ve_save_to_favorite">பிடித்தவற்றில் சேமி</string>
+</resources>

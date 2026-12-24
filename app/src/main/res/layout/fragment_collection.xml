@@ -2,6 +2,7 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
+	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="match_parent"
 	android:orientation="vertical">
@@ -17,19 +18,21 @@
 		android:padding="8dp"
 		android:orientation="horizontal"
 		android:visibility="gone">
-		<Button
+		<com.google.android.material.button.MaterialButton
+    style="@style/Widget.Material3.Button"
 			android:id="@+id/cancel_button"
 			android:layout_width="0dp"
 			android:layout_height="wrap_content"
-			android:text="Cancel"
+			android:text="@string/m3ui_cancel"
 			android:textSize="12sp"
 			android:textColor="#FFFFFF"
 			android:layout_weight="1" />
-		<Button
+		<com.google.android.material.button.MaterialButton
+    style="@style/Widget.Material3.Button"
 			android:id="@+id/import_button"
 			android:layout_width="0dp"
 			android:layout_height="wrap_content"
-			android:text="Import"
+			android:text="@string/m3ui_import"
 			android:textSize="12sp"
 			android:textColor="#FFFFFF"
 			android:layout_weight="1" />

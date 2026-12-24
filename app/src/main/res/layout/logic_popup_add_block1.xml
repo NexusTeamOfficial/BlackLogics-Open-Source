@@ -63,7 +63,7 @@
         <View
             android:layout_width="match_parent"
             android:layout_height="8dp"
-            android:background="@color/backgroundColor" />
+            android:background="?attr/colorSurface" />
 
         <!-- Block Name Input -->
         <com.google.android.material.textfield.TextInputLayout
@@ -82,7 +82,7 @@
                 android:id="@+id/ed_name"
                 android:layout_width="match_parent"
                 android:layout_height="56dp"
-                android:hint="@string/ui_block_name"
+                android:hint="@string/m3ui_block_name"
                 android:inputType="text"
                 android:maxLines="1"
                 android:paddingHorizontal="16dp"
@@ -109,7 +109,7 @@
             android:layout_marginBottom="12dp" />
 
         <!-- Boolean Row -->
-        <androidx.cardview.widget.CardView
+        <com.google.android.material.card.MaterialCardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginHorizontal="16dp"
@@ -158,10 +158,10 @@
                     app:iconPadding="8dp" />
 
             </LinearLayout>
-        </androidx.cardview.widget.CardView>
+        </com.google.android.material.card.MaterialCardView>
 
         <!-- Number Row -->
-        <androidx.cardview.widget.CardView
+        <com.google.android.material.card.MaterialCardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginHorizontal="16dp"
@@ -210,10 +210,10 @@
                     app:iconPadding="8dp" />
 
             </LinearLayout>
-        </androidx.cardview.widget.CardView>
+        </com.google.android.material.card.MaterialCardView>
 
         <!-- String Row -->
-        <androidx.cardview.widget.CardView
+        <com.google.android.material.card.MaterialCardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginHorizontal="16dp"
@@ -262,10 +262,10 @@
                     app:iconPadding="8dp" />
 
             </LinearLayout>
-        </androidx.cardview.widget.CardView>
+        </com.google.android.material.card.MaterialCardView>
 
         <!-- Label Row -->
-        <androidx.cardview.widget.CardView
+        <com.google.android.material.card.MaterialCardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginHorizontal="16dp"
@@ -314,7 +314,7 @@
                     app:iconPadding="8dp" />
 
             </LinearLayout>
-        </androidx.cardview.widget.CardView>
+        </com.google.android.material.card.MaterialCardView>
 
     </LinearLayout>
 </ScrollView>

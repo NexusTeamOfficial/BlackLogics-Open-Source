@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cl_cd_back">பின்செல்</string>
+    <string name="cl_search_hint">பதிவைத் தேடு</string>
+    <string name="cl_cd_prev_match">முந்தைய பொருத்தம்</string>
+    <string name="cl_cd_next_match">அடுத்த பொருத்தம்</string>
+    <string name="cl_cd_next_error">அடுத்த பிழைக்குச் செல்</string>
+    <string name="cl_chip_all">அனைத்தும்</string>
+    <string name="cl_chip_errors">பிழைகள் (%1$d)</string>
+    <string name="cl_chip_warnings">எச்சரிக்கைகள் (%1$d)</string>
+    <string name="cl_next_error">அடுத்த பிழை</string>
+    <string name="cl_error_position">பிழை %1$d/%2$d</string>
+    <plurals name="cl_errors">
+        <item quantity="one">%1$d பிழை</item>
+        <item quantity="other">%1$d பிழைகள்</item>
+    </plurals>
+    <plurals name="cl_warnings">
+        <item quantity="one">%1$d எச்சரிக்கை</item>
+        <item quantity="other">%1$d எச்சரிக்கைகள்</item>
+    </plurals>
+    <plurals name="cl_lines">
+        <item quantity="one">%1$d வரி</item>
+        <item quantity="other">%1$d வரிகள்</item>
+    </plurals>
+    <string name="cl_search">தேடு</string>
+    <string name="cl_clear">பதிவை அழி</string>
+    <string name="cl_copy">பதிவை நகலெடு</string>
+    <string name="cl_copy_errors">பிழைகளை மட்டும் நகலெடு</string>
+    <string name="cl_share">பகிர்</string>
+    <string name="cl_save">கோப்பில் சேமி</string>
+    <string name="cl_jump_top">மேலே செல்</string>
+    <string name="cl_jump_bottom">கீழே செல்</string>
+    <string name="cl_display">காட்சி அமைப்புகள்</string>
+    <string name="cl_display_title">காட்சி</string>
+    <string name="cl_wrap_text">உரையை மடி</string>
+    <string name="cl_monospaced">சமஅகல எழுத்துரு</string>
+    <string name="cl_text_size">உரை அளவு: %1$d sp</string>
+    <string name="cl_reset">மீட்டமை</string>
+    <string name="cl_empty_title">தொகுப்புப் பதிவு இல்லை</string>
+    <string name="cl_empty_msg">உருவாக்கப் பிழைகளும் எச்சரிக்கைகளும் இங்கே தோன்றும்.</string>
+    <string name="cl_count_none">முடிவுகள் இல்லை</string>
+    <string name="cl_count_pos">%1$d/%2$d</string>
+    <string name="cl_clear_title">தொகுப்புப் பதிவை அழிக்கவா?</string>
+    <string name="cl_clear_msg">இந்தத் திட்டத்திற்கான சேமித்த பதிவு நீக்கப்படும்.</string>
+    <string name="cl_cancel">ரத்து செய்</string>
+    <string name="cl_clear_confirm">அழி</string>
+    <string name="cl_copied">நகலெடுக்கப்பட்டது</string>
+    <string name="cl_nothing_to_copy">நகலெடுக்க எதுவுமில்லை</string>
+    <string name="cl_no_errors">இந்தப் பதிவில் பிழைகள் இல்லை</string>
+    <string name="cl_saved">சேமிக்கப்பட்டது: %1$s</string>
+    <string name="cl_save_failed">சேமிப்பு தோல்வி: %1$s</string>
+    <string name="cl_share_title">பதிவைப் பகிர்</string>
+</resources>

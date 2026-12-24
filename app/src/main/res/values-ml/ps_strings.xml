@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ps_section_theme">തീം നിറങ്ങൾ</string>
+    <string name="ps_label_version_code">പതിപ്പ് കോഡ്</string>
+    <string name="ps_label_version_name">പതിപ്പ് പേര്</string>
+    <string name="ps_cd_icon_edit">ആപ്പ് ഐക്കൺ മാറ്റുക</string>
+    <string name="ps_cd_help">നിറ ഗൈഡ്</string>
+</resources>

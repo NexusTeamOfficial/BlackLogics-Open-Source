@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pr_cd_menu">మెనూ తెరువు</string>
+    <string name="pr_cd_logo">BlackLogics</string>
+    <string name="pr_cd_more">ప్రాజెక్ట్ ఎంపికలు</string>
+    <string name="pr_new_project">కొత్త ప్రాజెక్ట్</string>
+    <string name="pr_search">వెతుకు</string>
+    <string name="pr_search_hint">ప్రాజెక్ట్‌లను వెతుకు</string>
+    <string name="pr_sort_by">క్రమబద్ధీకరించు</string>
+    <string name="pr_sort_newest">కొత్తవి ముందు</string>
+    <string name="pr_sort_opened">ఇటీవల తెరిచినవి</string>
+    <string name="pr_sort_name_asc">పేరు A నుండి Z</string>
+    <string name="pr_sort_name_desc">పేరు Z నుండి A</string>
+    <string name="pr_refresh">రిఫ్రెష్</string>
+    <plurals name="pr_projects">
+        <item quantity="one">%1$d ప్రాజెక్ట్</item>
+        <item quantity="other">%1$d ప్రాజెక్ట్‌లు</item>
+    </plurals>
+    <string name="pr_projects_filtered">%2$d ప్రాజెక్ట్‌లలో %1$d</string>
+    <string name="pr_empty_title">ఇంకా ప్రాజెక్ట్‌లు లేవు</string>
+    <string name="pr_empty_msg">ప్రారంభించడానికి మీ మొదటి ప్రాజెక్ట్‌ను సృష్టించండి.</string>
+    <string name="pr_no_results_title">సరిపోలికలు లేవు</string>
+    <string name="pr_no_results_msg">మీ శోధనకు సరిపోలే ప్రాజెక్ట్ లేదు.</string>
+    <string name="pr_clear_search">శోధనను క్లియర్ చేయి</string>
+    <string name="pr_open">తెరువు</string>
+    <string name="pr_edit">ప్రాజెక్ట్ సవరించు</string>
+    <string name="pr_settings">ప్రాజెక్ట్ సెట్టింగ్‌లు</string>
+    <string name="pr_copy_package">Package పేరు కాపీ చేయి</string>
+    <string name="pr_details">వివరాలు</string>
+    <string name="pr_delete">తొలగించు</string>
+    <string name="pr_copied">కాపీ చేయబడింది</string>
+    <string name="pr_deleted">%1$s తొలగించబడింది</string>
+    <string name="pr_opened_ago">%1$s తెరవబడింది</string>
+    <string name="pr_import_failed">దిగుమతి విఫలమైంది: %1$s</string>
+    <string name="pr_det_project">ప్రాజెక్ట్</string>
+    <string name="pr_det_app">యాప్ పేరు</string>
+    <string name="pr_det_package">Package</string>
+    <string name="pr_det_version">వెర్షన్</string>
+    <string name="pr_det_id">ప్రాజెక్ట్ ID</string>
+    <string name="pr_det_path">పాత్</string>
+    <string name="pr_det_size">డిస్క్‌లో పరిమాణం</string>
+    <string name="pr_det_modified">చివరిగా సవరించినది</string>
+    <string name="pr_det_calculating">లెక్కిస్తోంది…</string>
+    <string name="pr_ok">సరే</string>
+</resources>

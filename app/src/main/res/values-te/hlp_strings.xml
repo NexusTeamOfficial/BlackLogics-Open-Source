@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hlp_cd_back">బ్యాక్</string>
+    <string name="hlp_cd_next">ఓపెన్</string>
+    <string name="hlp_cd_reset">సిస్టమ్‌ను రీసెట్ చేయండి</string>
+    <string name="hlp_cd_update">అప్‌డేట్ కోసం తనిఖీ చేయండి</string>
+</resources>

@@ -2,13 +2,25 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
+	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="match_parent"
 	tools:context=".LibraryManagerActivity"
 	android:orientation="vertical"
-	android:background="?attr/colorSurface"
-	android:id="@+id/_main">
-	<include layout="@layout/toolbar_improved" />
+	android:background="?attr/colorSurface">
+	<com.google.android.material.appbar.AppBarLayout
+		android:id="@+id/app_bar"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:background="?attr/colorSurface"
+		android:fitsSystemWindows="true">
+		<com.google.android.material.appbar.MaterialToolbar
+			android:id="@+id/toolbar"
+			android:layout_width="match_parent"
+			android:layout_height="?attr/actionBarSize"
+			app:navigationContentDescription="@string/m3ui_back"
+			app:navigationIcon="@drawable/ic_appcompat_arrow_back" />
+	</com.google.android.material.appbar.AppBarLayout>
 	<com.google.android.material.card.MaterialCardView
 		android:id="@+id/cardContainer"
 		android:layout_width="match_parent"
@@ -54,7 +66,6 @@
 					android:layout_marginBottom="4dp"
 					android:text="@string/appcompat_and_design"
 					android:textSize="12sp"
-					android:textColor="?attr/colorOnSurface"
 					android:textAppearance="?attr/textAppearanceTitleMedium"
 					android:maxLines="1"
 					android:ellipsize="end"
@@ -65,7 +76,6 @@
 					android:layout_height="wrap_content"
 					android:text="@string/appcompat_and_design_desc"
 					android:textSize="12sp"
-					android:textColor="?attr/colorOnSurfaceVariant"
 					android:textAppearance="?attr/textAppearanceBodySmall"
 					android:lineSpacingExtra="2dp"
 					android:focusable="false" />

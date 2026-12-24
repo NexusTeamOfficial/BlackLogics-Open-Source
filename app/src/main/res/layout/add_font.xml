@@ -2,6 +2,7 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
+	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="wrap_content"
 	android:orientation="vertical"
@@ -12,17 +13,20 @@
 		android:layout_width="wrap_content"
 		android:layout_height="wrap_content"
 		android:layout_marginBottom="16dp"
-		android:text="Add Font"
+		android:text="@string/m3ui_add_font"
 		android:textSize="20sp"
 		android:textStyle="bold"
+		android:textColor="@color/textColor"
 		android:focusable="false" />
-	<EditText
+	<com.google.android.material.textfield.TextInputEditText
 		android:id="@+id/fontName"
 		android:layout_width="match_parent"
 		android:layout_height="wrap_content"
 		android:padding="12dp"
 		android:textSize="12sp"
-		android:hint="Font name"
+		android:textColor="@color/textColor"
+		android:hint="@string/m3ui_font_name"
+		android:textColorHint="#607D8B"
 		android:focusable="false" />
 	<TextView
 		android:id="@+id/fontPreview"
@@ -30,24 +34,27 @@
 		android:layout_height="wrap_content"
 		android:layout_marginTop="16dp"
 		android:gravity="center_horizontal|center_vertical"
-		android:text="Aa Bb Cc Dd Ee Ff"
+		android:text="@string/m3ui_aa_bb_cc_dd_ee_ff"
 		android:textSize="24sp"
+		android:textColor="@color/textColor"
 		android:focusable="false" />
-	<Button
+	<com.google.android.material.button.MaterialButton
+    style="@style/Widget.Material3.Button"
 		android:id="@+id/selectFont"
 		android:layout_width="match_parent"
 		android:layout_height="wrap_content"
 		android:layout_marginTop="8dp"
-		android:text="Select"
+		android:text="@string/m3ui_select"
 		android:textSize="12sp"
 		android:textColor="#0077B6" />
-	<CheckBox
+	<com.google.android.material.checkbox.MaterialCheckBox
 		android:id="@+id/addToCollection"
 		android:layout_width="wrap_content"
 		android:layout_height="wrap_content"
 		android:layout_marginTop="12dp"
-		android:text="Add to my collection"
+		android:text="@string/m3ui_add_to_my_collection"
 		android:textSize="12sp"
+		android:textColor="@color/textColor"
 		android:focusable="false" />
 	<LinearLayout
 		android:id="@+id/linear2"
@@ -61,7 +68,7 @@
 			android:layout_width="wrap_content"
 			android:layout_height="wrap_content"
 			android:padding="8dp"
-			android:text="Cancel"
+			android:text="@string/m3ui_cancel"
 			android:textSize="12sp"
 			android:textColor="#0077B6"
 			android:focusable="false" />
@@ -70,7 +77,7 @@
 			android:layout_width="wrap_content"
 			android:layout_height="wrap_content"
 			android:padding="8dp"
-			android:text="Save"
+			android:text="@string/m3ui_save"
 			android:textSize="12sp"
 			android:textColor="#0077B6"
 			android:focusable="false" />

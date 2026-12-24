@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="im_import">సేకరణ నుండి దిగుమతి చేయి</string>
+    <string name="im_delete">తొలగించు</string>
+    <string name="im_cd_image">చిత్రం</string>
+    <string name="im_cd_rotate">తిప్పు</string>
+    <string name="im_cd_flip_h">అడ్డంగా తిప్పు</string>
+    <string name="im_cd_flip_v">నిలువుగా తిప్పు</string>
+    <string name="im_cd_ninepatch">9-patch చిత్రం</string>
+</resources>

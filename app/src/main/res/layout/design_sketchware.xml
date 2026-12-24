@@ -29,14 +29,14 @@
                     android:layout_height="0dp"
                     android:layout_weight="1"/>
                 <View
-                    android:background="@color/backgroundColor"
+                    android:background="?attr/colorSurface"
                     android:layout_width="match_parent"
                     android:layout_height="1dp"/>
                 <LinearLayout
                     android:gravity="center_vertical"
                     android:orientation="horizontal"
                     android:id="@+id/layout_btn_group"
-                    android:background="@color/backgroundColor"
+                    android:background="?attr/colorSurface"
                     android:paddingLeft="8dp"
                     android:paddingRight="8dp"
                     android:layout_width="match_parent"
@@ -58,7 +58,8 @@
                             android:layout_width="match_parent"
                             android:layout_height="36dp"/>
                     </LinearLayout>
-                    <Button
+                    <com.google.android.material.button.MaterialButton
+    style="@style/Widget.Material3.Button"
                         android:theme="@style/AppTheme.Button.LightBlue"
                         android:textSize="@dimen/text_size_button_material"
                         android:textStyle="bold"

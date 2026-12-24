@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mp_cd_back">പിന്നോട്ട്</string>
+    <string name="mp_search_hint">അനുമതികൾ തിരയുക</string>
+    <string name="mp_chip_all">എല്ലാം</string>
+    <string name="mp_chip_on">തിരഞ്ഞെടുത്തവ (%1$d)</string>
+    <string name="mp_chip_off">തിരഞ്ഞെടുത്തിട്ടില്ല</string>
+    <string name="mp_subtitle">%1$d തിരഞ്ഞെടുത്തു \u00B7 ആകെ %2$d</string>
+    <string name="mp_reset">പുനഃസജ്ജമാക്കുക</string>
+    <string name="mp_selected_first">തിരഞ്ഞെടുത്തവ ആദ്യം</string>
+    <string name="mp_empty_title">അനുമതികളൊന്നും കണ്ടെത്തിയില്ല</string>
+    <string name="mp_empty_search">\"%1$s\"-ന് ഒന്നും പൊരുത്തപ്പെടുന്നില്ല.</string>
+    <string name="mp_empty_filter">ഈ ഫിൽട്ടറിൽ അനുമതികളില്ല.</string>
+    <string name="mp_copied">പകർത്തി</string>
+    <string name="ml_cd_back">പിന്നോട്ട്</string>
+    <string name="ml_search_hint">Libraries തിരയുക</string>
+    <string name="ml_chip_all">എല്ലാം</string>
+    <string name="ml_chip_on">പ്രവർത്തനക്ഷമമാക്കിയവ (%1$d)</string>
+    <string name="ml_chip_off">പ്രവർത്തനരഹിതം</string>
+    <plurals name="ml_libraries">
+        <item quantity="one">%1$d library</item>
+        <item quantity="other">%1$d libraries</item>
+    </plurals>
+    <string name="ml_enabled_count">%1$d പ്രവർത്തനക്ഷമം</string>
+    <string name="ml_import">ഇറക്കുമതി</string>
+    <string name="ml_menu_import">Library ഇറക്കുമതി ചെയ്യുക</string>
+    <string name="ml_enabled_first">പ്രവർത്തനക്ഷമമായവ ആദ്യം</string>
+    <string name="ml_more">കൂടുതൽ ഓപ്ഷനുകൾ</string>
+    <string name="ml_delete">ഇല്ലാതാക്കുക</string>
+    <string name="ml_delete_title">Library ഇല്ലാതാക്കണോ?</string>
+    <string name="ml_delete_msg">\"%1$s\" സംഭരണത്തിൽ നിന്നും ഈ പ്രോജക്റ്റിൽ നിന്നും നീക്കം ചെയ്യപ്പെടും.</string>
+    <string name="ml_deleted">വിജയകരമായി ഇല്ലാതാക്കി</string>
+    <string name="ml_empty_title">ലോക്കൽ libraries ഇല്ല</string>
+    <string name="ml_empty_msg">നിങ്ങളുടെ പ്രോജക്റ്റുകളിൽ ഉപയോഗിക്കാൻ ഒരു library ഇറക്കുമതി ചെയ്യുക.</string>
+    <string name="ml_empty_search_title">ഒന്നും പൊരുത്തപ്പെടുന്നില്ല</string>
+    <string name="ml_empty_search_msg">\"%1$s\"-ന് പൊരുത്തപ്പെടുന്ന library ഇല്ല.</string>
+    <string name="ml_empty_filter_title">ഇവിടെ ഒന്നുമില്ല</string>
+    <string name="ml_empty_filter_msg">ഈ ഫിൽട്ടറിൽ libraries ഇല്ല.</string>
+    <string name="ml_dexer_title">Dexer</string>
+    <string name="ml_dexer_d8">D8</string>
+    <string name="ml_dexer_dx">Dx</string>
+</resources>

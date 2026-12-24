@@ -1,0 +1,433 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bl_spec_nbTxtFirstChar" formatted="false">%s ৰ প্ৰথম আখৰ</string>
+    <string name="bl_spec_nbTxtLastChar" formatted="false">%s ৰ শেষ আখৰ</string>
+    <string name="bl_spec_nbTxtIsNumber" formatted="false">%s এটা সংখ্যা নেকি</string>
+    <string name="bl_spec_nbTxtIsAlpha" formatted="false">%s কেৱল আখৰ নেকি</string>
+    <string name="bl_spec_nbTxtDigitCount" formatted="false">%s ত থকা অংকৰ সংখ্যা</string>
+    <string name="bl_spec_nbTxtWordCount" formatted="false">%s ত থকা শব্দৰ সংখ্যা</string>
+    <string name="bl_spec_nbTxtToChars" formatted="false">%s ৰ আখৰবোৰ</string>
+    <string name="bl_spec_nbTxtCapitalize" formatted="false">%s ক ডাঙৰ আখৰ কৰক</string>
+    <string name="bl_spec_nbTxtStartsWith" formatted="false">%s, %s ৰে আৰম্ভ হয় নেকি</string>
+    <string name="bl_spec_nbTxtEndsWith" formatted="false">%s, %s ৰে শেষ হয় নেকি</string>
+    <string name="bl_spec_nbTxtEqualsIgnoreCase" formatted="false">%s আৰু %s আখৰৰ আকাৰ নোচোৱাকৈ একে নেকি</string>
+    <string name="bl_spec_nbTxtCompare" formatted="false">%s ক %s ৰ সৈতে তুলনা কৰক</string>
+    <string name="bl_spec_nbTxtSplitCount" formatted="false">%s ক %s ৰে বিভক্ত কৰা অংশৰ সংখ্যা</string>
+    <string name="bl_spec_nbTxtSplitAt" formatted="false">%s ক %s ৰে বিভক্ত কৰি %d তম অংশ</string>
+    <string name="bl_spec_nbTxtRepeat" formatted="false">%d ক %s বাৰ পুনৰাবৃত্তি কৰক</string>
+    <string name="bl_spec_nbTxtPadLeft" formatted="false">%d ৰ বাওঁফালে %s বহল পৰ্যন্ত ভৰাওক</string>
+    <string name="bl_spec_nbTxtPadRight" formatted="false">%d ৰ সোঁফালে %s বহল পৰ্যন্ত ভৰাওক</string>
+    <string name="bl_spec_nbTxtRemoveSpaces" formatted="false">%s ৰ পৰা সকলো ফাঁক আঁতৰাওক</string>
+    <string name="bl_spec_nbTxtKeepDigits" formatted="false">%s ৰ অংকবোৰহে ৰাখক</string>
+    <string name="bl_spec_nbTxtKeepLetters" formatted="false">%s ৰ আখৰবোৰহে ৰাখক</string>
+    <string name="bl_spec_nbTxtIsEmail" formatted="false">%s বৈধ ইমেইল নেকি</string>
+    <string name="bl_spec_nbTxtIsPhone" formatted="false">%s বৈধ মোবাইল নম্বৰ নেকি</string>
+    <string name="bl_spec_nbTxtIsUrl" formatted="false">%s বৈধ লিংক নেকি</string>
+    <string name="bl_spec_nbNumCbrt" formatted="false">%d ৰ ঘনমূল</string>
+    <string name="bl_spec_nbNumSignum" formatted="false">%d ৰ চিন</string>
+    <string name="bl_spec_nbNumIsEven" formatted="false">%d যুগ্ম নেকি</string>
+    <string name="bl_spec_nbNumIsOdd" formatted="false">%d অযুগ্ম নেকি</string>
+    <string name="bl_spec_nbNumIsPositive" formatted="false">%d ধনাত্মক নেকি</string>
+    <string name="bl_spec_nbNumIsNegative" formatted="false">%d ঋণাত্মক নেকি</string>
+    <string name="bl_spec_nbNumIsZero" formatted="false">%d শূন্য নেকি</string>
+    <string name="bl_spec_nbNumDigitCount" formatted="false">%d ৰ অংকৰ সংখ্যা</string>
+    <string name="bl_spec_nbNumReverseDigits" formatted="false">%d ৰ অংকবোৰ ওলোটাওক</string>
+    <string name="bl_spec_nbNumFactorial" formatted="false">%d ৰ ফেক্টৰিয়েল</string>
+    <string name="bl_spec_nbNumSumDigits" formatted="false">%d ৰ অংকবোৰৰ যোগফল</string>
+    <string name="bl_spec_nbNumHypot" formatted="false">%d আৰু %d ৰ কৰ্ণ</string>
+    <string name="bl_spec_nbNumFloorMod" formatted="false">%d ক %d ৰে হৰণ কৰি ঘাটি</string>
+    <string name="bl_spec_nbNumPercentOf" formatted="false">%d ৰ শতাংশ %d</string>
+    <string name="bl_spec_nbNumClamp" formatted="false">%d ক %d আৰু %d ৰ মাজত ৰাখক</string>
+    <string name="bl_spec_nbNumGcd" formatted="false">%d আৰু %d ৰ গ.সা.উ</string>
+    <string name="bl_spec_nbNumLcm" formatted="false">%d আৰু %d ৰ ল.সা.গু</string>
+    <string name="bl_spec_nbNumAverage" formatted="false">%d আৰু %d ৰ গড়</string>
+    <string name="bl_spec_nbNumSumOfRange" formatted="false">%d ৰ পৰা %d লৈকে সংখ্যাৰ যোগফল</string>
+    <string name="bl_spec_nbNumRandomBetween" formatted="false">%d আৰু %d ৰ মাজৰ যাদৃচ্ছিক সংখ্যা</string>
+    <string name="bl_spec_nbNumCompare" formatted="false">%d ক %d ৰ সৈতে তুলনা কৰক</string>
+    <string name="bl_spec_nbListSize" formatted="false">%m.list ৰ আকাৰ</string>
+    <string name="bl_spec_nbListIsEmpty" formatted="false">%m.list খালী নেকি</string>
+    <string name="bl_spec_nbListAdd" formatted="false">%m.list ক %s ত যোগ কৰক</string>
+    <string name="bl_spec_nbListAddAt" formatted="false">%m.list ক %s ত %d স্থানত সুমুৱাওক</string>
+    <string name="bl_spec_nbListRemove" formatted="false">%m.list ক %s ৰ পৰা আঁতৰাওক</string>
+    <string name="bl_spec_nbListRemoveAt" formatted="false">%m.list ৰ %d তম বস্তু আঁতৰাওক</string>
+    <string name="bl_spec_nbListGet" formatted="false">%m.list ৰ %d তম বস্তু</string>
+    <string name="bl_spec_nbListSet" formatted="false">%m.list ৰ %d তম বস্তু %s হিচাপে ছেট কৰক</string>
+    <string name="bl_spec_nbListClear" formatted="false">%m.list পৰিষ্কাৰ কৰক</string>
+    <string name="bl_spec_nbListContains" formatted="false">%m.list ত %s আছে নেকি</string>
+    <string name="bl_spec_nbListIndexOf" formatted="false">%s ত %m.list ৰ স্থান</string>
+    <string name="bl_spec_nbListFirst" formatted="false">%m.list ৰ প্ৰথম বস্তু</string>
+    <string name="bl_spec_nbListLast" formatted="false">%m.list ৰ শেষ বস্তু</string>
+    <string name="bl_spec_nbListSub" formatted="false">%m.list ৰ %d ৰ পৰা %d লৈকে বস্তু</string>
+    <string name="bl_spec_nbListMax" formatted="false">%m.list ৰ আটাইতকৈ ডাঙৰ বস্তু</string>
+    <string name="bl_spec_nbListMin" formatted="false">%m.list ৰ আটাইতকৈ সৰু বস্তু</string>
+    <string name="bl_spec_nbListJoin" formatted="false">%m.list ক %s ৰে সংযুক্ত কৰক</string>
+    <string name="bl_spec_nbListToArray" formatted="false">%m.list ৰ বস্তুবোৰ array হিচাপে</string>
+    <string name="bl_spec_nbListSum" formatted="false">%m.list ত থকা সংখ্যাৰ যোগফল</string>
+    <string name="bl_spec_nbListAvg" formatted="false">%m.list ত থকা সংখ্যাৰ গড়</string>
+    <string name="bl_spec_nbListDistinct" formatted="false">%m.list ৰ পৰা নকল আঁতৰাওক</string>
+    <string name="bl_spec_nbListCountOf" formatted="false">%s ত %m.list কিমানবাৰ</string>
+    <string name="bl_spec_nbMapRemove" formatted="false">%s ৰ পৰা key %m.varMap আঁতৰাওক</string>
+    <string name="bl_spec_nbMapContainsKey" formatted="false">%m.varMap ত key %s আছে নেকি</string>
+    <string name="bl_spec_nbMapContainsValue" formatted="false">%m.varMap ত মান %s আছে নেকি</string>
+    <string name="bl_spec_nbMapSize" formatted="false">%m.varMap ৰ আকাৰ</string>
+    <string name="bl_spec_nbMapKeys" formatted="false">%m.varMap ৰ keys</string>
+    <string name="bl_spec_nbMapValues" formatted="false">%m.varMap ৰ মানবোৰ</string>
+    <string name="bl_spec_nbMapClear" formatted="false">%m.varMap পৰিষ্কাৰ কৰক</string>
+    <string name="bl_spec_nbMapIsEmpty" formatted="false">%m.varMap খালী নেকি</string>
+    <string name="bl_spec_nbMapGetOrDefault" formatted="false">%s ৰ মান %s ত বা %s</string>
+    <string name="bl_spec_nbMapPutAll" formatted="false">%m.varMap ৰ সকলো keys %s ত যোগ কৰক</string>
+    <string name="bl_spec_nbTimeNowSeconds" formatted="false">বৰ্তমান সময় ছেকেণ্ডত</string>
+    <string name="bl_spec_nbTimeFormatMillis" formatted="false">সময় %s হিচাপে %d</string>
+    <string name="bl_spec_nbTimeYear" formatted="false">বৰ্তমান বছৰ</string>
+    <string name="bl_spec_nbTimeMonth" formatted="false">বৰ্তমান মাহৰ সংখ্যা</string>
+    <string name="bl_spec_nbTimeDay" formatted="false">মাহৰ বৰ্তমান দিন</string>
+    <string name="bl_spec_nbTimeHour" formatted="false">বৰ্তমান ঘণ্টা</string>
+    <string name="bl_spec_nbTimeMinute" formatted="false">বৰ্তমান মিনিট</string>
+    <string name="bl_spec_nbTimeSecond" formatted="false">বৰ্তমান ছেকেণ্ড</string>
+    <string name="bl_spec_nbTimeDayOfWeek" formatted="false">সপ্তাহৰ দিনৰ সংখ্যা</string>
+    <string name="bl_spec_nbTimeAddDays" formatted="false">সময় %d ত %d দিন যোগ কৰক</string>
+    <string name="bl_spec_nbTimeAddHours" formatted="false">সময় %d ত %d ঘণ্টা যোগ কৰক</string>
+    <string name="bl_spec_nbTimeAddMinutes" formatted="false">সময় %d ত %d মিনিট যোগ কৰক</string>
+    <string name="bl_spec_nbTimeDiffDays" formatted="false">%d আৰু %d ৰ মাজৰ দিন</string>
+    <string name="bl_spec_nbTimeDiffHours" formatted="false">%d আৰু %d ৰ মাজৰ ঘণ্টা</string>
+    <string name="bl_spec_nbTimeIsToday" formatted="false">%d আজি নেকি</string>
+    <string name="bl_spec_nbFileSize" formatted="false">%s ফাইলৰ আকাৰ</string>
+    <string name="bl_spec_nbFileName" formatted="false">%s ৰ ফাইলৰ নাম</string>
+    <string name="bl_spec_nbFilePathParent" formatted="false">%s ৰ ফোল্ডাৰ</string>
+    <string name="bl_spec_nbFileExt" formatted="false">%s ৰ এক্সটেনশ্বন</string>
+    <string name="bl_spec_nbDevPaste" formatted="false">%m.activity ৰ ক্লিপব’ৰ্ড টেক্সট</string>
+    <string name="bl_spec_nbDevVibrate" formatted="false">%m.activity %d ms কঁপাওক</string>
+    <string name="bl_spec_nbDevShare" formatted="false">%m.activity ৰ পৰা %s ক %s হিচাপে শ্বেয়াৰ কৰক</string>
+    <string name="bl_spec_nbDevOpenUrl" formatted="false">%m.activity ৰ পৰা লিংক খোলক %s</string>
+    <string name="bl_spec_nbDevDial" formatted="false">%m.activity ৰ পৰা %s লৈ ডায়েল কৰক</string>
+    <string name="bl_spec_nbDevScreenWidth" formatted="false">%m.activity ৰ স্ক্ৰীণৰ প্ৰস্থ</string>
+    <string name="bl_spec_nbDevScreenHeight" formatted="false">%m.activity ৰ স্ক্ৰীণৰ উচ্চতা</string>
+    <string name="bl_spec_nbDevDensity" formatted="false">%m.activity ৰ স্ক্ৰীণৰ ঘনত্ব</string>
+    <string name="bl_spec_nbDevDpToPx" formatted="false">%d dp পিক্সেলত %m.activity ৰ</string>
+    <string name="bl_spec_nbDevPxToDp" formatted="false">%d পিক্সেল dp ত %m.activity ৰ</string>
+    <string name="bl_spec_nbDevLocale" formatted="false">ডিভাইচৰ ভাষা</string>
+    <string name="bl_spec_nbDevSdk" formatted="false">android sdk সংস্কৰণ</string>
+    <string name="bl_spec_nbDevModel" formatted="false">ডিভাইচৰ মডেল</string>
+    <string name="bl_spec_nbDevBrand" formatted="false">ডিভাইচৰ ব্ৰেণ্ড</string>
+    <string name="bl_spec_nbDevIsOnline" formatted="false">%m.activity অনলাইনত আছে নেকি</string>
+    <string name="bl_spec_nbDevIsWifi" formatted="false">%m.activity ৱাইফাইত আছে নেকি</string>
+    <string name="bl_spec_nbDevBattery" formatted="false">%m.activity ৰ বেটাৰী শতাংশ</string>
+    <string name="bl_spec_nbDevUptime" formatted="false">ডিভাইচ চলি থকা সময় ms ত</string>
+    <string name="bl_spec_nbDevRandomString" formatted="false">যাদৃচ্ছিক অনন্য id</string>
+    <string name="bl_spec_nbDevKeyboardHide" formatted="false">%m.activity ত %m.activity ৰ বাবে কীব’ৰ্ড লুকুৱাওক</string>
+    <string name="bl_spec_nbDevRunOnUi" formatted="false">%s ৰ ui ত %m.activity চলাওক</string>
+    <string name="bl_spec_nbDevDelay" formatted="false">%d ms পিছত %s চলাওক</string>
+    <string name="bl_spec_nbCvToInt" formatted="false">%s সম্পূৰ্ণ সংখ্যা হিচাপে</string>
+    <string name="bl_spec_nbCvToDouble" formatted="false">%s দশমিক সংখ্যা হিচাপে</string>
+    <string name="bl_spec_nbCvToString" formatted="false">%s টেক্সট হিচাপে</string>
+    <string name="bl_spec_nbCvToBool" formatted="false">%s সঁচা/মিছা হিচাপে</string>
+    <string name="bl_spec_nbCvToHex" formatted="false">%d হেক্সত</string>
+    <string name="bl_spec_nbCvFromHex" formatted="false">হেক্স %s সংখ্যা হিচাপে</string>
+    <string name="bl_spec_nbCvToBinary" formatted="false">%d বাইনেৰীত</string>
+    <string name="bl_spec_nbCvBase64Encode" formatted="false">%s ৰ base64</string>
+    <string name="bl_spec_nbCvBase64Decode" formatted="false">base64 %s ৰ টেক্সট</string>
+    <string name="bl_spec_nbCvUrlEncode" formatted="false">url এনক’ড %s</string>
+    <string name="bl_spec_nbCvUrlDecode" formatted="false">url ডিক’ড %s</string>
+    <string name="bl_spec_nbCvMd5" formatted="false">%s ৰ md5</string>
+    <string name="bl_spec_nbCvSha1" formatted="false">%s ৰ sha1</string>
+    <string name="bl_spec_nbCvSha256" formatted="false">%s ৰ sha256</string>
+    <string name="bl_spec_nbCvFormatNumber" formatted="false">%s ফৰ্মেট %d হিচাপে</string>
+    <string name="bl_spec_nbCvFormatCurrency" formatted="false">%d টকা হিচাপে</string>
+    <string name="bl_spec_nbCvRound2" formatted="false">%d ২ দশমিকৰ সৈতে</string>
+    <string name="bl_spec_nbCvIsNull" formatted="false">%s null নেকি</string>
+    <string name="bl_spec_nbCvDefaultIfNull" formatted="false">%s খালী হ’লে %s</string>
+    <string name="bl_spec_nbCvJsonGet" formatted="false">json %s ৰ %s</string>
+    <string name="bl_spec_nbCvJsonPut" formatted="false">json %s ত %s = %s ছেট কৰক</string>
+    <string name="bl_spec_nbCvJsonArraySize" formatted="false">json %s ত থকা বস্তু</string>
+    <string name="bl_spec_nbCvJsonArrayItem" formatted="false">json %d ৰ বস্তু %s</string>
+    <string name="bl_spec_nbCvRandomColor" formatted="false">যাদৃচ্ছিক ৰং</string>
+    <string name="bl_spec_nbCvColorToHex" formatted="false">ৰং %d হেক্স হিচাপে</string>
+    <string name="bl_spec_nbCvHexToColor" formatted="false">%s ৰ ৰঙৰ সংখ্যা</string>
+    <string name="bl_spec_nbCvAlphaOfColor" formatted="false">ৰং %d ৰ স্বচ্ছতা</string>
+    <string name="bl_spec_nbCvRedOfColor" formatted="false">ৰং %d ৰ ৰঙা অংশ</string>
+    <string name="bl_spec_nbCvGreenOfColor" formatted="false">ৰং %d ৰ সেউজীয়া অংশ</string>
+    <string name="bl_spec_nbCvBlueOfColor" formatted="false">ৰং %d ৰ নীলা অংশ</string>
+    <string name="bl_spec_nbCvRandomPick" formatted="false">randomPick %s a %s b %s c</string>
+    <string name="bl_spec_nbCvCoalesce" formatted="false">firstNonNull %s প্ৰথম %s দ্বিতীয় %s তৃতীয়</string>
+    <string name="bl_spec_nbCvBetween" formatted="false">%d %d আৰু %d ৰ মাজত</string>
+    <string name="bl_spec_nbCvInList" formatted="false">%s %s a %s b %s c ত আছে নেকি</string>
+    <string name="bl_spec_nbCvDefaultNumber" formatted="false">খালী হ’লে %d বা %d</string>
+    <string name="bl_spec_nbCvSafeDivide" formatted="false">%d ক %d ৰে সুৰক্ষিতভাৱে হৰণ কৰক</string>
+    <string name="bl_spec_nbCvCounter" formatted="false">%s ৰ কাউণ্টাৰৰ মান</string>
+    <string name="bl_spec_nbCvIncrementCounter" formatted="false">কাউণ্টাৰ %s বঢ়াওক</string>
+    <string name="bl_spec_nbCvResetCounter" formatted="false">কাউণ্টাৰ %s ৰিছেট কৰক</string>
+    <string name="bl_spec_nbCvRestart" formatted="false">স্ক্ৰীণ %m.activity পুনৰাৰম্ভ কৰক</string>
+    <string name="bl_spec_nbNxMedian" formatted="false">মধ্যমা %d a %d b %d c</string>
+    <string name="bl_spec_nbNxStdDev" formatted="false">বিস্তৃতি %d a %d b %d c</string>
+    <string name="bl_spec_nbNxVariance" formatted="false">প্ৰসৰণ %d a %d b %d c</string>
+    <string name="bl_spec_nbNxSum3" formatted="false">যোগফল %d a %d b %d c</string>
+    <string name="bl_spec_nbNxProduct3" formatted="false">পূৰণফল %d a %d b %d c</string>
+    <string name="bl_spec_nbNxPercentChange" formatted="false">%d ৰ পৰা %d লৈ %d ত শতাংশ পৰিৱৰ্তন</string>
+    <string name="bl_spec_nbNxRatio" formatted="false">%d ÷ %d</string>
+    <string name="bl_spec_nbNxRemainder" formatted="false">%d ক %d ৰে হৰণ কৰি ঘাটি</string>
+    <string name="bl_spec_nbNxIsMultiple" formatted="false">%d, %d ৰ গুণিতক নেকি</string>
+    <string name="bl_spec_nbNxNextMultiple" formatted="false">%d ৰ পিছত %d ৰ পৰৱৰ্তী গুণিতক পদক্ষেপ %d</string>
+    <string name="bl_spec_nbNxRoundUpTo" formatted="false">%d ক %d পদক্ষেপত ওপৰলৈ ৰাউণ্ড কৰক %d</string>
+    <string name="bl_spec_nbNxClampPercent" formatted="false">%d ক ০ ৰ পৰা ১০০ ৰ ভিতৰত ৰাখক</string>
+    <string name="bl_spec_nbNxFormatBytes" formatted="false">%d KB MB GB হিচাপে</string>
+    <string name="bl_spec_nbNxFormatTimeAgo" formatted="false">%d কিমান আগৰ বুলি</string>
+    <string name="bl_spec_nbNxFormatDuration" formatted="false">%d mm:ss হিচাপে</string>
+    <string name="bl_spec_nbNxPow10" formatted="false">১০ ৰ ঘাত %d</string>
+    <string name="bl_spec_nbNxDigitAt" formatted="false">%d ৰ অংক %d</string>
+    <string name="bl_spec_nbNxSumToN" formatted="false">১ ৰ পৰা %d লৈ যোগফল</string>
+    <string name="bl_spec_nbNxIsPrime" formatted="false">%d মৌলিক সংখ্যা নেকি</string>
+    <string name="bl_spec_nbNxNextPrime" formatted="false">%d ৰ পিছৰ পৰৱৰ্তী মৌলিক সংখ্যা</string>
+    <string name="bl_spec_nbNxFibonacci" formatted="false">ফিবোনাচি সংখ্যা %d</string>
+    <string name="bl_spec_nbNxGcd3" formatted="false">গ.সা.উ gcd %d a %d b %d c</string>
+    <string name="bl_spec_nbNxDegreesToCompass" formatted="false">%d ডিগ্ৰীৰ কম্পাছ দিশ</string>
+    <string name="bl_spec_nbNxMapRange" formatted="false">%d ক %d-%d ৰ পৰা %d-%d লৈ মেপ কৰক</string>
+    <string name="bl_spec_nbNxIsBetween" formatted="false">%d, %d আৰু %d ৰ মাজত কঠোৰভাৱে আছে নেকি</string>
+    <string name="bl_spec_nbNxMinOf3" formatted="false">সৰু %d a %d b %d c</string>
+    <string name="bl_spec_nbNxMaxOf3" formatted="false">ডাঙৰ %d a %d b %d c</string>
+    <string name="bl_spec_nbNxAbsDiff" formatted="false">%d আৰু %d ৰ পাৰ্থক্য</string>
+    <string name="bl_spec_nbNxSign" formatted="false">%d ৰ চিন</string>
+    <string name="bl_spec_nbNxZeroPad" formatted="false">%d ক %d লৈ শূন্যৰে ভৰোৱা</string>
+    <string name="bl_spec_nbNxToWords" formatted="false">%d শব্দত</string>
+    <string name="bl_spec_nbNxOrdinal" formatted="false">%d ১ম ২য় ৩য় হিচাপে</string>
+    <string name="bl_spec_nbNxStep" formatted="false">%d ৰ পৰা %d পদক্ষেপত %d</string>
+    <string name="bl_spec_nbNxSumEvenTo" formatted="false">%d লৈকে যুগ্ম সংখ্যাৰ যোগফল</string>
+    <string name="bl_spec_nbNxSumOddTo" formatted="false">%d লৈকে অযুগ্ম সংখ্যাৰ যোগফল</string>
+    <string name="bl_spec_nbNxCountDivisors" formatted="false">%d ৰ উৎপাদক</string>
+    <string name="bl_spec_nbNxSumDivisors" formatted="false">%d ৰ উৎপাদকৰ যোগফল</string>
+    <string name="bl_spec_nbNxIsPerfectSquare" formatted="false">%d পূৰ্ণবৰ্গ নেকি</string>
+    <string name="bl_spec_nbNxSqrtInt" formatted="false">%d ৰ পূৰ্ণসংখ্যা বৰ্গমূল</string>
+    <string name="bl_spec_nbTxRegexMatch" formatted="false">%s আৰ্হি %s ৰ সৈতে মিলে নেকি</string>
+    <string name="bl_spec_nbTxRegexExtract" formatted="false">%s ত %s ৰ প্ৰথম মিল</string>
+    <string name="bl_spec_nbTxRegexAll" formatted="false">%s ত %s ৰ সকলো মিল</string>
+    <string name="bl_spec_nbTxRemoveRegex" formatted="false">%s ৰ পৰা আৰ্হি %s আঁতৰাওক</string>
+    <string name="bl_spec_nbTxEscapeRegex" formatted="false">%s ৰ বিশেষ আখৰ escape কৰক</string>
+    <string name="bl_spec_nbTxSnakeCase" formatted="false">%s snake_case ত</string>
+    <string name="bl_spec_nbTxCamelCase" formatted="false">%s camelCase ত</string>
+    <string name="bl_spec_nbTxKebabCase" formatted="false">%s kebab-case ত</string>
+    <string name="bl_spec_nbTxTitleCase" formatted="false">%s Title Case ত</string>
+    <string name="bl_spec_nbTxCountWords" formatted="false">%s ৰ শব্দৰ সংখ্যা</string>
+    <string name="bl_spec_nbTxCountChar" formatted="false">%s ত %s কিমান</string>
+    <string name="bl_spec_nbTxCountLines" formatted="false">%s ৰ শাৰীৰ সংখ্যা</string>
+    <string name="bl_spec_nbTxFirstLine" formatted="false">%s ৰ প্ৰথম শাৰী</string>
+    <string name="bl_spec_nbTxLastLine" formatted="false">%s ৰ শেষ শাৰী</string>
+    <string name="bl_spec_nbTxTruncate" formatted="false">%d ৰ প্ৰথম %s আখৰ</string>
+    <string name="bl_spec_nbTxEllipsis" formatted="false">%s %d লৈ চুটি কৰা</string>
+    <string name="bl_spec_nbTxMaskEmail" formatted="false">ইমেইল %s ৰ অংশ লুকুৱাওক</string>
+    <string name="bl_spec_nbTxMaskPhone" formatted="false">নম্বৰ %s ৰ মাজৰ অংশ লুকুৱাওক</string>
+    <string name="bl_spec_nbTxInitials" formatted="false">%s ৰ আদ্যক্ষৰ</string>
+    <string name="bl_spec_nbTxWrapText" formatted="false">%s %d ত মেৰুৱা</string>
+    <string name="bl_spec_nbTxRemoveDiacritics" formatted="false">%s উচ্চাৰণ চিহ্ন নোহোৱাকৈ</string>
+    <string name="bl_spec_nbTxAsciiOnly" formatted="false">%s ৰ কেৱল ইংৰাজী আখৰ</string>
+    <string name="bl_spec_nbTxNormalizeSpace" formatted="false">%s ত এক ফাঁক</string>
+    <string name="bl_spec_nbTxCompareNatural" formatted="false">%s ক %s ৰ সৈতে স্বাভাৱিকভাৱে তুলনা কৰক</string>
+    <string name="bl_spec_nbTxSimilarity" formatted="false">%s আৰু %s কিমান সদৃশ</string>
+    <string name="bl_spec_nbTxLevenshtein" formatted="false">%s আৰু %s ৰ সম্পাদনা দূৰত্ব</string>
+    <string name="bl_spec_nbTxCommonPrefix" formatted="false">%s আৰু %s ৰ সাধাৰণ আৰম্ভণি</string>
+    <string name="bl_spec_nbTxContainsAny" formatted="false">%s ত %s বা %s আছে নেকি</string>
+    <string name="bl_spec_nbTxStartsAny" formatted="false">%s, %s বা %s ৰে আৰম্ভ হয় নেকি</string>
+    <string name="bl_spec_nbTxReverseWords" formatted="false">%s শব্দবোৰ ওলোটাই</string>
+    <string name="bl_spec_nbTxShuffleChars" formatted="false">%s আখৰবোৰ মিহলাই</string>
+    <string name="bl_spec_nbTxSoundex" formatted="false">%s ৰ ধ্বনি ক’ড</string>
+    <string name="bl_spec_nbTxToRoman" formatted="false">%d ৰোমান সংখ্যাত</string>
+    <string name="bl_spec_nbTxFromRoman" formatted="false">ৰোমান %s সংখ্যা হিচাপে</string>
+    <string name="bl_spec_nbTxBinaryToText" formatted="false">%s বাইনেৰীৰ পৰা</string>
+    <string name="bl_spec_nbTxTextToBinary" formatted="false">%s বাইনেৰী হিচাপে</string>
+    <string name="bl_spec_nbTxRot13" formatted="false">%s ১৩ ৰে ঘূৰোৱা</string>
+    <string name="bl_spec_nbTxCharAt" formatted="false">%d ৰ আখৰ %s</string>
+    <string name="bl_spec_nbTxCharCode" formatted="false">%d ৰ আখৰ %s ৰ ক’ড</string>
+    <string name="bl_spec_nbTxFromCharCode" formatted="false">ক’ড %d ৰ আখৰ</string>
+    <string name="bl_spec_nbTxJoinLines" formatted="false">%s ৰ পৰা সংযুক্ত শাৰীবোৰ</string>
+    <string name="bl_spec_nbTxStripHtml" formatted="false">%s html টেগ নোহোৱাকৈ</string>
+    <string name="bl_spec_nbTxToHtml" formatted="false">%s html হিচাপে</string>
+    <string name="bl_spec_nbTxIsPalindrome" formatted="false">%s পেলিণ্ড্ৰম নেকি</string>
+    <string name="bl_spec_nbTxAnagram" formatted="false">%s আৰু %s এনাগ্ৰাম নেকি</string>
+    <string name="bl_spec_nbLxAddIfMissing" formatted="false">%m.list ক %s ত নথকা হ’লেহে যোগ কৰক</string>
+    <string name="bl_spec_nbLxRemoveAll" formatted="false">%m.list ৰ পৰা %m.list সকলো আঁতৰাওক</string>
+    <string name="bl_spec_nbLxRetainAll" formatted="false">%m.list আৰু %m.list ৰ সাধাৰণবোৰহে ৰাখক</string>
+    <string name="bl_spec_nbLxSwap" formatted="false">%m.list বস্তু %d আৰু %d সলনি কৰক</string>
+    <string name="bl_spec_nbLxRotate" formatted="false">%m.list ক %d ৰে ঘূৰাওক</string>
+    <string name="bl_spec_nbLxFill" formatted="false">%m.list ক %s ৰে ভৰাওক</string>
+    <string name="bl_spec_nbLxIndexOfLast" formatted="false">%s ত %m.list ৰ শেষ স্থান</string>
+    <string name="bl_spec_nbLxAnyMatch" formatted="false">%m.list ৰ যিকোনো বস্তুত %s আছে নেকি</string>
+    <string name="bl_spec_nbLxAllMatch" formatted="false">%m.list ৰ সকলো বস্তুত %s আছে নেকি</string>
+    <string name="bl_spec_nbLxFilter" formatted="false">%s থকা %m.list ৰ বস্তুবোৰ</string>
+    <string name="bl_spec_nbLxMapJoin" formatted="false">%m.varMap ৰ বস্তুবোৰ %s ৰে সংযুক্ত</string>
+    <string name="bl_spec_nbLxToList" formatted="false">%s ৰ তালিকা</string>
+    <string name="bl_spec_nbLxSplitToList" formatted="false">%s ৰ তালিকা %s ৰে বিভক্ত</string>
+    <string name="bl_spec_nbLxCountIf" formatted="false">%s থকা %m.list ৰ বস্তু কিমান</string>
+    <string name="bl_spec_nbLxGroupBy" formatted="false">%m.list ক প্ৰথম %d আখৰ অনুসৰি গোট কৰক</string>
+    <string name="bl_spec_nbLxSlice" formatted="false">%m.list ৰ %d ৰ পৰা %d লৈকে বস্তু</string>
+    <string name="bl_spec_nbLxChunk" formatted="false">%m.list %d ৰ গোটত</string>
+    <string name="bl_spec_nbLxRemoveDuplicates" formatted="false">%m.list নকল নোহোৱাকৈ</string>
+    <string name="bl_spec_nbLxSortDesc" formatted="false">%m.list অৱৰোহী ক্ৰমত সজাওক</string>
+    <string name="bl_spec_nbLxSortByLength" formatted="false">%m.list দৈৰ্ঘ্য অনুসৰি সজাওক</string>
+    <string name="bl_spec_nbLxFirstN" formatted="false">%d ত %m.list ৰ প্ৰথম বস্তু</string>
+    <string name="bl_spec_nbLxLastN" formatted="false">%d ত %m.list ৰ শেষ বস্তু</string>
+    <string name="bl_spec_nbLxTotal" formatted="false">%m.list ৰ মুঠ</string>
+    <string name="bl_spec_nbLxMostFrequent" formatted="false">%m.list ত আটাইতকৈ বেছিবাৰ থকা বস্তু</string>
+    <string name="bl_spec_nbLxLeastFrequent" formatted="false">%m.list ত আটাইতকৈ কমবাৰ থকা বস্তু</string>
+    <string name="bl_spec_nbLxMapToKeys" formatted="false">map %m.varMap ৰ keys</string>
+    <string name="bl_spec_nbLxMapToValues" formatted="false">map %m.varMap ৰ মানবোৰ</string>
+    <string name="bl_spec_nbLxMapSizeOf" formatted="false">map %m.varMap ৰ আকাৰ</string>
+    <string name="bl_spec_nbLxStateGet" formatted="false">%s ৰ অৱস্থা %s</string>
+    <string name="bl_spec_nbLxStateSet" formatted="false">%s ৰ অৱস্থা %s ক %s হিচাপে ছেট কৰক</string>
+    <string name="bl_spec_nbLxFlagOn" formatted="false">%s ৰ ফ্লেগ %s অন আছে</string>
+    <string name="bl_spec_nbLxFlagSet" formatted="false">%s ৰ ফ্লেগ %s ক %s হিচাপে ছেট কৰক</string>
+    <string name="bl_spec_nbLxTimestamp" formatted="false">বৰ্তমানৰ টাইমষ্টেম্প</string>
+    <string name="bl_spec_nbLxElapsedSince" formatted="false">%d ৰ পৰা পাৰ হোৱা সময়</string>
+    <string name="bl_spec_nbLxStartTimer" formatted="false">টাইমাৰ আৰম্ভ কৰক %s</string>
+    <string name="bl_spec_nbLxStopTimer" formatted="false">টাইমাৰ %s বন্ধ কৰি ms লওক</string>
+    <string name="bl_spec_nbLxUniqueId" formatted="false">নতুন অনন্য id</string>
+    <string name="bl_spec_nbLxShortId" formatted="false">চুটি অনন্য id</string>
+    <string name="bl_spec_nbLxRetry" formatted="false">%s ক %d বাৰলৈকে পুনৰ চেষ্টা কৰক</string>
+    <string name="bl_spec_nbLxDebounce" formatted="false">%s ক %d ms ত এবাৰহে অনুমতি দিয়ক</string>
+    <string name="bl_spec_nbLxThrottleReset" formatted="false">throttle %s ৰিছেট কৰক</string>
+    <string name="bl_spec_nbLxCachePut" formatted="false">%s ক মেম’ৰীত %s হিচাপে কেচ কৰক</string>
+    <string name="bl_spec_nbLxCacheGet" formatted="false">কেচ কৰা মান %s</string>
+    <string name="bl_spec_nbLxCacheClear" formatted="false">মেম’ৰী কেচ পৰিষ্কাৰ কৰক</string>
+    <string name="bl_spec_nbLxRunOnce" formatted="false">%s এবাৰহে চলাওক</string>
+    <string name="bl_spec_nbLxSleep" formatted="false">%d মিলিছেকেণ্ড অপেক্ষা কৰক</string>
+    <string name="bl_spec_nbLxThread" formatted="false">%s পটভূমিত চলাওক</string>
+    <string name="bl_spec_nbLxAsyncResult" formatted="false">পটভূমিৰ %s ৰ ফল</string>
+    <string name="bl_spec_nbLxLogWarn" formatted="false">সতৰ্কবাণী লগ %s</string>
+    <string name="bl_spec_nbLxLogError" formatted="false">ত্ৰুটি লগ %s</string>
+    <string name="bl_spec_nbLxTry" formatted="false">%s কাম কৰিলে নেকি</string>
+    <string name="bl_spec_nbLxSafeValue" formatted="false">%s ক্ৰেশ নোহোৱাকৈ</string>
+    <string name="bl_spec_nbLxConfirm" formatted="false">%s ত নিশ্চিতকৰণ ডায়ল’গ</string>
+    <string name="bl_spec_nbLxInput" formatted="false">%m.activity ক %s ত সোধক</string>
+    <string name="bl_spec_nbLxNotify" formatted="false">%m.activity activity জনাওক %s শিৰোনাম %s টেক্সট</string>
+    <string name="bl_spec_nbLxPermission" formatted="false">%m.activity ৰ অনুমতি %s আছে নেকি</string>
+    <string name="bl_spec_nbLxAskPermission" formatted="false">%m.activity ৰ পৰা অনুমতি %s অনুৰোধ কৰক code %d</string>
+    <string name="bl_spec_nbLxService" formatted="false">%m.activity ৰ সেৱা %s</string>
+    <string name="bl_spec_nbLxReceiver" formatted="false">%m.activity ক %s ত %s ৰ বাবে শুনক</string>
+    <string name="bl_spec_nbLxSms" formatted="false">%s লৈ sms পঠাওক %s</string>
+    <string name="bl_spec_nbLxCall" formatted="false">%s ৰ পৰা %m.activity কল কৰক</string>
+    <string name="bl_spec_nbLxEmail" formatted="false">%s ৰ পৰা %m.activity ইমেইল কৰক</string>
+    <string name="bl_spec_nbLxMapOpen" formatted="false">%s ৰ পৰা %m.activity মেপত দেখুৱাওক</string>
+    <string name="bl_spec_nbLxAppInfo" formatted="false">%m.activity ৰ পৰা এপ ছেটিং খোলক</string>
+    <string name="bl_spec_nbLxWifiSettings" formatted="false">%m.activity ৰ পৰা ৱাইফাই ছেটিং খোলক</string>
+    <string name="bl_spec_nbLxBluetoothSettings" formatted="false">%m.activity ৰ পৰা ব্লুটুথ ছেটিং খোলক</string>
+    <string name="bl_spec_nbLxDatePicker" formatted="false">%m.activity ত তাৰিখ বাছনিকৰ্তা</string>
+    <string name="bl_spec_nbLxTimePicker" formatted="false">%m.activity ত সময় বাছনিকৰ্তা</string>
+    <string name="bl_spec_nbLxVibratePattern" formatted="false">%m.activity ত কম্পনৰ আৰ্হি</string>
+    <string name="bl_spec_nbLxBeep" formatted="false">%d ms বীপ শব্দ</string>
+    <string name="bl_spec_nbLxFlashLight" formatted="false">ফ্লেচলাইট %m.activity %b</string>
+    <string name="bl_spec_nbLxVolume" formatted="false">%m.activity ৰ ভলিউমৰ স্তৰ</string>
+    <string name="bl_spec_nbLxSetVolume" formatted="false">ভলিউম ছেট কৰক %m.activity %d</string>
+    <string name="bl_spec_nbLxBrightness" formatted="false">%m.activity ৰ উজ্জ্বলতা</string>
+    <string name="bl_spec_nbLxSetBrightness" formatted="false">উজ্জ্বলতা ছেট কৰক %m.activity %d</string>
+    <string name="bl_spec_nbLxScreenOn" formatted="false">%m.activity ত স্ক্ৰীণ অন ৰাখক</string>
+    <string name="bl_spec_nbLxFullScreen" formatted="false">%m.activity ত পূৰ্ণ স্ক্ৰীণ</string>
+    <string name="bl_spec_nbLxExit" formatted="false">%m.activity ৰ পৰা এপ বন্ধ কৰক</string>
+    <string name="bl_spec_nbExDateFormatList" formatted="false">সকলো তাৰিখৰ ফৰ্মেট</string>
+    <string name="bl_spec_nbExDayName" formatted="false">%d ৰ দিনৰ নাম</string>
+    <string name="bl_spec_nbExMonthName" formatted="false">%d ৰ মাহৰ নাম</string>
+    <string name="bl_spec_nbExIsWeekend" formatted="false">%d সপ্তাহান্ত নেকি</string>
+    <string name="bl_spec_nbExStartOfDay" formatted="false">দিন %d ৰ আৰম্ভণি</string>
+    <string name="bl_spec_nbExEndOfDay" formatted="false">দিন %d ৰ সমাপ্তি</string>
+    <string name="bl_spec_nbExAgeFromDob" formatted="false">জন্ম তাৰিখ %d ৰ পৰা বয়স</string>
+    <string name="bl_spec_nbExParseDate" formatted="false">%s ৰ সময় ফৰ্মেট %s ত</string>
+    <string name="bl_spec_nbExSameDay" formatted="false">%d আৰু %d একে দিন নেকি</string>
+    <string name="bl_spec_nbExNextWeekday" formatted="false">%d ৰ পিছৰ পৰৱৰ্তী কামৰ দিন</string>
+    <string name="bl_spec_nbExMonthDays" formatted="false">বছৰ %d ৰ মাহ %d ৰ দিন</string>
+    <string name="bl_spec_nbExIsLeapYear" formatted="false">%d অধিবৰ্ষ নেকি</string>
+    <string name="bl_spec_nbExWeekOfYear" formatted="false">%d ৰ সপ্তাহৰ সংখ্যা</string>
+    <string name="bl_spec_nbExQuarter" formatted="false">%d ৰ ত্ৰৈমাসিক</string>
+    <string name="bl_spec_nbExToIso" formatted="false">%d iso ফৰ্মেটত</string>
+    <string name="bl_spec_nbExTimeAgoShort" formatted="false">%d 5m 3h 2d হিচাপে</string>
+    <string name="bl_spec_nbExFileReadLines" formatted="false">ফাইল %s ৰ শাৰীবোৰ</string>
+    <string name="bl_spec_nbExFileAppend" formatted="false">%s ক ফাইল %s ৰ শেষত যোগ কৰক</string>
+    <string name="bl_spec_nbExFileWriteLines" formatted="false">শাৰী %s %s ত লিখক</string>
+    <string name="bl_spec_nbExFileSearch" formatted="false">ফাইল %s ত %s থকা শাৰীবোৰ</string>
+    <string name="bl_spec_nbExFileReplace" formatted="false">ফাইল %s ত %s ৰ ঠাইত %s ৰাখক</string>
+    <string name="bl_spec_nbExFileCount" formatted="false">ফোল্ডাৰ %s ত থকা ফাইলৰ সংখ্যা</string>
+    <string name="bl_spec_nbExFileNewest" formatted="false">%s ত নতুন ফাইল</string>
+    <string name="bl_spec_nbExFileIsText" formatted="false">%s টেক্সট ফাইল নেকি</string>
+    <string name="bl_spec_nbExFileZip" formatted="false">ফোল্ডাৰ %s ক %s ত zip কৰক</string>
+    <string name="bl_spec_nbExFileUnzip" formatted="false">%s ক %s ত unzip কৰক</string>
+    <string name="bl_spec_nbExAssetRead" formatted="false">asset %s ৰ %s</string>
+    <string name="bl_spec_nbExUiSetTextColorRes" formatted="false">টেক্সটৰ ৰং resource %m.view ৰ %m.color</string>
+    <string name="bl_spec_nbExUiBgResource" formatted="false">পটভূমি resource %m.view ৰ %m.resource</string>
+    <string name="bl_spec_nbExUiRoundedBg" formatted="false">গোলাকাৰ পটভূমি %m.view ৰ %d</string>
+    <string name="bl_spec_nbExUiBorder" formatted="false">সীমা %m.view ৰ %d</string>
+    <string name="bl_spec_nbExUiGradient" formatted="false">গ্ৰেডিয়েণ্ট %m.view ৰ %d</string>
+    <string name="bl_spec_nbExUiShadow" formatted="false">ছাঁ %m.view ৰ %d</string>
+    <string name="bl_spec_nbExUiMinWidth" formatted="false">নিম্নতম প্ৰস্থ %m.view ৰ %d</string>
+    <string name="bl_spec_nbExUiLayoutParams" formatted="false">আকাৰ %m.view ৰ %d</string>
+    <string name="bl_spec_nbExUiMargin" formatted="false">%m.view ৰ মাৰ্জিন</string>
+    <string name="bl_spec_nbExUiCenterInParent" formatted="false">%m.view ক parent ত কেন্দ্ৰত ৰাখক</string>
+    <string name="bl_spec_nbExUiAddView" formatted="false">%m.view ক %m.view ৰ ভিতৰত যোগ কৰক</string>
+    <string name="bl_spec_nbExUiAddViewAt" formatted="false">%m.view ক %m.view ৰ ভিতৰত %d ত যোগ কৰক</string>
+    <string name="bl_spec_nbExUiRemoveAll" formatted="false">%m.view ৰ সকলো child আঁতৰাওক</string>
+    <string name="bl_spec_nbExUiChildCount" formatted="false">%m.view ৰ child সংখ্যা</string>
+    <string name="bl_spec_nbExUiChildAt" formatted="false">child %m.view ৰ %d</string>
+    <string name="bl_spec_nbExUiFindById" formatted="false">view %m.view %s ৰ ভিতৰত</string>
+    <string name="bl_spec_nbExUiMarquee" formatted="false">%m.view ত স্ক্ৰ’ল হোৱা টেক্সট</string>
+    <string name="bl_spec_nbExUiMaxLines" formatted="false">সৰ্বাধিক শাৰী %m.textview ৰ %d</string>
+    <string name="bl_spec_nbExUiInputType" formatted="false">ইনপুটৰ প্ৰকাৰ %m.edittext ৰ %d</string>
+    <string name="bl_spec_nbExUiClearText" formatted="false">%m.edittext ৰ টেক্সট পৰিষ্কাৰ কৰক</string>
+    <string name="bl_spec_nbExUiSelectAllText" formatted="false">%m.edittext ৰ সকলো টেক্সট বাছনি কৰক</string>
+    <string name="bl_spec_nbExUiScrollBottom" formatted="false">%m.view তললৈ স্ক্ৰ’ল কৰক</string>
+    <string name="bl_spec_nbExUiScrollTop" formatted="false">%m.view ওপৰলৈ স্ক্ৰ’ল কৰক</string>
+    <string name="bl_spec_nbExUiListScrollTo" formatted="false">তালিকা %m.recyclerview ক %d লৈ স্ক্ৰ’ল কৰক</string>
+    <string name="bl_spec_nbExUiPagerNext" formatted="false">%m.viewpager2 ৰ পৰৱৰ্তী পৃষ্ঠা</string>
+    <string name="bl_spec_nbExUiPagerPrev" formatted="false">%m.viewpager2 ৰ পূৰ্বৰ পৃষ্ঠা</string>
+    <string name="bl_spec_nbExUiTabSelect" formatted="false">tab %m.tablayout ৰ %d</string>
+    <string name="bl_spec_nbExUiCheckboxSet" formatted="false">%m.checkbox ক %b হিচাপে বাছনি কৰক</string>
+    <string name="bl_spec_nbExUiCheckboxGet" formatted="false">%m.checkbox বাছনি কৰা হৈছে নেকি</string>
+    <string name="bl_spec_nbExUiProgressMax" formatted="false">সৰ্বাধিক অগ্ৰগতি %m.progressbar ৰ %d</string>
+    <string name="bl_spec_nbExUiImageRes" formatted="false">প্ৰতিচ্ছবি resource %m.imageview ক %m.resource ত</string>
+    <string name="bl_spec_nbExUiImageUrl" formatted="false">প্ৰতিচ্ছবি লোড কৰক %m.imageview ক %s ত</string>
+    <string name="bl_spec_nbExUiCircleImage" formatted="false">গোলাকাৰ প্ৰতিচ্ছবি %m.imageview ক %s ত</string>
+    <string name="bl_spec_nbExUiAnimate" formatted="false">%m.view ক %d লৈ %d ms ত ম্লান কৰক</string>
+    <string name="bl_spec_nbExUiShake" formatted="false">%m.view কঁপাওক</string>
+    <string name="bl_spec_nbExUiFlash" formatted="false">%m.view জিলিকাওক</string>
+    <string name="bl_spec_nbExUiSlideIn" formatted="false">%m.view ক %d ৰ পৰা ভিতৰলৈ স্লাইড কৰক</string>
+    <string name="bl_spec_nbExUiSlideOut" formatted="false">%m.view ক %d লৈ বাহিৰলৈ স্লাইড কৰক</string>
+    <string name="bl_spec_nbExUiRipple" formatted="false">%m.view ত টাচ ৰিপল</string>
+    <string name="bl_spec_nbNumIsDivisible" formatted="false">%d ক %d ৰে হৰণ কৰিব পাৰি নেকি</string>
+    <string name="bl_spec_nbTxtTrimAll" formatted="false">%s কোনো ফাঁক নোহোৱাকৈ</string>
+    <string name="bl_spec_nbListSizeOf" formatted="false">%m.list ত কিমানটা বস্তু</string>
+    <string name="bl_spec_nbMapKeyAt" formatted="false">key %m.varMap map %d ৰ</string>
+    <string name="bl_spec_nbTpdSetTitle" formatted="false">%m.timepickerdialog setTitle %s</string>
+    <string name="bl_spec_nbTpdSetCancelable" formatted="false">%m.timepickerdialog setCancelable %b</string>
+    <string name="bl_spec_nbTpdIsShowing" formatted="false">%m.timepickerdialog isShowing</string>
+    <string name="bl_spec_nbTpdDismiss" formatted="false">%m.timepickerdialog dismiss</string>
+    <string name="bl_spec_nbDpdSetTitle" formatted="false">%m.datepickerdialog setTitle %s</string>
+    <string name="bl_spec_nbDpdSetCancelable" formatted="false">%m.datepickerdialog setCancelable %b</string>
+    <string name="bl_spec_nbDpdIsShowing" formatted="false">%m.datepickerdialog isShowing</string>
+    <string name="bl_spec_nbDpdDismiss" formatted="false">%m.datepickerdialog dismiss</string>
+    <string name="bl_spec_nbPdgSetIndeterminate" formatted="false">%m.progressdialog setIndeterminate %b</string>
+    <string name="bl_spec_nbPdgIsShowing" formatted="false">%m.progressdialog isShowing</string>
+    <string name="bl_spec_nbNtSetTitle" formatted="false">%m.notification setTitle %s</string>
+    <string name="bl_spec_nbNtSetText" formatted="false">%m.notification setText %s</string>
+    <string name="bl_spec_nbNtSetSmallIcon" formatted="false">%m.notification setSmallIcon %m.resource</string>
+    <string name="bl_spec_nbNtShow" formatted="false">%m.notification show</string>
+    <string name="bl_spec_nbNtCancel" formatted="false">%m.notification cancel</string>
+    <string name="bl_spec_nbNtCancelAll" formatted="false">%m.notification cancelAll</string>
+    <string name="bl_spec_nbFaSetTabCount" formatted="false">%m.fragmentadapter setTabCount %d</string>
+    <string name="bl_spec_nbFaNotifyChanged" formatted="false">%m.fragmentadapter notifyDataSetChanged</string>
+    <string name="bl_spec_nbFaSetOnViewPager" formatted="false">%m.viewpager2 setAdapter %m.fragmentadapter</string>
+    <string name="bl_spec_nbFcmSubscribe" formatted="false">%m.firebasecloudmessage subscribeToTopic %s</string>
+    <string name="bl_spec_nbFcmUnsubscribe" formatted="false">%m.firebasecloudmessage unsubscribeFromTopic %s</string>
+    <string name="bl_spec_nbGlSignIn" formatted="false">%m.firebasegooglelogin %m.activity ত signIn</string>
+    <string name="bl_spec_nbGlSignOut" formatted="false">%m.firebasegooglelogin signOut</string>
+    <string name="bl_spec_nbPhaSendCode" formatted="false">%m.activity ত %s লৈ সত্যাপন ক’ড পঠাওক</string>
+    <string name="bl_spec_nbPhaSignIn" formatted="false">%m.firebaseauth signIn with verificationId %s and code %s</string>
+    <string name="bl_spec_nbAtCancel" formatted="false">%m.asynctask cancel</string>
+    <string name="bl_spec_nbAtIsCancelled" formatted="false">%m.asynctask isCancelled</string>
+    <string name="bl_spec_nbTsSetLanguage" formatted="false">%m.texttospeech setLanguage %m.locale</string>
+    <string name="bl_spec_nbTsLanguageAvailable" formatted="false">%m.texttospeech ৰ বাবে %m.locale উপলব্ধ নেকি</string>
+    <string name="bl_spec_nbStSetLanguage" formatted="false">%m.speechtotext setLanguage %m.locale</string>
+    <string name="bl_spec_nbFaEmailVerified" formatted="false">%m.firebaseauth ত ইমেইল সত্যাপন কৰা হৈছে নেকি</string>
+    <string name="bl_spec_nbFaDisplayName" formatted="false">%m.firebaseauth প্ৰদৰ্শনী নাম ছেট কৰক %s</string>
+    <string name="bl_spec_nbFaUpdateEmail" formatted="false">%m.firebaseauth updateEmail %s</string>
+    <string name="bl_spec_nbFaUpdatePassword" formatted="false">%m.firebaseauth updatePassword %s</string>
+    <string name="bl_spec_nbFaSendVerification" formatted="false">%m.firebaseauth ইমেইল সত্যাপন পঠাওক</string>
+    <string name="bl_spec_nbFaReload" formatted="false">%m.firebaseauth ব্যৱহাৰকাৰী ৰিলোড কৰক</string>
+    <string name="bl_spec_nbFaDeleteUser" formatted="false">%m.firebaseauth বৰ্তমানৰ ব্যৱহাৰকাৰী মচক</string>
+    <string name="bl_spec_nbFaProvider" formatted="false">%m.firebaseauth ৰ প্ৰদানকাৰী</string>
+    <string name="bl_spec_nbFdbChild" formatted="false">%m.firebase %s ক পথ %s child %s ত ছেভ কৰক</string>
+    <string name="bl_spec_nbFdbOffline" formatted="false">%m.firebase অফলাইনলৈ যাওক</string>
+    <string name="bl_spec_nbFdbOnline" formatted="false">%m.firebase অনলাইনলৈ যাওক</string>
+</resources>

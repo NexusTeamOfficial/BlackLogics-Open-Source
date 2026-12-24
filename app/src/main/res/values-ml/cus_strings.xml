@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cus_events_title">കസ്റ്റം ഇവന്റുകൾ</string>
+    <string name="cus_listeners_title">കസ്റ്റം ലിസണറുകൾ</string>
+    <string name="cus_cd_back">പിന്നിലേക്ക്</string>
+    <string name="cus_cd_next">തുറക്കുക</string>
+    <string name="cus_cd_icon">ഇവന്റ് ഐക്കൺ</string>
+    <string name="cus_new">പുതിയത്</string>
+    <string name="cus_saved">സേവ് ചെയ്തത്</string>
+    <string name="cus_save_fail">സേവ് ചെയ്യാൻ കഴിഞ്ഞില്ല</string>
+    <string name="cus_delete_title">എൻട്രി ഒഴിവാക്കണോ?</string>
+    <string name="cus_delete_msg">%1$s ഒഴിവാക്കപ്പെടും.</string>
+    <string name="cus_deleted">ഒഴിവാക്കി</string>
+    <string name="cus_empty">ഇതുവരെ ഒന്നുമില്ല</string>
+    <string name="cus_empty_msg">ഒന്ന് ചേർക്കാൻ + ടാപ്പ് ചെയ്യുക</string>
+    <string name="cus_head_basic">അടിസ്ഥാന കാര്യങ്ങൾ</string>
+    <string name="cus_head_code">കോഡ്</string>
+    <string name="cus_head_meta">വിശദാംശങ്ങൾ</string>
+    <string name="cus_hint_name">പേര്</string>
+    <string name="cus_hint_spec">ഹെഡർ സ്പെക്</string>
+    <string name="cus_hint_var">ടാർഗെറ്റ് വേരിയബിൾ</string>
+    <string name="cus_hint_listener">ലിസണർ</string>
+    <string name="cus_hint_desc">വിവരണം</string>
+    <string name="cus_hint_params">പാരാമീറ്ററുകൾ</string>
+    <string name="cus_hint_code">കോഡ് ടെംപ്ലേറ്റ്</string>
+    <string name="cus_hint_imports">ഇമ്പോർട്ടുകൾ</string>
+    <string name="cus_icon_title">ഐക്കൺ</string>
+    <string name="cus_icon_none">ഐക്കൺ തിരഞ്ഞെടുത്തിട്ടില്ല</string>
+    <string name="cus_enabled">പ്രവർത്തനക്ഷമമാക്കി</string>
+    <string name="cus_error_name">പേര് ആവശ്യമാണ്</string>
+    <string name="cus_error_code">കോഡ് ആവശ്യമാണ്</string>
+    <string name="cus_dup_name">ഈ പേര് ഇതിനകം നിലവിലുണ്ട്</string>
+    <string name="cus_edit_title">എൻട്രി എഡിറ്റ് ചെയ്യുക</string>
+    <string name="cus_note_code">%s ബ്ലോക്ക് ബോഡി ഉപയോഗിച്ച് മാറ്റിസ്ഥാപിക്കുന്നു</string>
+    <string name="cus_discard_title">സേവ് ചെയ്യാത്ത മാറ്റങ്ങൾ</string>
+    <string name="cus_discard_msg">ഈ എൻട്രി ഒഴിവാക്കണോ?</string>
+    <string name="cus_discard">ഒഴിവാക്കുക</string>
+</resources>

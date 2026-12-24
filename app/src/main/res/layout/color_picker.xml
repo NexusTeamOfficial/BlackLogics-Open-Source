@@ -36,20 +36,18 @@
 					android:id="@+id/tv_hash"
 					android:layout_width="wrap_content"
 					android:layout_height="wrap_content"
-					android:text="#"
+					android:text="@string/m3ui_text"
 					android:textSize="12sp"
-					android:textColor="?attr/colorPrimary"
 					android:paddingStart="4dp"
 					android:paddingEnd="4dp"
 					android:textAppearance="?attr/textAppearanceTitleLarge"
 					android:focusable="false" />
-				<EditText
+				<com.google.android.material.textfield.TextInputEditText
 					android:id="@+id/edit"
 					android:layout_width="0dp"
 					android:layout_height="wrap_content"
 					android:textSize="12sp"
-					android:textColor="?attr/colorOnSurface"
-					android:hint="Custom Hex Color"
+					android:hint="@string/m3ui_custom_hex_color"
 					android:layout_weight="1"
 					android:inputType="textNoSuggestions|textCapCharacters"
 					android:paddingStart="4dp"
@@ -66,12 +64,12 @@
 					android:background="@drawable/bg_color_preview"
 					android:layout_marginStart="8dp"
 					android:layout_marginEnd="8dp"
-					android:contentDescription="Colorpreview" />
+					android:contentDescription="@string/m3ui_colorpreview" />
 				<com.google.android.material.button.MaterialButton
 					android:id="@+id/btn_pick"
 					android:layout_width="wrap_content"
 					android:layout_height="wrap_content"
-					android:text="Pick"
+					android:text="@string/m3ui_pick"
 					android:textSize="12sp"
 					android:layout_marginEnd="6dp"
 					style="@style/Widget.Material3.Button.TonalButton"
@@ -81,7 +79,7 @@
 					android:id="@+id/btn_add"
 					android:layout_width="wrap_content"
 					android:layout_height="wrap_content"
-					android:text="Add"
+					android:text="@string/m3ui_add"
 					android:textSize="12sp"
 					style="@style/Widget.Material3.Button"
 					app:cornerRadius="20dp"

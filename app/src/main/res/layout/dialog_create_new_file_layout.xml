@@ -2,6 +2,7 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
+	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="wrap_content"
 	android:orientation="vertical"
@@ -40,9 +41,8 @@
 					android:id="@+id/dialog_create_new_file_layoutTitle"
 					android:layout_width="wrap_content"
 					android:layout_height="wrap_content"
-					android:text="Create a new file"
+					android:text="@string/m3ui_create_a_new_file"
 					android:textSize="12sp"
-					android:textColor="?attr/colorOnSurface"
 					android:textAppearance="?attr/textAppearanceHeadlineSmall"
 					android:focusable="false" />
 			</LinearLayout>
@@ -52,32 +52,29 @@
 				android:layout_height="wrap_content"
 				android:layout_marginTop="16dp"
 				android:orientation="vertical">
-				<RadioButton
+				<com.google.android.material.radiobutton.MaterialRadioButton
 					android:id="@+id/radio_button_folder"
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
-					android:text="Folder"
+					android:text="@string/m3ui_folder"
 					android:textSize="12sp"
-					android:textColor="?attr/colorOnSurface"
 					android:checked="true"
 					android:textAppearance="?attr/textAppearanceBodyLarge"
 					android:focusable="false" />
-				<RadioButton
+				<com.google.android.material.radiobutton.MaterialRadioButton
 					android:id="@+id/dialog_radio_filetype_class"
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
-					android:text="Class"
+					android:text="@string/m3ui_class"
 					android:textSize="12sp"
-					android:textColor="?attr/colorOnSurface"
 					android:textAppearance="?attr/textAppearanceBodyLarge"
 					android:focusable="false" />
-				<RadioButton
+				<com.google.android.material.radiobutton.MaterialRadioButton
 					android:id="@+id/dialog_radio_filetype_activity"
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
-					android:text="Activity"
+					android:text="@string/m3ui_activity"
 					android:textSize="12sp"
-					android:textColor="?attr/colorOnSurface"
 					android:textAppearance="?attr/textAppearanceBodyLarge"
 					android:focusable="false" />
 			</RadioGroup>

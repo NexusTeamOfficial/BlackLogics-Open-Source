@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="xmas_greeting">🎄 Merry Christmas 🎄</string>
+    <string name="xmas_snow_title">Snowfall</string>
+    <string name="xmas_snow_on">On (tap to turn off)</string>
+    <string name="xmas_snow_off">Off (tap to turn on)</string>
+</resources>

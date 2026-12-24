@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cl_cd_back">പിന്നോട്ട്</string>
+    <string name="cl_search_hint">ലോഗ് തിരയുക</string>
+    <string name="cl_cd_prev_match">മുൻ പൊരുത്തം</string>
+    <string name="cl_cd_next_match">അടുത്ത പൊരുത്തം</string>
+    <string name="cl_cd_next_error">അടുത്ത പിശകിലേക്ക് പോകുക</string>
+    <string name="cl_chip_all">എല്ലാം</string>
+    <string name="cl_chip_errors">പിശകുകൾ (%1$d)</string>
+    <string name="cl_chip_warnings">മുന്നറിയിപ്പുകൾ (%1$d)</string>
+    <string name="cl_next_error">അടുത്ത പിശക്</string>
+    <string name="cl_error_position">പിശക് %1$d/%2$d</string>
+    <plurals name="cl_errors">
+        <item quantity="one">%1$d പിശക്</item>
+        <item quantity="other">%1$d പിശകുകൾ</item>
+    </plurals>
+    <plurals name="cl_warnings">
+        <item quantity="one">%1$d മുന്നറിയിപ്പ്</item>
+        <item quantity="other">%1$d മുന്നറിയിപ്പുകൾ</item>
+    </plurals>
+    <plurals name="cl_lines">
+        <item quantity="one">%1$d വരി</item>
+        <item quantity="other">%1$d വരികൾ</item>
+    </plurals>
+    <string name="cl_search">തിരയുക</string>
+    <string name="cl_clear">ലോഗ് മായ്ക്കുക</string>
+    <string name="cl_copy">ലോഗ് പകർത്തുക</string>
+    <string name="cl_copy_errors">പിശകുകൾ മാത്രം പകർത്തുക</string>
+    <string name="cl_share">പങ്കിടുക</string>
+    <string name="cl_save">ഫയലിൽ സേവ് ചെയ്യുക</string>
+    <string name="cl_jump_top">മുകളിലേക്ക് പോകുക</string>
+    <string name="cl_jump_bottom">താഴേക്ക് പോകുക</string>
+    <string name="cl_display">ഡിസ്പ്ലേ ക്രമീകരണങ്ങൾ</string>
+    <string name="cl_display_title">ഡിസ്പ്ലേ</string>
+    <string name="cl_wrap_text">ടെക്സ്റ്റ് റാപ്പ് ചെയ്യുക</string>
+    <string name="cl_monospaced">മോണോസ്പേസ്ഡ് ഫോണ്ട്</string>
+    <string name="cl_text_size">ടെക്സ്റ്റ് വലിപ്പം: %1$d sp</string>
+    <string name="cl_reset">പുനഃസജ്ജമാക്കുക</string>
+    <string name="cl_empty_title">കംപൈൽ ലോഗ് ഇല്ല</string>
+    <string name="cl_empty_msg">ബിൽഡ് പിശകുകളും മുന്നറിയിപ്പുകളും ഇവിടെ കാണിക്കും.</string>
+    <string name="cl_count_none">ഫലങ്ങളില്ല</string>
+    <string name="cl_count_pos">%1$d/%2$d</string>
+    <string name="cl_clear_title">കംപൈൽ ലോഗ് മായ്ക്കണോ?</string>
+    <string name="cl_clear_msg">ഈ പ്രോജക്റ്റിനായി സേവ് ചെയ്ത ലോഗ് ഇല്ലാതാക്കപ്പെടും.</string>
+    <string name="cl_cancel">റദ്ദാക്കുക</string>
+    <string name="cl_clear_confirm">മായ്ക്കുക</string>
+    <string name="cl_copied">പകർത്തി</string>
+    <string name="cl_nothing_to_copy">പകർത്താൻ ഒന്നുമില്ല</string>
+    <string name="cl_no_errors">ഈ ലോഗിൽ പിശകുകളൊന്നും കണ്ടെത്തിയില്ല</string>
+    <string name="cl_saved">സേവ് ചെയ്തു: %1$s</string>
+    <string name="cl_save_failed">സേവ് പരാജയപ്പെട്ടു: %1$s</string>
+    <string name="cl_share_title">ലോഗ് പങ്കിടുക</string>
+</resources>

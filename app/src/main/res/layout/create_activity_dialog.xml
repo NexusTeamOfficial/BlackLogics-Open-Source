@@ -12,7 +12,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:padding="16dp"
-        android:background="@color/backgroundColor"
+        android:background="?attr/colorSurface"
         android:orientation="vertical">
 
         <LinearLayout
@@ -37,7 +37,7 @@
                 android:orientation="vertical"
                 android:layout_marginStart="16dp">
 
-                <CheckBox
+                <com.google.android.material.checkbox.MaterialCheckBox
                     android:id="@+id/checkbox_status_bar"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
@@ -45,7 +45,7 @@
                     android:textSize="12sp"
                     android:checked="true" />
 
-                <CheckBox
+                <com.google.android.material.checkbox.MaterialCheckBox
                     android:id="@+id/checkbox_toolbar"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
@@ -53,14 +53,14 @@
                     android:textSize="12sp"
                     android:checked="true" />
 
-                <CheckBox
+                <com.google.android.material.checkbox.MaterialCheckBox
                     android:id="@+id/checkbox_drawer"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="@string/ui_drawer"
                     android:textSize="12sp" />
 
-                <CheckBox
+                <com.google.android.material.checkbox.MaterialCheckBox
                     android:id="@+id/checkbox_fab"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
@@ -112,7 +112,7 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="@string/ui_activity"
+                android:text="@string/m3ui_activity"
                 android:layout_margin="2dp" />
 
             <com.google.android.material.radiobutton.MaterialRadioButton

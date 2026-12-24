@@ -112,8 +112,14 @@ public class DXCompiler extends Compiler {
             }
 
             File file = lib.getClassJarFile();
-            if (!file.exists()) {
-                mProject.getLogger().w(TAG, "Library file missing, skipping: " + lib.getName());
+            if (file == null || !file.exists()) {
+                if (!lib.getPrebuiltDexFiles().isEmpty()) {
+                    // DX .dex input nahi leta; ye libs APK packaging step me seedha add hoti hain.
+                    mProject.getLogger().w(TAG, "Dex-only library (DX use nahi kar sakta, APK me direct jayegi): "
+                        + lib.getName());
+                } else {
+                    mProject.getLogger().w(TAG, "Library file missing, skipping: " + lib.getName());
+                }
                 continue;
             }
 

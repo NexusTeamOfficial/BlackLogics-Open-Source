@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bs_title">கட்டமைப்பு அமைப்புகள்</string>
+    <string name="bs_section_toolchain">கருவிச் சங்கிலி</string>
+    <string name="bs_section_options">கட்டமைப்பு விருப்பங்கள்</string>
+    <string name="bs_advanced">மேம்பட்டவை</string>
+    <string name="bs_jar">தனிப்பயன் android.jar</string>
+    <string name="bs_classpath">வகுப்புப்பாதை (:) ஆல் பிரிக்கப்பட்டது</string>
+    <string name="bs_dexer">டெக்ஸர்</string>
+    <string name="bs_java">ஜாவா பதிப்பு</string>
+    <string name="bs_warn">பிழைப் பதிவில் எச்சரிக்கைகளை மறை</string>
+    <string name="bs_http">http-legacy-28.dex ஐ சேர்க்க வேண்டாம்</string>
+    <string name="bs_logcat">Logcat Reader-இல் பார்க்கக்கூடிய டீபக் logcat பதிவுகள்</string>
+    <string name="bs_logcat_desc">ஏற்றுமதி செய்யப்பட்ட AABs/APKs-இல் இயக்கப்படவில்லை</string>
+    <string name="bs_incremental">அதிகரிப்பு கட்டமைப்பு</string>
+    <string name="bs_incremental_desc">மாற்றப்பட்ட மூலங்களை மட்டுமே மீண்டும் தொகுக்க</string>
+    <string name="bs_save">சேமி</string>
+    <string name="bs_saved">கட்டமைப்பு அமைப்புகள் சேமிக்கப்பட்டு பயன்படுத்தப்பட்டன</string>
+    <string name="bs_cd_back">பின்செல்</string>
+    <string name="bs_reset">இயல்புநிலைகளுக்கு மீட்டமை</string>
+    <string name="bs_reset_done">இயல்புநிலைகளுக்கு மீட்டமை</string>
+    <string name="bs_undo">செய்தியைப் பின்செல்</string>
+    <string name="bs_copy">கட்டமைப்புப் பாதையை நகலெடு</string>
+    <string name="bs_copied">கட்டமைப்புப் பாதை நகலெடுக்கப்பட்டது</string>
+    <string name="bs_unsaved_title">சேமிக்கப்படாத மாற்றங்கள்</string>
+    <string name="bs_unsaved_msg">உங்கள் மாற்றங்களை நிராகரிக்கிறீர்களா?</string>
+    <string name="bs_discard">நிராகரி</string>
+    <string name="bs_keep">தொடர்ந்து திருத்து</string>
+    <string name="bs_err_jar">இது ஒரு .jar கோப்பாக இருக்க வேண்டும்</string>
+    <string name="bs_err_classpath">வெற்று உள்ளீடு — குறியீடுகளைச் சரிபார்க்கவும்</string>
+    <string name="bs_warn_d8">D8 ஐ இயக்க மறக்க வேண்டாம்</string>
+    <string name="bs_warn_sdk">உங்கள் ஆண்ட்ராய்டு பதிப்பு இந்த டெக்ஸருடன் பொருந்தாது</string>
+    <string name="bs_warn_http">இந்த விருப்பம் பழைய சாதனங்களில் சிக்கல்களை ஏற்படுத்தலாம்</string>
+</resources>

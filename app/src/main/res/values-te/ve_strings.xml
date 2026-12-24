@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ve_edit_properties">ఈ widget యొక్క అన్ని లక్షణాలు</string>
+    <string name="ve_select_widget">సవరించడానికి ఒక widget ను నొక్కండి</string>
+    <string name="ve_save_to_favorite">ఇష్టమైన వాటిలో సేవ్ చేయి</string>
+</resources>

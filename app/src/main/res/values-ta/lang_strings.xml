@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lang_title">செயலி மொழி</string>
+    <string name="lang_cd_back">பின்செல்</string>
+    <string name="lang_cd_selected">தேர்ந்தெடுக்கப்பட்ட</string>
+    <string name="lang_note">புதிய மொழியைப் பயன்படுத்த செயலி மீண்டும் திறக்கப்படும்</string>
+</resources>

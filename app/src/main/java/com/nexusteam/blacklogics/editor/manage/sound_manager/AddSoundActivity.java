@@ -10,6 +10,20 @@ import android.media.MediaMetadataRetriever;
 import android.media.MediaPlayer;
 import android.net.Uri;
 import android.os.Bundle;
+import android.content.res.Configuration;
+import androidx.annotation.NonNull;
+import androidx.core.graphics.Insets;
+import androidx.core.view.OnApplyWindowInsetsListener;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowCompat;
+import androidx.core.view.WindowInsetsCompat;
+import androidx.core.view.WindowInsetsControllerCompat;
+import com.google.android.material.appbar.AppBarLayout;
+import com.google.android.material.appbar.MaterialToolbar;
+import com.google.android.material.color.DynamicColors;
+import com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton;
+import com.google.android.material.snackbar.Snackbar;
+
 import android.provider.MediaStore;
 import androidx.fragment.app.FragmentActivity;
 import android.view.View;
@@ -24,7 +38,7 @@ import android.widget.TextView;
 import com.android.dx.io.Opcodes;
 import com.nexusteam.blacklogics.R;
 import com.nexusteam.internal.beans.ProjectResourceBean;
-import com.nexusteam.internal.lib.base.BaseDialogActivity;
+import com.nexusteam.internal.lib.base.BaseAppCompatActivity;
 import com.nexusteam.internal.lib.ui.EasyDeleteEditText;
 import android.graphics.drawable.Drawable;
 import com.bumptech.glide.Glide;
@@ -37,7 +51,7 @@ import java.util.ArrayList;
 import java.util.Timer;
 import java.util.TimerTask;
 
-public class AddSoundActivity extends BaseDialogActivity implements View.OnClickListener {
+public class AddSoundActivity extends BaseAppCompatActivity implements View.OnClickListener {
 
     private String f1293a;
     private String b;
@@ -68,10 +82,20 @@ public class AddSoundActivity extends BaseDialogActivity implements View.OnClick
     public void onCreate(Bundle bundle)  {
         String strA;
         super.onCreate(bundle);
-        a(kq.a().a(this, R.string.design_manager_sound_title_add_sound));
+        
+        DynamicColors.applyToActivityIfAvailable(this);
+        com.nexusteam.blacklogics.ui.ChristmasTheme.apply(this);
+        WindowCompat.setDecorFitsSystemWindows(getWindow(), false);
+        boolean night = (getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK)
+        == Configuration.UI_MODE_NIGHT_YES;
+        WindowInsetsControllerCompat bars =
+        WindowCompat.getInsetsController(getWindow(), getWindow().getDecorView());
+        bars.setAppearanceLightStatusBars(!night);
+        bars.setAppearanceLightNavigationBars(!night);
+        setBarTitle(kq.a().a(this, R.string.design_manager_sound_title_add_sound));
         setContentView(R.layout.manage_sound_add_m3);
-        b(kq.a().a(this, R.string.common_word_save));
-        c(kq.a().a(this, R.string.common_word_cancel));
+        setupShell();
+        setSaveLabel(kq.a().a(this, R.string.common_word_save));
         Intent intent = getIntent();
         this.w = intent.getStringArrayListExtra("sound_names");
         this.f1293a = intent.getStringExtra("sc_id");
@@ -126,10 +150,8 @@ public class AddSoundActivity extends BaseDialogActivity implements View.OnClick
             }
         });
         this.g.setOnClickListener(this);
-        this.Q.setOnClickListener(this);
-        this.ABC.setOnClickListener(this);
         if (this.c == 270) {
-            a(kq.a().a(this, R.string.design_manager_sound_title_edit_sound));
+            setBarTitle(kq.a().a(this, R.string.design_manager_sound_title_edit_sound));
             ProjectResourceBean projectResourceBean = (ProjectResourceBean) intent.getParcelableExtra("project_resource");
             this.v = new lo(this, this.x.getTextInputLayout(), fc.b, new ArrayList());
             this.i.setText(projectResourceBean.resName);
@@ -185,7 +207,7 @@ public class AddSoundActivity extends BaseDialogActivity implements View.OnClick
             finish();
             return;
         }
-        if (id == R.id.common_dialog_ok_button) {
+        if (id == R.id.fab_save) {
             e();
             return;
         }
@@ -420,5 +442,67 @@ public class AddSoundActivity extends BaseDialogActivity implements View.OnClick
             }
         };
         this.q.schedule(this.r, 100L, 100L);
+    }
+
+    // ------------------------------------------------------------------ Material You chrome
+
+    private void setupShell() {
+        final View root = findViewById(R.id.root);
+        final AppBarLayout appBar = (AppBarLayout) findViewById(R.id.app_bar);
+        final View vscroll = findViewById(R.id.vscroll);
+        final ExtendedFloatingActionButton fab =
+                (ExtendedFloatingActionButton) findViewById(R.id.fab_save);
+
+        MaterialToolbar toolbar = (MaterialToolbar) findViewById(R.id.toolbar);
+        if (toolbar != null) {
+            toolbar.setNavigationOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View view) {
+                    setResult(0);
+                    finish();
+                }
+            });
+        }
+        if (fab != null) fab.setOnClickListener(this);
+
+        if (root == null || appBar == null || vscroll == null) return;
+        ViewCompat.setOnApplyWindowInsetsListener(root, new OnApplyWindowInsetsListener() {
+            @NonNull
+            @Override
+            public WindowInsetsCompat onApplyWindowInsets(@NonNull View v, @NonNull WindowInsetsCompat insets) {
+                Insets sb = insets.getInsets(WindowInsetsCompat.Type.systemBars()
+                | WindowInsetsCompat.Type.displayCutout());
+                appBar.setPadding(sb.left, sb.top, sb.right, 0);
+                vscroll.setPadding(0, 0, 0, sb.bottom);
+                if (fab != null) {
+                    androidx.coordinatorlayout.widget.CoordinatorLayout.LayoutParams lp =
+                    (androidx.coordinatorlayout.widget.CoordinatorLayout.LayoutParams) fab.getLayoutParams();
+                    lp.bottomMargin = dp(16) + sb.bottom;
+                    lp.rightMargin = dp(16) + sb.right;
+                    fab.setLayoutParams(lp);
+                }
+                return insets;
+            }
+        });
+    }
+
+    private void setBarTitle(String title) {
+        MaterialToolbar toolbar = (MaterialToolbar) findViewById(R.id.toolbar);
+        if (toolbar != null) toolbar.setTitle(title);
+    }
+
+    private void setSaveLabel(String label) {
+        ExtendedFloatingActionButton fab =
+                (ExtendedFloatingActionButton) findViewById(R.id.fab_save);
+        if (fab != null) fab.setText(label);
+    }
+
+    private void snack(String message) {
+        View root = findViewById(R.id.root);
+        if (root != null) Snackbar.make(root, message, Snackbar.LENGTH_SHORT).show();
+    }
+
+    private int dp(int value) {
+        return Math.round(value * getResources().getDisplayMetrics().density);
     }
 }

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ii_title">ஐகானை இறக்குமதி செய்</string>
+    <string name="ii_cd_back">பின்செல்</string>
+    <string name="ii_search_hint">ஐகான்களைத் தேடு</string>
+    <string name="ii_style_outlined">வெளிக்கோடு</string>
+    <string name="ii_style_filled">நிரப்பப்பட்ட</string>
+    <string name="ii_style_rounded">வட்டமான</string>
+    <string name="ii_style_sharp">கூர்மையான</string>
+    <string-array name="ii_style_labels">
+        <item>Outlined</item>
+        <item>Filled</item>
+        <item>Rounded</item>
+        <item>Sharp</item>
+    </string-array>
+
+    <string name="ii_count_all">%1$d icons</string>
+    <string name="ii_count_filtered">%2$d-இல் %1$d ஐகான்கள்</string>
+    <string name="ii_empty_pack_title">ஐகான் தொகுப்பு கிடைக்கவில்லை</string>
+    <string name="ii_empty_pack_msg">ஐகான்களை மீண்டும் பிரித்தெடுக்க இந்தத் திரையை மூடி மீண்டும் திறக்கவும்.</string>
+    <string name="ii_empty_search_title">ஐகான்கள் இல்லை</string>
+    <string name="ii_empty_search_msg">\"%1$s\"-க்குப் பொருந்துவது எதுவுமில்லை. சிறிய சொல்லை முயற்சிக்கவும்.</string>
+    <string name="ii_sheet_title">ஐகானை இறக்குமதி செய்</string>
+    <string name="ii_name_hint">ஐகான் பெயர்</string>
+    <string name="ii_name_helper">எழுத்துகள், எண்கள் மற்றும் அடிக்கோடு மட்டும்</string>
+    <string name="ii_color_label">நிறம்</string>
+    <string name="ii_custom_color">தனிப்பயன் நிறம்</string>
+    <string name="ii_license">Material Symbols \u00B7 Apache 2.0</string>
+    <string name="ii_cancel">ரத்து செய்</string>
+    <string name="ii_import">இறக்குமதி</string>
+    <string name="ii_err_empty">ஐகான் பெயரை உள்ளிடவும்</string>
+    <string name="ii_err_digit">பெயர் எண்ணில் தொடங்கக்கூடாது</string>
+    <string name="ii_err_chars">எழுத்துகள், எண்கள், அடிக்கோடு மட்டும்</string>
+    <string name="ii_err_exists">பெயர் ஏற்கனவே உள்ளது</string>
+    <string name="ii_select_first">முதலில் ஒரு ஐகானைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="ii_validator_warning">சரிபார்ப்பு எச்சரிக்கை, எப்படியும் இறக்குமதி செய்கிறது</string>
+    <string name="ii_convert_failed">ஐகானை மாற்றுவது தோல்வியடைந்தது</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ast_cd_back">பின்செல்</string>
+    <string name="ast_cd_next">திற</string>
+    <string name="ast_cd_icon">பிரிவு ஐகான்</string>
+    <string name="ast_events">தனிப்பயன் நிகழ்வுகள்</string>
+    <string name="ast_events_sub">உங்கள் சொந்த நிகழ்வுகளைச் சேர்</string>
+    <string name="ast_listeners">தனிப்பயன் கேட்பிகள்</string>
+    <string name="ast_listeners_sub">உங்கள் சொந்த கேட்பிகளைச் சேர்</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bk_backup">बैकअप</string>
+    <string name="bk_restore">बैकअप वापस ला</string>
+    <string name="bk_restore_action">वापस ला</string>
+    <string name="bk_restore_as_copy">नकल की तरां वापस ला</string>
+    <string name="bk_replace_existing">जो सै उसनै बदल दे</string>
+    <string name="bk_browse">ब्राउज़ कर…</string>
+    <string name="bk_created">बैकअप की तारीख</string>
+    <string name="bk_backing_up">%1$s का बैकअप ले रह्या सै…</string>
+    <string name="bk_restoring">%1$s नै वापस ला रह्या सै…</string>
+    <string name="bk_importing">बैकअप पढ़ रह्या सै…</string>
+    <string name="bk_backup_done_title">बैकअप बणग्या</string>
+    <string name="bk_backup_done_msg">सेव करी जगहा:\n%1$s\n\nसाइज़: %2$s</string>
+    <string name="bk_restored">वापस ल्याया: %1$s</string>
+    <string name="bk_no_backups">\n%1$s म्हं कोये बैकअप कोनी मिल्या\n\n.blb या Sketchware .swb फाइल चुणण खात्तर ब्राउज़ पै टैप कर।</string>
+    <string name="bk_no_picker">इस डिवाइस पै फाइल पिकर कोनी</string>
+    <string name="bk_busy">एक और बैकअप का काम अभी भी चाल रह्या सै</string>
+    <string name="bk_exists_warn">इसे ID आळा प्रोजेक्ट पहल्यां तै सै। \"नकल की तरां वापस ला\" उसनै राखैगा, \"जो सै उसनै बदल दे\" पहल्यां उसनै मिटावैगा।</string>
+</resources>

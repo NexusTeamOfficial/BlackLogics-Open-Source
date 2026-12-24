@@ -2,6 +2,7 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
+	android:fitsSystemWindows="true"
 	android:layout_width="wrap_content"
 	android:layout_height="wrap_content"
 	android:padding="4dp">
@@ -24,13 +25,15 @@
 			android:layout_height="wrap_content"
 			android:padding="4dp"
 			android:gravity="center_horizontal|center_vertical"
-			android:textSize="12sp" />
-		<CheckBox
+			android:textSize="12sp"
+			android:textColor="@color/textColor" />
+		<com.google.android.material.checkbox.MaterialCheckBox
 			android:id="@+id/check_box"
 			android:focusable="false"
 			android:layout_width="wrap_content"
 			android:layout_height="wrap_content"
 			android:textSize="12sp"
+			android:textColor="@color/textColor"
 			android:layout_gravity="center_horizontal|center_vertical" />
 	</LinearLayout>
 </FrameLayout>

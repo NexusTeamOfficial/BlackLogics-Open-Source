@@ -2,6 +2,7 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
+	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="match_parent"
 	android:orientation="vertical">
@@ -34,13 +35,13 @@
 					android:layout_width="wrap_content"
 					android:layout_height="wrap_content"
 					android:padding="8dp"
-					android:text="Enter Value"
+					android:text="@string/m3ui_enter_value"
 					android:textSize="12sp"
 					android:textStyle="bold"
 					android:textColor="#FFFFFF"
 					android:focusable="false" />
 			</LinearLayout>
-			<EditText
+			<com.google.android.material.textfield.TextInputEditText
 				android:id="@+id/value"
 				android:layout_width="match_parent"
 				android:layout_height="wrap_content"
@@ -48,6 +49,8 @@
 				android:gravity="top"
 				android:textSize="12sp"
 				android:textStyle="bold"
+				android:textColor="#000000"
+				android:textColorHint="#607D8B"
 				android:singleLine="true"
 				android:inputType="numberSigned|numberDecimal"
 				android:focusable="true" />
@@ -63,7 +66,7 @@
 					android:layout_width="wrap_content"
 					android:layout_height="wrap_content"
 					android:padding="8dp"
-					android:text="cancel"
+					android:text="@string/m3ui_cancel_2"
 					android:textSize="12sp"
 					android:textStyle="bold"
 					android:textColor="#FFFFFF"
@@ -73,7 +76,7 @@
 					android:layout_width="wrap_content"
 					android:layout_height="wrap_content"
 					android:padding="8dp"
-					android:text="Save"
+					android:text="@string/m3ui_save"
 					android:textSize="12sp"
 					android:textStyle="bold"
 					android:textColor="#FFFFFF"

@@ -2,6 +2,7 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
+	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="wrap_content"
 	android:orientation="vertical"
@@ -20,26 +21,29 @@
 				android:id="@+id/textview6"
 				android:layout_width="match_parent"
 				android:layout_height="wrap_content"
-				android:text="Pick your color"
+				android:text="@string/m3ui_pick_your_color"
 				android:textSize="20sp"
 				android:textStyle="bold"
+				android:textColor="@color/textColor"
 				android:focusable="false" />
 			<TextView
 				android:id="@+id/textview7"
 				android:layout_width="match_parent"
 				android:layout_height="wrap_content"
 				android:layout_marginTop="8dp"
-				android:text="Either enter a hex color code or pick a color from the list below."
+				android:text="@string/m3ui_either_enter_a_hex_color_code_or_pick_a_"
 				android:textSize="14sp"
+				android:textColor="@color/textColor"
 				android:focusable="false" />
 			<TextView
 				android:id="@+id/textview8"
 				android:layout_width="match_parent"
 				android:layout_height="wrap_content"
 				android:layout_marginTop="16dp"
-				android:text="Hex color code"
+				android:text="@string/m3ui_hex_color_code"
 				android:textSize="16sp"
 				android:textStyle="bold"
+				android:textColor="@color/textColor"
 				android:focusable="false" />
 			<LinearLayout
 				android:id="@+id/linear2"
@@ -58,22 +62,25 @@
 					android:layout_width="48dp"
 					android:layout_height="48dp"
 					android:layout_marginEnd="8dp" />
-				<EditText
+				<com.google.android.material.textfield.TextInputEditText
 					android:id="@+id/hexInput"
 					android:layout_width="0dp"
 					android:layout_height="48dp"
 					android:padding="8dp"
 					android:textSize="14sp"
-					android:hint="#AARRGGBB"
+					android:textColor="#000000"
+					android:hint="@string/m3ui_aarrggbb"
+					android:textColorHint="#607D8B"
 					android:layout_weight="1"
 					android:focusable="true"
 					android:maxLength="9"
 					android:digits="0123456789" />
-				<Button
+				<com.google.android.material.button.MaterialButton
+    style="@style/Widget.Material3.Button"
 					android:id="@+id/addButton"
 					android:layout_width="wrap_content"
 					android:layout_height="48dp"
-					android:text="ADD"
+					android:text="@string/m3ui_add_2"
 					android:textSize="12sp"
 					android:textColor="#FFFFFF"
 					android:layout_marginStart="8dp"
@@ -84,9 +91,10 @@
 				android:layout_width="match_parent"
 				android:layout_height="wrap_content"
 				android:layout_marginTop="16dp"
-				android:text="CUSTOM colors.xml"
+				android:text="@string/m3ui_custom_colors_xml"
 				android:textSize="16sp"
 				android:textStyle="bold"
+				android:textColor="@color/textColor"
 				android:focusable="false" />
 			<HorizontalScrollView
 				android:id="@+id/hscroll2"
@@ -104,9 +112,10 @@
 				android:layout_width="match_parent"
 				android:layout_height="wrap_content"
 				android:layout_marginTop="16dp"
-				android:text="COLOR SHADES"
+				android:text="@string/m3ui_color_shades"
 				android:textSize="16sp"
 				android:textStyle="bold"
+				android:textColor="@color/textColor"
 				android:focusable="false" />
 			<LinearLayout
 				android:id="@+id/shadesContainer"

@@ -2,6 +2,7 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
+	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="match_parent"
 	android:orientation="vertical">
@@ -24,7 +25,7 @@
 				android:layout_width="wrap_content"
 				android:layout_height="wrap_content"
 				android:padding="8dp"
-				android:text="Add Image"
+				android:text="@string/m3ui_add_image"
 				android:textSize="16sp"
 				android:textStyle="bold"
 				android:textColor="#2196F3" />
@@ -56,17 +57,19 @@
 				android:layout_width="wrap_content"
 				android:layout_height="wrap_content"
 				android:padding="2dp"
-				android:text="Enter image name"
+				android:text="@string/m3ui_enter_image_name"
 				android:textSize="14sp"
 				android:textStyle="bold"
 				android:textColor="#2196F3" />
-			<EditText
+			<com.google.android.material.textfield.TextInputEditText
 				android:id="@+id/edittext1"
 				android:focusable="false"
 				android:layout_width="match_parent"
 				android:layout_height="wrap_content"
 				android:padding="8dp"
-				android:textSize="14sp" />
+				android:textSize="14sp"
+				android:textColor="@color/textColor"
+				android:textColorHint="#607D8B" />
 		</LinearLayout>
 		<LinearLayout
 			android:id="@+id/linear5"
@@ -81,18 +84,19 @@
 				android:layout_width="wrap_content"
 				android:layout_height="wrap_content"
 				android:padding="8dp"
-				android:text="Add to My Collection"
+				android:text="@string/m3ui_add_to_my_collection_2"
 				android:textSize="14sp"
 				android:textStyle="bold"
 				android:textColor="#607D8B" />
-			<CheckBox
+			<com.google.android.material.checkbox.MaterialCheckBox
 				android:id="@+id/checkbox1"
 				android:focusable="false"
 				android:layout_width="30dp"
 				android:layout_height="30dp"
 				android:padding="8dp"
 				android:gravity="center_horizontal|center_vertical"
-				android:textSize="12sp" />
+				android:textSize="12sp"
+				android:textColor="#000000" />
 		</LinearLayout>
 		<LinearLayout
 			android:id="@+id/linear6"
@@ -110,7 +114,7 @@
 				android:layout_marginLeft="5dp"
 				android:layout_marginRight="5dp"
 				android:padding="8dp"
-				android:text="Save"
+				android:text="@string/m3ui_save"
 				android:textSize="14sp"
 				android:textStyle="bold"
 				android:textColor="#FFFFFF" />

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:id="@+id/section_title"
+	android:layout_width="match_parent"
+	android:layout_height="wrap_content"
+	android:letterSpacing="0.08"
+	android:paddingStart="18dp"
+	android:paddingTop="16dp"
+	android:paddingEnd="18dp"
+	android:paddingBottom="6dp"
+	android:textAllCaps="true"
+	android:textAppearance="?attr/textAppearanceLabelSmall"
+	android:textColor="?attr/colorPrimary"
+	tools:text="Tools" />

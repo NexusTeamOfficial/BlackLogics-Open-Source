@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sc_title">மூலக் குறியீடு</string>
+    <string name="sc_cd_back">பின்னோக்கி</string>
+    <string name="sc_copy">குறியீட்டை நகலெடு</string>
+    <string name="sc_copied">குறியீடு நகலெடுக்கப்பட்டது</string>
+    <string name="sc_wrap">சொல் உறை</string>
+    <string name="sc_size_up">பெரிய உரை</string>
+    <string name="sc_size_down">சிறிய உரை</string>
+    <string name="sc_lines">%1$d வரிகள்</string>
+    <string name="sc_close">மூடு</string>
+</resources>

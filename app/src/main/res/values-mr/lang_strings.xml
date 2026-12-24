@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lang_title">ॲप भाषा</string>
+    <string name="lang_cd_back">मागे</string>
+    <string name="lang_cd_selected">निवडलेले</string>
+    <string name="lang_note">भाषा लागू करण्यासाठी ॲप पुन्हा उघडेल</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lang_title">App language</string>
+    <string name="lang_cd_back">Back</string>
+    <string name="lang_cd_selected">Selected</string>
+    <string name="lang_note">The app reopens to apply the new language</string>
+</resources>

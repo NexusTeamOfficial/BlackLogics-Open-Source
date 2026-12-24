@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drw_section_app">ஆப்</string>
+    <string name="drw_section_tools">கருவிகள்</string>
+    <string name="drw_section_support">உதவி</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mf_title_manager">ഫോണ്ട് മാനേജർ</string>
+    <string name="mf_tab_project">ഈ പ്രോജക്റ്റ്</string>
+    <string name="mf_tab_collection">എന്റെ ശേഖരം</string>
+    <string name="mf_title_add">ഫോണ്ട് ചേർക്കുക</string>
+    <string name="mf_title_edit">ഫോണ്ട് എഡിറ്റ് ചെയ്യുക</string>
+    <string name="mf_title_edit_name">ഫോണ്ട് പേര് എഡിറ്റ് ചെയ്യുക</string>
+    <string name="mf_hint_name">ഫോണ്ട് പേര്</string>
+    <string name="mf_add_to_collection">ശേഖരത്തിലേക്ക് ചേർക്കുക</string>
+    <string name="mf_preview_sample">വേഗതയുള്ള തവിട്ടുനിറമുള്ള കുറുക്കൻ മടിയനായ നായയുടെ മുകളിലൂടെ ചാടുന്നു</string>
+    <string name="mf_empty_project_title">ഇതുവരെ ഫോണ്ടുകളില്ല</string>
+    <string name="mf_empty_project_msg">ഈ പ്രോജക്റ്റിലേക്ക് .ttf അല്ലെങ്കിൽ .otf ഫോണ്ട് ചേർക്കുക</string>
+    <string name="mf_empty_collection_title">ശേഖരം ശൂന്യമാണ്</string>
+    <string name="mf_empty_collection_msg">ശേഖരത്തിൽ സേവ് ചെയ്യുന്ന ഫോണ്ടുകൾ ഇവിടെ കാണാം</string>
+    <string name="mf_empty_search_title">പൊരുത്തങ്ങളില്ല</string>
+    <string name="mf_empty_search_msg">മറ്റൊരു പേര് പരീക്ഷിക്കുക</string>
+    <string name="mf_import">ഇറക്കുമതി</string>
+    <string name="mf_import_count">ഇറക്കുമതി (%d)</string>
+    <string name="mf_change_name">പേര് മാറ്റുക</string>
+    <string name="mf_same_naming">എല്ലാത്തിനും ഇതേ പേരിടൽ പ്രയോഗിക്കുക</string>
+    <string name="mf_search_hint">ഫോണ്ടുകൾ തിരയുക</string>
+    <string name="mf_selected_count">%d തിരഞ്ഞെടുത്തു</string>
+    <string name="mf_add_fab">ചേർക്കുക</string>
+</resources>

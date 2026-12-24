@@ -1,0 +1,433 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bl_spec_nbTxtFirstChar" formatted="false">%s ന്റെ ആദ്യ അക്ഷരം</string>
+    <string name="bl_spec_nbTxtLastChar" formatted="false">%s ന്റെ അവസാന അക്ഷരം</string>
+    <string name="bl_spec_nbTxtIsNumber" formatted="false">%s ഒരു സംഖ്യയാണോ</string>
+    <string name="bl_spec_nbTxtIsAlpha" formatted="false">%s അക്ഷരങ്ങൾ മാത്രമാണോ</string>
+    <string name="bl_spec_nbTxtDigitCount" formatted="false">%s ലെ അക്കങ്ങളുടെ എണ്ണം</string>
+    <string name="bl_spec_nbTxtWordCount" formatted="false">%s ലെ വാക്കുകളുടെ എണ്ണം</string>
+    <string name="bl_spec_nbTxtToChars" formatted="false">%s ന്റെ അക്ഷരങ്ങൾ</string>
+    <string name="bl_spec_nbTxtCapitalize" formatted="false">%s വലിയക്ഷരമാക്കുക</string>
+    <string name="bl_spec_nbTxtStartsWith" formatted="false">%s, %s കൊണ്ട് തുടങ്ങുന്നുണ്ടോ</string>
+    <string name="bl_spec_nbTxtEndsWith" formatted="false">%s, %s കൊണ്ട് അവസാനിക്കുന്നുണ്ടോ</string>
+    <string name="bl_spec_nbTxtEqualsIgnoreCase" formatted="false">%s, %s എന്നിവ അക്ഷരവലിപ്പം നോക്കാതെ ഒന്നാണോ</string>
+    <string name="bl_spec_nbTxtCompare" formatted="false">%s, %s മായി താരതമ്യം ചെയ്യുക</string>
+    <string name="bl_spec_nbTxtSplitCount" formatted="false">%s നെ %s കൊണ്ട് വിഭജിച്ച ഭാഗങ്ങളുടെ എണ്ണം</string>
+    <string name="bl_spec_nbTxtSplitAt" formatted="false">%s നെ %s കൊണ്ട് വിഭജിച്ചതിലെ %d-ാം ഭാഗം</string>
+    <string name="bl_spec_nbTxtRepeat" formatted="false">%d %s തവണ ആവർത്തിക്കുക</string>
+    <string name="bl_spec_nbTxtPadLeft" formatted="false">%d ന്റെ ഇടതുവശത്ത് %s വീതി വരെ നിറയ്ക്കുക</string>
+    <string name="bl_spec_nbTxtPadRight" formatted="false">%d ന്റെ വലതുവശത്ത് %s വീതി വരെ നിറയ്ക്കുക</string>
+    <string name="bl_spec_nbTxtRemoveSpaces" formatted="false">%s ൽ നിന്ന് എല്ലാ സ്പേസുകളും നീക്കുക</string>
+    <string name="bl_spec_nbTxtKeepDigits" formatted="false">%s ലെ അക്കങ്ങൾ മാത്രം നിലനിർത്തുക</string>
+    <string name="bl_spec_nbTxtKeepLetters" formatted="false">%s ലെ അക്ഷരങ്ങൾ മാത്രം നിലനിർത്തുക</string>
+    <string name="bl_spec_nbTxtIsEmail" formatted="false">%s സാധുവായ ഇമെയിൽ ആണോ</string>
+    <string name="bl_spec_nbTxtIsPhone" formatted="false">%s സാധുവായ മൊബൈൽ നമ്പർ ആണോ</string>
+    <string name="bl_spec_nbTxtIsUrl" formatted="false">%s സാധുവായ ലിങ്ക് ആണോ</string>
+    <string name="bl_spec_nbNumCbrt" formatted="false">%d ന്റെ ഘനമൂലം</string>
+    <string name="bl_spec_nbNumSignum" formatted="false">%d ന്റെ ചിഹ്നം</string>
+    <string name="bl_spec_nbNumIsEven" formatted="false">%d ഇരട്ടസംഖ്യയാണോ</string>
+    <string name="bl_spec_nbNumIsOdd" formatted="false">%d ഒറ്റസംഖ്യയാണോ</string>
+    <string name="bl_spec_nbNumIsPositive" formatted="false">%d ധനസംഖ്യയാണോ</string>
+    <string name="bl_spec_nbNumIsNegative" formatted="false">%d ഋണസംഖ്യയാണോ</string>
+    <string name="bl_spec_nbNumIsZero" formatted="false">%d പൂജ്യമാണോ</string>
+    <string name="bl_spec_nbNumDigitCount" formatted="false">%d ലെ അക്കങ്ങളുടെ എണ്ണം</string>
+    <string name="bl_spec_nbNumReverseDigits" formatted="false">%d ന്റെ അക്കങ്ങൾ തിരിച്ചിടുക</string>
+    <string name="bl_spec_nbNumFactorial" formatted="false">%d ന്റെ ഫാക്ടോറിയൽ</string>
+    <string name="bl_spec_nbNumSumDigits" formatted="false">%d ന്റെ അക്കങ്ങളുടെ തുക</string>
+    <string name="bl_spec_nbNumHypot" formatted="false">%d, %d എന്നിവയുടെ കർണം</string>
+    <string name="bl_spec_nbNumFloorMod" formatted="false">%d നെ %d കൊണ്ട് ഹരിച്ച ശിഷ്ടം</string>
+    <string name="bl_spec_nbNumPercentOf" formatted="false">%d ന്റെ ശതമാനം %d</string>
+    <string name="bl_spec_nbNumClamp" formatted="false">%d നെ %d, %d എന്നിവയ്ക്കിടയിൽ നിർത്തുക</string>
+    <string name="bl_spec_nbNumGcd" formatted="false">%d, %d എന്നിവയുടെ ഉസാഘ</string>
+    <string name="bl_spec_nbNumLcm" formatted="false">%d, %d എന്നിവയുടെ ല.സാ.ഗു</string>
+    <string name="bl_spec_nbNumAverage" formatted="false">%d, %d എന്നിവയുടെ ശരാശരി</string>
+    <string name="bl_spec_nbNumSumOfRange" formatted="false">%d മുതൽ %d വരെയുള്ള സംഖ്യകളുടെ തുക</string>
+    <string name="bl_spec_nbNumRandomBetween" formatted="false">%d, %d എന്നിവയ്ക്കിടയിലെ ക്രമരഹിത സംഖ്യ</string>
+    <string name="bl_spec_nbNumCompare" formatted="false">%d, %d മായി താരതമ്യം ചെയ്യുക</string>
+    <string name="bl_spec_nbListSize" formatted="false">%m.list ന്റെ വലിപ്പം</string>
+    <string name="bl_spec_nbListIsEmpty" formatted="false">%m.list ശൂന്യമാണോ</string>
+    <string name="bl_spec_nbListAdd" formatted="false">%m.list %s ലേക്ക് ചേർക്കുക</string>
+    <string name="bl_spec_nbListAddAt" formatted="false">%m.list %s ൽ %d സ്ഥാനത്ത് ചേർക്കുക</string>
+    <string name="bl_spec_nbListRemove" formatted="false">%m.list %s ൽ നിന്ന് നീക്കുക</string>
+    <string name="bl_spec_nbListRemoveAt" formatted="false">%m.list ലെ %d-ാം ഇനം നീക്കുക</string>
+    <string name="bl_spec_nbListGet" formatted="false">%m.list ന്റെ %d-ാം ഇനം</string>
+    <string name="bl_spec_nbListSet" formatted="false">%m.list ന്റെ %d-ാം ഇനം %s ആയി സജ്ജമാക്കുക</string>
+    <string name="bl_spec_nbListClear" formatted="false">%m.list മായ്ക്കുക</string>
+    <string name="bl_spec_nbListContains" formatted="false">%m.list ൽ %s ഉണ്ടോ</string>
+    <string name="bl_spec_nbListIndexOf" formatted="false">%s ൽ %m.list ന്റെ സ്ഥാനം</string>
+    <string name="bl_spec_nbListFirst" formatted="false">%m.list ന്റെ ആദ്യ ഇനം</string>
+    <string name="bl_spec_nbListLast" formatted="false">%m.list ന്റെ അവസാന ഇനം</string>
+    <string name="bl_spec_nbListSub" formatted="false">%m.list ന്റെ %d മുതൽ %d വരെ ഇനങ്ങൾ</string>
+    <string name="bl_spec_nbListMax" formatted="false">%m.list ലെ ഏറ്റവും വലിയ ഇനം</string>
+    <string name="bl_spec_nbListMin" formatted="false">%m.list ലെ ഏറ്റവും ചെറിയ ഇനം</string>
+    <string name="bl_spec_nbListJoin" formatted="false">%m.list %s കൊണ്ട് ചേർക്കുക</string>
+    <string name="bl_spec_nbListToArray" formatted="false">%m.list ഇനങ്ങൾ array ആയി</string>
+    <string name="bl_spec_nbListSum" formatted="false">%m.list ലെ സംഖ്യകളുടെ തുക</string>
+    <string name="bl_spec_nbListAvg" formatted="false">%m.list ലെ സംഖ്യകളുടെ ശരാശരി</string>
+    <string name="bl_spec_nbListDistinct" formatted="false">%m.list ൽ നിന്ന് ഇരട്ടിപ്പുകൾ നീക്കുക</string>
+    <string name="bl_spec_nbListCountOf" formatted="false">%s ൽ %m.list എത്ര തവണ</string>
+    <string name="bl_spec_nbMapRemove" formatted="false">%s ൽ നിന്ന് key %m.varMap നീക്കുക</string>
+    <string name="bl_spec_nbMapContainsKey" formatted="false">%m.varMap ൽ key %s ഉണ്ടോ</string>
+    <string name="bl_spec_nbMapContainsValue" formatted="false">%m.varMap ൽ മൂല്യം %s ഉണ്ടോ</string>
+    <string name="bl_spec_nbMapSize" formatted="false">%m.varMap ന്റെ വലിപ്പം</string>
+    <string name="bl_spec_nbMapKeys" formatted="false">%m.varMap ന്റെ keys</string>
+    <string name="bl_spec_nbMapValues" formatted="false">%m.varMap ന്റെ മൂല്യങ്ങൾ</string>
+    <string name="bl_spec_nbMapClear" formatted="false">%m.varMap മായ്ക്കുക</string>
+    <string name="bl_spec_nbMapIsEmpty" formatted="false">%m.varMap ശൂന്യമാണോ</string>
+    <string name="bl_spec_nbMapGetOrDefault" formatted="false">%s ന്റെ മൂല്യം %s ൽ അല്ലെങ്കിൽ %s</string>
+    <string name="bl_spec_nbMapPutAll" formatted="false">%m.varMap ന്റെ എല്ലാ keys-ഉം %s ൽ ചേർക്കുക</string>
+    <string name="bl_spec_nbTimeNowSeconds" formatted="false">ഇപ്പോഴത്തെ സമയം സെക്കൻഡിൽ</string>
+    <string name="bl_spec_nbTimeFormatMillis" formatted="false">സമയം %s ആയി %d</string>
+    <string name="bl_spec_nbTimeYear" formatted="false">ഇപ്പോഴത്തെ വർഷം</string>
+    <string name="bl_spec_nbTimeMonth" formatted="false">ഇപ്പോഴത്തെ മാസ സംഖ്യ</string>
+    <string name="bl_spec_nbTimeDay" formatted="false">മാസത്തിലെ ഇപ്പോഴത്തെ ദിവസം</string>
+    <string name="bl_spec_nbTimeHour" formatted="false">ഇപ്പോഴത്തെ മണിക്കൂർ</string>
+    <string name="bl_spec_nbTimeMinute" formatted="false">ഇപ്പോഴത്തെ മിനിറ്റ്</string>
+    <string name="bl_spec_nbTimeSecond" formatted="false">ഇപ്പോഴത്തെ സെക്കൻഡ്</string>
+    <string name="bl_spec_nbTimeDayOfWeek" formatted="false">ആഴ്ചയിലെ ദിവസ സംഖ്യ</string>
+    <string name="bl_spec_nbTimeAddDays" formatted="false">സമയം %d ൽ %d ദിവസം കൂട്ടുക</string>
+    <string name="bl_spec_nbTimeAddHours" formatted="false">സമയം %d ൽ %d മണിക്കൂർ കൂട്ടുക</string>
+    <string name="bl_spec_nbTimeAddMinutes" formatted="false">സമയം %d ൽ %d മിനിറ്റ് കൂട്ടുക</string>
+    <string name="bl_spec_nbTimeDiffDays" formatted="false">%d, %d എന്നിവയ്ക്കിടയിലെ ദിവസങ്ങൾ</string>
+    <string name="bl_spec_nbTimeDiffHours" formatted="false">%d, %d എന്നിവയ്ക്കിടയിലെ മണിക്കൂറുകൾ</string>
+    <string name="bl_spec_nbTimeIsToday" formatted="false">%d ഇന്നാണോ</string>
+    <string name="bl_spec_nbFileSize" formatted="false">%s ഫയലിന്റെ വലിപ്പം</string>
+    <string name="bl_spec_nbFileName" formatted="false">%s ന്റെ ഫയൽ പേര്</string>
+    <string name="bl_spec_nbFilePathParent" formatted="false">%s ന്റെ ഫോൾഡർ</string>
+    <string name="bl_spec_nbFileExt" formatted="false">%s ന്റെ എക്സ്റ്റൻഷൻ</string>
+    <string name="bl_spec_nbDevPaste" formatted="false">%m.activity ന്റെ ക്ലിപ്പ്ബോർഡ് ടെക്സ്റ്റ്</string>
+    <string name="bl_spec_nbDevVibrate" formatted="false">%m.activity %d ms വൈബ്രേറ്റ് ചെയ്യുക</string>
+    <string name="bl_spec_nbDevShare" formatted="false">%m.activity ൽ നിന്ന് %s %s ആയി പങ്കിടുക</string>
+    <string name="bl_spec_nbDevOpenUrl" formatted="false">%m.activity ൽ നിന്ന് ലിങ്ക് തുറക്കുക %s</string>
+    <string name="bl_spec_nbDevDial" formatted="false">%m.activity ൽ നിന്ന് %s ലേക്ക് ഡയൽ ചെയ്യുക</string>
+    <string name="bl_spec_nbDevScreenWidth" formatted="false">%m.activity ന്റെ സ്ക്രീൻ വീതി</string>
+    <string name="bl_spec_nbDevScreenHeight" formatted="false">%m.activity ന്റെ സ്ക്രീൻ ഉയരം</string>
+    <string name="bl_spec_nbDevDensity" formatted="false">%m.activity ന്റെ സ്ക്രീൻ സാന്ദ്രത</string>
+    <string name="bl_spec_nbDevDpToPx" formatted="false">%d dp പിക്സലിൽ %m.activity ന്റെ</string>
+    <string name="bl_spec_nbDevPxToDp" formatted="false">%d പിക്സൽ dp-ൽ %m.activity ന്റെ</string>
+    <string name="bl_spec_nbDevLocale" formatted="false">ഉപകരണ ഭാഷ</string>
+    <string name="bl_spec_nbDevSdk" formatted="false">android sdk പതിപ്പ്</string>
+    <string name="bl_spec_nbDevModel" formatted="false">ഉപകരണ മോഡൽ</string>
+    <string name="bl_spec_nbDevBrand" formatted="false">ഉപകരണ ബ്രാൻഡ്</string>
+    <string name="bl_spec_nbDevIsOnline" formatted="false">%m.activity ഓൺലൈനിലാണോ</string>
+    <string name="bl_spec_nbDevIsWifi" formatted="false">%m.activity വൈഫൈയിലാണോ</string>
+    <string name="bl_spec_nbDevBattery" formatted="false">%m.activity ന്റെ ബാറ്ററി ശതമാനം</string>
+    <string name="bl_spec_nbDevUptime" formatted="false">ഉപകരണം പ്രവർത്തിച്ച സമയം ms-ൽ</string>
+    <string name="bl_spec_nbDevRandomString" formatted="false">ക്രമരഹിത തനത് id</string>
+    <string name="bl_spec_nbDevKeyboardHide" formatted="false">%m.activity ൽ %m.activity നായി കീബോർഡ് മറയ്ക്കുക</string>
+    <string name="bl_spec_nbDevRunOnUi" formatted="false">%s ന്റെ ui-ൽ %m.activity പ്രവർത്തിപ്പിക്കുക</string>
+    <string name="bl_spec_nbDevDelay" formatted="false">%d ms-ന് ശേഷം %s പ്രവർത്തിപ്പിക്കുക</string>
+    <string name="bl_spec_nbCvToInt" formatted="false">%s പൂർണ്ണസംഖ്യയായി</string>
+    <string name="bl_spec_nbCvToDouble" formatted="false">%s ദശാംശ സംഖ്യയായി</string>
+    <string name="bl_spec_nbCvToString" formatted="false">%s ടെക്സ്റ്റായി</string>
+    <string name="bl_spec_nbCvToBool" formatted="false">%s ശരി/തെറ്റ് ആയി</string>
+    <string name="bl_spec_nbCvToHex" formatted="false">%d ഹെക്സിൽ</string>
+    <string name="bl_spec_nbCvFromHex" formatted="false">ഹെക്സ് %s സംഖ്യയായി</string>
+    <string name="bl_spec_nbCvToBinary" formatted="false">%d ബൈനറിയിൽ</string>
+    <string name="bl_spec_nbCvBase64Encode" formatted="false">%s ന്റെ base64</string>
+    <string name="bl_spec_nbCvBase64Decode" formatted="false">base64 %s ന്റെ ടെക്സ്റ്റ്</string>
+    <string name="bl_spec_nbCvUrlEncode" formatted="false">url എൻകോഡ് %s</string>
+    <string name="bl_spec_nbCvUrlDecode" formatted="false">url ഡീകോഡ് %s</string>
+    <string name="bl_spec_nbCvMd5" formatted="false">%s ന്റെ md5</string>
+    <string name="bl_spec_nbCvSha1" formatted="false">%s ന്റെ sha1</string>
+    <string name="bl_spec_nbCvSha256" formatted="false">%s ന്റെ sha256</string>
+    <string name="bl_spec_nbCvFormatNumber" formatted="false">%s ഫോർമാറ്റ് %d ആയി</string>
+    <string name="bl_spec_nbCvFormatCurrency" formatted="false">%d പണമായി</string>
+    <string name="bl_spec_nbCvRound2" formatted="false">%d 2 ദശാംശങ്ങളോടെ</string>
+    <string name="bl_spec_nbCvIsNull" formatted="false">%s null ആണോ</string>
+    <string name="bl_spec_nbCvDefaultIfNull" formatted="false">%s ശൂന്യമെങ്കിൽ %s</string>
+    <string name="bl_spec_nbCvJsonGet" formatted="false">json %s ലെ %s</string>
+    <string name="bl_spec_nbCvJsonPut" formatted="false">json %s ൽ %s = %s സജ്ജമാക്കുക</string>
+    <string name="bl_spec_nbCvJsonArraySize" formatted="false">json %s ലെ ഇനങ്ങൾ</string>
+    <string name="bl_spec_nbCvJsonArrayItem" formatted="false">json %d ലെ ഇനം %s</string>
+    <string name="bl_spec_nbCvRandomColor" formatted="false">ക്രമരഹിത നിറം</string>
+    <string name="bl_spec_nbCvColorToHex" formatted="false">നിറം %d ഹെക്സായി</string>
+    <string name="bl_spec_nbCvHexToColor" formatted="false">%s ന്റെ നിറ സംഖ്യ</string>
+    <string name="bl_spec_nbCvAlphaOfColor" formatted="false">നിറം %d ന്റെ സുതാര്യത</string>
+    <string name="bl_spec_nbCvRedOfColor" formatted="false">നിറം %d ന്റെ ചുവപ്പ് ഭാഗം</string>
+    <string name="bl_spec_nbCvGreenOfColor" formatted="false">നിറം %d ന്റെ പച്ച ഭാഗം</string>
+    <string name="bl_spec_nbCvBlueOfColor" formatted="false">നിറം %d ന്റെ നീല ഭാഗം</string>
+    <string name="bl_spec_nbCvRandomPick" formatted="false">randomPick %s a %s b %s c</string>
+    <string name="bl_spec_nbCvCoalesce" formatted="false">firstNonNull %s ആദ്യം %s രണ്ടാമത് %s മൂന്നാമത്</string>
+    <string name="bl_spec_nbCvBetween" formatted="false">%d %d, %d എന്നിവയ്ക്കിടയിൽ</string>
+    <string name="bl_spec_nbCvInList" formatted="false">%s %s a %s b %s c-ൽ ഉണ്ടോ</string>
+    <string name="bl_spec_nbCvDefaultNumber" formatted="false">ശൂന്യമെങ്കിൽ %d അല്ലെങ്കിൽ %d</string>
+    <string name="bl_spec_nbCvSafeDivide" formatted="false">%d നെ %d കൊണ്ട് സുരക്ഷിതമായി ഹരിക്കുക</string>
+    <string name="bl_spec_nbCvCounter" formatted="false">%s ന്റെ കൗണ്ടർ മൂല്യം</string>
+    <string name="bl_spec_nbCvIncrementCounter" formatted="false">കൗണ്ടർ %s വർദ്ധിപ്പിക്കുക</string>
+    <string name="bl_spec_nbCvResetCounter" formatted="false">കൗണ്ടർ %s പുനഃസജ്ജമാക്കുക</string>
+    <string name="bl_spec_nbCvRestart" formatted="false">സ്ക്രീൻ %m.activity പുനരാരംഭിക്കുക</string>
+    <string name="bl_spec_nbNxMedian" formatted="false">മധ്യമം %d a %d b %d c</string>
+    <string name="bl_spec_nbNxStdDev" formatted="false">വ്യാപ്തി %d a %d b %d c</string>
+    <string name="bl_spec_nbNxVariance" formatted="false">വ്യതിയാനം %d a %d b %d c</string>
+    <string name="bl_spec_nbNxSum3" formatted="false">തുക %d a %d b %d c</string>
+    <string name="bl_spec_nbNxProduct3" formatted="false">ഗുണനഫലം %d a %d b %d c</string>
+    <string name="bl_spec_nbNxPercentChange" formatted="false">%d ൽ നിന്ന് %d ലേക്ക് %d ന്മേൽ ശതമാന മാറ്റം</string>
+    <string name="bl_spec_nbNxRatio" formatted="false">%d ÷ %d</string>
+    <string name="bl_spec_nbNxRemainder" formatted="false">%d നെ %d കൊണ്ട് ഹരിച്ച ശിഷ്ടം</string>
+    <string name="bl_spec_nbNxIsMultiple" formatted="false">%d എന്നത് %d ന്റെ ഗുണിതമാണോ</string>
+    <string name="bl_spec_nbNxNextMultiple" formatted="false">%d ന് ശേഷം %d ന്റെ അടുത്ത ഗുണിതം ഘട്ടം %d</string>
+    <string name="bl_spec_nbNxRoundUpTo" formatted="false">%d നെ %d ഘട്ടങ്ങളായി മുകളിലേക്ക് റൗണ്ട് ചെയ്യുക %d</string>
+    <string name="bl_spec_nbNxClampPercent" formatted="false">%d നെ 0 മുതൽ 100 വരെയിൽ നിർത്തുക</string>
+    <string name="bl_spec_nbNxFormatBytes" formatted="false">%d KB MB GB ആയി</string>
+    <string name="bl_spec_nbNxFormatTimeAgo" formatted="false">%d എത്ര മുമ്പ് എന്ന നിലയിൽ</string>
+    <string name="bl_spec_nbNxFormatDuration" formatted="false">%d mm:ss ആയി</string>
+    <string name="bl_spec_nbNxPow10" formatted="false">10-ന്റെ ഘാതം %d</string>
+    <string name="bl_spec_nbNxDigitAt" formatted="false">%d ന്റെ അക്കം %d</string>
+    <string name="bl_spec_nbNxSumToN" formatted="false">1 മുതൽ %d വരെ തുക</string>
+    <string name="bl_spec_nbNxIsPrime" formatted="false">%d അഭാജ്യസംഖ്യയാണോ</string>
+    <string name="bl_spec_nbNxNextPrime" formatted="false">%d ന് ശേഷമുള്ള അടുത്ത അഭാജ്യസംഖ്യ</string>
+    <string name="bl_spec_nbNxFibonacci" formatted="false">ഫിബൊനാച്ചി സംഖ്യ %d</string>
+    <string name="bl_spec_nbNxGcd3" formatted="false">ഉസാഘ gcd %d a %d b %d c</string>
+    <string name="bl_spec_nbNxDegreesToCompass" formatted="false">%d ഡിഗ്രിയുടെ കോമ്പസ് ദിശ</string>
+    <string name="bl_spec_nbNxMapRange" formatted="false">%d നെ %d-%d ൽ നിന്ന് %d-%d ലേക്ക് മാപ്പ് ചെയ്യുക</string>
+    <string name="bl_spec_nbNxIsBetween" formatted="false">%d എന്നത് %d, %d എന്നിവയ്ക്കിടയിൽ കർശനമായി ഉണ്ടോ</string>
+    <string name="bl_spec_nbNxMinOf3" formatted="false">ചെറുത് %d a %d b %d c</string>
+    <string name="bl_spec_nbNxMaxOf3" formatted="false">വലുത് %d a %d b %d c</string>
+    <string name="bl_spec_nbNxAbsDiff" formatted="false">%d, %d എന്നിവയുടെ വ്യത്യാസം</string>
+    <string name="bl_spec_nbNxSign" formatted="false">%d ന്റെ ചിഹ്ന അടയാളം</string>
+    <string name="bl_spec_nbNxZeroPad" formatted="false">%d ന് %d വരെ പൂജ്യങ്ങൾ ചേർത്തത്</string>
+    <string name="bl_spec_nbNxToWords" formatted="false">%d വാക്കുകളിൽ</string>
+    <string name="bl_spec_nbNxOrdinal" formatted="false">%d 1-ാം 2-ാം 3-ാം ആയി</string>
+    <string name="bl_spec_nbNxStep" formatted="false">%d ൽ നിന്ന് %d ഘട്ടമായി %d</string>
+    <string name="bl_spec_nbNxSumEvenTo" formatted="false">%d വരെയുള്ള ഇരട്ടസംഖ്യകളുടെ തുക</string>
+    <string name="bl_spec_nbNxSumOddTo" formatted="false">%d വരെയുള്ള ഒറ്റസംഖ്യകളുടെ തുക</string>
+    <string name="bl_spec_nbNxCountDivisors" formatted="false">%d ന്റെ ഹാരകങ്ങൾ</string>
+    <string name="bl_spec_nbNxSumDivisors" formatted="false">%d ന്റെ ഹാരകങ്ങളുടെ തുക</string>
+    <string name="bl_spec_nbNxIsPerfectSquare" formatted="false">%d പൂർണ്ണവർഗമാണോ</string>
+    <string name="bl_spec_nbNxSqrtInt" formatted="false">%d ന്റെ പൂർണ്ണസംഖ്യ വർഗമൂലം</string>
+    <string name="bl_spec_nbTxRegexMatch" formatted="false">%s പാറ്റേൺ %s മായി യോജിക്കുന്നുണ്ടോ</string>
+    <string name="bl_spec_nbTxRegexExtract" formatted="false">%s ൽ %s ന്റെ ആദ്യ പൊരുത്തം</string>
+    <string name="bl_spec_nbTxRegexAll" formatted="false">%s ൽ %s ന്റെ എല്ലാ പൊരുത്തങ്ങളും</string>
+    <string name="bl_spec_nbTxRemoveRegex" formatted="false">%s ൽ നിന്ന് പാറ്റേൺ %s നീക്കുക</string>
+    <string name="bl_spec_nbTxEscapeRegex" formatted="false">%s ന്റെ പ്രത്യേക പ്രതീകങ്ങൾ escape ചെയ്യുക</string>
+    <string name="bl_spec_nbTxSnakeCase" formatted="false">%s snake_case-ൽ</string>
+    <string name="bl_spec_nbTxCamelCase" formatted="false">%s camelCase-ൽ</string>
+    <string name="bl_spec_nbTxKebabCase" formatted="false">%s kebab-case-ൽ</string>
+    <string name="bl_spec_nbTxTitleCase" formatted="false">%s Title Case-ൽ</string>
+    <string name="bl_spec_nbTxCountWords" formatted="false">%s ന്റെ വാക്കുകളുടെ എണ്ണം</string>
+    <string name="bl_spec_nbTxCountChar" formatted="false">%s ൽ %s എത്ര</string>
+    <string name="bl_spec_nbTxCountLines" formatted="false">%s ന്റെ വരികളുടെ എണ്ണം</string>
+    <string name="bl_spec_nbTxFirstLine" formatted="false">%s ന്റെ ആദ്യ വരി</string>
+    <string name="bl_spec_nbTxLastLine" formatted="false">%s ന്റെ അവസാന വരി</string>
+    <string name="bl_spec_nbTxTruncate" formatted="false">%d ന്റെ ആദ്യ %s അക്ഷരങ്ങൾ</string>
+    <string name="bl_spec_nbTxEllipsis" formatted="false">%s %d ആയി ചുരുക്കി</string>
+    <string name="bl_spec_nbTxMaskEmail" formatted="false">ഇമെയിൽ %s ന്റെ ഭാഗങ്ങൾ മറയ്ക്കുക</string>
+    <string name="bl_spec_nbTxMaskPhone" formatted="false">നമ്പർ %s ന്റെ നടുഭാഗം മറയ്ക്കുക</string>
+    <string name="bl_spec_nbTxInitials" formatted="false">%s ന്റെ ഇനീഷ്യലുകൾ</string>
+    <string name="bl_spec_nbTxWrapText" formatted="false">%s %d ൽ മടക്കി</string>
+    <string name="bl_spec_nbTxRemoveDiacritics" formatted="false">%s ഉച്ചാരണ ചിഹ്നങ്ങളില്ലാതെ</string>
+    <string name="bl_spec_nbTxAsciiOnly" formatted="false">%s ലെ ഇംഗ്ലീഷ് അക്ഷരങ്ങൾ മാത്രം</string>
+    <string name="bl_spec_nbTxNormalizeSpace" formatted="false">%s ലെ ഒറ്റ സ്പേസുകൾ</string>
+    <string name="bl_spec_nbTxCompareNatural" formatted="false">%s, %s മായി സ്വാഭാവികമായി താരതമ്യം ചെയ്യുക</string>
+    <string name="bl_spec_nbTxSimilarity" formatted="false">%s, %s എന്നിവ എത്ര സമാനം</string>
+    <string name="bl_spec_nbTxLevenshtein" formatted="false">%s, %s എന്നിവയുടെ എഡിറ്റ് ദൂരം</string>
+    <string name="bl_spec_nbTxCommonPrefix" formatted="false">%s, %s എന്നിവയുടെ പൊതു തുടക്കം</string>
+    <string name="bl_spec_nbTxContainsAny" formatted="false">%s ൽ %s അല്ലെങ്കിൽ %s ഉണ്ടോ</string>
+    <string name="bl_spec_nbTxStartsAny" formatted="false">%s, %s അല്ലെങ്കിൽ %s കൊണ്ട് തുടങ്ങുന്നുണ്ടോ</string>
+    <string name="bl_spec_nbTxReverseWords" formatted="false">%s വാക്കുകൾ തിരിച്ചിട്ടത്</string>
+    <string name="bl_spec_nbTxShuffleChars" formatted="false">%s അക്ഷരങ്ങൾ കലർത്തിയത്</string>
+    <string name="bl_spec_nbTxSoundex" formatted="false">%s ന്റെ ശബ്ദ കോഡ്</string>
+    <string name="bl_spec_nbTxToRoman" formatted="false">%d റോമൻ സംഖ്യകളിൽ</string>
+    <string name="bl_spec_nbTxFromRoman" formatted="false">റോമൻ %s സംഖ്യയായി</string>
+    <string name="bl_spec_nbTxBinaryToText" formatted="false">%s ബൈനറിയിൽ നിന്ന്</string>
+    <string name="bl_spec_nbTxTextToBinary" formatted="false">%s ബൈനറിയായി</string>
+    <string name="bl_spec_nbTxRot13" formatted="false">%s 13 കൊണ്ട് തിരിച്ചത്</string>
+    <string name="bl_spec_nbTxCharAt" formatted="false">%d ലെ അക്ഷരം %s</string>
+    <string name="bl_spec_nbTxCharCode" formatted="false">%d ലെ അക്ഷരം %s ന്റെ കോഡ്</string>
+    <string name="bl_spec_nbTxFromCharCode" formatted="false">കോഡ് %d ന്റെ അക്ഷരം</string>
+    <string name="bl_spec_nbTxJoinLines" formatted="false">%s ൽ നിന്ന് ചേർത്ത വരികൾ</string>
+    <string name="bl_spec_nbTxStripHtml" formatted="false">%s html ടാഗുകളില്ലാതെ</string>
+    <string name="bl_spec_nbTxToHtml" formatted="false">%s html ആയി</string>
+    <string name="bl_spec_nbTxIsPalindrome" formatted="false">%s പാലിൻഡ്രോം ആണോ</string>
+    <string name="bl_spec_nbTxAnagram" formatted="false">%s, %s അനഗ്രാമുകളാണോ</string>
+    <string name="bl_spec_nbLxAddIfMissing" formatted="false">%m.list %s ൽ ഇല്ലെങ്കിൽ മാത്രം ചേർക്കുക</string>
+    <string name="bl_spec_nbLxRemoveAll" formatted="false">%m.list ൽ നിന്ന് %m.list എല്ലാം നീക്കുക</string>
+    <string name="bl_spec_nbLxRetainAll" formatted="false">%m.list, %m.list എന്നിവയിലെ പൊതുവായവ മാത്രം നിലനിർത്തുക</string>
+    <string name="bl_spec_nbLxSwap" formatted="false">%m.list ഇനങ്ങൾ %d, %d പരസ്പരം മാറ്റുക</string>
+    <string name="bl_spec_nbLxRotate" formatted="false">%m.list %d കൊണ്ട് തിരിക്കുക</string>
+    <string name="bl_spec_nbLxFill" formatted="false">%m.list %s കൊണ്ട് നിറയ്ക്കുക</string>
+    <string name="bl_spec_nbLxIndexOfLast" formatted="false">%s ൽ %m.list ന്റെ അവസാന സ്ഥാനം</string>
+    <string name="bl_spec_nbLxAnyMatch" formatted="false">%m.list ലെ ഏതെങ്കിലും ഇനം %s ഉൾക്കൊള്ളുന്നുണ്ടോ</string>
+    <string name="bl_spec_nbLxAllMatch" formatted="false">%m.list ലെ എല്ലാ ഇനങ്ങളും %s ഉൾക്കൊള്ളുന്നുണ്ടോ</string>
+    <string name="bl_spec_nbLxFilter" formatted="false">%s ഉൾക്കൊള്ളുന്ന %m.list ലെ ഇനങ്ങൾ</string>
+    <string name="bl_spec_nbLxMapJoin" formatted="false">%m.varMap ന്റെ ഇനങ്ങൾ %s കൊണ്ട് ചേർത്തത്</string>
+    <string name="bl_spec_nbLxToList" formatted="false">%s ന്റെ ലിസ്റ്റ്</string>
+    <string name="bl_spec_nbLxSplitToList" formatted="false">%s ന്റെ ലിസ്റ്റ് %s കൊണ്ട് വിഭജിച്ചത്</string>
+    <string name="bl_spec_nbLxCountIf" formatted="false">%s ഉള്ള %m.list ലെ ഇനങ്ങൾ എത്ര</string>
+    <string name="bl_spec_nbLxGroupBy" formatted="false">%m.list ആദ്യ %d അക്ഷരങ്ങൾ പ്രകാരം ഗ്രൂപ്പ് ചെയ്യുക</string>
+    <string name="bl_spec_nbLxSlice" formatted="false">%m.list ന്റെ %d മുതൽ %d വരെ ഇനങ്ങൾ</string>
+    <string name="bl_spec_nbLxChunk" formatted="false">%m.list %d ഗ്രൂപ്പുകളായി</string>
+    <string name="bl_spec_nbLxRemoveDuplicates" formatted="false">%m.list ഇരട്ടിപ്പില്ലാതെ</string>
+    <string name="bl_spec_nbLxSortDesc" formatted="false">%m.list അവരോഹണ ക്രമത്തിൽ ക്രമീകരിക്കുക</string>
+    <string name="bl_spec_nbLxSortByLength" formatted="false">%m.list നീളം അനുസരിച്ച് ക്രമീകരിക്കുക</string>
+    <string name="bl_spec_nbLxFirstN" formatted="false">%d ൽ %m.list ന്റെ ആദ്യ ഇനങ്ങൾ</string>
+    <string name="bl_spec_nbLxLastN" formatted="false">%d ൽ %m.list ന്റെ അവസാന ഇനങ്ങൾ</string>
+    <string name="bl_spec_nbLxTotal" formatted="false">%m.list ന്റെ ആകെ</string>
+    <string name="bl_spec_nbLxMostFrequent" formatted="false">%m.list ൽ ഏറ്റവും കൂടുതൽ ആവർത്തിച്ച ഇനം</string>
+    <string name="bl_spec_nbLxLeastFrequent" formatted="false">%m.list ൽ ഏറ്റവും കുറവ് ആവർത്തിച്ച ഇനം</string>
+    <string name="bl_spec_nbLxMapToKeys" formatted="false">map %m.varMap ന്റെ keys</string>
+    <string name="bl_spec_nbLxMapToValues" formatted="false">map %m.varMap ന്റെ മൂല്യങ്ങൾ</string>
+    <string name="bl_spec_nbLxMapSizeOf" formatted="false">map %m.varMap ന്റെ വലിപ്പം</string>
+    <string name="bl_spec_nbLxStateGet" formatted="false">%s ന്റെ അവസ്ഥ %s</string>
+    <string name="bl_spec_nbLxStateSet" formatted="false">%s ന്റെ അവസ്ഥ %s, %s ആയി സജ്ജമാക്കുക</string>
+    <string name="bl_spec_nbLxFlagOn" formatted="false">%s ന്റെ ഫ്ലാഗ് %s ഓണാണ്</string>
+    <string name="bl_spec_nbLxFlagSet" formatted="false">%s ന്റെ ഫ്ലാഗ് %s, %s ആയി സജ്ജമാക്കുക</string>
+    <string name="bl_spec_nbLxTimestamp" formatted="false">ഇപ്പോഴത്തെ ടൈംസ്റ്റാമ്പ്</string>
+    <string name="bl_spec_nbLxElapsedSince" formatted="false">%d മുതൽ കടന്നുപോയ സമയം</string>
+    <string name="bl_spec_nbLxStartTimer" formatted="false">ടൈമർ ആരംഭിക്കുക %s</string>
+    <string name="bl_spec_nbLxStopTimer" formatted="false">ടൈമർ %s നിർത്തി ms നേടുക</string>
+    <string name="bl_spec_nbLxUniqueId" formatted="false">പുതിയ തനത് id</string>
+    <string name="bl_spec_nbLxShortId" formatted="false">ചെറിയ തനത് id</string>
+    <string name="bl_spec_nbLxRetry" formatted="false">%s %d തവണ വരെ വീണ്ടും ശ്രമിക്കുക</string>
+    <string name="bl_spec_nbLxDebounce" formatted="false">%s %d ms-ൽ ഒരു തവണ മാത്രം അനുവദിക്കുക</string>
+    <string name="bl_spec_nbLxThrottleReset" formatted="false">throttle %s പുനഃസജ്ജമാക്കുക</string>
+    <string name="bl_spec_nbLxCachePut" formatted="false">%s മെമ്മറിയിൽ %s ആയി കാഷെ ചെയ്യുക</string>
+    <string name="bl_spec_nbLxCacheGet" formatted="false">കാഷെ ചെയ്ത മൂല്യം %s</string>
+    <string name="bl_spec_nbLxCacheClear" formatted="false">മെമ്മറി കാഷെ മായ്ക്കുക</string>
+    <string name="bl_spec_nbLxRunOnce" formatted="false">%s ഒരു തവണ മാത്രം പ്രവർത്തിപ്പിക്കുക</string>
+    <string name="bl_spec_nbLxSleep" formatted="false">%d മില്ലിസെക്കൻഡ് കാത്തിരിക്കുക</string>
+    <string name="bl_spec_nbLxThread" formatted="false">%s പശ്ചാത്തലത്തിൽ പ്രവർത്തിപ്പിക്കുക</string>
+    <string name="bl_spec_nbLxAsyncResult" formatted="false">പശ്ചാത്തല %s ന്റെ ഫലം</string>
+    <string name="bl_spec_nbLxLogWarn" formatted="false">മുന്നറിയിപ്പ് ലോഗ് %s</string>
+    <string name="bl_spec_nbLxLogError" formatted="false">പിശക് ലോഗ് %s</string>
+    <string name="bl_spec_nbLxTry" formatted="false">%s പ്രവർത്തിച്ചോ</string>
+    <string name="bl_spec_nbLxSafeValue" formatted="false">%s ക്രാഷ് ഇല്ലാതെ</string>
+    <string name="bl_spec_nbLxConfirm" formatted="false">%s ൽ സ്ഥിരീകരണ ഡയലോഗ്</string>
+    <string name="bl_spec_nbLxInput" formatted="false">%m.activity നോട് %s ൽ ചോദിക്കുക</string>
+    <string name="bl_spec_nbLxNotify" formatted="false">%m.activity activity അറിയിക്കുക %s തലക്കെട്ട് %s ടെക്സ്റ്റ്</string>
+    <string name="bl_spec_nbLxPermission" formatted="false">%m.activity ന് അനുമതി %s ഉണ്ടോ</string>
+    <string name="bl_spec_nbLxAskPermission" formatted="false">%m.activity നോട് അനുമതി %s ചോദിക്കുക code %d</string>
+    <string name="bl_spec_nbLxService" formatted="false">%m.activity ന്റെ സേവനം %s</string>
+    <string name="bl_spec_nbLxReceiver" formatted="false">%m.activity %s ൽ %s നായി ശ്രദ്ധിക്കുക</string>
+    <string name="bl_spec_nbLxSms" formatted="false">%s ലേക്ക് sms അയയ്ക്കുക %s</string>
+    <string name="bl_spec_nbLxCall" formatted="false">%s ൽ നിന്ന് %m.activity വിളിക്കുക</string>
+    <string name="bl_spec_nbLxEmail" formatted="false">%s ൽ നിന്ന് %m.activity ഇമെയിൽ ചെയ്യുക</string>
+    <string name="bl_spec_nbLxMapOpen" formatted="false">%s ൽ നിന്ന് %m.activity മാപ്പിൽ കാണിക്കുക</string>
+    <string name="bl_spec_nbLxAppInfo" formatted="false">%m.activity ൽ നിന്ന് ആപ്പ് ക്രമീകരണങ്ങൾ തുറക്കുക</string>
+    <string name="bl_spec_nbLxWifiSettings" formatted="false">%m.activity ൽ നിന്ന് വൈഫൈ ക്രമീകരണങ്ങൾ തുറക്കുക</string>
+    <string name="bl_spec_nbLxBluetoothSettings" formatted="false">%m.activity ൽ നിന്ന് ബ്ലൂടൂത്ത് ക്രമീകരണങ്ങൾ തുറക്കുക</string>
+    <string name="bl_spec_nbLxDatePicker" formatted="false">%m.activity ൽ തീയതി തിരഞ്ഞെടുക്കൽ</string>
+    <string name="bl_spec_nbLxTimePicker" formatted="false">%m.activity ൽ സമയം തിരഞ്ഞെടുക്കൽ</string>
+    <string name="bl_spec_nbLxVibratePattern" formatted="false">%m.activity ൽ വൈബ്രേഷൻ പാറ്റേൺ</string>
+    <string name="bl_spec_nbLxBeep" formatted="false">%d ms ബീപ്പ് ശബ്ദം</string>
+    <string name="bl_spec_nbLxFlashLight" formatted="false">ഫ്ലാഷ്‌ലൈറ്റ് %m.activity %b</string>
+    <string name="bl_spec_nbLxVolume" formatted="false">%m.activity ന്റെ വോളിയം നില</string>
+    <string name="bl_spec_nbLxSetVolume" formatted="false">വോളിയം സജ്ജമാക്കുക %m.activity %d</string>
+    <string name="bl_spec_nbLxBrightness" formatted="false">%m.activity ന്റെ തെളിച്ചം</string>
+    <string name="bl_spec_nbLxSetBrightness" formatted="false">തെളിച്ചം സജ്ജമാക്കുക %m.activity %d</string>
+    <string name="bl_spec_nbLxScreenOn" formatted="false">%m.activity ൽ സ്ക്രീൻ ഓണായി നിർത്തുക</string>
+    <string name="bl_spec_nbLxFullScreen" formatted="false">%m.activity ൽ ഫുൾ സ്ക്രീൻ</string>
+    <string name="bl_spec_nbLxExit" formatted="false">%m.activity ൽ നിന്ന് ആപ്പ് അടയ്ക്കുക</string>
+    <string name="bl_spec_nbExDateFormatList" formatted="false">എല്ലാ തീയതി ഫോർമാറ്റുകളും</string>
+    <string name="bl_spec_nbExDayName" formatted="false">%d ന്റെ ദിവസ പേര്</string>
+    <string name="bl_spec_nbExMonthName" formatted="false">%d ന്റെ മാസ പേര്</string>
+    <string name="bl_spec_nbExIsWeekend" formatted="false">%d വാരാന്ത്യമാണോ</string>
+    <string name="bl_spec_nbExStartOfDay" formatted="false">ദിവസം %d ന്റെ ആരംഭം</string>
+    <string name="bl_spec_nbExEndOfDay" formatted="false">ദിവസം %d ന്റെ അവസാനം</string>
+    <string name="bl_spec_nbExAgeFromDob" formatted="false">ജനനത്തീയതി %d ൽ നിന്നുള്ള പ്രായം</string>
+    <string name="bl_spec_nbExParseDate" formatted="false">%s ന്റെ സമയം ഫോർമാറ്റ് %s ൽ</string>
+    <string name="bl_spec_nbExSameDay" formatted="false">%d, %d ഒരേ ദിവസമാണോ</string>
+    <string name="bl_spec_nbExNextWeekday" formatted="false">%d ന് ശേഷമുള്ള അടുത്ത പ്രവൃത്തി ദിവസം</string>
+    <string name="bl_spec_nbExMonthDays" formatted="false">വർഷം %d ലെ മാസം %d ന്റെ ദിവസങ്ങൾ</string>
+    <string name="bl_spec_nbExIsLeapYear" formatted="false">%d അധിവർഷമാണോ</string>
+    <string name="bl_spec_nbExWeekOfYear" formatted="false">%d ന്റെ ആഴ്ച സംഖ്യ</string>
+    <string name="bl_spec_nbExQuarter" formatted="false">%d ന്റെ പാദം</string>
+    <string name="bl_spec_nbExToIso" formatted="false">%d iso ഫോർമാറ്റിൽ</string>
+    <string name="bl_spec_nbExTimeAgoShort" formatted="false">%d 5m 3h 2d ആയി</string>
+    <string name="bl_spec_nbExFileReadLines" formatted="false">ഫയൽ %s ന്റെ വരികൾ</string>
+    <string name="bl_spec_nbExFileAppend" formatted="false">%s ഫയൽ %s ന്റെ അവസാനം ചേർക്കുക</string>
+    <string name="bl_spec_nbExFileWriteLines" formatted="false">വരികൾ %s %s ലേക്ക് എഴുതുക</string>
+    <string name="bl_spec_nbExFileSearch" formatted="false">ഫയൽ %s ൽ %s ഉള്ള വരികൾ</string>
+    <string name="bl_spec_nbExFileReplace" formatted="false">ഫയൽ %s ൽ %s ന് പകരം %s ഇടുക</string>
+    <string name="bl_spec_nbExFileCount" formatted="false">ഫോൾഡർ %s ലെ ഫയലുകളുടെ എണ്ണം</string>
+    <string name="bl_spec_nbExFileNewest" formatted="false">%s ലെ പുതിയ ഫയൽ</string>
+    <string name="bl_spec_nbExFileIsText" formatted="false">%s ടെക്സ്റ്റ് ഫയലാണോ</string>
+    <string name="bl_spec_nbExFileZip" formatted="false">ഫോൾഡർ %s %s ലേക്ക് zip ചെയ്യുക</string>
+    <string name="bl_spec_nbExFileUnzip" formatted="false">%s %s ലേക്ക് unzip ചെയ്യുക</string>
+    <string name="bl_spec_nbExAssetRead" formatted="false">asset %s ന്റെ %s</string>
+    <string name="bl_spec_nbExUiSetTextColorRes" formatted="false">ടെക്സ്റ്റ് നിറം resource %m.view ന്റെ %m.color</string>
+    <string name="bl_spec_nbExUiBgResource" formatted="false">പശ്ചാത്തല resource %m.view ന്റെ %m.resource</string>
+    <string name="bl_spec_nbExUiRoundedBg" formatted="false">വൃത്താകൃതി പശ്ചാത്തലം %m.view ന്റെ %d</string>
+    <string name="bl_spec_nbExUiBorder" formatted="false">ബോർഡർ %m.view ന്റെ %d</string>
+    <string name="bl_spec_nbExUiGradient" formatted="false">ഗ്രേഡിയന്റ് %m.view ന്റെ %d</string>
+    <string name="bl_spec_nbExUiShadow" formatted="false">നിഴൽ %m.view ന്റെ %d</string>
+    <string name="bl_spec_nbExUiMinWidth" formatted="false">കുറഞ്ഞ വീതി %m.view ന്റെ %d</string>
+    <string name="bl_spec_nbExUiLayoutParams" formatted="false">വലിപ്പം %m.view ന്റെ %d</string>
+    <string name="bl_spec_nbExUiMargin" formatted="false">%m.view ന്റെ മാർജിൻ</string>
+    <string name="bl_spec_nbExUiCenterInParent" formatted="false">%m.view parent-ൽ മധ്യത്തിലാക്കുക</string>
+    <string name="bl_spec_nbExUiAddView" formatted="false">%m.view %m.view ന്റെ ഉള്ളിൽ ചേർക്കുക</string>
+    <string name="bl_spec_nbExUiAddViewAt" formatted="false">%m.view %m.view ന്റെ ഉള്ളിൽ %d സ്ഥാനത്ത് ചേർക്കുക</string>
+    <string name="bl_spec_nbExUiRemoveAll" formatted="false">%m.view ന്റെ എല്ലാ child-കളെയും നീക്കുക</string>
+    <string name="bl_spec_nbExUiChildCount" formatted="false">%m.view ന്റെ child എണ്ണം</string>
+    <string name="bl_spec_nbExUiChildAt" formatted="false">child %m.view ന്റെ %d</string>
+    <string name="bl_spec_nbExUiFindById" formatted="false">view %m.view %s ന്റെ ഉള്ളിൽ</string>
+    <string name="bl_spec_nbExUiMarquee" formatted="false">%m.view ൽ സ്ക്രോൾ ചെയ്യുന്ന ടെക്സ്റ്റ്</string>
+    <string name="bl_spec_nbExUiMaxLines" formatted="false">പരമാവധി വരികൾ %m.textview ന്റെ %d</string>
+    <string name="bl_spec_nbExUiInputType" formatted="false">ഇൻപുട്ട് തരം %m.edittext ന്റെ %d</string>
+    <string name="bl_spec_nbExUiClearText" formatted="false">%m.edittext ന്റെ ടെക്സ്റ്റ് മായ്ക്കുക</string>
+    <string name="bl_spec_nbExUiSelectAllText" formatted="false">%m.edittext ലെ മുഴുവൻ ടെക്സ്റ്റും തിരഞ്ഞെടുക്കുക</string>
+    <string name="bl_spec_nbExUiScrollBottom" formatted="false">%m.view താഴേക്ക് സ്ക്രോൾ ചെയ്യുക</string>
+    <string name="bl_spec_nbExUiScrollTop" formatted="false">%m.view മുകളിലേക്ക് സ്ക്രോൾ ചെയ്യുക</string>
+    <string name="bl_spec_nbExUiListScrollTo" formatted="false">ലിസ്റ്റ് %m.recyclerview %d ലേക്ക് സ്ക്രോൾ ചെയ്യുക</string>
+    <string name="bl_spec_nbExUiPagerNext" formatted="false">%m.viewpager2 ന്റെ അടുത്ത പേജ്</string>
+    <string name="bl_spec_nbExUiPagerPrev" formatted="false">%m.viewpager2 ന്റെ മുൻ പേജ്</string>
+    <string name="bl_spec_nbExUiTabSelect" formatted="false">tab %m.tablayout ന്റെ %d</string>
+    <string name="bl_spec_nbExUiCheckboxSet" formatted="false">%m.checkbox %b ആയി തിരഞ്ഞെടുക്കുക</string>
+    <string name="bl_spec_nbExUiCheckboxGet" formatted="false">%m.checkbox തിരഞ്ഞെടുത്തിട്ടുണ്ടോ</string>
+    <string name="bl_spec_nbExUiProgressMax" formatted="false">പരമാവധി പുരോഗതി %m.progressbar ന്റെ %d</string>
+    <string name="bl_spec_nbExUiImageRes" formatted="false">ചിത്ര വിഭവം %m.imageview %m.resource ൽ</string>
+    <string name="bl_spec_nbExUiImageUrl" formatted="false">ചിത്രം ലോഡ് ചെയ്യുക %m.imageview %s ൽ</string>
+    <string name="bl_spec_nbExUiCircleImage" formatted="false">വൃത്താകൃതി ചിത്രം %m.imageview %s ൽ</string>
+    <string name="bl_spec_nbExUiAnimate" formatted="false">%m.view %d ലേക്ക് %d ms-ൽ മങ്ങിക്കുക</string>
+    <string name="bl_spec_nbExUiShake" formatted="false">%m.view കുലുക്കുക</string>
+    <string name="bl_spec_nbExUiFlash" formatted="false">%m.view മിന്നിക്കുക</string>
+    <string name="bl_spec_nbExUiSlideIn" formatted="false">%m.view %d ൽ നിന്ന് അകത്തേക്ക് നീക്കുക</string>
+    <string name="bl_spec_nbExUiSlideOut" formatted="false">%m.view %d ലേക്ക് പുറത്തേക്ക് നീക്കുക</string>
+    <string name="bl_spec_nbExUiRipple" formatted="false">%m.view ൽ ടച്ച് റിപ്പിൾ</string>
+    <string name="bl_spec_nbNumIsDivisible" formatted="false">%d, %d കൊണ്ട് ഹരിക്കാനാകുമോ</string>
+    <string name="bl_spec_nbTxtTrimAll" formatted="false">%s ഒരു സ്പേസും ഇല്ലാതെ</string>
+    <string name="bl_spec_nbListSizeOf" formatted="false">%m.list ൽ എത്ര ഇനങ്ങൾ</string>
+    <string name="bl_spec_nbMapKeyAt" formatted="false">key %m.varMap map %d ന്റെ</string>
+    <string name="bl_spec_nbTpdSetTitle" formatted="false">%m.timepickerdialog setTitle %s</string>
+    <string name="bl_spec_nbTpdSetCancelable" formatted="false">%m.timepickerdialog setCancelable %b</string>
+    <string name="bl_spec_nbTpdIsShowing" formatted="false">%m.timepickerdialog isShowing</string>
+    <string name="bl_spec_nbTpdDismiss" formatted="false">%m.timepickerdialog dismiss</string>
+    <string name="bl_spec_nbDpdSetTitle" formatted="false">%m.datepickerdialog setTitle %s</string>
+    <string name="bl_spec_nbDpdSetCancelable" formatted="false">%m.datepickerdialog setCancelable %b</string>
+    <string name="bl_spec_nbDpdIsShowing" formatted="false">%m.datepickerdialog isShowing</string>
+    <string name="bl_spec_nbDpdDismiss" formatted="false">%m.datepickerdialog dismiss</string>
+    <string name="bl_spec_nbPdgSetIndeterminate" formatted="false">%m.progressdialog setIndeterminate %b</string>
+    <string name="bl_spec_nbPdgIsShowing" formatted="false">%m.progressdialog isShowing</string>
+    <string name="bl_spec_nbNtSetTitle" formatted="false">%m.notification setTitle %s</string>
+    <string name="bl_spec_nbNtSetText" formatted="false">%m.notification setText %s</string>
+    <string name="bl_spec_nbNtSetSmallIcon" formatted="false">%m.notification setSmallIcon %m.resource</string>
+    <string name="bl_spec_nbNtShow" formatted="false">%m.notification show</string>
+    <string name="bl_spec_nbNtCancel" formatted="false">%m.notification cancel</string>
+    <string name="bl_spec_nbNtCancelAll" formatted="false">%m.notification cancelAll</string>
+    <string name="bl_spec_nbFaSetTabCount" formatted="false">%m.fragmentadapter setTabCount %d</string>
+    <string name="bl_spec_nbFaNotifyChanged" formatted="false">%m.fragmentadapter notifyDataSetChanged</string>
+    <string name="bl_spec_nbFaSetOnViewPager" formatted="false">%m.viewpager2 setAdapter %m.fragmentadapter</string>
+    <string name="bl_spec_nbFcmSubscribe" formatted="false">%m.firebasecloudmessage subscribeToTopic %s</string>
+    <string name="bl_spec_nbFcmUnsubscribe" formatted="false">%m.firebasecloudmessage unsubscribeFromTopic %s</string>
+    <string name="bl_spec_nbGlSignIn" formatted="false">%m.firebasegooglelogin %m.activity ൽ signIn</string>
+    <string name="bl_spec_nbGlSignOut" formatted="false">%m.firebasegooglelogin signOut</string>
+    <string name="bl_spec_nbPhaSendCode" formatted="false">%m.activity ൽ %s ലേക്ക് സ്ഥിരീകരണ കോഡ് അയയ്ക്കുക</string>
+    <string name="bl_spec_nbPhaSignIn" formatted="false">%m.firebaseauth signIn with verificationId %s and code %s</string>
+    <string name="bl_spec_nbAtCancel" formatted="false">%m.asynctask cancel</string>
+    <string name="bl_spec_nbAtIsCancelled" formatted="false">%m.asynctask isCancelled</string>
+    <string name="bl_spec_nbTsSetLanguage" formatted="false">%m.texttospeech setLanguage %m.locale</string>
+    <string name="bl_spec_nbTsLanguageAvailable" formatted="false">%m.texttospeech ന് %m.locale ലഭ്യമാണോ</string>
+    <string name="bl_spec_nbStSetLanguage" formatted="false">%m.speechtotext setLanguage %m.locale</string>
+    <string name="bl_spec_nbFaEmailVerified" formatted="false">%m.firebaseauth ൽ ഇമെയിൽ സ്ഥിരീകരിച്ചിട്ടുണ്ടോ</string>
+    <string name="bl_spec_nbFaDisplayName" formatted="false">%m.firebaseauth പ്രദർശന പേര് സജ്ജമാക്കുക %s</string>
+    <string name="bl_spec_nbFaUpdateEmail" formatted="false">%m.firebaseauth updateEmail %s</string>
+    <string name="bl_spec_nbFaUpdatePassword" formatted="false">%m.firebaseauth updatePassword %s</string>
+    <string name="bl_spec_nbFaSendVerification" formatted="false">%m.firebaseauth ഇമെയിൽ സ്ഥിരീകരണം അയയ്ക്കുക</string>
+    <string name="bl_spec_nbFaReload" formatted="false">%m.firebaseauth ഉപയോക്താവിനെ റീലോഡ് ചെയ്യുക</string>
+    <string name="bl_spec_nbFaDeleteUser" formatted="false">%m.firebaseauth നിലവിലെ ഉപയോക്താവിനെ ഇല്ലാതാക്കുക</string>
+    <string name="bl_spec_nbFaProvider" formatted="false">%m.firebaseauth ന്റെ ദാതാവ്</string>
+    <string name="bl_spec_nbFdbChild" formatted="false">%m.firebase %s പാത്ത് %s child %s ൽ സേവ് ചെയ്യുക</string>
+    <string name="bl_spec_nbFdbOffline" formatted="false">%m.firebase ഓഫ്‌ലൈനിൽ പോകുക</string>
+    <string name="bl_spec_nbFdbOnline" formatted="false">%m.firebase ഓൺലൈനിൽ പോകുക</string>
+</resources>

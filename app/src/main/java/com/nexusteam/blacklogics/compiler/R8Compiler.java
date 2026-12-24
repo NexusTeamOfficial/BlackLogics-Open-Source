@@ -44,10 +44,11 @@ public class R8Compiler extends Compiler {
         }
         mProject.getLogger().d(TAG, "✅ android.jar found: " + androidJar.getAbsolutePath());
 
-        File classDir = getClassOutputDir();
+        File classDir = resolveClassDir();
         List<File> classFiles = getClassFiles(classDir);
         if (classFiles.isEmpty()) {
-            throw new CompilerException("No class files found in: " + classDir.getAbsolutePath());
+            throw new CompilerException("No class files found in: " + classDir.getAbsolutePath()
+                + "\nChecked: " + describeCandidates());
         }
 
         mProject.getLogger().d(TAG, "✅ Found " + classFiles.size() + " class files in: " + classDir.getAbsolutePath());
@@ -75,14 +76,20 @@ public class R8Compiler extends Compiler {
         mProject.getLogger().d(TAG, "Running R8 compilation");
 
         try {
-            File classDir = getClassOutputDir();
+            File classDir = resolveClassDir();
 
             List<File> classFileList = getClassFiles(classDir);
             if (classFileList.isEmpty()) {
-                throw new CompilerException("No class files found in: " + classDir.getAbsolutePath());
+                // Pehle yahan bas "No class files found" aata tha aur user ko pata
+                // hi nahi chalta tha ki R8 ko input kahan se mil raha hai.
+                throw new CompilerException("R8 ko koi .class file nahi mili, isliye dex nahi banta.\n"
+                    + "Class dir: " + classDir.getAbsolutePath() + "\n"
+                    + "Checked: " + describeCandidates());
             }
 
             mProject.getLogger().d(TAG, "📁 Processing " + classFileList.size() + " class files from " + classDir.getName());
+            mProject.getLogger().d(TAG, "📁 Project classes (ECJ output) = " + classFileList.size()
+                + " .class files, yahi R8 ka program input hai");
 
             int logCount = Math.min(10, classFileList.size());
             for (int i = 0; i < logCount; i++) {
@@ -140,23 +147,50 @@ public class R8Compiler extends Compiler {
                     .setMode(CompilationMode.RELEASE);
 
             File proguardFile = new File(mProject.getProguardFile());
+            // Default rules HAMESHA add hote hain (-dontshrink, -dontoptimize, -keep
+            // Activity/Service/R, -dontwarn). Pehle ye sirf tab add hote the jab project
+            // ka proguard-rules.pro missing ho - apna rules file hone par R8 sab kuch
+            // shrink kar deta tha aur classes.dex khaali/missing aata tha.
+            File defaultRules = createDefaultRulesFile();
+            if (defaultRules != null && defaultRules.exists()) {
+                builder.addProguardConfigurationFiles(defaultRules.toPath());
+                mProject.getLogger().d(TAG, "📄 Using default rules: " + defaultRules.getAbsolutePath());
+            } else {
+                mProject.getLogger().w(TAG, "⚠️ Default R8 rules bane nahi - shrink/optimize off nahi hai");
+            }
+
             if (proguardFile.exists() && proguardFile.length() > 0) {
                 try {
                     builder.addProguardConfigurationFiles(proguardFile.toPath());
-                    mProject.getLogger().d(TAG, "📄 Using ProGuard rules: " + proguardFile.getAbsolutePath());
+                    mProject.getLogger().d(TAG, "📄 Using project ProGuard rules: " + proguardFile.getAbsolutePath());
                 } catch (Exception e) {
                     mProject.getLogger().w(TAG, "⚠️ Failed to add ProGuard rules: " + e.getMessage());
                 }
             } else {
                 mProject.getLogger().w(TAG, "⚠️ No ProGuard rules file found at: " + proguardFile.getAbsolutePath());
-                File defaultRules = createDefaultRulesFile();
-                if (defaultRules != null && defaultRules.exists()) {
-                    builder.addProguardConfigurationFiles(defaultRules.toPath());
-                    mProject.getLogger().d(TAG, "📄 Using default rules: " + defaultRules.getAbsolutePath());
-                }
             }
 
-            mProject.getLogger().d(TAG, "🚀 Starting R8 compilation...");
+            // Library ke apne proguard rules (local_library ka "pgRulesPath").
+            int libRules = 0;
+            for (Library library : mProject.getLibraries()) {
+                File rules = library.getPgRulesFile();
+                if (rules == null || !rules.isFile() || rules.length() == 0) {
+                    continue;
+                }
+                try {
+                    builder.addProguardConfigurationFiles(rules.toPath());
+                    libRules++;
+                } catch (Exception e) {
+                    mProject.getLogger().w(TAG, "⚠️ Library rules skip (" + library.getName()
+                        + "): " + e.getMessage());
+                }
+            }
+            if (libRules > 0) {
+                mProject.getLogger().d(TAG, "📄 Library ProGuard rules added: " + libRules);
+            }
+
+            mProject.getLogger().d(TAG, "🚀 Starting R8: " + programFiles.size()
+                + " program input(s), " + libraryFiles.size() + " library file(s)");
 
             try {
                 R8.run(builder.build());
@@ -244,6 +278,57 @@ public class R8Compiler extends Compiler {
             }
         }
         return files;
+    }
+
+    /**
+     * R8 ke liye class files ka folder dhundta hai. getClassOutputDir() sirf do
+     * fixed path dekhta hai aur nahi mile to exception deta hai - yahan uske
+     * baad bin/ ke andar jahan bhi .class files hain wo try hota hai, taaki
+     * "files R8 ko di hi nahi jaati" wali situation na aaye.
+     */
+    private File resolveClassDir() throws CompilerException {
+        List<File> candidates = classDirCandidates();
+        for (int i = 0; i < candidates.size(); i++) {
+            File dir = candidates.get(i);
+            if (dir != null && dir.exists() && dir.isDirectory()
+                    && !getClassFiles(dir).isEmpty()) {
+                mProject.getLogger().d(TAG, "Class input dir: " + dir.getAbsolutePath());
+                return dir;
+            }
+        }
+
+        File binDir = new File(mProject.getOutputFile(), "bin");
+        if (binDir.exists() && binDir.isDirectory() && !getClassFiles(binDir).isEmpty()) {
+            mProject.getLogger().w(TAG, "Standard class dir khaali thi, bin/ se classes li ja rahi hain: "
+                + binDir.getAbsolutePath());
+            return binDir;
+        }
+
+        throw new CompilerException("R8 ke liye class files kahin nahi mili.\nChecked: "
+            + describeCandidates() + "\nECJ step ka output dekho - usne classes likhi hi nahi.");
+    }
+
+    private List<File> classDirCandidates() {
+        List<File> dirs = new ArrayList<File>();
+        dirs.add(new File(mProject.getOutputFile(), "bin/classes_proguard"));
+        dirs.add(new File(mProject.getOutputFile(), "bin/classes"));
+        dirs.add(new File(mProject.getOutputFile(), "bin/proguard"));
+        dirs.add(new File(mProject.getOutputFile(), "bin/classes_progurad"));
+        return dirs;
+    }
+
+    private String describeCandidates() {
+        StringBuilder sb = new StringBuilder();
+        List<File> dirs = classDirCandidates();
+        for (int i = 0; i < dirs.size(); i++) {
+            File dir = dirs.get(i);
+            if (sb.length() > 0) {
+                sb.append(" | ");
+            }
+            sb.append(dir.getAbsolutePath());
+            sb.append(dir.exists() ? (" (" + getClassFiles(dir).size() + " class)") : " (missing)");
+        }
+        return sb.toString();
     }
 
     private List<File> getClassFiles(File dir) {

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bk_backup">బ్యాకప్</string>
+    <string name="bk_restore">బ్యాకప్ పునరుద్ధరించు</string>
+    <string name="bk_restore_action">పునరుద్ధరించు</string>
+    <string name="bk_restore_as_copy">నకలుగా పునరుద్ధరించు</string>
+    <string name="bk_replace_existing">ఉన్నదాన్ని భర్తీ చేయి</string>
+    <string name="bk_browse">బ్రౌజ్ చేయి…</string>
+    <string name="bk_created">బ్యాకప్ తేదీ</string>
+    <string name="bk_backing_up">%1$s బ్యాకప్ చేస్తోంది…</string>
+    <string name="bk_restoring">%1$s పునరుద్ధరిస్తోంది…</string>
+    <string name="bk_importing">బ్యాకప్ చదువుతోంది…</string>
+    <string name="bk_backup_done_title">బ్యాకప్ సృష్టించబడింది</string>
+    <string name="bk_backup_done_msg">సేవ్ చేసిన చోటు:\n%1$s\n\nపరిమాణం: %2$s</string>
+    <string name="bk_restored">పునరుద్ధరించబడింది: %1$s</string>
+    <string name="bk_no_backups">\n%1$s లో బ్యాకప్‌లు కనబడలేదు\n\n.blb లేదా Sketchware .swb ఫైల్‌ను ఎంచుకోవడానికి బ్రౌజ్ నొక్కండి.</string>
+    <string name="bk_no_picker">ఈ పరికరంలో ఫైల్ పికర్ అందుబాటులో లేదు</string>
+    <string name="bk_busy">మరో బ్యాకప్ పని ఇంకా నడుస్తోంది</string>
+    <string name="bk_exists_warn">అదే ID గల ప్రాజెక్ట్ ఇప్పటికే ఉంది. \"నకలుగా పునరుద్ధరించు\" దానిని ఉంచుతుంది, \"ఉన్నదాన్ని భర్తీ చేయి\" దానిని ముందు తొలగిస్తుంది.</string>
+</resources>

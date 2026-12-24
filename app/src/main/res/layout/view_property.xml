@@ -8,8 +8,7 @@
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:fitsSystemWindows="true"
+    android:layout_height="wrap_content"
     android:orientation="vertical">
 
     <LinearLayout
@@ -33,13 +32,15 @@
 
         <ImageView
             android:id="@+id/img_save"
-            android:layout_width="40dp"
-            android:layout_height="40dp"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
             android:layout_marginStart="4dp"
-            android:background="?attr/selectableItemBackgroundBorderless"
+            android:background="@drawable/bg_tonal_circle"
             android:contentDescription="@string/ve_save_to_favorite"
-            android:padding="8dp"
-            android:src="@drawable/ic_ve_bookmark" />
+            android:padding="6dp"
+            android:src="@drawable/ic_ve_bookmark"
+        android:layout_marginEnd="8dp"
+        app:tint="?attr/colorOnSecondaryContainer" />
     </LinearLayout>
 
     <LinearLayout
@@ -55,19 +56,21 @@
     <View
         android:layout_width="match_parent"
         android:layout_height="1dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
         android:background="?attr/colorOutlineVariant" />
 
     <RelativeLayout
         android:id="@+id/property_layout"
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
+        android:layout_height="wrap_content"
         android:background="?attr/colorSurfaceContainer"
         android:orientation="horizontal">
 
         <com.nexusteam.internal.lib.ui.CustomHorizontalScrollView
             android:id="@+id/hcv_property"
             android:layout_width="match_parent"
-            android:layout_height="match_parent"
+            android:layout_height="wrap_content"
             android:clipToPadding="false"
             android:fillViewport="true"
             android:scrollbars="none">
@@ -75,7 +78,7 @@
             <LinearLayout
                 android:id="@+id/property_contents"
                 android:layout_width="match_parent"
-                android:layout_height="match_parent"
+                android:layout_height="wrap_content"
                 android:clipToPadding="false"
                 android:orientation="horizontal"
                 android:paddingStart="6dp"
@@ -95,10 +98,13 @@
     <View
         android:layout_width="match_parent"
         android:layout_height="1dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
         android:background="?attr/colorOutlineVariant" />
 
+    <!-- event_grid_item 84dp ka hai, isliye row 88dp (2dp upar-neeche saans). -->
     <com.nexusteam.internal.editor.view.ViewEvents
         android:id="@+id/view_event"
         android:layout_width="match_parent"
-        android:layout_height="82dp" />
+        android:layout_height="88dp" />
 </LinearLayout>

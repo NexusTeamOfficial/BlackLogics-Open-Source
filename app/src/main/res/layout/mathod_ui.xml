@@ -2,6 +2,7 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
+	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="wrap_content"
 	android:padding="8dp"
@@ -49,7 +50,7 @@
 						android:focusable="false"
 						android:layout_width="wrap_content"
 						android:layout_height="wrap_content"
-						android:text="initializeLogic"
+						android:text="@string/m3ui_initializelogic"
 						android:textSize="16sp"
 						android:textStyle="bold" />
 					<TextView
@@ -58,7 +59,7 @@
 						android:layout_width="wrap_content"
 						android:layout_height="wrap_content"
 						android:layout_marginTop="4dp"
-						android:text="On activity create"
+						android:text="@string/m3ui_on_activity_create"
 						android:textSize="12sp" />
 				</LinearLayout>
 				<ImageView
@@ -100,7 +101,7 @@
 						android:focusable="false"
 						android:layout_width="wrap_content"
 						android:layout_height="wrap_content"
-						android:text="Remove"
+						android:text="@string/m3ui_remove"
 						android:textSize="14sp"
 						android:layout_marginStart="6dp" />
 				</LinearLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sc_title">Source code</string>
+    <string name="sc_cd_back">Back</string>
+    <string name="sc_copy">Copy code</string>
+    <string name="sc_copied">Code copied</string>
+    <string name="sc_wrap">Word wrap</string>
+    <string name="sc_size_up">Larger text</string>
+    <string name="sc_size_down">Smaller text</string>
+    <string name="sc_lines">%1$d lines</string>
+    <string name="sc_close">Close</string>
+</resources>

@@ -36,7 +36,7 @@
         android:layout_alignParentBottom="true"
         android:layout_centerHorizontal="true"
         android:alpha="0.8">
-        <CheckBox
+        <com.google.android.material.checkbox.MaterialCheckBox
             android:theme="@style/AppTheme.Check.White"
             android:gravity="center"
             android:id="@+id/chk_select"

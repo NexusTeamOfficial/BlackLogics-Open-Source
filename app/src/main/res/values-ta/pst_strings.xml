@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pst_title">திட்ட அமைப்புகள்</string>
+    <string name="pst_section_app">பயன்பாடு</string>
+    <string name="pst_section_code">குறியீடு உருவாக்கம்</string>
+    <string name="pst_section_advanced">மேம்பட்டவை</string>
+    <string name="pst_min_sdk">குறைந்தபட்ச SDK பதிப்பு</string>
+    <string name="pst_target_sdk">இலக்கு SDK பதிப்பு</string>
+    <string name="pst_app_class">பயன்பாட்டு வகுப்பு பெயர்</string>
+    <string name="pst_view_binding">ViewBinding-ஐ இயக்கு</string>
+    <string name="pst_remove_deprecated">பழைய காலாவதியான முறைகளை நீக்கு</string>
+    <string name="pst_material">MaterialComponents-ஐப் பயன்படுத்து</string>
+    <string name="pst_encrypt">வளங்களை குறியாக்கம் செய்</string>
+    <string name="pst_obfuscate">குறியீட்டை மறைக்குறியாக்கம் செய்</string>
+    <string name="pst_logging">பதிவை இயக்கு</string>
+    <string name="pst_compress">வளங்களை சுருக்கு</string>
+    <string name="pst_backup">காப்புப்பிரதி எடுக்க அனுமதி</string>
+    <string name="pst_autosave">தானியங்கி சேமிப்பு</string>
+    <string name="pst_save">சேமி</string>
+    <string name="pst_saved">திட்ட அமைப்புகள் சேமிக்கப்பட்டன</string>
+    <string name="pst_cd_back">பின்னோக்கிச் செல்</string>
+    <string name="pst_err_empty">SDK மதிப்புகள் காலியாக இருக்கக்கூடாது</string>
+    <string name="pst_err_number">SDK மதிப்புகள் சரியான எண்களாக இருக்க வேண்டும்</string>
+    <string name="pst_unsaved_title">சேமிக்கப்படாத மாற்றங்கள்</string>
+    <string name="pst_unsaved_msg">உங்கள் மாற்றங்களை நிராகரிக்கிறீர்களா?</string>
+    <string name="pst_discard">நிராகரி</string>
+    <string name="pst_keep">தொடர்ந்து திருத்து</string>
+</resources>

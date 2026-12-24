@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- BlackLogics: Firebase event labels (root_label_<specKey>).
+     Alag file hai, tumhari strings.xml ko chhoota nahi. Android ise merge kar leta hai.
+     formatted="false" zaroori hai kyunki label me %b.success jaise slot tokens hain. -->
+<resources>
+	<string name="root_label_on_auth_state_changed" formatted="false">Firebase Auth સ્થિતિ બદલાઈ લૉગ ઇન %b.isLoggedIn uid %s.uid ઇમેઇલ %s.email</string>
+	<string name="root_label_on_child_moved" formatted="false">ફાયરબેઝ ડીબી ચાઇલ્ડ મૂવ્ડ કી %s.childKey વેલ્યુ %m.varMap.childValue</string>
+	<string name="root_label_on_create_user_complete" formatted="false">Firebase Auth યુઝર બનાવો સંપૂર્ણ સફળતા %b.success ભૂલ %s.errorMessage</string>
+	<string name="root_label_on_create_user_failed" formatted="false">Firebase Auth યુઝર બનાવવામાં નિષ્ફળ ભૂલ %s.errorMessage</string>
+	<string name="root_label_on_data_cancelled" formatted="false">Firebase DB data cancelled error %s.errorMessage code %d.errorCode</string>
+	<string name="root_label_on_data_changed" formatted="false">Firebase DB data changed key %s.key value %m.varMap.value</string>
+	<string name="root_label_on_delete_failed" formatted="false">ફાયરબેઝ સ્ટોરેજ ડિલીટ ફેલ થયું એરર %s.errorMessage</string>
+	<string name="root_label_on_download_failed" formatted="false">ફાયરબેઝ સ્ટોરેજ ડાઉનલોડ ફેલ થયું એરર %s.errorMessage</string>
+	<string name="root_label_on_email_verification_sent" formatted="false">ફાયરબેઝ ઓથ વેરિફિકેશન ઇમેઇલ મોકલેલ સફળ %b.success એરર %s.errorMessage</string>
+	<string name="root_label_on_id_token_changed" formatted="false">Firebase Auth આઇડી ટોકન બદલાયું લૉગ ઇન %b.isLoggedIn uid %s.uid ઇમેઇલ %s.email</string>
+	<string name="root_label_on_phone_sign_in_failed" formatted="false">Firebase Phone sign in failed success %b.success error %s.errorMessage</string>
+	<string name="root_label_on_phone_sign_in_success" formatted="false">Firebase Phone sign in complete success %b.success error %s.errorMessage</string>
+	<string name="root_label_on_profile_updated" formatted="false">ફાયરબેઝ ઓથ પ્રોફાઇલ અપડેટેડ સફળ %b.success એરર %s.errorMessage</string>
+	<string name="root_label_on_reset_password_email_sent" formatted="false">Firebase Auth પાસવર્ડ રીસેટ ઇમેઇલ મોકલવામાં સફળતા %b.success</string>
+	<string name="root_label_on_reset_password_failed" formatted="false">Firebase Auth પાસવર્ડ રીસેટ કરવામાં નિષ્ફળ ભૂલ %s.errorMessage</string>
+	<string name="root_label_on_sign_in_anonymously_complete" formatted="false">Firebase Auth અનામી રીતે સાઇન ઇન સંપૂર્ણ સફળતા %b.success ભૂલ %s.errorMessage uid %s.uid</string>
+	<string name="root_label_on_sign_in_failed" formatted="false">Firebase Auth સાઇન ઇન કરવામાં નિષ્ફળ ભૂલ %s.errorMessage</string>
+	<string name="root_label_on_sign_in_user_complete" formatted="false">Firebase Auth સાઇન ઇન સંપૂર્ણ સફળતા %b.success ભૂલ %s.errorMessage</string>
+	<string name="root_label_on_update_email_complete" formatted="false">ફાયરબેઝ ઓથ ઇમેઇલ અપડેટેડ સફળ %b.success એરર %s.errorMessage</string>
+	<string name="root_label_on_update_password_complete" formatted="false">ફાયરબેઝ ઓથ પાસવર્ડ અપડેટેડ સફળ %b.success એરર %s.errorMessage</string>
+	<string name="root_label_on_upload_failed" formatted="false">ફાયરબેઝ સ્ટોરેજ અપલોડ ફેલ થયું એરર %s.errorMessage</string>
+	<string name="root_label_on_user_deleted" formatted="false">ફાયરબેઝ ઓથ યુઝર ડિલીટ થયેલ સફળ %b.success એરર %s.errorMessage</string>
+</resources>

@@ -2,6 +2,7 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
+	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="wrap_content"
 	android:orientation="vertical">
@@ -46,17 +47,15 @@
 					android:text="TextView"
 					android:textSize="12sp"
 					android:textStyle="bold"
-					android:textColor="?attr/colorOnSurfaceVariant"
 					android:focusable="false" />
 				<TextView
 					android:id="@+id/widget_id"
 					android:layout_width="wrap_content"
 					android:layout_height="wrap_content"
 					android:layout_marginTop="2dp"
-					android:text="textview1"
+					android:text="@string/m3ui_textview1"
 					android:textSize="14sp"
 					android:textStyle="bold"
-					android:textColor="?attr/colorOnSurface"
 					android:focusable="false" />
 				<TextView
 					android:id="@+id/widget_listener"
@@ -65,9 +64,8 @@
 					android:layout_marginTop="4dp"
 					android:background="?attr/colorPrimaryContainer"
 					android:gravity="center_horizontal|center_vertical"
-					android:text="onClick"
+					android:text="@string/m3ui_onclick"
 					android:textSize="11sp"
-					android:textColor="?attr/colorPrimary"
 					android:focusable="false"
 					android:paddingHorizontal="8dp"
 					android:paddingVertical="2dp" />

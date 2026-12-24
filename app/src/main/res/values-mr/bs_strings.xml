@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bs_title">बिल्ड सेटिंग्ज</string>
+    <string name="bs_section_toolchain">टूलचेन</string>
+    <string name="bs_section_options">बिल्ड पर्याय</string>
+    <string name="bs_advanced">प्रगत</string>
+    <string name="bs_jar">कस्टम android.jar</string>
+    <string name="bs_classpath">क्लासपाथ (: ने वेगळे करा)</string>
+    <string name="bs_dexer">डेक्सर</string>
+    <string name="bs_java">जावा आवृत्ती</string>
+    <string name="bs_warn">एरर लॉगमधील इशारे लपवा</string>
+    <string name="bs_http">http-legacy-28.dex समाविष्ट करू नका</string>
+    <string name="bs_logcat">डीबग logcat लॉग Logcat Reader मध्ये दिसतील</string>
+    <string name="bs_logcat_desc">एक्सपोर्ट केलेल्या AAB/APK मध्ये सक्षम नाही</string>
+    <string name="bs_incremental">इन्क्रिमेंटल बिल्ड</string>
+    <string name="bs_incremental_desc">फक्त बदललेले सोर्स पुन्हा कंपाइल होतील</string>
+    <string name="bs_save">सेव्ह करा</string>
+    <string name="bs_saved">बिल्ड सेटिंग्ज सेव्ह व लागू झाल्या</string>
+    <string name="bs_cd_back">मागे</string>
+    <string name="bs_reset">डीफॉल्टवर रीसेट</string>
+    <string name="bs_reset_done">डीफॉल्टवर रीसेट झाले</string>
+    <string name="bs_undo">परत आणा</string>
+    <string name="bs_copy">कॉन्फिग पाथ कॉपी करा</string>
+    <string name="bs_copied">कॉन्फिग पाथ कॉपी झाला</string>
+    <string name="bs_unsaved_title">बदल सेव्ह झाले नाहीत</string>
+    <string name="bs_unsaved_msg">तुमचे बदल सोडायचे?</string>
+    <string name="bs_discard">सोडा</string>
+    <string name="bs_keep">एडिट सुरू ठेवा</string>
+    <string name="bs_err_jar">.jar फाइल असावी</string>
+    <string name="bs_err_classpath">रिकामी एंट्री — कोलन तपासा</string>
+    <string name="bs_warn_d8">D8 सक्षम करायला विसरू नका</string>
+    <string name="bs_warn_sdk">तुमची Android आवृत्ती या डेक्सरशी सुसंगत नाही</string>
+    <string name="bs_warn_http">हा पर्याय जुन्या डिव्हाइसवर अडचण देऊ शकतो</string>
+</resources>

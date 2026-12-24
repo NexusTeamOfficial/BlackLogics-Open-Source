@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bs_title">బిల్డ్ సెట్టింగ్‌లు</string>
+    <string name="bs_section_toolchain">టూల్‌చైన్</string>
+    <string name="bs_section_options">బిల్డ్ ఆప్షన్లు</string>
+    <string name="bs_advanced">అడ్వాన్స్‌డ్</string>
+    <string name="bs_jar">కస్టమ్ android.jar</string>
+    <string name="bs_classpath">క్లాస్‌పాత్ ( : తో వేరు చేయబడింది)</string>
+    <string name="bs_dexer">డెక్సర్</string>
+    <string name="bs_java">జావా వెర్షన్</string>
+    <string name="bs_warn">ఎర్రర్ లాగ్‌లో హెచ్చరికలను దాచండి</string>
+    <string name="bs_http">http-legacy-28.dex ని చేర్చవద్దు</string>
+    <string name="bs_logcat">Debug logcat లాగ్‌లను Logcat Reader లో చూడవచ్చు</string>
+    <string name="bs_logcat_desc">ఎక్స్‌పోర్ట్ చేసిన AABs/APKs లలో ఎనేబుల్ చేయబడలేదు</string>
+    <string name="bs_incremental">ఇంక్రిమెంటల్ బిల్డ్</string>
+    <string name="bs_incremental_desc">మారిన సోర్స్‌లను మాత్రమే రీకంపైల్ చేయండి</string>
+    <string name="bs_save">సేవ్</string>
+    <string name="bs_saved">బిల్డ్ సెట్టింగ్‌లు సేవ్ చేయబడ్డాయి మరియు వర్తించబడ్డాయి</string>
+    <string name="bs_cd_back">బ్యాక్</string>
+    <string name="bs_reset">డిఫాల్ట్‌లకు రీసెట్ చేయండి</string>
+    <string name="bs_reset_done">డిఫాల్ట్‌లకు రీసెట్ చేయండి</string>
+    <string name="bs_undo">అన్‌డూ</string>
+    <string name="bs_copy">కాన్ఫిగ్ పాత్‌ను కాపీ చేయండి</string>
+    <string name="bs_copied">కాన్ఫిగ్ పాత్ కాపీ చేయబడింది</string>
+    <string name="bs_unsaved_title">సేవ్ చేయని మార్పులు</string>
+    <string name="bs_unsaved_msg">మీ మార్పులను డిస్కార్డ్ చేయాలా?</string>
+    <string name="bs_discard">డిస్కార్డ్</string>
+    <string name="bs_keep">ఎడిటింగ్ కొనసాగించండి</string>
+    <string name="bs_err_jar">ఇది .jar ఫైల్ అయి ఉండాలి</string>
+    <string name="bs_err_classpath">ఖాళీ ఎంట్రీ — కోలన్‌లను తనిఖీ చేయండి</string>
+    <string name="bs_warn_d8">D8 ని ఎనేబుల్ చేయడం మర్చిపోవద్దు</string>
+    <string name="bs_warn_sdk">మీ ఆండ్రాయిడ్ వెర్షన్ ఈ డెక్సర్‌తో సరిపోలడం లేదు</string>
+    <string name="bs_warn_http">ఈ ఆప్షన్ పాత పరికరాల్లో సమస్యలను కలిగించవచ్చు</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pst_title">প্রজেক্ট সেটিংস</string>
+    <string name="pst_section_app">অ্যাপ্লিকেশন</string>
+    <string name="pst_section_code">কোড জেনারেশন</string>
+    <string name="pst_section_advanced">অ্যাডভান্সড</string>
+    <string name="pst_min_sdk">মিনিমাম SDK ভার্সন</string>
+    <string name="pst_target_sdk">টার্গেট SDK ভার্সন</string>
+    <string name="pst_app_class">অ্যাপ্লিকেশন ক্লাস নাম</string>
+    <string name="pst_view_binding">ভিউবাইন্ডিং চালু করুন</string>
+    <string name="pst_remove_deprecated">পুরোনো বাতিল মেথডগুলো মুছে ফেলুন</string>
+    <string name="pst_material">ম্যাটেরিয়ালকম্পোনেন্টস ব্যবহার করুন</string>
+    <string name="pst_encrypt">রিসোর্স এনক্রিপ্ট করুন</string>
+    <string name="pst_obfuscate">কোড অবফুসকেট করুন</string>
+    <string name="pst_logging">লগিং চালু করুন</string>
+    <string name="pst_compress">রিসোর্স কম্প্রেস করুন</string>
+    <string name="pst_backup">ব্যাকআপের অনুমতি দিন</string>
+    <string name="pst_autosave">অটো সেভ</string>
+    <string name="pst_save">সেভ</string>
+    <string name="pst_saved">প্রজেক্ট সেটিংস সেভ করা হয়েছে</string>
+    <string name="pst_cd_back">ব্যাক</string>
+    <string name="pst_err_empty">SDK-এর মান ফাঁকা রাখা যাবে না</string>
+    <string name="pst_err_number">SDK-এর মান অবশ্যই বৈধ সংখ্যা হতে হবে</string>
+    <string name="pst_unsaved_title">অপরিবর্তিত পরিবর্তন</string>
+    <string name="pst_unsaved_msg">আপনার পরিবর্তনগুলো বাতিল করবেন?</string>
+    <string name="pst_discard">বাতিল করুন</string>
+    <string name="pst_keep">এডিটিং চালিয়ে যান</string>
+</resources>

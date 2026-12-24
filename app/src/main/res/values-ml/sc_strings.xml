@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sc_title">സോഴ്സ് കോഡ്</string>
+    <string name="sc_cd_back">പിന്നിലേക്ക്</string>
+    <string name="sc_copy">കോഡ് പകർത്തുക</string>
+    <string name="sc_copied">കോഡ് പകർത്തി</string>
+    <string name="sc_wrap">വേഡ് റാപ്പ്</string>
+    <string name="sc_size_up">വലിയ അക്ഷരങ്ങൾ</string>
+    <string name="sc_size_down">ചെറിയ അക്ഷരങ്ങൾ</string>
+    <string name="sc_lines">%1$d വരികൾ</string>
+    <string name="sc_close">അടയ്ക്കുക</string>
+</resources>

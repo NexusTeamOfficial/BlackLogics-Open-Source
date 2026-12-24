@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="xm_primary">#B3202E</color>
+    <color name="xm_onPrimary">#FFFFFF</color>
+    <color name="xm_primaryContainer">#FFDAD8</color>
+    <color name="xm_onPrimaryContainer">#410008</color>
+    <color name="xm_secondary">#146B3A</color>
+    <color name="xm_onSecondary">#FFFFFF</color>
+    <color name="xm_secondaryContainer">#CDEBD7</color>
+    <color name="xm_onSecondaryContainer">#00210E</color>
+    <color name="xm_tertiary">#7A5900</color>
+    <color name="xm_onTertiary">#FFFFFF</color>
+    <color name="xm_tertiaryContainer">#FFDF9E</color>
+    <color name="xm_onTertiaryContainer">#261A00</color>
+    <color name="xm_surface">#FFF8F6</color>
+    <color name="xm_onSurface">#231918</color>
+    <color name="xm_surfaceVariant">#F5DDDB</color>
+    <color name="xm_onSurfaceVariant">#534342</color>
+    <color name="xm_outline">#857371</color>
+    <color name="xm_outlineVariant">#D8C2C0</color>
+    <color name="xm_background">#FFF8F6</color>
+    <color name="xm_onBackground">#231918</color>
+    <color name="xm_surfaceContainerLowest">#FFFFFF</color>
+    <color name="xm_surfaceContainerLow">#FFF0EF</color>
+    <color name="xm_surfaceContainer">#FCEAE8</color>
+    <color name="xm_surfaceContainerHigh">#F6E4E2</color>
+    <color name="xm_surfaceContainerHighest">#F0DEDD</color>
+    <color name="xm_status">#B3202E</color>
+</resources>

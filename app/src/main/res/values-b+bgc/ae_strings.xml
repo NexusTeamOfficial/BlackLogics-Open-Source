@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ae_title">इवेंट जोड़</string>
+    <string name="ae_cd_close">बंद कर</string>
+    <string name="ae_search_hint">इवेंट खोज</string>
+    <string name="ae_no_matches">तेरी खोज तै कोये इवेंट कोनी मिल्या</string>
+    <string name="ae_select_all">दिखे होए सारे चुण</string>
+    <string name="ae_clear_selection">चुणाई साफ कर</string>
+    <string name="ae_nothing_selected">कम तै कम एक इवेंट चुण</string>
+    <string name="ae_finish_block">पहल्यां more block पूरा कर (नाम अर सही blocks)</string>
+    <string name="ae_discard_title">बदलाव छोड़ देवै?</string>
+    <string name="ae_discard_message">तन्नै चुणे होए इवेंट कोनी जुड़ैंगे।</string>
+    <string name="ae_discard">छोड़ दे</string>
+    <string name="ae_keep_editing">एडिट करदा रह</string>
+</resources>

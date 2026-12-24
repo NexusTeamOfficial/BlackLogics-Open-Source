@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cl_cd_back">উভতি যাওক</string>
+    <string name="cl_search_hint">লগ সন্ধান কৰক</string>
+    <string name="cl_cd_prev_match">আগৰ মিল</string>
+    <string name="cl_cd_next_match">পিছৰ মিল</string>
+    <string name="cl_cd_next_error">পৰৱৰ্তী ত্ৰুটিলৈ যাওক</string>
+    <string name="cl_chip_all">সকলো</string>
+    <string name="cl_chip_errors">ত্ৰুটি (%1$d)</string>
+    <string name="cl_chip_warnings">সতৰ্কবাণী (%1$d)</string>
+    <string name="cl_next_error">পৰৱৰ্তী ত্ৰুটি</string>
+    <string name="cl_error_position">ত্ৰুটি %1$d/%2$d</string>
+    <plurals name="cl_errors">
+        <item quantity="one">%1$d টা ত্ৰুটি</item>
+        <item quantity="other">%1$d টা ত্ৰুটি</item>
+    </plurals>
+    <plurals name="cl_warnings">
+        <item quantity="one">%1$d টা সতৰ্কবাণী</item>
+        <item quantity="other">%1$d টা সতৰ্কবাণী</item>
+    </plurals>
+    <plurals name="cl_lines">
+        <item quantity="one">%1$d শাৰী</item>
+        <item quantity="other">%1$d টা শাৰী</item>
+    </plurals>
+    <string name="cl_search">সন্ধান</string>
+    <string name="cl_clear">লগ পৰিষ্কাৰ কৰক</string>
+    <string name="cl_copy">লগ কপি কৰক</string>
+    <string name="cl_copy_errors">কেৱল ত্ৰুটি কপি কৰক</string>
+    <string name="cl_share">শ্বেয়াৰ কৰক</string>
+    <string name="cl_save">ফাইলত ছেভ কৰক</string>
+    <string name="cl_jump_top">ওপৰলৈ যাওক</string>
+    <string name="cl_jump_bottom">তললৈ যাওক</string>
+    <string name="cl_display">প্ৰদৰ্শন ছেটিংছ</string>
+    <string name="cl_display_title">প্ৰদৰ্শন</string>
+    <string name="cl_wrap_text">টেক্সট মেৰুৱাওক</string>
+    <string name="cl_monospaced">মনোস্পেচড ফণ্ট</string>
+    <string name="cl_text_size">টেক্সটৰ আকাৰ: %1$d sp</string>
+    <string name="cl_reset">ৰিছেট</string>
+    <string name="cl_empty_title">কম্পাইল লগ নাই</string>
+    <string name="cl_empty_msg">বিল্ড ত্ৰুটি আৰু সতৰ্কবাণী ইয়াত দেখা যাব।</string>
+    <string name="cl_count_none">ফল নাই</string>
+    <string name="cl_count_pos">%1$d/%2$d</string>
+    <string name="cl_clear_title">কম্পাইল লগ পৰিষ্কাৰ কৰিবনে?</string>
+    <string name="cl_clear_msg">এই প্ৰকল্পৰ ছেভ কৰা লগ মচা হ’ব।</string>
+    <string name="cl_cancel">বাতিল কৰক</string>
+    <string name="cl_clear_confirm">পৰিষ্কাৰ কৰক</string>
+    <string name="cl_copied">কপি কৰা হ’ল</string>
+    <string name="cl_nothing_to_copy">কপি কৰিবলৈ একো নাই</string>
+    <string name="cl_no_errors">এই লগত কোনো ত্ৰুটি পোৱা নগ’ল</string>
+    <string name="cl_saved">ছেভ কৰা হ’ল: %1$s</string>
+    <string name="cl_save_failed">ছেভ ব্যৰ্থ: %1$s</string>
+    <string name="cl_share_title">লগ শ্বেয়াৰ কৰক</string>
+</resources>

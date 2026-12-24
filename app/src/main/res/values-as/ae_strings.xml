@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ae_title">ইভেণ্ট যোগ কৰক</string>
+    <string name="ae_cd_close">বন্ধ কৰক</string>
+    <string name="ae_search_hint">ইভেণ্ট বিচাৰক</string>
+    <string name="ae_no_matches">আপোনাৰ সন্ধানৰ লগত মিলা ইভেণ্ট নাই</string>
+    <string name="ae_select_all">দেখুওৱা সকলো বাছনি কৰক</string>
+    <string name="ae_clear_selection">বাছনি পৰিষ্কাৰ কৰক</string>
+    <string name="ae_nothing_selected">অতিকমেও এটা ইভেণ্ট বাছনি কৰক</string>
+    <string name="ae_finish_block">প্ৰথমে more block সম্পূৰ্ণ কৰক (নাম আৰু বৈধ blocks)</string>
+    <string name="ae_discard_title">পৰিৱৰ্তন বাতিল কৰিবনে?</string>
+    <string name="ae_discard_message">আপুনি বাছনি কৰা ইভেণ্টবোৰ যোগ নহ’ব।</string>
+    <string name="ae_discard">বাতিল কৰক</string>
+    <string name="ae_keep_editing">সম্পাদনা অব্যাহত ৰাখক</string>
+</resources>

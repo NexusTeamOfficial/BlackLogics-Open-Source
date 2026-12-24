@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ld_title">Library ചേർക്കുക</string>
+    <string name="ld_subtitle">Maven repositories-ൽ നിന്ന് ഡൗൺലോഡ് ചെയ്യുക</string>
+    <string name="ld_hint">ആശ്രിതത്വം</string>
+    <string name="ld_helper">group:artifact:version</string>
+    <string name="ld_error_format">group:artifact:version ഉപയോഗിക്കുക</string>
+    <string name="ld_paste">പേസ്റ്റ് ചെയ്യുക</string>
+    <string name="ld_info">Library-യുടെ GitHub Readme-ൽ ആശ്രിതത്വം കണ്ടെത്തുക. ഉള്ളിലെ ആശ്രിതത്വങ്ങളും (2 തലം വരെ) ഡൗൺലോഡ് ചെയ്യും; നിങ്ങൾക്ക് ഇതിനകം ഉള്ള libraries ഒഴിവാക്കും.</string>
+    <string name="ld_start">ആരംഭിക്കുക</string>
+    <string name="ld_pause">താൽക്കാലികമായി നിർത്തുക</string>
+    <string name="ld_resume">തുടരുക</string>
+    <string name="ld_cancel">റദ്ദാക്കുക</string>
+</resources>

@@ -691,7 +691,7 @@ public final class ComponentEventCodeGenerator {
         event(tts, "onSpeechInit",
                 "@Override" + NL + "public void onInit(int _status) {" + NL
                         + "final int _initStatus = _status;" + NL + "%s" + NL + "}", "",
-                "%1$s.setOnInitListener(new TextToSpeech.OnInitListener() {" + NL + "%2$s" + NL + "});");
+                "%1$s = new TextToSpeech(getApplicationContext(), new TextToSpeech.OnInitListener() {" + NL + "%2$s" + NL + "});");
         event(tts, "onSpeechDone",
                 method("public void onDone(String _utteranceId)"), "",
                 "%1$s.setOnUtteranceCompletedListener(new TextToSpeech.OnUtteranceCompletedListener() {" + NL + "%2$s" + NL + "});");
@@ -869,6 +869,7 @@ public final class ComponentEventCodeGenerator {
         // ---------------- Firebase Auth (wrapper) ------------------------
         FamilySpec firebaseAuth = familyV("firebase_auth",
                 "import com.google.android.gms.tasks.Task;" + NL
+                        + "import com.google.android.gms.tasks.OnCompleteListener;" + NL
                         + "import com.google.firebase.auth.AuthResult;" + NL
                         + "import androidx.annotation.NonNull;",
                 "");
@@ -900,7 +901,15 @@ public final class ComponentEventCodeGenerator {
                                 + "final String _errorMessage = _error.getMessage();"), "");
 
         // ---------------- Firebase Storage (wrapper) ---------------------
-        FamilySpec storage = familyV("firebase_storage", "", "");
+        FamilySpec storage = familyV("firebase_storage",
+                "import com.google.android.gms.tasks.OnCompleteListener;" + NL
+                        + "import com.google.android.gms.tasks.OnFailureListener;" + NL
+                        + "import com.google.android.gms.tasks.OnProgressListener;" + NL
+                        + "import com.google.android.gms.tasks.OnSuccessListener;" + NL
+                        + "import com.google.firebase.storage.UploadTask;" + NL
+                        + "import com.google.firebase.storage.FileDownloadTask;" + NL
+                        + "import androidx.annotation.NonNull;",
+                "");
         event(storage, "onUploadProgress",
                 method("public void onUploadProgress(long _bytesTransferred, long _totalByteCount)"), "");
         event(storage, "onDownloadProgress",
@@ -1395,7 +1404,196 @@ public final class ComponentEventCodeGenerator {
         return null;
     }
 
+    /**
+     * Firebase Auth / Storage ke liye SW-style wrapper.
+     *
+     * hg in events ke liye raw callback method banata hai — method ka naam event ka naam nahi,
+     * listener interface ka callback naam hota hai:
+     *   onCreateUserComplete  -> onComplete(Task<AuthResult> _param1)
+     *   onUploadProgress      -> onProgress(UploadTask.TaskSnapshot _param1)
+     *   onUploadSuccess       -> onSuccess(UploadTask.TaskSnapshot _param1)
+     *   onDeleteSuccess       -> onSuccess(Object _param1)
+     *   onFailure             -> onFailure(Exception _param1)
+     *
+     * Pehle yahan method ko event naam ("onCreateUserComplete") se dhoondha jaata tha, jo kabhi
+     * match nahi hota tha — isliye poora Auth/Storage event code chup-chaap drop ho jata tha
+     * aur hg ke declare kiye listener fields (`_auth_create_user_listener` etc.) kabhi assign
+     * hi nahi hote the. Ab match callback signature se hota hai aur user ka method seedha
+     * listener assignment ke andar jaata hai (SW style):
+     *
+     *   _auth_create_user_listener = new OnCompleteListener<AuthResult>() { &lt;method&gt; };
+     */
+    private static String buildFirebaseWrapper(FamilySpec family, String fieldName, List<String> methods) {
+        StringBuilder out = new StringBuilder();
+        boolean[] used = new boolean[methods.size()];
+        for (int i = 0; i < family.methods.size(); i++) {
+            MethodSpec m = family.methods.get(i);
+            String[] callback = firebaseCallback(family.key, m.event);
+            if (callback == null) {
+                continue;
+            }
+            String found = takeCallbackMethod(methods, used, callback[0], callback[1]);
+            if (found == null) {
+                continue;
+            }
+            String suffix = firebaseListenerSuffix(family.key, m.event);
+            String type = firebaseListenerType(family.key, m.event);
+            if (suffix == null || type == null) {
+                continue;
+            }
+            if (out.length() > 0) {
+                out.append(NL).append(NL);
+            }
+            out.append("_").append(fieldName).append(suffix)
+                    .append(" = new ").append(type).append("() {").append(NL)
+                    .append(found).append(NL)
+                    .append("};");
+        }
+        return out.toString();
+    }
+
+    /**
+     * Generated callback method ka naam aur declaration prefix (naam + parameter list ka shuru).
+     * Prefix se ek hi callback naam ke overloads alag hote hain: onSuccess(UploadTask.TaskSnapshot)
+     * vs onSuccess(FileDownloadTask.TaskSnapshot) vs onSuccess(Object), aur
+     * onComplete(Task&lt;AuthResult&gt;) vs onComplete(Task&lt;Void&gt;).
+     */
+    private static String[] firebaseCallback(String familyKey, String event) {
+        if ("firebase_auth".equals(familyKey)) {
+            if ("onCreateUserComplete".equals(event) || "onSignInUserComplete".equals(event)) {
+                return new String[]{"onComplete", "onComplete(Task<AuthResult>"};
+            }
+            if ("onResetPasswordEmailSent".equals(event)) {
+                return new String[]{"onComplete", "onComplete(Task<Void>"};
+            }
+            return null;
+        }
+        if ("firebase_storage".equals(familyKey)) {
+            if ("onUploadProgress".equals(event)) {
+                return new String[]{"onProgress", "onProgress(UploadTask.TaskSnapshot"};
+            }
+            if ("onDownloadProgress".equals(event)) {
+                return new String[]{"onProgress", "onProgress(FileDownloadTask.TaskSnapshot"};
+            }
+            if ("onUploadSuccess".equals(event)) {
+                return new String[]{"onSuccess", "onSuccess(UploadTask.TaskSnapshot"};
+            }
+            if ("onDownloadSuccess".equals(event)) {
+                return new String[]{"onSuccess", "onSuccess(FileDownloadTask.TaskSnapshot"};
+            }
+            if ("onDeleteSuccess".equals(event)) {
+                return new String[]{"onSuccess", "onSuccess(Object"};
+            }
+            if ("onFailure".equals(event)) {
+                return new String[]{"onFailure", "onFailure(Exception"};
+            }
+            return null;
+        }
+        return null;
+    }
+
+    /** hg ke declare kiye listener field ka suffix ({@code _<id><suffix>}). */
+    private static String firebaseListenerSuffix(String familyKey, String event) {
+        if ("firebase_auth".equals(familyKey)) {
+            if ("onCreateUserComplete".equals(event)) {
+                return "_create_user_listener";
+            }
+            if ("onSignInUserComplete".equals(event)) {
+                return "_sign_in_listener";
+            }
+            if ("onResetPasswordEmailSent".equals(event)) {
+                return "_reset_password_listener";
+            }
+            return null;
+        }
+        if ("firebase_storage".equals(familyKey)) {
+            if ("onUploadProgress".equals(event)) {
+                return "_upload_progress_listener";
+            }
+            if ("onDownloadProgress".equals(event)) {
+                return "_download_progress_listener";
+            }
+            if ("onUploadSuccess".equals(event)) {
+                return "_upload_success_listener";
+            }
+            if ("onDownloadSuccess".equals(event)) {
+                return "_download_success_listener";
+            }
+            if ("onDeleteSuccess".equals(event)) {
+                return "_delete_success_listener";
+            }
+            if ("onFailure".equals(event)) {
+                return "_failure_listener";
+            }
+            return null;
+        }
+        return null;
+    }
+
+    /** Listener interface jo hg us field ke liye declare karta hai. */
+    private static String firebaseListenerType(String familyKey, String event) {
+        if ("firebase_auth".equals(familyKey)) {
+            if ("onResetPasswordEmailSent".equals(event)) {
+                return "OnCompleteListener<Void>";
+            }
+            return "OnCompleteListener<AuthResult>";
+        }
+        if ("firebase_storage".equals(familyKey)) {
+            if ("onUploadProgress".equals(event)) {
+                return "OnProgressListener<UploadTask.TaskSnapshot>";
+            }
+            if ("onDownloadProgress".equals(event)) {
+                return "OnProgressListener<FileDownloadTask.TaskSnapshot>";
+            }
+            if ("onUploadSuccess".equals(event)) {
+                return "OnSuccessListener<UploadTask.TaskSnapshot>";
+            }
+            if ("onDownloadSuccess".equals(event)) {
+                return "OnSuccessListener<FileDownloadTask.TaskSnapshot>";
+            }
+            if ("onDeleteSuccess".equals(event)) {
+                return "OnSuccessListener";
+            }
+            if ("onFailure".equals(event)) {
+                return "OnFailureListener";
+            }
+            return null;
+        }
+        return null;
+    }
+
+    /**
+     * Agla aisa method jo callback naam aur declaration prefix se match kare. Overloads
+     * (onSuccess(UploadTask.TaskSnapshot) / onSuccess(Object)) isi se alag hote hain, isliye
+     * sirf naam se match karna galat method utha leta hai.
+     */
+    private static String takeCallbackMethod(List<String> methods, boolean[] used,
+                                             String name, String declarationPrefix) {
+        for (int i = 0; i < methods.size(); i++) {
+            if (used[i]) {
+                continue;
+            }
+            String method = methods.get(i);
+            if (!name.equals(methodName(method))) {
+                continue;
+            }
+            if (declarationPrefix != null && method.indexOf(declarationPrefix) < 0) {
+                continue;
+            }
+            used[i] = true;
+            return method;
+        }
+        return null;
+    }
+
     private static String wireFamily(FamilySpec family, String fieldName, List<String> methods) {
+        // Firebase Auth / Storage: SW-style. hg already declares the listener fields
+        // (private OnCompleteListener<AuthResult> _<id>_sign_in_listener; etc.) and the
+        // blocks attach them, par koi unhe ASSIGN nahi karta tha aur event methods bhi
+        // call nahi hote the. Yahan dono cheezein generate hoti hain.
+        if (family != null && ("firebase_auth".equals(family.key) || "firebase_storage".equals(family.key))) {
+            return buildFirebaseWrapper(family, fieldName, methods);
+        }
         if (family.mode == MODE_BODY || family.mode == MODE_FRAGMENT) {
             // these registers declare their own signatures; nothing to wrap here
             return "";
@@ -1427,7 +1625,24 @@ public final class ComponentEventCodeGenerator {
             return out.toString();
         }
         if (family.register == null || family.register.length() == 0) {
-            return "";
+            // firebase_auth / firebase_storage jaise families ka koi listener template nahi hai
+            // (register = ""). Pehle yahan "" return hota tha, isliye Auth/Storage ke event
+            // blocks chup-chaap drop ho jate the aur code generate nahi hota tha.
+            // Ab user ke add kiye hue methods seedha class body me emit hote hain.
+            StringBuilder plain = new StringBuilder();
+            boolean[] usedPlain = new boolean[methods.size()];
+            for (int i = 0; i < family.methods.size(); i++) {
+                MethodSpec m = family.methods.get(i);
+                String foundPlain = takeMethod(methods, usedPlain, methodNameOf(m));
+                if (foundPlain == null) {
+                    continue;
+                }
+                if (plain.length() > 0) {
+                    plain.append(NL);
+                }
+                plain.append(foundPlain);
+            }
+            return plain.toString();
         }
         StringBuilder body = new StringBuilder();
         boolean any = false;

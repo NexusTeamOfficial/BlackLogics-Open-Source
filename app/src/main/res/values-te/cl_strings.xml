@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cl_cd_back">వెనక్కి</string>
+    <string name="cl_search_hint">లాగ్ వెతుకు</string>
+    <string name="cl_cd_prev_match">మునుపటి సరిపోలిక</string>
+    <string name="cl_cd_next_match">తదుపరి సరిపోలిక</string>
+    <string name="cl_cd_next_error">తదుపరి లోపానికి వెళ్ళు</string>
+    <string name="cl_chip_all">అన్నీ</string>
+    <string name="cl_chip_errors">లోపాలు (%1$d)</string>
+    <string name="cl_chip_warnings">హెచ్చరికలు (%1$d)</string>
+    <string name="cl_next_error">తదుపరి లోపం</string>
+    <string name="cl_error_position">లోపం %1$d/%2$d</string>
+    <plurals name="cl_errors">
+        <item quantity="one">%1$d లోపం</item>
+        <item quantity="other">%1$d లోపాలు</item>
+    </plurals>
+    <plurals name="cl_warnings">
+        <item quantity="one">%1$d హెచ్చరిక</item>
+        <item quantity="other">%1$d హెచ్చరికలు</item>
+    </plurals>
+    <plurals name="cl_lines">
+        <item quantity="one">%1$d లైన్</item>
+        <item quantity="other">%1$d లైన్లు</item>
+    </plurals>
+    <string name="cl_search">వెతుకు</string>
+    <string name="cl_clear">లాగ్ క్లియర్ చేయి</string>
+    <string name="cl_copy">లాగ్ కాపీ చేయి</string>
+    <string name="cl_copy_errors">లోపాలను మాత్రమే కాపీ చేయి</string>
+    <string name="cl_share">షేర్ చేయి</string>
+    <string name="cl_save">ఫైల్‌లో సేవ్ చేయి</string>
+    <string name="cl_jump_top">పైకి వెళ్ళు</string>
+    <string name="cl_jump_bottom">కిందకు వెళ్ళు</string>
+    <string name="cl_display">ప్రదర్శన సెట్టింగ్‌లు</string>
+    <string name="cl_display_title">ప్రదర్శన</string>
+    <string name="cl_wrap_text">టెక్స్ట్ ర్యాప్ చేయి</string>
+    <string name="cl_monospaced">మోనోస్పేస్డ్ ఫాంట్</string>
+    <string name="cl_text_size">టెక్స్ట్ పరిమాణం: %1$d sp</string>
+    <string name="cl_reset">రీసెట్</string>
+    <string name="cl_empty_title">కంపైల్ లాగ్ లేదు</string>
+    <string name="cl_empty_msg">బిల్డ్ లోపాలు మరియు హెచ్చరికలు ఇక్కడ కనిపిస్తాయి.</string>
+    <string name="cl_count_none">ఫలితాలు లేవు</string>
+    <string name="cl_count_pos">%1$d/%2$d</string>
+    <string name="cl_clear_title">కంపైల్ లాగ్ క్లియర్ చేయాలా?</string>
+    <string name="cl_clear_msg">ఈ ప్రాజెక్ట్ కోసం సేవ్ చేసిన లాగ్ తొలగించబడుతుంది.</string>
+    <string name="cl_cancel">రద్దు చేయి</string>
+    <string name="cl_clear_confirm">క్లియర్</string>
+    <string name="cl_copied">కాపీ చేయబడింది</string>
+    <string name="cl_nothing_to_copy">కాపీ చేయడానికి ఏమీ లేదు</string>
+    <string name="cl_no_errors">ఈ లాగ్‌లో లోపాలు కనబడలేదు</string>
+    <string name="cl_saved">సేవ్ చేయబడింది: %1$s</string>
+    <string name="cl_save_failed">సేవ్ విఫలమైంది: %1$s</string>
+    <string name="cl_share_title">లాగ్ షేర్ చేయి</string>
+</resources>

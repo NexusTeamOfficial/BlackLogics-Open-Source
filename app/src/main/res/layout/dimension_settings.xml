@@ -22,7 +22,7 @@
         android:gravity="center_vertical"
         android:padding="4dp">
 
-        <CheckBox
+        <com.google.android.material.checkbox.MaterialCheckBox
             android:id="@+id/cb_all"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -35,7 +35,7 @@
             android:text="@string/ui_all_sides"
             android:textSize="14sp" />
 
-        <EditText
+        <com.google.android.material.textfield.TextInputEditText
             android:id="@+id/et_all"
             android:layout_width="80dp"
             android:layout_height="wrap_content"
@@ -59,7 +59,7 @@
         android:gravity="center_vertical"
         android:padding="4dp">
 
-        <CheckBox
+        <com.google.android.material.checkbox.MaterialCheckBox
             android:id="@+id/cb_left"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -69,10 +69,10 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:text="@string/ui_left"
+            android:text="@string/m3ui_left"
             android:textSize="14sp" />
 
-        <EditText
+        <com.google.android.material.textfield.TextInputEditText
             android:id="@+id/et_left"
             android:layout_width="80dp"
             android:layout_height="wrap_content"
@@ -96,7 +96,7 @@
         android:gravity="center_vertical"
         android:padding="4dp">
 
-        <CheckBox
+        <com.google.android.material.checkbox.MaterialCheckBox
             android:id="@+id/cb_top"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -106,10 +106,10 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:text="@string/ui_top"
+            android:text="@string/m3ui_top"
             android:textSize="14sp" />
 
-        <EditText
+        <com.google.android.material.textfield.TextInputEditText
             android:id="@+id/et_top"
             android:layout_width="80dp"
             android:layout_height="wrap_content"
@@ -133,7 +133,7 @@
         android:gravity="center_vertical"
         android:padding="4dp">
 
-        <CheckBox
+        <com.google.android.material.checkbox.MaterialCheckBox
             android:id="@+id/cb_right"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -143,10 +143,10 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:text="@string/ui_right"
+            android:text="@string/m3ui_right"
             android:textSize="14sp" />
 
-        <EditText
+        <com.google.android.material.textfield.TextInputEditText
             android:id="@+id/et_right"
             android:layout_width="80dp"
             android:layout_height="wrap_content"
@@ -170,7 +170,7 @@
         android:gravity="center_vertical"
         android:padding="4dp">
 
-        <CheckBox
+        <com.google.android.material.checkbox.MaterialCheckBox
             android:id="@+id/cb_bottom"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -180,10 +180,10 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:text="@string/ui_bottom"
+            android:text="@string/m3ui_bottom"
             android:textSize="14sp" />
 
-        <EditText
+        <com.google.android.material.textfield.TextInputEditText
             android:id="@+id/et_bottom"
             android:layout_width="80dp"
             android:layout_height="wrap_content"

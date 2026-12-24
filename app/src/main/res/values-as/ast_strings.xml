@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ast_cd_back">পিছলৈ</string>
+    <string name="ast_cd_next">খোলক</string>
+    <string name="ast_cd_icon">ছেকচন আইকন</string>
+    <string name="ast_events">কাষ্টম ইভেণ্ট</string>
+    <string name="ast_events_sub">নিজৰ ইভেণ্ট যোগ কৰক</string>
+    <string name="ast_listeners">কাষ্টম লিছনাৰ</string>
+    <string name="ast_listeners_sub">নিজৰ লিছনাৰ যোগ কৰক</string>
+</resources>

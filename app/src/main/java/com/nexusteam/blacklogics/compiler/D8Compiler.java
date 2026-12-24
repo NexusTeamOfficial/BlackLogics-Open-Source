@@ -19,6 +19,7 @@ import java.util.HashSet;
 import java.util.Set;
 import java.util.zip.ZipEntry;
 import java.util.zip.ZipInputStream;
+import java.nio.file.Path;
 
 import com.nexusteam.sdk.project.stringfog.StringfogHandler;
 
@@ -149,8 +150,18 @@ public class D8Compiler extends Compiler {
             }
 
             File jar = lib.getClassJarFile();
-            if (!jar.exists()) {
-                mProject.getLogger().w(TAG, "Library file missing, skipping: " + lib.getName());
+            if (jar == null || !jar.exists()) {
+                // Dex-only library (classes.jar nahi hai): prebuilt dex ko hi program input banao.
+                List<File> prebuilt = lib.getPrebuiltDexFiles();
+                if (!prebuilt.isEmpty()) {
+                    libraryDexes.addAll(prebuilt);
+                    processedLibraries.add(lib.getName());
+                    libraryCount++;
+                    mProject.getLogger().d(TAG, "Prebuilt dex library: " + lib.getName()
+                        + " (" + prebuilt.size() + " dex)");
+                } else {
+                    mProject.getLogger().w(TAG, "Library file missing, skipping: " + lib.getName());
+                }
                 continue;
             }
 
@@ -200,6 +211,28 @@ public class D8Compiler extends Compiler {
         mProject.getLogger().d(TAG, "D8 program inputs: " + classFiles.size() +
             " class files + " + libraryDexes.size() + " cached/prebuilt dexes + " +
             fallbackJars.size() + " jars");
+
+        // ---- FAST PATH: libraries ka merged dex cache + sirf app classes ka D8 ----
+        // minSdk >= 21 (native multidex) par har build me saari AndroidX dex dobara merge
+        // karne ki zaroorat nahi. Libraries ek baar merge hoke cache me jaati hain, har build
+        // me sirf app + R classes dex hoti hain aur cached dex files classesN.dex ban kar copy.
+        if (mProject.getMinSdk() >= 21 && (!libraryDexes.isEmpty() || !fallbackJars.isEmpty())) {
+            long fastStart = System.currentTimeMillis();
+            boolean fastOk = false;
+            try {
+                fastOk = runSplit(androidJar, dexOutput, classFiles, libraryDexes, fallbackJars);
+            } catch (Throwable t) {
+                if (t instanceof OutOfMemoryError) {
+                    System.gc();
+                }
+                mProject.getLogger().w(TAG, "Fast dex path failed, full D8 merge par fallback: " + t);
+            }
+            if (fastOk) {
+                mProject.getLogger().d(TAG, "Fast dex path done in "
+                        + (System.currentTimeMillis() - fastStart) + "ms");
+                return;
+            }
+        }
 
         ByteArrayOutputStream errorStream = new ByteArrayOutputStream();
         PrintStream originalErr = System.err;
@@ -617,6 +650,243 @@ public class D8Compiler extends Compiler {
             }
         }
         f.delete();
+    }
+
+
+    // ============================================================
+    // FAST PATH: cached merged library dex + app-only D8
+    // ============================================================
+
+    private boolean runSplit(File androidJar, File dexOutput, List<File> classFiles,
+                             List<File> libraryDexes, List<File> fallbackJars) throws Exception {
+        File mergedDir = getOrCreateMergedLibraryDex(androidJar, libraryDexes, fallbackJars);
+        List<File> mergedDexes = listDexFiles(mergedDir);
+        if (mergedDexes.isEmpty()) {
+            return false;
+        }
+
+        // Incremental: app classes + libs same hain aur bin/dex poora maujood hai -> D8 skip.
+        String appSig = null;
+        File appSigFile = new File(mProject.getOutputFile(), "build_cache/incremental/d8_app.sig");
+        if (IncrementalBuild.isEnabled(mProject)) {
+            try {
+                appSig = IncrementalBuild.signatureOf(getClassOutputDir(),
+                        "minSdk=" + mProject.getMinSdk(),
+                        "merged=" + mergedDir.getName(),
+                        IncrementalBuild.librariesSignature(mProject));
+                String stored = appSigFile.isFile() ? readSmallFile(appSigFile) : null;
+                if (stored != null && stored.startsWith(appSig + "|")) {
+                    int total = Integer.parseInt(stored.substring(appSig.length() + 1).trim());
+                    if (listDexFiles(dexOutput).size() == total) {
+                        mProject.getLogger().d(TAG, "Incremental: app classes unchanged, D8 skipped ("
+                                + total + " dex)");
+                        return true;
+                    }
+                }
+            } catch (Throwable t) {
+                appSig = null;
+                mProject.getLogger().w(TAG, "App dex signature check failed: " + t.getMessage());
+            }
+        }
+
+        // Purane build ke dex hata do (incremental me bin/dex zinda rehta hai).
+        File[] old = dexOutput.listFiles();
+        if (old != null) {
+            for (File f : old) {
+                if (f.isFile() && f.getName().endsWith(".dex")) {
+                    f.delete();
+                }
+            }
+        }
+
+        // Desugaring ke liye library jars classpath me (program input nahi).
+        List<Path> classpathJars = new ArrayList<Path>();
+        for (Library lib : mProject.getLibraries()) {
+            File jar = lib.getClassJarFile();
+            if (jar != null && jar.isFile() && jar.length() > 0) {
+                classpathJars.add(jar.toPath());
+            }
+        }
+
+        long t0 = System.currentTimeMillis();
+        D8Command.Builder b = D8Command.builder()
+            .setMode(CompilationMode.RELEASE)
+            .setMinApiLevel(mProject.getMinSdk())
+            .setOutput(dexOutput.toPath(), OutputMode.DexIndexed)
+            .addLibraryFiles(androidJar.toPath());
+        for (File f : classFiles) {
+            b.addProgramFiles(f.toPath());
+        }
+        if (!classpathJars.isEmpty()) {
+            b.addClasspathFiles(classpathJars);
+        }
+
+        ByteArrayOutputStream errBuf = new ByteArrayOutputStream();
+        PrintStream origErr = System.err;
+        PrintStream origOut = System.out;
+        System.setErr(new PrintStream(errBuf));
+        System.setOut(new PrintStream(new ByteArrayOutputStream()));
+        try {
+            D8.run(b.build());
+        } finally {
+            System.setErr(origErr);
+            System.setOut(origOut);
+        }
+        String err = errBuf.toString();
+        if (!err.isEmpty()) {
+            mProject.getLogger().w(TAG, "D8 (app) stderr (non-fatal): " + err);
+        }
+
+        List<File> appDex = listDexFiles(dexOutput);
+        if (appDex.isEmpty()) {
+            return false;
+        }
+        mProject.getLogger().d(TAG, "App dex: " + appDex.size() + " file(s) in "
+                + (System.currentTimeMillis() - t0) + "ms (" + classFiles.size() + " classes)");
+
+        int next = appDex.size() + 1;
+        for (File dex : mergedDexes) {
+            File target = new File(dexOutput, "classes" + next + ".dex");
+            copyDexFile(dex, target);
+            next++;
+        }
+        if (appSig != null) {
+            try {
+                appSigFile.getParentFile().mkdirs();
+                FileOutputStream sigOut = new FileOutputStream(appSigFile, false);
+                try {
+                    sigOut.write((appSig + "|" + (next - 1)).getBytes("UTF-8"));
+                } finally {
+                    sigOut.close();
+                }
+            } catch (Throwable ignored) {
+            }
+        }
+        mProject.getLogger().d(TAG, "Dex total: " + (next - 1) + " file(s) ("
+                + mergedDexes.size() + " from cached library merge)");
+        return true;
+    }
+
+    private File getOrCreateMergedLibraryDex(File androidJar, List<File> libraryDexes,
+                                             List<File> fallbackJars) throws Exception {
+        StringBuilder sig = new StringBuilder();
+        sig.append("v1|api").append(mProject.getMinSdk()).append('|')
+           .append(androidJar.length()).append(':').append(androidJar.lastModified()).append('\n');
+        for (File f : libraryDexes) {
+            sig.append(f.getAbsolutePath()).append(':').append(f.length()).append(':')
+               .append(f.lastModified()).append('\n');
+        }
+        sig.append("--jars--\n");
+        for (File f : fallbackJars) {
+            sig.append(f.getAbsolutePath()).append(':').append(f.length()).append(':')
+               .append(f.lastModified()).append('\n');
+        }
+        String key = IncrementalBuild.md5OfString(sig.toString());
+
+        File root = new File(ApplicationLoader.applicationContext.getFilesDir(), "temp/dex_merged");
+        File dir = new File(root, key);
+        File ok = new File(dir, ".ok");
+        if (ok.isFile() && !listDexFiles(dir).isEmpty()) {
+            dir.setLastModified(System.currentTimeMillis());
+            mProject.getLogger().d(TAG, "Merged library dex cache HIT (" + key.substring(0, 8) + ")");
+            return dir;
+        }
+
+        long t0 = System.currentTimeMillis();
+        mProject.getLogger().d(TAG, "Merged library dex cache MISS -> merging "
+                + libraryDexes.size() + " dex + " + fallbackJars.size() + " jar (sirf ek baar)");
+        File tmp = new File(root, key + ".tmp");
+        deleteRecursive(tmp);
+        deleteRecursive(dir);
+        if (!tmp.mkdirs()) {
+            throw new CompilerException("Cannot create merged dex tmp dir: " + tmp.getAbsolutePath());
+        }
+
+        D8Command.Builder b = D8Command.builder()
+            .setMode(CompilationMode.RELEASE)
+            .setMinApiLevel(mProject.getMinSdk())
+            .setOutput(tmp.toPath(), OutputMode.DexIndexed)
+            .addLibraryFiles(androidJar.toPath());
+        for (File f : libraryDexes) {
+            b.addProgramFiles(f.toPath());
+        }
+        for (File f : fallbackJars) {
+            b.addProgramFiles(f.toPath());
+        }
+
+        ByteArrayOutputStream errBuf = new ByteArrayOutputStream();
+        PrintStream origErr = System.err;
+        PrintStream origOut = System.out;
+        System.setErr(new PrintStream(errBuf));
+        System.setOut(new PrintStream(new ByteArrayOutputStream()));
+        try {
+            D8.run(b.build());
+        } catch (Throwable t) {
+            deleteRecursive(tmp);
+            if (t instanceof Exception) {
+                throw (Exception) t;
+            }
+            throw new CompilerException("Library merge failed: " + t);
+        } finally {
+            System.setErr(origErr);
+            System.setOut(origOut);
+        }
+
+        if (listDexFiles(tmp).isEmpty()) {
+            deleteRecursive(tmp);
+            throw new CompilerException("Library merge produced no dex");
+        }
+        FileOutputStream marker = new FileOutputStream(new File(tmp, ".ok"));
+        try {
+            marker.write("ok".getBytes());
+        } finally {
+            marker.close();
+        }
+        if (!tmp.renameTo(dir)) {
+            deleteRecursive(tmp);
+            throw new CompilerException("Merged dex cache rename failed");
+        }
+        mProject.getLogger().d(TAG, "Merged library dex cached in "
+                + (System.currentTimeMillis() - t0) + "ms (" + listDexFiles(dir).size() + " dex)");
+        pruneMergedCaches(root, 3);
+        return dir;
+    }
+
+    private void copyDexFile(File from, File to) throws IOException {
+        java.io.FileInputStream in = new java.io.FileInputStream(from);
+        try {
+            FileOutputStream out = new FileOutputStream(to, false);
+            try {
+                byte[] buf = new byte[65536];
+                int n;
+                while ((n = in.read(buf)) > 0) {
+                    out.write(buf, 0, n);
+                }
+            } finally {
+                out.close();
+            }
+        } finally {
+            in.close();
+        }
+    }
+
+    /** Purane merged caches hata do (har ek tens of MB ho sakta hai). */
+    private void pruneMergedCaches(File root, int keep) {
+        File[] dirs = root.listFiles();
+        if (dirs == null || dirs.length <= keep) {
+            return;
+        }
+        java.util.Arrays.sort(dirs, new java.util.Comparator<File>() {
+            @Override
+            public int compare(File a, File b) {
+                long x = a.lastModified();
+                long y = b.lastModified();
+                return x < y ? 1 : (x > y ? -1 : 0);
+            }
+        });
+        for (int i = keep; i < dirs.length; i++) {
+            deleteRecursive(dirs[i]);
+        }
     }
 
     private List<File> listDexFiles(File dir) {

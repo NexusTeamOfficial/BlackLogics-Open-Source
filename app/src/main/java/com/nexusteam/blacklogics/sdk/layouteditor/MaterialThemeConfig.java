@@ -111,6 +111,11 @@ public class MaterialThemeConfig {
     /** Draw behind the system bars (generated activities call _enableEdgeToEdge / _applyWindowInsets). */
     private boolean edgeToEdge = true;
     private boolean enabled = true;
+    /**
+     * true: XML generator hex ki jagah theme attribute (?attr/colorPrimary ...) likhta hai,
+     * taaki light / dark / DayNight me colour apne aap badle. false: purana behaviour (hex).
+     */
+    private boolean colorAttrs = false;
     /** Seed color used to generate the full Material palette (ARGB hex). */
     private String seedColor = "#FF6750A4";
     private Map<String, String> colors = new LinkedHashMap<String, String>(DEFAULT_M3_COLORS);
@@ -147,6 +152,12 @@ public class MaterialThemeConfig {
     public boolean isEdgeToEdge() { return edgeToEdge; }
     public MaterialThemeConfig setEdgeToEdge(boolean v) {
         this.edgeToEdge = v;
+        return this;
+    }
+
+    public boolean isColorAttrs() { return colorAttrs; }
+    public MaterialThemeConfig setColorAttrs(boolean v) {
+        this.colorAttrs = v;
         return this;
     }
 
@@ -373,6 +384,7 @@ public class MaterialThemeConfig {
             if (data.get("parentTheme") instanceof String) cfg.parentTheme = (String) data.get("parentTheme");
             if (data.get("useDynamicColors") instanceof Boolean) cfg.useDynamicColors = (Boolean) data.get("useDynamicColors");
             if (data.get("edgeToEdge") instanceof Boolean) cfg.edgeToEdge = (Boolean) data.get("edgeToEdge");   // missing = on
+            if (data.get("colorAttrs") instanceof Boolean) cfg.colorAttrs = (Boolean) data.get("colorAttrs");
             if (data.get("seedColor") instanceof String) cfg.seedColor = normalizeColor((String) data.get("seedColor"));
 
             Object cols = data.get("colors");
@@ -447,6 +459,7 @@ public class MaterialThemeConfig {
             data.put("parentTheme", parentTheme);
             data.put("useDynamicColors", useDynamicColors);
             data.put("edgeToEdge", edgeToEdge);
+            data.put("colorAttrs", colorAttrs);
             data.put("seedColor", getSeedColor());
             data.put("colors", getColors());
             data.put("customStyles", getCustomStyles());
@@ -473,6 +486,7 @@ public class MaterialThemeConfig {
         this.useDynamicColors = false;
         this.edgeToEdge = true;
         this.enabled = true;
+        this.colorAttrs = false;
         this.seedColor = "#FF6750A4";
         this.colors = new LinkedHashMap<String, String>(DEFAULT_M3_COLORS);
         this.customStyles = new LinkedHashMap<String, String>();

@@ -41,7 +41,7 @@
         android:background="@drawable/fb_value_bg"
         android:fillViewport="true">
 
-        <EditText
+        <com.google.android.material.textfield.TextInputEditText
             android:id="@+id/ed_input_project_id"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -90,7 +90,7 @@
         android:background="@drawable/fb_value_bg"
         android:fillViewport="true">
 
-        <EditText
+        <com.google.android.material.textfield.TextInputEditText
             android:id="@+id/ed_input_app_id"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -139,7 +139,7 @@
         android:background="@drawable/fb_value_bg"
         android:fillViewport="true">
 
-        <EditText
+        <com.google.android.material.textfield.TextInputEditText
             android:id="@+id/ed_input_api_key"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"

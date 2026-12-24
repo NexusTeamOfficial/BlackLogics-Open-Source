@@ -34,6 +34,7 @@ import com.nexusteam.blacklogics.block_manager.BlocksManagerActivity;
 import com.nexusteam.blacklogics.design.ComponentListActivity;
 import com.nexusteam.blacklogics.design.CustomListActivity;
 import com.nexusteam.blacklogics.lib.language.LanguageManager;
+import com.nexusteam.blacklogics.lib.language.LanguageSelectActivity;
 import com.nexusteam.blacklogics.utils.Helper;
 import com.nexusteam.blacklogics.widget.AdLayout;
 import com.nexusteam.internal.help.ProgramInfoActivity;
@@ -58,6 +59,7 @@ implements View.OnClickListener {
 	private static final int KEY_COMPONENT_MANAGER = 3;
 	private static final int KEY_THEME = 4;
 	private static final int KEY_LANGUAGE = 5;
+	private static final int REQUEST_LANGUAGE = 431;
 	private static final int KEY_CUSTOM_EVENTS = 6;
 	private static final int KEY_CUSTOM_LISTENERS = 7;
 
@@ -69,9 +71,20 @@ implements View.OnClickListener {
 	private LinearLayout contentPrefs;
 	private AdLayout adLayout;
 	private SharedPreferences prefs;
+	private static final int KEY_SNOW = 9001;
+	private View snowRow;
 
 	private View themeRow;
 	private View languageRow;
+
+	@Override
+	protected void onResume() {
+		super.onResume();
+		// the picker may have changed the language while we were away
+		if (languageRow != null) {
+			setRowDesc(languageRow, languageLabel());
+		}
+	}
 
 	@Override
 	protected void onCreate(Bundle savedInstanceState) {
@@ -173,6 +186,16 @@ implements View.OnClickListener {
 		languageRow = addTwoLine(contentPrefs, KEY_LANGUAGE, R.drawable.ic_ast_lang,
 		getString(R.string.language),
 		languageLabel());
+		if (com.nexusteam.blacklogics.ui.ChristmasTheme.ENABLED) {
+			snowRow = addTwoLine(contentPrefs, KEY_SNOW, R.drawable.ic_ast_snow,
+			getString(R.string.xmas_snow_title),
+			snowLabel());
+		}
+	}
+
+	private String snowLabel() {
+		return getString(com.nexusteam.blacklogics.ui.ChristmasTheme.isSnowEnabled(this)
+		? R.string.xmas_snow_on : R.string.xmas_snow_off);
 	}
 
 	private View addTwoLine(LinearLayout parent, int key, int iconRes, String name, String desc) {
@@ -211,6 +234,11 @@ implements View.OnClickListener {
 			return;
 		}
 		switch (((Integer) tag).intValue()) {
+			case KEY_SNOW:
+			com.nexusteam.blacklogics.ui.ChristmasTheme.setSnowEnabled(this,
+			!com.nexusteam.blacklogics.ui.ChristmasTheme.isSnowEnabled(this));
+			setRowDesc(snowRow, snowLabel());
+			break;
 			case KEY_BLOCK_MANAGER:
 			startActivity(new Intent(this, BlocksManagerActivity.class)
 			.setFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP));
@@ -271,11 +299,17 @@ implements View.OnClickListener {
 
 	private String languageLabel() {
 		String lang = LanguageManager.getLanguage(this);
+		if (lang == null) return "English";
 		switch (lang) {
-			case "hi":  return "हिन्दी";
-			case "mr":  return "मराठी";
-			case "gu":  return "ગુજરાતી";
-			case "ahr": return "खान्देशी";
+			case "hi":  return "\u0939\u093f\u0928\u094d\u0926\u0940";
+			case "mr":  return "\u092e\u0930\u093e\u0920\u0940";
+			case "gu":  return "\u0a97\u0ac1\u0a9c\u0ab0\u0abe\u0aa4\u0ac0";
+			case "ahr": return "\u0916\u093e\u0928\u094d\u0926\u0947\u0936\u0940";
+			case "ta":  return "\u0ba4\u0bae\u0bbf\u0bb4\u0bcd";
+			case "te":  return "\u0c24\u0c46\u0c32\u0c41\u0c17\u0c41";
+			case "ml":  return "\u0d2e\u0d32\u0d2f\u0d3e\u0c33\u0c02";
+			case "as":  return "\u0985\u09b8\u09ae\u09c0\u09af\u09bc\u09be";
+			case "bgc": return "\u0939\u0930\u093f\u092f\u093e\u0923\u0935\u0940";
 			default:    return "English";
 		}
 	}
@@ -325,39 +359,8 @@ implements View.OnClickListener {
 	}
 
 	private void showLanguageDialog() {
-		final String[] names = {"English", "हिन्दी", "मराठी", "ગુજરાતી", "खान्देशी"};
-		final String[] codes = {"en", "hi", "mr", "gu", "ahr"};
-
-		String current = LanguageManager.getLanguage(this);
-		int checked = 0;
-		for (int i = 0; i < codes.length; i++) {
-			if (codes[i].equals(current)) {
-				checked = i;
-				break;
-			}
-		}
-
-		final RadioGroup group = buildRadioGroup(names, checked);
-
-		new MaterialAlertDialogBuilder(this)
-		.setTitle(R.string.language_title)
-		.setView(wrapInScroll(group))
-		.setNegativeButton(R.string.common_word_cancel, null)
-		.setPositiveButton(R.string.common_word_select,
-		new android.content.DialogInterface.OnClickListener() {
-			@Override
-			public void onClick(android.content.DialogInterface d, int w) {
-				int id = group.getCheckedRadioButtonId();
-				if (id < 0 || id >= codes.length) return;
-
-				String code = codes[id];
-				if (!code.equals(LanguageManager.getLanguage(AppSettingsActivity.this))) {
-					LanguageManager.changeLanguage(AppSettingsActivity.this, code);
-				}
-				setRowDesc(languageRow, languageLabel());
-			}
-		})
-		.show();
+		// full-screen Material You picker instead of the old radio list
+		startActivityForResult(new Intent(this, LanguageSelectActivity.class), REQUEST_LANGUAGE);
 	}
 
 	/** Single-choice list of Material radio buttons. */

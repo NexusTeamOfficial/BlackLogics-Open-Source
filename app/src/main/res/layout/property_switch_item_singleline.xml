@@ -44,7 +44,7 @@
                 android:textAppearance="?attr/textAppearanceTitleMedium"
                 android:textColor="?attr/colorOnSurface" />
 
-            <Switch
+            <com.google.android.material.materialswitch.MaterialSwitch
                 android:id="@+id/switch_value"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"

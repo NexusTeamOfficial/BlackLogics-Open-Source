@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ast_cd_back">പിന്നിലേക്ക്</string>
+    <string name="ast_cd_next">തുറക്കുക</string>
+    <string name="ast_cd_icon">സെക്ഷൻ ഐക്കൺ</string>
+    <string name="ast_events">കസ്റ്റം ഇവന്റുകൾ</string>
+    <string name="ast_events_sub">നിങ്ങളുടെ സ്വന്തം ഇവന്റുകൾ ചേർക്കുക</string>
+    <string name="ast_listeners">കസ്റ്റം ലിസണറുകൾ</string>
+    <string name="ast_listeners_sub">നിങ്ങളുടെ സ്വന്തം ലിസണറുകൾ ചേർക്കുക</string>
+</resources>

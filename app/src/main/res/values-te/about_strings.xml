@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_title">BlackLogics గురించి</string>
+    <string name="about_tab_team">బృంద సభ్యులు</string>
+    <string name="about_tab_changelog">మార్పుల చరిత్ర</string>
+    <string name="about_tab_major">ప్రధాన మార్పులు</string>
+    <string name="about_join_discord">మా Discordలో చేరండి</string>
+    <string name="about_refresh">రిఫ్రెష్</string>
+    <string name="about_copy_invite">Discord ఆహ్వానాన్ని కాపీ చేయి</string>
+    <string name="about_updated_on">%1$s న నవీకరించబడింది</string>
+    <string name="about_loading_title">డేటాను పొందుతోంది</string>
+    <string name="about_loading_desc">చింతించకండి, ఒక్క సెకను కూడా పట్టదు…</string>
+    <string name="about_retry">మళ్ళీ ప్రయత్నించు</string>
+    <string name="about_error_fetch">బృంద డేటాను లోడ్ చేయలేకపోయాం. మీ కనెక్షన్‌ని తనిఖీ చేసి మళ్ళీ ప్రయత్నించండి.</string>
+    <string name="about_error_parse">బృంద డేటాను చదవలేకపోయాం. దయచేసి తర్వాత మళ్ళీ ప్రయత్నించండి.</string>
+    <string name="about_offline">సేవ్ చేసిన డేటా చూపబడుతోంది — సర్వర్‌ను చేరుకోలేకపోయాం</string>
+    <string name="about_empty_team_title">ఇంకా బృంద సభ్యులు లేరు</string>
+    <string name="about_empty_team_msg">బృంద వివరాలు ప్రచురించిన తర్వాత ఇక్కడ కనిపిస్తాయి.</string>
+    <string name="about_empty_changelog_title">ఈ ఫిల్టర్‌లో ఏమీ లేదు</string>
+    <string name="about_empty_changelog_msg">వేరే ఫిల్టర్‌ని ప్రయత్నించండి లేదా కొత్త డేటాను తీసుకురండి.</string>
+    <string name="about_filter_all">అన్నీ</string>
+    <string name="about_filter_official">అధికారిక</string>
+    <string name="about_filter_beta">బీటా</string>
+    <string name="about_variant_beta">బీటా</string>
+    <string name="about_variant_official">అధికారిక</string>
+    <string name="about_major_changes">BlackLogics యొక్క ప్రధాన మార్పులు ఇక్కడ కనిపిస్తాయి.</string>
+    <string name="about_cd_toggle_details">వివరాలను టోగుల్ చేయి</string>
+    <string name="about_discord_unavailable">Discord ఆహ్వాన లింక్ ఇంకా అందుబాటులో లేదు</string>
+    <string name="about_invite_copied">Discord ఆహ్వానం క్లిప్‌బోర్డ్‌కి కాపీ చేయబడింది</string>
+    <string name="about_invite_missing">కాపీ చేయడానికి ఆహ్వాన లింక్ ఇంకా లేదు</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ll_search_hint">ఈవెంట్‌లను వెతుకు</string>
+    <string name="ll_no_matches">మీ శోధనకు సరిపోలే ఈవెంట్‌లు లేవు</string>
+    <string name="ll_add_event">ఈవెంట్ జోడించు</string>
+    <string name="ll_cd_expand">ఈవెంట్ చర్యలను చూపు</string>
+    <string name="ll_favorite">ఇష్టమైనది</string>
+    <string name="ll_reset">రీసెట్</string>
+    <string name="ll_delete">తొలగించు</string>
+    <string name="ll_reset_title">Blocks రీసెట్ చేయాలా?</string>
+    <string name="ll_reset_message">%1$s లోని అన్ని blocks తొలగించబడతాయి. ఈవెంట్ అలాగే ఉంటుంది.</string>
+    <string name="ll_delete_title">తొలగించాలా?</string>
+    <string name="ll_delete_message_event">%1$s మరియు దాని అన్ని blocks తొలగించబడతాయి.</string>
+    <string name="ll_delete_message_block">more block %1$s తొలగించబడుతుంది.</string>
+</resources>

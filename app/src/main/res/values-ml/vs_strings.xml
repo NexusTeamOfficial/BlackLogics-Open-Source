@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="vs_search_hint">വ്യൂകൾ തിരയുക</string>
+    <string name="vs_no_views">ഇതുവരെ വ്യൂകളൊന്നുമില്ല</string>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mp_cd_back">பின்செல்</string>
+    <string name="mp_search_hint">அனுமதிகளைத் தேடு</string>
+    <string name="mp_chip_all">அனைத்தும்</string>
+    <string name="mp_chip_on">தேர்ந்தெடுக்கப்பட்டவை (%1$d)</string>
+    <string name="mp_chip_off">தேர்ந்தெடுக்கப்படவில்லை</string>
+    <string name="mp_subtitle">%1$d தேர்ந்தெடுக்கப்பட்டது \u00B7 மொத்தம் %2$d</string>
+    <string name="mp_reset">மீட்டமை</string>
+    <string name="mp_selected_first">தேர்ந்தெடுக்கப்பட்டவை முதலில்</string>
+    <string name="mp_empty_title">அனுமதிகள் இல்லை</string>
+    <string name="mp_empty_search">\"%1$s\"-க்குப் பொருந்துவது எதுவுமில்லை.</string>
+    <string name="mp_empty_filter">இந்த வடிகட்டியில் அனுமதிகள் இல்லை.</string>
+    <string name="mp_copied">நகலெடுக்கப்பட்டது</string>
+    <string name="ml_cd_back">பின்செல்</string>
+    <string name="ml_search_hint">Libraries தேடு</string>
+    <string name="ml_chip_all">அனைத்தும்</string>
+    <string name="ml_chip_on">இயக்கப்பட்டவை (%1$d)</string>
+    <string name="ml_chip_off">முடக்கப்பட்டது</string>
+    <plurals name="ml_libraries">
+        <item quantity="one">%1$d library</item>
+        <item quantity="other">%1$d libraries</item>
+    </plurals>
+    <string name="ml_enabled_count">%1$d இயக்கப்பட்டவை</string>
+    <string name="ml_import">இறக்குமதி</string>
+    <string name="ml_menu_import">Library இறக்குமதி செய்</string>
+    <string name="ml_enabled_first">இயக்கப்பட்டவை முதலில்</string>
+    <string name="ml_more">மேலும் விருப்பங்கள்</string>
+    <string name="ml_delete">நீக்கு</string>
+    <string name="ml_delete_title">Library-ஐ நீக்கவா?</string>
+    <string name="ml_delete_msg">\"%1$s\" சேமிப்பகத்திலிருந்தும் இந்தத் திட்டத்திலிருந்தும் நீக்கப்படும்.</string>
+    <string name="ml_deleted">வெற்றிகரமாக நீக்கப்பட்டது</string>
+    <string name="ml_empty_title">உள்ளூர் libraries இல்லை</string>
+    <string name="ml_empty_msg">உங்கள் திட்டங்களில் பயன்படுத்த ஒரு library-ஐ இறக்குமதி செய்யவும்.</string>
+    <string name="ml_empty_search_title">பொருந்துவது எதுவுமில்லை</string>
+    <string name="ml_empty_search_msg">\"%1$s\"-க்குப் பொருந்தும் library இல்லை.</string>
+    <string name="ml_empty_filter_title">இங்கு எதுவுமில்லை</string>
+    <string name="ml_empty_filter_msg">இந்த வடிகட்டியில் libraries இல்லை.</string>
+    <string name="ml_dexer_title">Dexer</string>
+    <string name="ml_dexer_d8">D8</string>
+    <string name="ml_dexer_dx">Dx</string>
+</resources>

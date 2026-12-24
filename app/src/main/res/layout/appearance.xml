@@ -2,11 +2,23 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
+	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="match_parent"
-	android:orientation="vertical"
-	android:id="@+id/_main">
-	<include layout="@layout/toolbar_improved" />
+	android:orientation="vertical">
+	<com.google.android.material.appbar.AppBarLayout
+		android:id="@+id/app_bar"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:background="?attr/colorSurface"
+		android:fitsSystemWindows="true">
+		<com.google.android.material.appbar.MaterialToolbar
+			android:id="@+id/toolbar"
+			android:layout_width="match_parent"
+			android:layout_height="?attr/actionBarSize"
+			app:navigationContentDescription="@string/m3ui_back"
+			app:navigationIcon="@drawable/ic_appcompat_arrow_back" />
+	</com.google.android.material.appbar.AppBarLayout>
 	<LinearLayout
 		android:id="@+id/linear5"
 		android:layout_width="match_parent"
@@ -18,8 +30,9 @@
 			android:layout_width="wrap_content"
 			android:layout_height="wrap_content"
 			android:padding="8dp"
-			android:text="Appearance Settings"
-			android:textSize="16sp" />
+			android:text="@string/m3ui_appearance_settings"
+			android:textSize="16sp"
+			android:textColor="#000000" />
 		<LinearLayout
 			android:id="@+id/linear6"
 			android:layout_width="match_parent"

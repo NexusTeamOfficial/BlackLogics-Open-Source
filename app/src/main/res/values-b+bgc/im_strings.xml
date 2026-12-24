@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="im_import">कलेक्शन तै इम्पोर्ट कर</string>
+    <string name="im_delete">मिटा दे</string>
+    <string name="im_cd_image">तस्वीर</string>
+    <string name="im_cd_rotate">घुमा</string>
+    <string name="im_cd_flip_h">आड़ा पलट</string>
+    <string name="im_cd_flip_v">खड़ा पलट</string>
+    <string name="im_cd_ninepatch">9-patch तस्वीर</string>
+</resources>

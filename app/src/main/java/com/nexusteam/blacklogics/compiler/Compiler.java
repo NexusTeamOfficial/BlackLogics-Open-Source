@@ -67,7 +67,102 @@ public abstract class Compiler {
                 "No class output directory found (neither classes_proguard nor classes)");
     }
 
+    /**
+     * Build Settings ka config (android.jar path + classpath wale do text fields isi me hain).
+     * Project id na ho ya read fail ho to null - caller default behaviour use karta hai.
+     */
+    protected com.nexusteam.blacklogics.bean.BuildSettingsConfig buildSettingsConfig() {
+        try {
+            String scId = project != null ? project.getId() : null;
+            if (scId == null || scId.trim().isEmpty()) {
+                return null;
+            }
+            return new com.nexusteam.blacklogics.model.BuildSettings(scId).loadConfig();
+        } catch (Throwable t) {
+            logWarn("Compiler", "Build settings read fail: " + t.getMessage());
+            return null;
+        }
+    }
+
+    /**
+     * Build Settings ke "Android JAR" text field me diya gaya path.
+     * Set hai par file maujood nahi to warning + null (bundled android.jar chalega),
+     * taaki galat path se build na toote.
+     */
+    protected File getConfiguredAndroidJar() {
+        com.nexusteam.blacklogics.bean.BuildSettingsConfig config = buildSettingsConfig();
+        String path = config != null ? config.getAndroidJarPath() : null;
+        if (path == null || path.trim().isEmpty()) {
+            return null;
+        }
+        File jar = new File(path.trim());
+        if (jar.isFile() && jar.length() > 0) {
+            return jar;
+        }
+        logWarn("Compiler", "Build Settings ka android.jar path galat hai (file nahi mili): "
+                + path.trim() + " - bundled android.jar use hoga");
+        return null;
+    }
+
+    /**
+     * Build Settings ke "Classpath" text field ke entries.
+     * Ek se zyada entries ':' ya ';' ya newline se alag ki ja sakti hain.
+     * Sirf maujood files/dirs return hote hain; missing ka warning log hota hai.
+     */
+    public List<File> getConfiguredClasspathEntries() {
+        List<File> entries = new ArrayList<File>();
+        com.nexusteam.blacklogics.bean.BuildSettingsConfig config = buildSettingsConfig();
+        String raw = config != null ? config.getClasspath() : null;
+        if (raw == null || raw.trim().isEmpty()) {
+            return entries;
+        }
+        String[] parts = raw.split("[:;\n\r]+");
+        for (String part : parts) {
+            String value = part.trim();
+            if (value.isEmpty()) {
+                continue;
+            }
+            File entry = new File(value);
+            if (entry.exists()) {
+                if (!entries.contains(entry)) {
+                    entries.add(entry);
+                }
+            } else {
+                logWarn("Compiler", "Build Settings classpath entry nahi mili, skip: " + value);
+            }
+        }
+        if (!entries.isEmpty()) {
+            logDebug("Compiler", "Build Settings se " + entries.size() + " classpath entry mili");
+        }
+        return entries;
+    }
+
+    protected void logDebug(String tag, String message) {
+        try {
+            if (project != null && project.getLogger() != null) {
+                project.getLogger().d(tag, message);
+            }
+        } catch (Throwable ignored) {
+        }
+    }
+
+    protected void logWarn(String tag, String message) {
+        try {
+            if (project != null && project.getLogger() != null) {
+                project.getLogger().w(tag, message);
+            }
+        } catch (Throwable ignored) {
+        }
+    }
+
     public File getAndroidJarFile() throws CompilerException {
+        // 1) Build Settings me diya gaya custom android.jar sabse pehle.
+        File configured = getConfiguredAndroidJar();
+        if (configured != null) {
+            logDebug("Compiler", "Custom android.jar (Build Settings): " + configured.getAbsolutePath());
+            return configured;
+        }
+
         File check = new File(ApplicationLoader.applicationContext.getFilesDir() + "/temp/android.jar");
 
         if (check.exists() && check.length() > 1024 * 1024) {

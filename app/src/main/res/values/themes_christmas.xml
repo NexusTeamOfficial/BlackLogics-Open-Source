@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ThemeOverlay.Christmas" parent="">
+        <item name="colorPrimary">@color/xm_primary</item>
+        <item name="colorOnPrimary">@color/xm_onPrimary</item>
+        <item name="colorPrimaryContainer">@color/xm_primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/xm_onPrimaryContainer</item>
+        <item name="colorSecondary">@color/xm_secondary</item>
+        <item name="colorOnSecondary">@color/xm_onSecondary</item>
+        <item name="colorSecondaryContainer">@color/xm_secondaryContainer</item>
+        <item name="colorOnSecondaryContainer">@color/xm_onSecondaryContainer</item>
+        <item name="colorTertiary">@color/xm_tertiary</item>
+        <item name="colorOnTertiary">@color/xm_onTertiary</item>
+        <item name="colorTertiaryContainer">@color/xm_tertiaryContainer</item>
+        <item name="colorOnTertiaryContainer">@color/xm_onTertiaryContainer</item>
+        <item name="colorSurface">@color/xm_surface</item>
+        <item name="colorOnSurface">@color/xm_onSurface</item>
+        <item name="colorSurfaceVariant">@color/xm_surfaceVariant</item>
+        <item name="colorOnSurfaceVariant">@color/xm_onSurfaceVariant</item>
+        <item name="colorOutline">@color/xm_outline</item>
+        <item name="colorOutlineVariant">@color/xm_outlineVariant</item>
+        <item name="colorSurfaceContainerLowest">@color/xm_surfaceContainerLowest</item>
+        <item name="colorSurfaceContainerLow">@color/xm_surfaceContainerLow</item>
+        <item name="colorSurfaceContainer">@color/xm_surfaceContainer</item>
+        <item name="colorSurfaceContainerHigh">@color/xm_surfaceContainerHigh</item>
+        <item name="colorSurfaceContainerHighest">@color/xm_surfaceContainerHighest</item>
+        <item name="android:colorBackground">@color/xm_background</item>
+        <item name="colorOnBackground">@color/xm_onBackground</item>
+    </style>
+
+    <style name="ThemeOverlay.Christmas.Bars" parent="">
+        <item name="android:statusBarColor">@color/xm_status</item>
+    </style>
+</resources>

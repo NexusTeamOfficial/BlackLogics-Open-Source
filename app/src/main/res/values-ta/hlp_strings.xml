@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hlp_cd_back">பின்செல்</string>
+    <string name="hlp_cd_next">திற</string>
+    <string name="hlp_cd_reset">கணினியை மீட்டமை</string>
+    <string name="hlp_cd_update">புதுப்பிப்புகளுக்குச் சரிபார்க்க</string>
+</resources>

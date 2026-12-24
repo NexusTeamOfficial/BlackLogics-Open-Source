@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ae_title">ഇവന്റ് ചേർക്കുക</string>
+    <string name="ae_cd_close">അടയ്ക്കുക</string>
+    <string name="ae_search_hint">ഇവന്റുകൾ തിരയുക</string>
+    <string name="ae_no_matches">നിങ്ങളുടെ തിരയലിന് പൊരുത്തപ്പെടുന്ന ഇവന്റുകളില്ല</string>
+    <string name="ae_select_all">കാണിച്ചവ എല്ലാം തിരഞ്ഞെടുക്കുക</string>
+    <string name="ae_clear_selection">തിരഞ്ഞെടുപ്പ് മായ്ക്കുക</string>
+    <string name="ae_nothing_selected">കുറഞ്ഞത് ഒരു ഇവന്റ് തിരഞ്ഞെടുക്കുക</string>
+    <string name="ae_finish_block">ആദ്യം more block പൂർത്തിയാക്കുക (പേരും സാധുവായ blocks-ഉം)</string>
+    <string name="ae_discard_title">മാറ്റങ്ങൾ ഉപേക്ഷിക്കണോ?</string>
+    <string name="ae_discard_message">നിങ്ങൾ തിരഞ്ഞെടുത്ത ഇവന്റുകൾ ചേർക്കില്ല.</string>
+    <string name="ae_discard">ഉപേക്ഷിക്കുക</string>
+    <string name="ae_keep_editing">എഡിറ്റിംഗ് തുടരുക</string>
+</resources>

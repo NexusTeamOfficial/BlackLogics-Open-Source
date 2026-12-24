@@ -47,7 +47,7 @@
         android:layout_height="match_parent"
         android:layout_toEndOf="@id/layout_palette"
         android:layout_toRightOf="@id/layout_palette"
-        android:background="@color/backgroundColor" />
+        android:background="?attr/colorSurface" />
 
     <com.nexusteam.internal.editor.view.ViewDummy
         android:id="@+id/dummy"

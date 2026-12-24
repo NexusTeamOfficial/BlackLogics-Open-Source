@@ -2,12 +2,24 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
+	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="match_parent"
 	android:orientation="vertical"
-	android:background="?attr/colorSurface"
-	android:id="@+id/_main">
-	<include layout="@layout/toolbar_improved" />
+	android:background="?attr/colorSurface">
+	<com.google.android.material.appbar.AppBarLayout
+		android:id="@+id/app_bar"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:background="?attr/colorSurface"
+		android:fitsSystemWindows="true">
+		<com.google.android.material.appbar.MaterialToolbar
+			android:id="@+id/toolbar"
+			android:layout_width="match_parent"
+			android:layout_height="?attr/actionBarSize"
+			app:navigationContentDescription="@string/m3ui_back"
+			app:navigationIcon="@drawable/ic_appcompat_arrow_back" />
+	</com.google.android.material.appbar.AppBarLayout>
 	<LinearLayout
 		android:id="@+id/linear1"
 		android:layout_width="match_parent"
@@ -55,9 +67,8 @@
 						android:id="@+id/textview1"
 						android:layout_width="0dp"
 						android:layout_height="wrap_content"
-						android:text="Source Code For Android Studio"
+						android:text="@string/m3ui_source_code_for_android_studio"
 						android:textSize="12sp"
-						android:textColor="?attr/colorOnSurface"
 						android:layout_weight="1"
 						android:textAppearance="?attr/textAppearanceTitleMedium"
 						android:maxLines="2"
@@ -102,9 +113,8 @@
 					android:layout_width="wrap_content"
 					android:layout_height="wrap_content"
 					android:layout_marginTop="8dp"
-					android:text="Preparing..."
+					android:text="@string/m3ui_preparing"
 					android:textSize="12sp"
-					android:textColor="?attr/colorOnSurfaceVariant"
 					android:textAppearance="?attr/textAppearanceBodyMedium"
 					android:focusable="false" />
 			</LinearLayout>
@@ -138,7 +148,6 @@
 						android:layout_height="wrap_content"
 						android:text="@string/app_local_path_title"
 						android:textSize="12sp"
-						android:textColor="?attr/colorOnSurface"
 						android:layout_weight="1"
 						android:textAppearance="?attr/textAppearanceTitleSmall"
 						android:maxLines="1"
@@ -166,7 +175,6 @@
 							android:layout_width="match_parent"
 							android:layout_height="wrap_content"
 							android:textSize="12sp"
-							android:textColor="?attr/colorOnSurfaceVariant"
 							android:textAppearance="?attr/textAppearanceBodySmall"
 							android:fontFamily="monospace"
 							android:maxLines="1"

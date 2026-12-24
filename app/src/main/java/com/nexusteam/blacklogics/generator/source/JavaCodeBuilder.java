@@ -48,6 +48,15 @@ public class JavaCodeBuilder {
 	}
 
 	public static void addCustomComponentImports(StringBuilder javaCode, String activityName) {
+		for (ViewBean v : viewsOf(lwOrNull(), xmlKey(activityName))) {
+			if (v == null) continue;
+			try {
+				String imp = com.nexusteam.internal.JavaViewType.importOf(v);
+				if (imp != null) javaCode.append("import ").append(imp).append(";\n");
+			} catch (Throwable t) {
+				Log.w(TAG, "widget import", t);
+			}
+		}
 	}
 
 	/** Fields via hg.a(class, id, hg.a.a, ...) — same templates as hf. */
@@ -332,6 +341,9 @@ public class JavaCodeBuilder {
 	}
 
 	private static String classOf(ViewBean v) {
+		try {
+			return com.nexusteam.internal.JavaViewType.simpleName(v);
+		} catch (Throwable ignore) {}
 		try {
 			if (v.getClassInfo() != null) {
 				String c = v.getClassInfo().a();

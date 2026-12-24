@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_search"
+        android:icon="@drawable/ic_sm_search"
+        android:title="@string/sm_search"
+        app:actionViewClass="androidx.appcompat.widget.SearchView"
+        app:showAsAction="ifRoom|collapseActionView" />
+
+    <item
+        android:id="@+id/action_sort"
+        android:title="@string/sm_sort"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_find_replace"
+        android:title="@string/sm_find_replace"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_new_file"
+        android:title="@string/sm_new_file"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_import"
+        android:title="@string/sm_import_clipboard"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_copy_visible"
+        android:title="@string/sm_copy_visible"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_fill_missing"
+        android:title="@string/sm_fill_missing"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_reload"
+        android:title="@string/sm_reload"
+        app:showAsAction="never" />
+</menu>

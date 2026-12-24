@@ -69,6 +69,14 @@ import com.google.android.material.*;
 import com.google.android.material.appbar.AppBarLayout;
 import com.google.android.material.appbar.MaterialToolbar;
 import com.google.android.material.color.DynamicColors;
+import android.content.res.Configuration;
+import androidx.annotation.NonNull;
+import androidx.core.graphics.Insets;
+import androidx.core.view.OnApplyWindowInsetsListener;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowCompat;
+import androidx.core.view.WindowInsetsCompat;
+import androidx.core.view.WindowInsetsControllerCompat;
 import com.google.android.material.button.*;
 import com.google.android.material.card.*;
 import com.google.android.material.color.MaterialColors;
@@ -141,6 +149,7 @@ import com.nexusteam.blacklogics.builder.logger.*;
 import com.nexusteam.blacklogics.compiler.CompilerAsyncTask;
 import com.nexusteam.blacklogics.builder.SystemLogPrinter;
 import com.nexusteam.blacklogics.builder.model.BuildSettings.DexCompilerType;
+import com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton;
 import com.google.android.material.snackbar.Snackbar;
 import com.nexusteam.blacklogics.util.FileHandler;
 
@@ -162,7 +171,7 @@ import com.nexusteam.internal.helper.ProjectFileBeanFactory;
 import java.lang.ref.WeakReference;
 import com.nexusteam.blacklogics.lib.base.BaseActivity;
 import com.nexusteam.blacklogics.model.BuildSettings;
-import com.nexusteam.blacklogics.ui.BuildSettingsDialog;
+import com.nexusteam.blacklogics.ui.BuildSettingsActivity;
 import com.nexusteam.blacklogics.ui.SourceCodeDialog;
 import com.nexusteam.blacklogics.activities.ManageAssetsActivity;
 import com.nexusteam.blacklogics.permission.ManagePermissionActivity;
@@ -273,7 +282,11 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 	private MaterialCardView controlPanelCard;
 	private LinearLayoutCompat control_panel;
 	private ImageView project_detail;
-	private MaterialButton execute_button;
+	private ExtendedFloatingActionButton execute_button;
+	/** true jab build chal raha ho — run button ek hi baar dab sakta hai. */
+	private boolean isBuildRunning = false;
+	/** button ka normal text, build ke baad wapas lagane ke liye. */
+	private CharSequence executeButtonIdleText;
 	private DesignDrawer _drawer_drawer_layout_base_d;
 	
 	private InterstitialAd adS;
@@ -281,12 +294,36 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 	private FullScreenContentCallback _adS_full_screen_content_callback;
 	private Intent i = new Intent();
 	
+	/** BL_MEM: memory kitni hai — bade project me OOM detect karne ke liye. */
+	private static void logMem(String where) {
+		try {
+			Runtime r = Runtime.getRuntime();
+			long usedMb = (r.totalMemory() - r.freeMemory()) / (1024 * 1024);
+			long maxMb = r.maxMemory() / (1024 * 1024);
+			android.util.Log.d("BL_MEM", where + ": used=" + usedMb + "MB max=" + maxMb + "MB");
+		} catch (Throwable ignore) {
+		}
+	}
+
 	@Override
 	protected void onCreate(Bundle _savedInstanceState) {
+		android.util.Log.d("BL_DESIGN", "onCreate start, sc_id=" + getIntent().getStringExtra("sc_id"));
+		logMem("onCreate start");
 		// same Material You colours as the other (already polished) screens
 		DynamicColors.applyToActivityIfAvailable(this);
 		super.onCreate(_savedInstanceState);
+		
+		// edge-to-edge: toolbar aur neeche ke controls system bars ke peeche paint hote hain
+		WindowCompat.setDecorFitsSystemWindows(getWindow(), false);
+		boolean _night = (getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK)
+		== Configuration.UI_MODE_NIGHT_YES;
+		WindowInsetsControllerCompat _bars =
+		WindowCompat.getInsetsController(getWindow(), getWindow().getDecorView());
+		_bars.setAppearanceLightStatusBars(!_night);
+		_bars.setAppearanceLightNavigationBars(!_night);
+		
 		setContentView(R.layout.design);
+		applyDesignInsets();
 		initialize(_savedInstanceState);
 		
 		MobileAds.initialize(this);
@@ -294,6 +331,24 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 		List<String> testDeviceIds = Arrays.asList("D4516BAC0B080049F0FABC1AD69374C4", "09B7C7D54982B3ED7D75AC6D6E66BC22");
 		MobileAds.setRequestConfiguration(new RequestConfiguration.Builder().setTestDeviceIds(testDeviceIds).build());
 		initializeLogic();
+	}
+	
+	/** Toolbar status bar ke neeche, controls nav bar ke upar — ek hi padding sabke liye. */
+	private void applyDesignInsets() {
+		final View _main = findViewById(R.id.main_container);
+		if (_main == null) {
+			return;
+		}
+		ViewCompat.setOnApplyWindowInsetsListener(_main, new OnApplyWindowInsetsListener() {
+			@NonNull
+			@Override
+			public WindowInsetsCompat onApplyWindowInsets(@NonNull View v, @NonNull WindowInsetsCompat insets) {
+				Insets _sb = insets.getInsets(WindowInsetsCompat.Type.systemBars()
+				| WindowInsetsCompat.Type.displayCutout());
+				v.setPadding(_sb.left, _sb.top, _sb.right, _sb.bottom);
+				return insets;
+			}
+		});
 	}
 	
 	private void initialize(Bundle _savedInstanceState) {
@@ -431,9 +486,8 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 							break;
 
 							case 1:
-							new BuildSettingsDialog(
-							DesignActivity.this, sc_id
-							).show();
+							startActivity(new Intent(DesignActivity.this, BuildSettingsActivity.class)
+							.putExtra(BuildSettingsActivity.EXTRA_SC_ID, sc_id));
 							break;
 							
 							case 2:
@@ -475,14 +529,27 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 			}
 		});
 		
+		executeButtonIdleText = execute_button.getText();
 		execute_button.setOnClickListener(new View.OnClickListener() {
 			@Override
 			public void onClick(View _view) {
-				saveDesignBeforeRun();
-				ViewBuilderFragmentActivity viewFragment = (ViewBuilderFragmentActivity) getFragmentFromViewPager(0);
-				viewFragment.saveLayout();
-				
-				_processApk();
+				// ek hi baar: build shuru hone se pehle hi button band
+				if (isBuildRunning) {
+					return;
+				}
+				setBuildRunning(true);
+				try {
+					saveDesignBeforeRun();
+					ViewBuilderFragmentActivity viewFragment = (ViewBuilderFragmentActivity) getFragmentFromViewPager(0);
+					viewFragment.saveLayout();
+					
+					_processApk();
+				} catch (Throwable t) {
+					// build shuru hi nahi hua — button wapas chalu
+					android.util.Log.e("BL_DESIGN", "run button: build start failed", t);
+					setBuildRunning(false);
+					Toast.makeText(DesignActivity.this, "Build start nahi ho paya: " + t.getMessage(), Toast.LENGTH_LONG).show();
+				}
 			}
 		});
 		
@@ -531,6 +598,7 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 		complex.refreshDataWithListener(this);
 		
 		// ✅ Force load 'lw' and 'ly' from disk
+		android.util.Log.d("BL_DESIGN", "force loading lw/ly from disk");
 		try {
 			String sc = getIntent().getStringExtra("sc_id");
 			lw viewManager = com.nexusteam.internal.ma.a(sc, true); 
@@ -538,13 +606,16 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 			
 			if (viewManager != null) {
 				// Force reload from disk if needed
-				viewManager.j(); 
-				viewManager.k();
+				long _t0 = System.currentTimeMillis();
+				boolean _re = viewManager.reloadIfChanged(); // pehle j()+k() har baar: poori file dobara parse
+				android.util.Log.d("BL_DESIGN", "reloadIfChanged=" + _re + " in " + (System.currentTimeMillis() - _t0) + "ms");
 				android.util.Log.e("VIEW_DEBUG", "Force loaded lw. Views in main.xml: " + viewManager.a("main.xml").size());
+				logMem("after lw force load");
 			}
 		} catch (Throwable t) {
-			android.util.Log.e("VIEW_DEBUG", "Force load failed", t);
+			android.util.Log.e("BL_DESIGN", "Force load failed", t);
 		}
+		android.util.Log.d("BL_DESIGN", "force load done");
 		
 		sc_id    = getIntent().getStringExtra("sc_id");
 		sCId     = getIntent().getStringExtra("sc_id");
@@ -1132,6 +1203,7 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 	}
 	
 	private void showLoadingDialog(Activity activity) {
+		android.util.Log.d("BL_DESIGN", "loading dialog shown");
 		try {
 			if (loadingDialog == null) {
 				loadingDialog = new Dialog(activity);
@@ -1157,6 +1229,7 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 	}
 	
 	private void dismissLoadingDialog() {
+		android.util.Log.d("BL_DESIGN", "loading dialog dismissed");
 		try {
 			if (loadingDialog != null && loadingDialog.isShowing()) {
 				loadingDialog.dismiss();
@@ -1436,6 +1509,34 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 	{
 	}
 	
+	/** Build chalu hone par run button band, build khatam (success/fail/cancel) hone par wapas chalu. */
+	private void setBuildRunning(final boolean running) {
+		isBuildRunning = running;
+		runOnUiThread(new Runnable() {
+			@Override
+			public void run() {
+				if (execute_button == null) {
+					return;
+				}
+				execute_button.setEnabled(!running);
+				execute_button.setAlpha(running ? 0.6f : 1.0f);
+				if (running) {
+					execute_button.setText("Building...");
+				} else if (executeButtonIdleText != null) {
+					execute_button.setText(executeButtonIdleText);
+				}
+			}
+		});
+	}
+	
+	/** CompilerAsyncTask ke onPostExecute / onCancelled se aata hai. */
+	private void onBuildFinished() {
+		if (isFinishing()) {
+			return;
+		}
+		setBuildRunning(false);
+	}
+	
 	public void _processApk() {
 		// UI thread: sirf editor save + objects banana. Baaki sab heavy kaam task ke andar hota hai.
 		saveDesignBeforeRun();
@@ -1456,6 +1557,12 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 		task.setScId(sc_id);
 		task.setRecycler(ah);
 		task.setProgressPanel((View) findViewById(R.id.compile_panel), (TextView) findViewById(R.id.compile_status), (Button) findViewById(R.id.compile_cancel));
+		task.setOnFinish(new Runnable() {
+			@Override
+			public void run() {
+				onBuildFinished();
+			}
+		});
 		task.setPreBuildAction(new Runnable() {
 			@Override
 			public void run() {
@@ -1662,6 +1769,62 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 	
 	public void toStringfog() {
 		Intent intent = new Intent(getApplicationContext(), ManageStringfogActivity.class);
+		intent.setFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
+		intent.putExtra("sc_id", sc_id);
+		startActivity(intent);
+	}
+	
+	public void toStringManager() {
+		Intent intent = new Intent(getApplicationContext(), StringManagerActivity.class);
+		intent.setFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
+		intent.putExtra("sc_id", sc_id);
+		startActivity(intent);
+	}
+	public void toColorManager() {
+		Intent intent = new Intent(getApplicationContext(),
+		com.nexusteam.blacklogics.design.ColorManagerActivity.class);
+		intent.setFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
+		intent.putExtra("sc_id", sc_id);
+		startActivity(intent);
+	}
+	public void toStyleManager() {
+		Intent intent = new Intent(getApplicationContext(),
+		com.nexusteam.blacklogics.design.StyleManagerActivity.class);
+		intent.setFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
+		intent.putExtra("sc_id", sc_id);
+		startActivity(intent);
+	}
+	public void toDimenManager() {
+		Intent intent = new Intent(getApplicationContext(),
+		com.nexusteam.blacklogics.design.DimenManagerActivity.class);
+		intent.setFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
+		intent.putExtra("sc_id", sc_id);
+		startActivity(intent);
+	}
+	public void toIntegerManager() {
+		Intent intent = new Intent(getApplicationContext(),
+		com.nexusteam.blacklogics.design.IntegerManagerActivity.class);
+		intent.setFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
+		intent.putExtra("sc_id", sc_id);
+		startActivity(intent);
+	}
+	public void toBoolManager() {
+		Intent intent = new Intent(getApplicationContext(),
+		com.nexusteam.blacklogics.design.BoolManagerActivity.class);
+		intent.setFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
+		intent.putExtra("sc_id", sc_id);
+		startActivity(intent);
+	}
+	public void toArrayManager() {
+		Intent intent = new Intent(getApplicationContext(),
+		com.nexusteam.blacklogics.design.ArrayManagerActivity.class);
+		intent.setFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
+		intent.putExtra("sc_id", sc_id);
+		startActivity(intent);
+	}
+	public void toPluralsManager() {
+		Intent intent = new Intent(getApplicationContext(),
+		com.nexusteam.blacklogics.design.PluralsManagerActivity.class);
 		intent.setFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
 		intent.putExtra("sc_id", sc_id);
 		startActivity(intent);
@@ -2032,7 +2195,16 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 							} catch (Throwable ignore) {}
 						}
 						if (layoutChanged || activityChanged || viewFragment.isCustomLayout) {
-							viewFragment.loadLayout();
+							logMem("before loadLayout");
+							android.util.Log.d("BL_DESIGN", "calling fragment.loadLayout()");
+							try {
+								viewFragment.loadLayout();
+								android.util.Log.d("BL_DESIGN", "loadLayout() ok");
+								logMem("after loadLayout");
+							} catch (Throwable t) {
+								android.util.Log.e("BL_DESIGN", "loadLayout() CRASH", t);
+								throw t;
+							}
 							try { viewFragment.u(); } catch (Throwable ignore) {}
 						}
 					}

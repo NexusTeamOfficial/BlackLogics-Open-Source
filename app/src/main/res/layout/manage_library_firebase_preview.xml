@@ -29,8 +29,8 @@
             android:textAppearance="?attr/textAppearanceBodyMedium"
             android:textColor="?attr/colorError" />
 
-        <!-- stays android.widget.Switch: ManageFirebaseActivity casts it to Switch -->
-        <Switch
+        <!-- Material You switch (Java casts it to MaterialSwitch) -->
+        <com.google.android.material.materialswitch.MaterialSwitch
             android:id="@+id/lib_switch"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"

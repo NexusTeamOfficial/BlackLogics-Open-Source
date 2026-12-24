@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mf_title_manager">ఫాంట్ మేనేజర్</string>
+    <string name="mf_tab_project">ఈ ప్రాజెక్ట్</string>
+    <string name="mf_tab_collection">నా సేకరణ</string>
+    <string name="mf_title_add">ఫాంట్ జోడించు</string>
+    <string name="mf_title_edit">ఫాంట్ సవరించు</string>
+    <string name="mf_title_edit_name">ఫాంట్ పేరు సవరించు</string>
+    <string name="mf_hint_name">ఫాంట్ పేరు</string>
+    <string name="mf_add_to_collection">సేకరణకు జోడించు</string>
+    <string name="mf_preview_sample">వేగవంతమైన గోధుమ రంగు నక్క సోమరి కుక్క మీదుగా దూకుతుంది</string>
+    <string name="mf_empty_project_title">ఇంకా ఫాంట్లు లేవు</string>
+    <string name="mf_empty_project_msg">ఈ ప్రాజెక్ట్‌కు .ttf లేదా .otf ఫాంట్‌ను జోడించండి</string>
+    <string name="mf_empty_collection_title">సేకరణ ఖాళీగా ఉంది</string>
+    <string name="mf_empty_collection_msg">మీరు సేకరణలో సేవ్ చేసిన ఫాంట్లు ఇక్కడ కనిపిస్తాయి</string>
+    <string name="mf_empty_search_title">సరిపోలికలు లేవు</string>
+    <string name="mf_empty_search_msg">వేరే పేరును ప్రయత్నించండి</string>
+    <string name="mf_import">దిగుమతి</string>
+    <string name="mf_import_count">దిగుమతి (%d)</string>
+    <string name="mf_change_name">పేరు మార్చు</string>
+    <string name="mf_same_naming">అన్నింటికీ ఇదే పేరు పెట్టడం వర్తింపజేయి</string>
+    <string name="mf_search_hint">ఫాంట్లు వెతుకు</string>
+    <string name="mf_selected_count">%d ఎంచుకున్నవి</string>
+    <string name="mf_add_fab">జోడించు</string>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lc_title">Logcat</string>
+    <string name="lc_cd_back">പിന്നോട്ട്</string>
+    <string name="lc_cd_scroll_end">ഏറ്റവും പുതിയ ലോഗിലേക്ക് സ്ക്രോൾ ചെയ്യുക</string>
+    <string name="lc_search_hint">ലോഗുകൾ തിരയുക</string>
+    <string name="lc_level_v">Verbose</string>
+    <string name="lc_level_d">Debug</string>
+    <string name="lc_level_i">Info</string>
+    <string name="lc_level_w">Warn</string>
+    <string name="lc_level_e">Error</string>
+    <string name="lc_pause">താൽക്കാലികമായി നിർത്തുക</string>
+    <string name="lc_resume">തുടരുക</string>
+    <string name="lc_search">തിരയുക</string>
+    <string name="lc_clear">മായ്ക്കുക</string>
+    <string name="lc_only_project">ഈ പ്രോജക്റ്റ് മാത്രം</string>
+    <string name="lc_expand_all">നീണ്ട വരികൾ വികസിപ്പിക്കുക</string>
+    <string name="lc_show_time">സമയം കാണിക്കുക</string>
+    <string name="lc_copy">ലോഗുകൾ പകർത്തുക</string>
+    <string name="lc_share">ലോഗുകൾ പങ്കിടുക</string>
+    <string name="lc_save">ഫയലിൽ സേവ് ചെയ്യുക</string>
+    <string name="lc_share_title">ലോഗുകൾ പങ്കിടുക</string>
+    <string name="lc_count">%1$d ലോഗുകൾ</string>
+    <string name="lc_paused">താൽക്കാലികമായി നിർത്തി</string>
+    <string name="lc_cleared">ലോഗുകൾ മായ്ച്ചു</string>
+    <string name="lc_copied">%1$d വരികൾ പകർത്തി</string>
+    <string name="lc_line_copied">വരി പകർത്തി</string>
+    <string name="lc_saved">സേവ് ചെയ്തു: %1$s</string>
+    <string name="lc_save_failed">സേവ് പരാജയപ്പെട്ടു: %1$s</string>
+    <string name="lc_empty_title">ഇതുവരെ ലോഗുകളില്ല</string>
+    <string name="lc_empty_msg">നിങ്ങളുടെ ആപ്പ് പ്രവർത്തിപ്പിച്ചാൽ അതിന്റെ ലോഗുകൾ ഇവിടെ കാണാം.</string>
+    <string name="lc_empty_filtered_title">ഒന്നും പൊരുത്തപ്പെടുന്നില്ല</string>
+    <string name="lc_empty_filtered_msg">താഴ്ന്ന ലോഗ് നില അല്ലെങ്കിൽ മറ്റൊരു തിരയൽ പരീക്ഷിക്കുക.</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ld_title">Library சேர்</string>
+    <string name="ld_subtitle">Maven repositories-இலிருந்து பதிவிறக்கு</string>
+    <string name="ld_hint">சார்பு</string>
+    <string name="ld_helper">group:artifact:version</string>
+    <string name="ld_error_format">group:artifact:version பயன்படுத்தவும்</string>
+    <string name="ld_paste">ஒட்டு</string>
+    <string name="ld_info">Library-இன் GitHub Readme-இல் சார்பைக் கண்டறியவும். உள் சார்புகளும் (2 நிலைகள் வரை) பதிவிறக்கப்படும்; ஏற்கனவே உள்ள libraries தவிர்க்கப்படும்.</string>
+    <string name="ld_start">தொடங்கு</string>
+    <string name="ld_pause">இடைநிறுத்து</string>
+    <string name="ld_resume">தொடர்</string>
+    <string name="ld_cancel">ரத்து செய்</string>
+</resources>

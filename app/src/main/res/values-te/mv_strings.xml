@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mv_delete">తొలగించు</string>
+    <string name="mv_add">జోడించు</string>
+    <string name="mv_add_view">+ View జోడించు</string>
+    <string name="mv_add_custom_view">+ అనుకూల view జోడించు</string>
+    <string name="mv_cd_add">View జోడించు</string>
+    <string name="mv_cd_add_view">View జోడించు</string>
+    <string name="mv_cd_delete">తొలగించు</string>
+    <string name="mv_cd_settings">View సెట్టింగ్‌లు</string>
+    <string name="mv_cd_previous">మునుపటి preset</string>
+    <string name="mv_cd_next">తదుపరి preset</string>
+    <string name="mv_cd_preset_preview">Preset ప్రివ్యూ</string>
+    <string name="mv_cd_thumbnail">స్క్రీన్ థంబ్‌నెయిల్</string>
+</resources>

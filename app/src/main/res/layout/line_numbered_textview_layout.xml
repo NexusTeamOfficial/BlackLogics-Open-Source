@@ -2,6 +2,7 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
+	android:fitsSystemWindows="true"
 	android:orientation="horizontal"
 	android:layout_width="fill_parent"
 	android:layout_height="fill_parent">
@@ -18,7 +19,7 @@
 			android:layout_width="wrap_content"
 			android:layout_height="match_parent"
 			android:gravity="right"
-			android:text="1"
+			android:text="@string/m3ui_1"
 			android:textColor="#BDBDBD"
 			android:paddingLeft="2.0dip"
 			android:paddingRight="4.0dip"
@@ -29,6 +30,7 @@
 		android:focusable="false"
 		android:layout_width="match_parent"
 		android:layout_height="match_parent"
-		android:text="test"
+		android:text="@string/m3ui_test"
+		android:textColor="@color/textColor"
 		android:textSize="14.0sp" />
 </LinearLayout>

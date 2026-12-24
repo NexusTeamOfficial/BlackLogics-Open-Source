@@ -425,9 +425,9 @@ widgets = ViewBeanLayoutBridge.widgetsOrFallback(widgets, activityName);
 		// --- views -------------------------------------------------------
 		ArrayList<ViewBean> views = blocks.a(xml);
 		for (ViewBean v : views) {
-			String cls = v.getClassInfo().a();
+			String cls = com.nexusteam.internal.JavaViewType.simpleName(v);
 			addImports(imports, settings, ev.d(cls));
-			addImport(imports, settings, hf.widgetImport(settings, cls));
+			addImport(imports, settings, com.nexusteam.internal.JavaViewType.importOf(v));
 			fields.add(hg.a(cls, v.id, hg.a.a, new String[0]));
 			inits.add(hg.a(cls, v.id).replace("findViewById(", "rootView.findViewById("));
 			destroyNulls.add(v.id + " = null;");

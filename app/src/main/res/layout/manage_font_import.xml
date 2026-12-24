@@ -116,7 +116,7 @@
                     android:gravity="center_horizontal"
                     android:orientation="horizontal">
 
-                    <CheckBox
+                    <com.google.android.material.checkbox.MaterialCheckBox
                         android:id="@+id/chk_samename"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
@@ -139,7 +139,7 @@
                     android:layout_marginRight="16dp" />
 
                 <!-- Change-name button -->
-                <Button
+                <com.google.android.material.button.MaterialButton
                     android:id="@+id/btn_decide"
                     style="@style/Widget.Material3.Button"
                     android:layout_width="match_parent"

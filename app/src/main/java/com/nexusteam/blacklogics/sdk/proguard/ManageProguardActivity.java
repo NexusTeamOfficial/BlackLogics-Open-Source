@@ -1,4 +1,6 @@
 package com.nexusteam.sdk.project.proguard;
+import com.google.android.material.appbar.MaterialToolbar;
+import com.google.android.material.appbar.AppBarLayout;
 import com.nexusteam.internal.StringResourceManager;
 import android.content.Context;
 
@@ -38,6 +40,9 @@ public class ManageProguardActivity
     private static final boolean USE_DYNAMIC_COLORS = true;
 
     private View root;
+    private AppBarLayout appBar;
+    private MaterialToolbar toolbar;
+    private View scroll;
 
     private ProguardHandler pg;
     private MaterialSwitch sw_pg_enabled;
@@ -46,9 +51,7 @@ public class ManageProguardActivity
     @Override
     public void onClick(View v) {
         int id = v.getId();
-        if (id == R.id.ig_toolbar_back) {
-            finish();
-        } else if (id == R.id.ln_pg_rules) {
+        if (id == R.id.ln_pg_rules) {
             new ProguardRulesDialog(ManageProguardActivity.this, pg).show();
         } else if (id == R.id.ln_pg_fm) {
             fmDialog();
@@ -127,6 +130,9 @@ public class ManageProguardActivity
         setContentView(R.layout.manage_proguard);
 
         root = findViewById(R.id.root);
+        appBar = (AppBarLayout) findViewById(R.id.app_bar);
+        toolbar = (MaterialToolbar) findViewById(R.id.toolbar);
+        scroll = findViewById(R.id.vscroll2);
         applyInsets();
 
 
@@ -182,7 +188,9 @@ public class ManageProguardActivity
                                                           @NonNull WindowInsetsCompat insets) {
                 Insets sb = insets.getInsets(WindowInsetsCompat.Type.systemBars()
                         | WindowInsetsCompat.Type.displayCutout());
-                root.setPadding(sb.left, sb.top, sb.right, sb.bottom);
+                // status bar space goes to the app bar (so it lifts/tints like the other M3 screens)
+                appBar.setPadding(sb.left, sb.top, sb.right, 0);
+                scroll.setPadding(sb.left, 0, sb.right, dp(24) + sb.bottom);
                 return insets;
             }
         });
@@ -193,10 +201,12 @@ public class ManageProguardActivity
     }
 
     private void _initToolbar() {
-        ((TextView) findViewById(R.id.tx_toolbar_title)).setText(StringResourceManager.a().a((Context) this, R.string.ui_proguard_manager));
-
-        ImageView back = findViewById(R.id.ig_toolbar_back);
-        back.setOnClickListener(this);
-        Helper.applyRippleToToolbarView(back);
+        toolbar.setTitle(StringResourceManager.a().a((Context) this, R.string.ui_proguard_manager));
+        toolbar.setNavigationOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                finish();
+            }
+        });
     }
 }

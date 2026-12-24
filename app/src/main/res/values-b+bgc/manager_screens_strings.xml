@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mp_cd_back">पाछै</string>
+    <string name="mp_search_hint">इजाजत खोज</string>
+    <string name="mp_chip_all">सारे</string>
+    <string name="mp_chip_on">चुणे होए (%1$d)</string>
+    <string name="mp_chip_off">चुण्या कोनी</string>
+    <string name="mp_subtitle">%1$d चुणे \u00B7 कुल %2$d</string>
+    <string name="mp_reset">रीसेट</string>
+    <string name="mp_selected_first">चुणे होए पहल्यां</string>
+    <string name="mp_empty_title">कोये इजाजत कोनी मिली</string>
+    <string name="mp_empty_search">\"%1$s\" गैल कुछ कोनी मिल्या।</string>
+    <string name="mp_empty_filter">इस फिल्टर म्हं इजाजत कोनी।</string>
+    <string name="mp_copied">कॉपी होग्या</string>
+    <string name="ml_cd_back">पाछै</string>
+    <string name="ml_search_hint">Libraries खोज</string>
+    <string name="ml_chip_all">सारे</string>
+    <string name="ml_chip_on">चालू करी (%1$d)</string>
+    <string name="ml_chip_off">बंद</string>
+    <plurals name="ml_libraries">
+        <item quantity="one">%1$d library</item>
+        <item quantity="other">%1$d libraries</item>
+    </plurals>
+    <string name="ml_enabled_count">%1$d चालू</string>
+    <string name="ml_import">इम्पोर्ट</string>
+    <string name="ml_menu_import">Library इम्पोर्ट कर</string>
+    <string name="ml_enabled_first">चालू पहल्यां</string>
+    <string name="ml_more">और विकल्प</string>
+    <string name="ml_delete">मिटा दे</string>
+    <string name="ml_delete_title">Library मिटा देवै?</string>
+    <string name="ml_delete_msg">\"%1$s\" स्टोरेज तै अर इस प्रोजेक्ट तै हटा दिया जावैगा।</string>
+    <string name="ml_deleted">सही तरीक्कै तै मिटा दिया</string>
+    <string name="ml_empty_title">कोये लोकल libraries कोनी</string>
+    <string name="ml_empty_msg">अपणे प्रोजेक्टां म्हं बरतण खात्तर एक library इम्पोर्ट कर।</string>
+    <string name="ml_empty_search_title">कुछ भी मेल कोनी खाया</string>
+    <string name="ml_empty_search_msg">\"%1$s\" गैल मेल खाण आळी कोये library कोनी।</string>
+    <string name="ml_empty_filter_title">उरै कुछ कोनी</string>
+    <string name="ml_empty_filter_msg">इस फिल्टर म्हं libraries कोनी।</string>
+    <string name="ml_dexer_title">Dexer</string>
+    <string name="ml_dexer_d8">D8</string>
+    <string name="ml_dexer_dx">Dx</string>
+</resources>

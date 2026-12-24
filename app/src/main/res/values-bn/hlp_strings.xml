@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hlp_cd_back">ব্যাক</string>
+    <string name="hlp_cd_next">খোলা</string>
+    <string name="hlp_cd_reset">সিস্টেম রিসেট করুন</string>
+    <string name="hlp_cd_update">আপডেটের জন্য চেক করুন</string>
+</resources>

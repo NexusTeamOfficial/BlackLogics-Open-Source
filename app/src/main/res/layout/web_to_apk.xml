@@ -1,13 +1,28 @@
-<LinearLayout
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
-	xmlns:tools="http://schemas.android.com/tools"
+	android:id="@+id/root"
 	android:layout_width="match_parent"
 	android:layout_height="match_parent"
-	android:orientation="vertical"
-	android:background="?attr/colorSurface"
-	android:id="@+id/_main">
-	<include layout="@layout/toolbar_improved" />
+	android:background="?attr/colorSurface">
+
+	<!-- M3 top app bar: same pattern as Manage Java / Logcat Viewer / Material Manager -->
+	<com.google.android.material.appbar.AppBarLayout
+		android:id="@+id/app_bar"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		app:liftOnScroll="true"
+		app:liftOnScrollTargetViewId="@id/vscroll2">
+
+		<com.google.android.material.appbar.MaterialToolbar
+			android:id="@+id/toolbar"
+			android:layout_width="match_parent"
+			android:layout_height="?attr/actionBarSize"
+			app:navigationContentDescription="@string/m3ui_back"
+			app:navigationIcon="@drawable/ic_appcompat_arrow_back" />
+	</com.google.android.material.appbar.AppBarLayout>
+
 	<ScrollView
 		android:id="@+id/vscroll2"
 		android:layout_width="match_parent"
@@ -15,7 +30,8 @@
 		android:paddingBottom="96dp"
 		android:fillViewport="true"
 		android:scrollbars="none"
-		android:clipToPadding="false">
+		android:clipToPadding="false"
+		app:layout_behavior="@string/appbar_scrolling_view_behavior">
 		<LinearLayout
 			android:id="@+id/linear1"
 			android:layout_width="match_parent"
@@ -37,7 +53,6 @@
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
 					android:textSize="12sp"
-					android:textColor="?attr/colorOnSurface"
 					android:inputType="textCapWords"
 					android:textAppearance="?attr/textAppearanceBodyLarge"
 					android:maxLines="1" />
@@ -54,7 +69,6 @@
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
 					android:textSize="12sp"
-					android:textColor="?attr/colorOnSurface"
 					android:inputType="textNoSuggestions"
 					android:textAppearance="?attr/textAppearanceBodyLarge"
 					android:maxLines="1" />
@@ -71,7 +85,6 @@
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
 					android:textSize="12sp"
-					android:textColor="?attr/colorOnSurface"
 					android:inputType="number"
 					android:textAppearance="?attr/textAppearanceBodyLarge"
 					android:maxLines="1" />
@@ -88,7 +101,6 @@
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
 					android:textSize="12sp"
-					android:textColor="?attr/colorOnSurface"
 					android:textAppearance="?attr/textAppearanceBodyLarge"
 					android:maxLines="1" />
 			</com.google.android.material.textfield.TextInputLayout>
@@ -104,7 +116,6 @@
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
 					android:textSize="12sp"
-					android:textColor="?attr/colorOnSurface"
 					android:inputType="textUri"
 					android:textAppearance="?attr/textAppearanceBodyMedium"
 					android:maxLines="1" />
@@ -117,7 +128,6 @@
 				android:layout_marginBottom="8dp"
 				android:text="@string/developer_options"
 				android:textSize="12sp"
-				android:textColor="?attr/colorPrimary"
 				android:textAppearance="?attr/textAppearanceTitleMedium"
 				android:focusable="false" />
 			<com.google.android.material.materialswitch.MaterialSwitch
@@ -128,7 +138,6 @@
 				android:layout_marginBottom="4dp"
 				android:text="@string/enable_splash_screen"
 				android:textSize="12sp"
-				android:textColor="?attr/colorOnSurface"
 				android:minHeight="48dp"
 				android:textAppearance="?attr/textAppearanceBodyLarge" />
 			<com.google.android.material.textfield.TextInputLayout
@@ -143,7 +152,6 @@
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
 					android:textSize="12sp"
-					android:textColor="?attr/colorOnSurface"
 					android:inputType="number"
 					android:textAppearance="?attr/textAppearanceBodyMedium"
 					android:maxLines="1" />
@@ -160,7 +168,6 @@
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
 					android:textSize="12sp"
-					android:textColor="?attr/colorOnSurface"
 					android:inputType="number"
 					android:textAppearance="?attr/textAppearanceBodyMedium"
 					android:maxLines="1" />
@@ -173,7 +180,6 @@
 				android:layout_marginBottom="8dp"
 				android:text="@string/additional_options"
 				android:textSize="12sp"
-				android:textColor="?attr/colorPrimary"
 				android:textAppearance="?attr/textAppearanceTitleMedium"
 				android:focusable="false" />
 			<com.google.android.material.materialswitch.MaterialSwitch
@@ -184,7 +190,6 @@
 				android:layout_marginBottom="4dp"
 				android:text="@string/debuggable"
 				android:textSize="12sp"
-				android:textColor="?attr/colorOnSurface"
 				android:minHeight="48dp"
 				android:textAppearance="?attr/textAppearanceBodyLarge" />
 			<com.google.android.material.materialswitch.MaterialSwitch
@@ -195,7 +200,6 @@
 				android:layout_marginBottom="4dp"
 				android:text="@string/enable_proguard"
 				android:textSize="12sp"
-				android:textColor="?attr/colorOnSurface"
 				android:minHeight="48dp"
 				android:textAppearance="?attr/textAppearanceBodyLarge" />
 			<com.google.android.material.materialswitch.MaterialSwitch
@@ -206,7 +210,6 @@
 				android:layout_marginBottom="4dp"
 				android:text="@string/allow_cleartext"
 				android:textSize="12sp"
-				android:textColor="?attr/colorOnSurface"
 				android:minHeight="48dp"
 				android:textAppearance="?attr/textAppearanceBodyLarge" />
 			<androidx.recyclerview.widget.RecyclerView
@@ -237,4 +240,5 @@
 				app:interstitialAdUnitId="ca-app-pub-2903137488772866/3754424748" />
 		</LinearLayout>
 	</ScrollView>
-</LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

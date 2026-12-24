@@ -2,10 +2,10 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
+	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="match_parent"
-	android:orientation="vertical"
-	android:id="@+id/_main">
+	android:orientation="vertical">
 	<LinearLayout
 		android:id="@+id/linear1"
 		android:layout_width="match_parent"
@@ -38,7 +38,7 @@
 					android:layout_width="wrap_content"
 					android:layout_height="wrap_content"
 					android:padding="8dp"
-					android:text="Radius"
+					android:text="@string/m3ui_radius"
 					android:textSize="16sp"
 					android:textStyle="bold"
 					android:textColor="#2196F3" />
@@ -61,7 +61,7 @@
 						android:layout_width="wrap_content"
 						android:layout_height="wrap_content"
 						android:padding="4dp"
-						android:text="ALL"
+						android:text="@string/m3ui_all_2"
 						android:textSize="12sp"
 						android:textStyle="bold"
 						android:textColor="#607D8B" />
@@ -74,7 +74,7 @@
 						android:paddingRight="8dp"
 						android:paddingBottom="2dp"
 						android:orientation="horizontal">
-						<EditText
+						<com.google.android.material.textfield.TextInputEditText
 							android:id="@+id/edittext1"
 							android:layout_width="wrap_content"
 							android:layout_height="wrap_content"
@@ -82,9 +82,11 @@
 							android:paddingTop="8dp"
 							android:paddingRight="2dp"
 							android:paddingBottom="8dp"
-							android:text="8"
+							android:text="@string/m3ui_8"
 							android:textSize="14sp"
 							android:textStyle="bold"
+							android:textColor="#000000"
+							android:textColorHint="#607D8B"
 							android:inputType="numberDecimal"
 							android:layout_weight="1" />
 						<TextView
@@ -105,7 +107,7 @@
 						android:layout_width="wrap_content"
 						android:layout_height="wrap_content"
 						android:padding="4dp"
-						android:text="Left Top"
+						android:text="@string/m3ui_left_top"
 						android:textSize="12sp"
 						android:textStyle="bold"
 						android:textColor="#607D8B" />
@@ -118,7 +120,7 @@
 						android:paddingRight="8dp"
 						android:paddingBottom="2dp"
 						android:orientation="horizontal">
-						<EditText
+						<com.google.android.material.textfield.TextInputEditText
 							android:id="@+id/edittext2"
 							android:layout_width="wrap_content"
 							android:layout_height="wrap_content"
@@ -126,9 +128,11 @@
 							android:paddingTop="8dp"
 							android:paddingRight="2dp"
 							android:paddingBottom="8dp"
-							android:text="8"
+							android:text="@string/m3ui_8"
 							android:textSize="14sp"
 							android:textStyle="bold"
+							android:textColor="#000000"
+							android:textColorHint="#607D8B"
 							android:inputType="numberDecimal"
 							android:layout_weight="1" />
 						<TextView
@@ -149,7 +153,7 @@
 						android:layout_width="wrap_content"
 						android:layout_height="wrap_content"
 						android:padding="4dp"
-						android:text="Right Bottom"
+						android:text="@string/m3ui_right_bottom"
 						android:textSize="12sp"
 						android:textStyle="bold"
 						android:textColor="#607D8B" />
@@ -162,7 +166,7 @@
 						android:paddingRight="8dp"
 						android:paddingBottom="2dp"
 						android:orientation="horizontal">
-						<EditText
+						<com.google.android.material.textfield.TextInputEditText
 							android:id="@+id/edittext3"
 							android:layout_width="wrap_content"
 							android:layout_height="wrap_content"
@@ -170,9 +174,11 @@
 							android:paddingTop="8dp"
 							android:paddingRight="2dp"
 							android:paddingBottom="8dp"
-							android:text="8"
+							android:text="@string/m3ui_8"
 							android:textSize="14sp"
 							android:textStyle="bold"
+							android:textColor="#000000"
+							android:textColorHint="#607D8B"
 							android:inputType="numberDecimal"
 							android:layout_weight="1" />
 						<TextView
@@ -197,21 +203,22 @@
 					android:gravity="bottom"
 					android:orientation="vertical"
 					android:layout_weight="1">
-					<CheckBox
+					<com.google.android.material.checkbox.MaterialCheckBox
 						android:id="@+id/checkbox1"
 						android:layout_width="match_parent"
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:gravity="center_vertical"
-						android:text="ALL"
+						android:text="@string/m3ui_all_2"
 						android:textSize="14sp"
-						android:textStyle="bold" />
+						android:textStyle="bold"
+						android:textColor="#000000" />
 					<TextView
 						android:id="@+id/textview5"
 						android:layout_width="wrap_content"
 						android:layout_height="wrap_content"
 						android:padding="4dp"
-						android:text="Right Top"
+						android:text="@string/m3ui_right_top"
 						android:textSize="12sp"
 						android:textStyle="bold"
 						android:textColor="#607D8B" />
@@ -224,7 +231,7 @@
 						android:paddingRight="4dp"
 						android:paddingBottom="2dp"
 						android:orientation="horizontal">
-						<EditText
+						<com.google.android.material.textfield.TextInputEditText
 							android:id="@+id/edittext4"
 							android:layout_width="wrap_content"
 							android:layout_height="wrap_content"
@@ -232,9 +239,11 @@
 							android:paddingTop="8dp"
 							android:paddingRight="2dp"
 							android:paddingBottom="8dp"
-							android:text="8"
+							android:text="@string/m3ui_8"
 							android:textSize="14sp"
 							android:textStyle="bold"
+							android:textColor="#000000"
+							android:textColorHint="#607D8B"
 							android:inputType="numberDecimal"
 							android:layout_weight="1" />
 						<TextView
@@ -255,7 +264,7 @@
 						android:layout_width="wrap_content"
 						android:layout_height="wrap_content"
 						android:padding="4dp"
-						android:text="Left Bottom"
+						android:text="@string/m3ui_left_bottom"
 						android:textSize="12sp"
 						android:textStyle="bold"
 						android:textColor="#607D8B" />
@@ -268,7 +277,7 @@
 						android:paddingRight="4dp"
 						android:paddingBottom="2dp"
 						android:orientation="horizontal">
-						<EditText
+						<com.google.android.material.textfield.TextInputEditText
 							android:id="@+id/edittext5"
 							android:layout_width="wrap_content"
 							android:layout_height="wrap_content"
@@ -276,9 +285,11 @@
 							android:paddingTop="8dp"
 							android:paddingRight="2dp"
 							android:paddingBottom="8dp"
-							android:text="8"
+							android:text="@string/m3ui_8"
 							android:textSize="14sp"
 							android:textStyle="bold"
+							android:textColor="#000000"
+							android:textColorHint="#607D8B"
 							android:inputType="numberDecimal"
 							android:layout_weight="1" />
 						<TextView
@@ -311,7 +322,7 @@
 				android:layout_marginLeft="2dp"
 				android:layout_marginRight="2dp"
 				android:padding="8dp"
-				android:text="Cancel"
+				android:text="@string/m3ui_cancel"
 				android:textSize="14sp"
 				android:textStyle="bold"
 				android:textColor="#FFFFFF" />
@@ -322,7 +333,7 @@
 				android:layout_marginLeft="2dp"
 				android:layout_marginRight="2dp"
 				android:padding="8dp"
-				android:text="Save"
+				android:text="@string/m3ui_save"
 				android:textSize="14sp"
 				android:textStyle="bold"
 				android:textColor="#FFFFFF" />

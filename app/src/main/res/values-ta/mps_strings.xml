@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mps_seed_title">விதை நிறம்</string>
+    <string name="mps_seed_hint">#RRGGBB</string>
+    <string name="mps_seed_gen">உருவாக்கு</string>
+    <string name="mps_seed_random">சீரற்ற</string>
+    <string name="mps_seed_reset">தீமை மீட்டமை</string>
+    <string name="mps_varieties">பொருள் வகைகள்</string>
+    <string name="mps_varieties_hint">பயன்படுத்தத் தட்டவும்</string>
+    <string name="mps_cd_seed">விதை நிறம்</string>
+    <string name="mps_copied">ஹெக்ஸ் நகலெடுக்கப்பட்டது</string>
+    <string name="mps_seed_bad">செல்லுபடியாகும் ஹெக்ஸ் நிறத்தை உள்ளிடவும்</string>
+    <string name="mps_seed_done">தீம் உருவாக்கப்பட்டது</string>
+    <string name="mps_reset_done">தீம் மீட்டமைக்கப்பட்டது</string>
+    <string name="mps_cd_back">பின்செல்</string>
+</resources>

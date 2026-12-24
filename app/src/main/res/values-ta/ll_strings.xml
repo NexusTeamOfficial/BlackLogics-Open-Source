@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ll_search_hint">நிகழ்வுகளைத் தேடு</string>
+    <string name="ll_no_matches">உங்கள் தேடலுக்குப் பொருந்தும் நிகழ்வுகள் இல்லை</string>
+    <string name="ll_add_event">நிகழ்வைச் சேர்</string>
+    <string name="ll_cd_expand">நிகழ்வுச் செயல்களைக் காட்டு</string>
+    <string name="ll_favorite">பிடித்தது</string>
+    <string name="ll_reset">மீட்டமை</string>
+    <string name="ll_delete">நீக்கு</string>
+    <string name="ll_reset_title">Blocks-ஐ மீட்டமைக்கவா?</string>
+    <string name="ll_reset_message">%1$s-இல் உள்ள அனைத்து blocks-உம் நீக்கப்படும். நிகழ்வு அப்படியே இருக்கும்.</string>
+    <string name="ll_delete_title">நீக்கவா?</string>
+    <string name="ll_delete_message_event">%1$s மற்றும் அதன் அனைத்து blocks-உம் நீக்கப்படும்.</string>
+    <string name="ll_delete_message_block">more block %1$s நீக்கப்படும்.</string>
+</resources>

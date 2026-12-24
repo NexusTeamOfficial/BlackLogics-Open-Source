@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lc_title">Logcat</string>
+    <string name="lc_cd_back">వెనక్కి</string>
+    <string name="lc_cd_scroll_end">తాజా లాగ్‌కి స్క్రోల్ చేయి</string>
+    <string name="lc_search_hint">లాగ్‌లు వెతుకు</string>
+    <string name="lc_level_v">Verbose</string>
+    <string name="lc_level_d">Debug</string>
+    <string name="lc_level_i">Info</string>
+    <string name="lc_level_w">Warn</string>
+    <string name="lc_level_e">Error</string>
+    <string name="lc_pause">పాజ్ చేయి</string>
+    <string name="lc_resume">కొనసాగించు</string>
+    <string name="lc_search">వెతుకు</string>
+    <string name="lc_clear">క్లియర్</string>
+    <string name="lc_only_project">ఈ ప్రాజెక్ట్ మాత్రమే</string>
+    <string name="lc_expand_all">పొడవైన లైన్లను విస్తరించు</string>
+    <string name="lc_show_time">సమయం చూపు</string>
+    <string name="lc_copy">లాగ్‌లు కాపీ చేయి</string>
+    <string name="lc_share">లాగ్‌లు షేర్ చేయి</string>
+    <string name="lc_save">ఫైల్‌లో సేవ్ చేయి</string>
+    <string name="lc_share_title">లాగ్‌లు షేర్ చేయి</string>
+    <string name="lc_count">%1$d లాగ్‌లు</string>
+    <string name="lc_paused">పాజ్ చేయబడింది</string>
+    <string name="lc_cleared">లాగ్‌లు క్లియర్ చేయబడ్డాయి</string>
+    <string name="lc_copied">%1$d లైన్లు కాపీ చేయబడ్డాయి</string>
+    <string name="lc_line_copied">లైన్ కాపీ చేయబడింది</string>
+    <string name="lc_saved">సేవ్ చేయబడింది: %1$s</string>
+    <string name="lc_save_failed">సేవ్ విఫలమైంది: %1$s</string>
+    <string name="lc_empty_title">ఇంకా లాగ్‌లు లేవు</string>
+    <string name="lc_empty_msg">మీ యాప్‌ను రన్ చేస్తే దాని లాగ్‌లు ఇక్కడ కనిపిస్తాయి.</string>
+    <string name="lc_empty_filtered_title">ఏదీ సరిపోలలేదు</string>
+    <string name="lc_empty_filtered_msg">తక్కువ లాగ్ స్థాయి లేదా వేరే శోధనను ప్రయత్నించండి.</string>
+</resources>

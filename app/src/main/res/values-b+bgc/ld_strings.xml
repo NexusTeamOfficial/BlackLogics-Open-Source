@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ld_title">Library जोड़</string>
+    <string name="ld_subtitle">Maven repositories तै डाउनलोड कर</string>
+    <string name="ld_hint">निर्भरता</string>
+    <string name="ld_helper">group:artifact:version</string>
+    <string name="ld_error_format">group:artifact:version बरत</string>
+    <string name="ld_paste">पेस्ट कर</string>
+    <string name="ld_info">Library कै GitHub Readme म्हं निर्भरता ढूंढ। भीतर की निर्भरता (2 स्तर ताईं) भी डाउनलोड होवैं सैं; जो libraries तेरै धोरै पहल्यां तै सैं वे छोड़ दी जावैं सैं।</string>
+    <string name="ld_start">शुरू कर</string>
+    <string name="ld_pause">रोक</string>
+    <string name="ld_resume">फेर चालू कर</string>
+    <string name="ld_cancel">रद्द कर</string>
+</resources>

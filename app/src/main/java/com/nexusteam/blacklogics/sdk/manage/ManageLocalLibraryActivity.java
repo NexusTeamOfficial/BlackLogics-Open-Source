@@ -1,5 +1,6 @@
 package com.nexusteam.sdk.manage;
 
+import com.google.android.material.color.DynamicColors;
 import com.nexusteam.internal.StringResourceManager;
 
 import android.content.Context;
@@ -133,6 +134,7 @@ public class ManageLocalLibraryActivity extends com.nexusteam.blacklogics.lib.ba
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
+        DynamicColors.applyToActivityIfAvailable(this);
         super.onCreate(savedInstanceState);
         setContentView(R.layout.manage_local_library);
         if (getIntent().hasExtra("sc_id")) {

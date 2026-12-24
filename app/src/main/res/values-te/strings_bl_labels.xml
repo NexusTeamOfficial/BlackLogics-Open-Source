@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- BlackLogics: Firebase event labels (root_label_<specKey>).
+     Alag file hai, tumhari strings.xml ko chhoota nahi. Android ise merge kar leta hai.
+     formatted="false" zaroori hai kyunki label me %b.success jaise slot tokens hain. -->
+<resources>
+	<string name="root_label_on_auth_state_changed" formatted="false">Firebase Auth స్టేట్ చేంజ్డ్ లాగ్డ్ ఇన్ %b.isLoggedIn uid %s.uid ఈమెయిల్ %s.email</string>
+	<string name="root_label_on_child_moved" formatted="false">ఫైర్‌బేస్ డిబి చైల్డ్ మూవ్డ్ కీ %s.childKey వాల్యూ %m.varMap.childValue</string>
+	<string name="root_label_on_create_user_complete" formatted="false">Firebase Auth క్రియేట్ యూజర్ కంప్లీట్ సక్సెస్ %b.success ఎర్రర్ %s.errorMessage</string>
+	<string name="root_label_on_create_user_failed" formatted="false">Firebase Auth క్రియేట్ యూజర్ ఫెయిల్డ్ ఎర్రర్ %s.errorMessage</string>
+	<string name="root_label_on_data_cancelled" formatted="false">Firebase DB data cancelled error %s.errorMessage code %d.errorCode</string>
+	<string name="root_label_on_data_changed" formatted="false">Firebase DB data changed key %s.key value %m.varMap.value</string>
+	<string name="root_label_on_delete_failed" formatted="false">ఫైర్‌బేస్ స్టోరేజ్ డిలీట్ ఫెయిల్డ్ ఎర్రర్ %s.errorMessage</string>
+	<string name="root_label_on_download_failed" formatted="false">ఫైర్‌బేస్ స్టోరేజ్ డౌన్‌లోడ్ ఫెయిల్డ్ ఎర్రర్ %s.errorMessage</string>
+	<string name="root_label_on_email_verification_sent" formatted="false">ఫైర్‌బేస్ ఆత్ వెరిఫికేషన్ ఈమెయిల్ సెంట్ సక్సెస్ %b.success ఎర్రర్ %s.errorMessage</string>
+	<string name="root_label_on_id_token_changed" formatted="false">Firebase Auth ఐడి టోకెన్ చేంజ్డ్ లాగ్డ్ ఇన్ %b.isLoggedIn uid %s.uid ఈమెయిల్ %s.email</string>
+	<string name="root_label_on_phone_sign_in_failed" formatted="false">Firebase Phone sign in failed success %b.success error %s.errorMessage</string>
+	<string name="root_label_on_phone_sign_in_success" formatted="false">Firebase Phone sign in complete success %b.success error %s.errorMessage</string>
+	<string name="root_label_on_profile_updated" formatted="false">ఫైర్‌బేస్ ఆత్ ప్రొఫైల్ అప్‌డేటెడ్ సక్సెస్ %b.success ఎర్రర్ %s.errorMessage</string>
+	<string name="root_label_on_reset_password_email_sent" formatted="false">Firebase Auth రీసెట్ పాస్‌వర్డ్ ఈమెయిల్ సెంట్ సక్సెస్ %b.success</string>
+	<string name="root_label_on_reset_password_failed" formatted="false">Firebase Auth రీసెట్ పాస్‌వర్డ్ ఫెయిల్డ్ ఎర్రర్ %s.errorMessage</string>
+	<string name="root_label_on_sign_in_anonymously_complete" formatted="false">Firebase Auth అనానిమస్ గా సైన్ ఇన్ కంప్లీట్ సక్సెస్ %b.success ఎర్రర్ %s.errorMessage uid %s.uid</string>
+	<string name="root_label_on_sign_in_failed" formatted="false">Firebase Auth సైన్ ఇన్ ఫెయిల్డ్ ఎర్రర్ %s.errorMessage</string>
+	<string name="root_label_on_sign_in_user_complete" formatted="false">Firebase Auth సైన్ ఇన్ కంప్లీట్ సక్సెస్ %b.success ఎర్రర్ %s.errorMessage</string>
+	<string name="root_label_on_update_email_complete" formatted="false">ఫైర్‌బేస్ ఆత్ ఈమెయిల్ అప్‌డేటెడ్ సక్సెస్ %b.success ఎర్రర్ %s.errorMessage</string>
+	<string name="root_label_on_update_password_complete" formatted="false">ఫైర్‌బేస్ ఆత్ పాస్‌వర్డ్ అప్‌డేటెడ్ సక్సెస్ %b.success ఎర్రర్ %s.errorMessage</string>
+	<string name="root_label_on_upload_failed" formatted="false">ఫైర్‌బేస్ స్టోరేజ్ అప్‌లోడ్ ఫెయిల్డ్ ఎర్రర్ %s.errorMessage</string>
+	<string name="root_label_on_user_deleted" formatted="false">ఫైర్‌బేస్ ఆత్ యూజర్ డిలీటెడ్ సక్సెస్ %b.success ఎర్రర్ %s.errorMessage</string>
+</resources>

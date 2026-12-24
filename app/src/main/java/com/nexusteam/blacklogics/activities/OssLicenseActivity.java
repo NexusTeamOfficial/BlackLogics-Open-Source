@@ -1,5 +1,6 @@
 package com.nexusteam.blacklogics.activities;
 
+import com.google.android.material.color.DynamicColors;
 import android.content.Context;
 import android.os.Bundle;
 import android.view.LayoutInflater;
@@ -46,6 +47,7 @@ public class OssLicenseActivity extends AppCompatActivity {
 	
 	@Override
 	protected void onCreate(Bundle savedInstanceState) {
+		DynamicColors.applyToActivityIfAvailable(this);
 		super.onCreate(savedInstanceState);
 		setContentView(R.layout.activity_oss_license);
 		

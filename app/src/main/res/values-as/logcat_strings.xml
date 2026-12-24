@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lc_title">Logcat</string>
+    <string name="lc_cd_back">উভতি যাওক</string>
+    <string name="lc_cd_scroll_end">শেহতীয়া লগলৈ স্ক্ৰ’ল কৰক</string>
+    <string name="lc_search_hint">লগ সন্ধান কৰক</string>
+    <string name="lc_level_v">Verbose</string>
+    <string name="lc_level_d">Debug</string>
+    <string name="lc_level_i">Info</string>
+    <string name="lc_level_w">Warn</string>
+    <string name="lc_level_e">Error</string>
+    <string name="lc_pause">বিৰতি দিয়ক</string>
+    <string name="lc_resume">পুনৰ আৰম্ভ কৰক</string>
+    <string name="lc_search">সন্ধান</string>
+    <string name="lc_clear">পৰিষ্কাৰ কৰক</string>
+    <string name="lc_only_project">কেৱল এই প্ৰকল্প</string>
+    <string name="lc_expand_all">দীঘল শাৰী প্ৰসাৰিত কৰক</string>
+    <string name="lc_show_time">সময় দেখুৱাওক</string>
+    <string name="lc_copy">লগ কপি কৰক</string>
+    <string name="lc_share">লগ শ্বেয়াৰ কৰক</string>
+    <string name="lc_save">ফাইলত ছেভ কৰক</string>
+    <string name="lc_share_title">লগ শ্বেয়াৰ কৰক</string>
+    <string name="lc_count">%1$d টা লগ</string>
+    <string name="lc_paused">বিৰতিত</string>
+    <string name="lc_cleared">লগ পৰিষ্কাৰ কৰা হ’ল</string>
+    <string name="lc_copied">%1$d শাৰী কপি কৰা হ’ল</string>
+    <string name="lc_line_copied">শাৰী কপি কৰা হ’ল</string>
+    <string name="lc_saved">ছেভ কৰা হ’ল: %1$s</string>
+    <string name="lc_save_failed">ছেভ ব্যৰ্থ: %1$s</string>
+    <string name="lc_empty_title">এতিয়ালৈকে লগ নাই</string>
+    <string name="lc_empty_msg">আপোনাৰ এপ চলাওক, ইয়াৰ লগ ইয়াত দেখা যাব।</string>
+    <string name="lc_empty_filtered_title">একো নিমিলে</string>
+    <string name="lc_empty_filtered_msg">তলৰ লগ স্তৰ বা বেলেগ সন্ধান চেষ্টা কৰক।</string>
+</resources>

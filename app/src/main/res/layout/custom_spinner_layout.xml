@@ -2,6 +2,7 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
+	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="wrap_content"
 	android:background="@drawable/spinner_background_new"
@@ -10,8 +11,9 @@
 		android:id="@+id/tv_selected_item"
 		android:layout_width="wrap_content"
 		android:layout_height="wrap_content"
-		android:text="Select an item"
+		android:text="@string/m3ui_select_an_item"
 		android:textSize="16sp"
+		android:textColor="@color/textColor"
 		android:focusable="false" />
 	<ImageView
 		android:id="@+id/iv_dropdown_arrow"

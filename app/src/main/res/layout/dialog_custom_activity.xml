@@ -2,6 +2,7 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
+	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="wrap_content"
 	android:orientation="vertical"
@@ -14,13 +15,13 @@
 		app:boxStrokeColor="@color/colorPrimary"
 		app:cardCornerRadius="8dp"
 		app:hintTextColor="@color/colorPrimary">
-		<EditText
+		<com.google.android.material.textfield.TextInputEditText
 			android:id="@+id/edit_activity_name"
 			android:layout_width="match_parent"
 			android:layout_height="wrap_content"
 			android:textSize="12sp"
 			android:textColor="#FFFFFF"
-			android:hint="Enter activity name"
+			android:hint="@string/m3ui_enter_activity_name"
 			android:textColorHint="#FFFFFF"
 			android:focusable="false"
 			android:maxLines="1" />
@@ -31,11 +32,12 @@
 		android:layout_height="wrap_content"
 		android:layout_marginTop="16dp"
 		android:orientation="horizontal">
-		<Button
+		<com.google.android.material.button.MaterialButton
+    style="@style/Widget.Material3.Button"
 			android:id="@+id/btn_cancel"
 			android:layout_width="0dp"
 			android:layout_height="wrap_content"
-			android:text="Cancel"
+			android:text="@string/m3ui_cancel"
 			android:textSize="12sp"
 			android:textColor="#FFFFFF"
 			android:layout_weight="1" />
@@ -43,11 +45,12 @@
 			android:id="@+id/space4"
 			android:layout_width="8dp"
 			android:layout_height="wrap_content" />
-		<Button
+		<com.google.android.material.button.MaterialButton
+    style="@style/Widget.Material3.Button"
 			android:id="@+id/btn_save"
 			android:layout_width="0dp"
 			android:layout_height="wrap_content"
-			android:text="Save"
+			android:text="@string/m3ui_save"
 			android:textSize="12sp"
 			android:textColor="#FFFFFF"
 			android:layout_weight="1" />

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pr_cd_menu">மெனுவைத் திற</string>
+    <string name="pr_cd_logo">BlackLogics</string>
+    <string name="pr_cd_more">திட்ட விருப்பங்கள்</string>
+    <string name="pr_new_project">புதிய திட்டம்</string>
+    <string name="pr_search">தேடு</string>
+    <string name="pr_search_hint">திட்டங்களைத் தேடு</string>
+    <string name="pr_sort_by">வரிசைப்படுத்து</string>
+    <string name="pr_sort_newest">புதியவை முதலில்</string>
+    <string name="pr_sort_opened">சமீபத்தில் திறந்தவை</string>
+    <string name="pr_sort_name_asc">பெயர் A முதல் Z வரை</string>
+    <string name="pr_sort_name_desc">பெயர் Z முதல் A வரை</string>
+    <string name="pr_refresh">புதுப்பி</string>
+    <plurals name="pr_projects">
+        <item quantity="one">%1$d திட்டம்</item>
+        <item quantity="other">%1$d திட்டங்கள்</item>
+    </plurals>
+    <string name="pr_projects_filtered">%2$d திட்டங்களில் %1$d</string>
+    <string name="pr_empty_title">இதுவரை திட்டங்கள் இல்லை</string>
+    <string name="pr_empty_msg">தொடங்க உங்கள் முதல் திட்டத்தை உருவாக்கவும்.</string>
+    <string name="pr_no_results_title">பொருத்தங்கள் இல்லை</string>
+    <string name="pr_no_results_msg">உங்கள் தேடலுக்குப் பொருந்தும் திட்டம் இல்லை.</string>
+    <string name="pr_clear_search">தேடலை அழி</string>
+    <string name="pr_open">திற</string>
+    <string name="pr_edit">திட்டத்தைத் திருத்து</string>
+    <string name="pr_settings">திட்ட அமைப்புகள்</string>
+    <string name="pr_copy_package">Package பெயரை நகலெடு</string>
+    <string name="pr_details">விவரங்கள்</string>
+    <string name="pr_delete">நீக்கு</string>
+    <string name="pr_copied">நகலெடுக்கப்பட்டது</string>
+    <string name="pr_deleted">%1$s நீக்கப்பட்டது</string>
+    <string name="pr_opened_ago">%1$s திறக்கப்பட்டது</string>
+    <string name="pr_import_failed">இறக்குமதி தோல்வி: %1$s</string>
+    <string name="pr_det_project">திட்டம்</string>
+    <string name="pr_det_app">ஆப் பெயர்</string>
+    <string name="pr_det_package">Package</string>
+    <string name="pr_det_version">பதிப்பு</string>
+    <string name="pr_det_id">திட்ட ID</string>
+    <string name="pr_det_path">பாதை</string>
+    <string name="pr_det_size">வட்டில் அளவு</string>
+    <string name="pr_det_modified">கடைசியாக மாற்றியது</string>
+    <string name="pr_det_calculating">கணக்கிடுகிறது…</string>
+    <string name="pr_ok">சரி</string>
+</resources>

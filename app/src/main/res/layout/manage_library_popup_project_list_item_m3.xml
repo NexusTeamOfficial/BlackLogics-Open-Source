@@ -40,7 +40,7 @@
                     android:layout_centerInParent="true"
                     android:background="@drawable/ml_circle_bg" />
 
-                <com.nexusteam.blacklogics.lib.ui.CircleImageView
+                <com.nexusteam.internal.lib.ui.CircleImageView
                     android:id="@+id/img_icon"
                     android:layout_width="40dp"
                     android:layout_height="40dp"

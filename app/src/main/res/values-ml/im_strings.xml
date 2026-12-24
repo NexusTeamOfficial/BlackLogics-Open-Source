@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="im_import">ശേഖരത്തിൽ നിന്ന് ഇറക്കുമതി ചെയ്യുക</string>
+    <string name="im_delete">ഇല്ലാതാക്കുക</string>
+    <string name="im_cd_image">ചിത്രം</string>
+    <string name="im_cd_rotate">തിരിക്കുക</string>
+    <string name="im_cd_flip_h">തിരശ്ചീനമായി മറിക്കുക</string>
+    <string name="im_cd_flip_v">ലംബമായി മറിക്കുക</string>
+    <string name="im_cd_ninepatch">9-patch ചിത്രം</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ll_search_hint">इवेंट खोज</string>
+    <string name="ll_no_matches">तेरी खोज तै कोये इवेंट कोनी मिल्या</string>
+    <string name="ll_add_event">इवेंट जोड़</string>
+    <string name="ll_cd_expand">इवेंट के काम दिखा</string>
+    <string name="ll_favorite">पसंदीदा</string>
+    <string name="ll_reset">रीसेट</string>
+    <string name="ll_delete">मिटा दे</string>
+    <string name="ll_reset_title">Blocks रीसेट करै?</string>
+    <string name="ll_reset_message">%1$s कै सारे blocks हटा दिए जावैंगे। इवेंट ज्यों का त्यों रहवैगा।</string>
+    <string name="ll_delete_title">मिटा देवै?</string>
+    <string name="ll_delete_message_event">%1$s अर इसकै सारे blocks मिटा दिए जावैंगे।</string>
+    <string name="ll_delete_message_block">more block %1$s मिटा दिया जावैगा।</string>
+</resources>

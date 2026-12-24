@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mf_title_manager">எழுத்துரு மேலாளர்</string>
+    <string name="mf_tab_project">இந்தத் திட்டம்</string>
+    <string name="mf_tab_collection">என் தொகுப்பு</string>
+    <string name="mf_title_add">எழுத்துருவைச் சேர்</string>
+    <string name="mf_title_edit">எழுத்துருவைத் திருத்து</string>
+    <string name="mf_title_edit_name">எழுத்துரு பெயரைத் திருத்து</string>
+    <string name="mf_hint_name">எழுத்துரு பெயர்</string>
+    <string name="mf_add_to_collection">தொகுப்பில் சேர்</string>
+    <string name="mf_preview_sample">விரைவான பழுப்பு நரி சோம்பேறி நாயைத் தாண்டிக் குதிக்கிறது</string>
+    <string name="mf_empty_project_title">இதுவரை எழுத்துருக்கள் இல்லை</string>
+    <string name="mf_empty_project_msg">இந்தத் திட்டத்தில் .ttf அல்லது .otf எழுத்துருவைச் சேர்க்கவும்</string>
+    <string name="mf_empty_collection_title">தொகுப்பு காலியாக உள்ளது</string>
+    <string name="mf_empty_collection_msg">தொகுப்பில் நீங்கள் சேமிக்கும் எழுத்துருக்கள் இங்கே தோன்றும்</string>
+    <string name="mf_empty_search_title">பொருத்தங்கள் இல்லை</string>
+    <string name="mf_empty_search_msg">வேறு பெயரை முயற்சிக்கவும்</string>
+    <string name="mf_import">இறக்குமதி</string>
+    <string name="mf_import_count">இறக்குமதி (%d)</string>
+    <string name="mf_change_name">பெயரை மாற்று</string>
+    <string name="mf_same_naming">அனைத்திற்கும் இதே பெயரிடலைப் பயன்படுத்து</string>
+    <string name="mf_search_hint">எழுத்துருக்களைத் தேடு</string>
+    <string name="mf_selected_count">%d தேர்ந்தெடுக்கப்பட்டது</string>
+    <string name="mf_add_fab">சேர்</string>
+</resources>

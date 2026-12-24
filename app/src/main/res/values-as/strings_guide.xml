@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Color guide strings (Material Manager). Keys: mcg_* -->
+<resources>
+    <string name="mcg_s_text">TEXT</string>
+    <string name="mcg_body_text">বডী টেক্সট</string>
+    <string name="mcg_secondary_text">ছেকেণ্ডাৰী টেক্সট</string>
+    <string name="mcg_input_hint">ইনপুট হিণ্ট</string>
+    <string name="mcg_error_text">এৰৰ টেক্সট</string>
+    <string name="mcg_s_background">BACKGROUND</string>
+    <string name="mcg_screen_bg">স্ক্ৰীণ বেকগ্ৰাউণ্ড</string>
+    <string name="mcg_card">কাৰ্ড / পেনেল</string>
+    <string name="mcg_divider">ডিভাইডাৰ / লাইন</string>
+    <string name="mcg_s_button">BUTTON</string>
+    <string name="mcg_btn_filled_bg">ফিল্ড বুটাম — বেকগ্ৰাউণ্ড</string>
+    <string name="mcg_btn_filled_label">ফিল্ড বুটাম — লেবেল</string>
+    <string name="mcg_btn_tonal_bg">টনেল বুটাম — বেকগ্ৰাউণ্ড</string>
+    <string name="mcg_btn_tonal_label">টনেল বুটাম — লেবেল</string>
+    <string name="mcg_btn_outlined_stroke">আউটলাইণ্ড বুটাম — ষ্ট্ৰোক</string>
+    <string name="mcg_btn_outlined_label">আউটলাইণ্ড বুটাম — লেবেল</string>
+    <string name="mcg_fab_bg">FAB — বেকগ্ৰাউণ্ড</string>
+    <string name="mcg_fab_icon">FAB — আইকন</string>
+    <string name="mcg_s_icon">ICON / CONTROL</string>
+    <string name="mcg_icon_default">আইকন (ডিফল্ট)</string>
+    <string name="mcg_icon_active">আইকন (এক্টিভ / চিলেক্টেড)</string>
+    <string name="mcg_switch">চুইচ / চেকবাক্স / ৰেডিঅ\'</string>
+    <string name="mcg_slider_thumb">স্লাইডাৰ — থাম্ব</string>
+    <string name="mcg_slider_track">স্লাইডাৰ — ট্ৰেক</string>
+    <string name="mcg_ripple">ৰিপল (টাচ ফিডবেক)</string>
+    <string name="mcg_s_appbar">APP BAR / NAVIGATION</string>
+    <string name="mcg_toolbar">টুলবাৰ / এপ বাৰ</string>
+    <string name="mcg_bottom_nav_items">বটম নেভিগেচন — আইটেমসমূহ</string>
+    <string name="mcg_bottom_nav_selected">বটম নেভিগেচন — চিলেক্টেড</string>
+    <string name="mcg_tab_indicator">টেব ইণ্ডিকেটৰ</string>
+    <string name="mcg_s_chip">CHIP</string>
+    <string name="mcg_chip_bg">চিপ — বেকগ্ৰাউণ্ড</string>
+    <string name="mcg_chip_label">চিপ — লেবেল</string>
+    <string name="mcg_chip_border">চিপ — বৰ্ডাৰ</string>
+    <string name="mcg_s_project">YOUR PROJECT COLORS (from resources)</string>
+    <string name="mcg_title">কালাৰ গাইড</string>
+    <string name="mcg_empty">কোনো প্ৰজেক্ট পেলেট পোৱা নগ\'ল। মেটেৰিয়েল মেনেজাৰ খোলক আৰু ৰংসমূহ এবাৰ ছেভ কৰক।</string>
+    <string name="mcg_dialog_intro">ইয়াক লেআউট XML-ত পেষ্ট কৰক:</string>
+    <string name="mcg_dialog_current">বৰ্তমানৰ ৰং</string>
+    <string name="mcg_dialog_hint">এই মানটোৱে লাইট আৰু ডাৰ্ক ম\'ড স্বয়ংক্ৰিয়ভাৱে অনুসৰণ কৰে।</string>
+    <string name="mcg_close">বন্ধ কৰক</string>
+    <string name="mcg_copy">ৰেফাৰেন্স কপি কৰক</string>
+    <string name="mcg_copied">কপি কৰা হ\'ল</string>
+    <string name="mcg_project_note">colors.xml-ৰ পৰা</string>
+    <string name="mcg_attr_title">ৰঙৰ বৈশিষ্ট্যসমূহ</string>
+    <string name="mcg_attr_on">ON — লেআউট XML-এ ?attr/colorPrimary-ৰ দৰে থিমৰ বৈশিষ্ট্যসমূহ ব্যৱহাৰ কৰে, সেয়েহে লাইট আৰু ডাৰ্ক মোড দুয়োটাই কাম কৰে</string>
+    <string name="mcg_attr_off">OFF — লেআউট XML-এ নিৰ্দিষ্ট হেক্স ৰং (#FF6750A4) ব্যৱহাৰ কৰে</string>
+    <string name="mcg_guide_sub">প্ৰতিটো উইজেট আৰু বৈশিষ্ট্যৰ বাবে কোনটো মেটেৰিয়েল বৈশিষ্ট্য ব্যৱহাৰ কৰিব লাগে, লাইভ চ্বেচৰ সৈতে</string>
+</resources>

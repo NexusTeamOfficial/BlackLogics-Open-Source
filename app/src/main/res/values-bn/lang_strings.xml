@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lang_title">অ্যাপের ভাষা</string>
+    <string name="lang_cd_back">ব্যাক</string>
+    <string name="lang_cd_selected">নির্বাচিত</string>
+    <string name="lang_note">নতুন ভাষা প্রয়োগ করতে অ্যাপটি পুনরায় খুলতে হবে</string>
+</resources>

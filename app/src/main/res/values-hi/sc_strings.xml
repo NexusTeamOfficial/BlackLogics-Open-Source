@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sc_title">सोर्स कोड</string>
+    <string name="sc_cd_back">वापस</string>
+    <string name="sc_copy">कोड कॉपी करें</string>
+    <string name="sc_copied">कोड कॉपी हो गया</string>
+    <string name="sc_wrap">वर्ड रैप</string>
+    <string name="sc_size_up">बड़ा टेक्स्ट</string>
+    <string name="sc_size_down">छोटा टेक्स्ट</string>
+    <string name="sc_lines">%1$d पंक्तियाँ</string>
+    <string name="sc_close">बंद करें</string>
+</resources>

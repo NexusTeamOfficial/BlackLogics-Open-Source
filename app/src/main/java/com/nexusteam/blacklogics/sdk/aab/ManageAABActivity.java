@@ -1,4 +1,6 @@
 package com.nexusteam.sdk.project.aab;
+import com.google.android.material.appbar.MaterialToolbar;
+import com.google.android.material.appbar.AppBarLayout;
 import com.nexusteam.internal.StringResourceManager;
 import android.content.Context;
 import android.content.res.Configuration;
@@ -32,6 +34,9 @@ public class ManageAABActivity extends AppCompatActivity
     private static final boolean USE_DYNAMIC_COLORS = true;
 
     private View root;
+    private AppBarLayout appBar;
+    private MaterialToolbar toolbar;
+    private View scroll;
 
     private AABHandler aabHandler;
     private MaterialSwitch sw_aab_enabled;
@@ -53,6 +58,9 @@ public class ManageAABActivity extends AppCompatActivity
         setContentView(R.layout.manage_aab);
 
         root = findViewById(R.id.root);
+        appBar = (AppBarLayout) findViewById(R.id.app_bar);
+        toolbar = (MaterialToolbar) findViewById(R.id.toolbar);
+        scroll = findViewById(R.id.vscroll2);
         applyInsets();
 
 
@@ -84,13 +92,16 @@ public class ManageAABActivity extends AppCompatActivity
         sw_generate_with_apk.setOnCheckedChangeListener(this);
         sw_sign_aab.setOnCheckedChangeListener(this);
 
-        ImageView back = (ImageView) findViewById(R.id.ig_toolbar_back);
-        back.setOnClickListener(this);
-        Helper.applyRippleToToolbarView(back);
+        toolbar.setNavigationOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                finish();
+            }
+        });
     }
 
     private void initializeLogic() {
-        ((TextView) findViewById(R.id.tx_toolbar_title)).setText(StringResourceManager.a().a((Context) this, R.string.ui_app_bundle_aab_manager));
+        toolbar.setTitle(StringResourceManager.a().a((Context) this, R.string.ui_app_bundle_aab_manager));
 
         String scId = getIntent().getStringExtra("sc_id");
         if (scId == null || scId.trim().isEmpty()) {
@@ -139,7 +150,9 @@ public class ManageAABActivity extends AppCompatActivity
                                                           @NonNull WindowInsetsCompat insets) {
                 Insets sb = insets.getInsets(WindowInsetsCompat.Type.systemBars()
                         | WindowInsetsCompat.Type.displayCutout());
-                root.setPadding(sb.left, sb.top, sb.right, sb.bottom);
+                // status bar space goes to the app bar (so it lifts/tints like the other M3 screens)
+                appBar.setPadding(sb.left, sb.top, sb.right, 0);
+                scroll.setPadding(sb.left, 0, sb.right, dp(24) + sb.bottom);
                 return insets;
             }
         });
@@ -151,8 +164,6 @@ public class ManageAABActivity extends AppCompatActivity
 
     @Override
     public void onClick(View v) {
-        if (v.getId() == R.id.ig_toolbar_back) {
-            finish();
-        }
+        // back is handled by the MaterialToolbar navigation icon
     }
 }

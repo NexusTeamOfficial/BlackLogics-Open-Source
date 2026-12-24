@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mps_seed_title">সিড রঙ</string>
+    <string name="mps_seed_hint">#RRGGBB</string>
+    <string name="mps_seed_gen">জেনারেট করুন</string>
+    <string name="mps_seed_random">র‍্যান্ডম</string>
+    <string name="mps_seed_reset">থিম রিসেট করুন</string>
+    <string name="mps_varieties">ম্যাটেরিয়াল ভ্যারাইটিজ</string>
+    <string name="mps_varieties_hint">প্রয়োগ করতে ট্যাপ করুন</string>
+    <string name="mps_cd_seed">সিড রঙ</string>
+    <string name="mps_copied">হেক্স কপি করা হয়েছে</string>
+    <string name="mps_seed_bad">একটি বৈধ হেক্স রঙ লিখুন</string>
+    <string name="mps_seed_done">থিম জেনারেট করা হয়েছে</string>
+    <string name="mps_reset_done">থিম রিসেট করা হয়েছে</string>
+    <string name="mps_cd_back">ব্যাক</string>
+</resources>

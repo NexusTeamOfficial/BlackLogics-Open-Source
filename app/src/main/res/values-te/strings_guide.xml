@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Color guide strings (Material Manager). Keys: mcg_* -->
+<resources>
+    <string name="mcg_s_text">TEXT</string>
+    <string name="mcg_body_text">బాడీ టెక్స్ట్</string>
+    <string name="mcg_secondary_text">సెకండరీ టెక్స్ట్</string>
+    <string name="mcg_input_hint">ఇన్‌పుట్ హింట్</string>
+    <string name="mcg_error_text">ఎర్రర్ టెక్స్ట్</string>
+    <string name="mcg_s_background">BACKGROUND</string>
+    <string name="mcg_screen_bg">స్క్రీన్ బ్యాక్‌గ్రౌండ్</string>
+    <string name="mcg_card">కార్డ్ / ప్యానెల్</string>
+    <string name="mcg_divider">డివైడర్ / లైన్</string>
+    <string name="mcg_s_button">BUTTON</string>
+    <string name="mcg_btn_filled_bg">ఫిల్డ్ బటన్ — బ్యాక్‌గ్రౌండ్</string>
+    <string name="mcg_btn_filled_label">ఫిల్డ్ బటన్ — లేబుల్</string>
+    <string name="mcg_btn_tonal_bg">టోనల్ బటన్ — బ్యాక్‌గ్రౌండ్</string>
+    <string name="mcg_btn_tonal_label">టోనల్ బటన్ — లేబుల్</string>
+    <string name="mcg_btn_outlined_stroke">అవుట్‌లైన్డ్ బటన్ — స్ట్రోక్</string>
+    <string name="mcg_btn_outlined_label">అవుట్‌లైన్డ్ బటన్ — లేబుల్</string>
+    <string name="mcg_fab_bg">FAB — బ్యాక్‌గ్రౌండ్</string>
+    <string name="mcg_fab_icon">FAB — ఐకాన్</string>
+    <string name="mcg_s_icon">ICON / CONTROL</string>
+    <string name="mcg_icon_default">ఐకాన్ (డిఫాల్ట్)</string>
+    <string name="mcg_icon_active">ఐకాన్ (యాక్టివ్ / సెలెక్టెడ్)</string>
+    <string name="mcg_switch">స్విచ్ / చెక్‌బాక్స్ / రేడియో</string>
+    <string name="mcg_slider_thumb">స్లైడర్ — థంబ్</string>
+    <string name="mcg_slider_track">స్లైడర్ — ట్రాక్</string>
+    <string name="mcg_ripple">రిపుల్ (టచ్ ఫీడ్‌బ్యాక్)</string>
+    <string name="mcg_s_appbar">APP BAR / NAVIGATION</string>
+    <string name="mcg_toolbar">టూల్‌బార్ / యాప్ బార్</string>
+    <string name="mcg_bottom_nav_items">బాటమ్ నావిగేషన్ — ఐటమ్స్</string>
+    <string name="mcg_bottom_nav_selected">బాటమ్ నావిగేషన్ — సెలెక్టెడ్</string>
+    <string name="mcg_tab_indicator">టాబ్ ఇండికేటర్</string>
+    <string name="mcg_s_chip">CHIP</string>
+    <string name="mcg_chip_bg">చిప్ — బ్యాక్‌గ్రౌండ్</string>
+    <string name="mcg_chip_label">చిప్ — లేబుల్</string>
+    <string name="mcg_chip_border">చిప్ — బోర్డర్</string>
+    <string name="mcg_s_project">YOUR PROJECT COLORS (ఫ్రమ్ రిసోర్సెస్)</string>
+    <string name="mcg_title">కలర్ గైడ్</string>
+    <string name="mcg_empty">ప్రాజెక్ట్ ప్యాలెట్ దొరకలేదు. మెటీరియల్ మేనేజర్‌ను ఓపెన్ చేసి, రంగులను ఒకసారి సేవ్ చేయండి.</string>
+    <string name="mcg_dialog_intro">దీన్ని లేఅవుట్ XMLలో పేస్ట్ చేయండి:</string>
+    <string name="mcg_dialog_current">ప్రస్తుత రంగు</string>
+    <string name="mcg_dialog_hint">ఈ వాల్యూ లైట్ మరియు డార్క్ మోడ్‌ను ఆటోమేటిక్‌గా ఫాలో అవుతుంది.</string>
+    <string name="mcg_close">క్లోజ్</string>
+    <string name="mcg_copy">రిఫరెన్స్‌ను కాపీ చేయండి</string>
+    <string name="mcg_copied">కాపీ చేయబడింది</string>
+    <string name="mcg_project_note">colors.xml నుండి</string>
+    <string name="mcg_attr_title">రంగు లక్షణాలు</string>
+    <string name="mcg_attr_on">ON — లేఅవుట్ XML ?attr/colorPrimary వంటి థీమ్ లక్షణాలను ఉపయోగిస్తుంది, కాబట్టి లైట్ మరియు డార్క్ మోడ్ రెండూ పనిచేస్తాయి</string>
+    <string name="mcg_attr_off">OFF — లేఅవుట్ XML స్థిరమైన హెక్స్ రంగులను (#FF6750A4) ఉపయోగిస్తుంది</string>
+    <string name="mcg_guide_sub">ప్రతి విడ్జెట్ మరియు లక్షణానికి ఏ మెటీరియల్ లక్షణాన్ని ఉపయోగించాలి, లైవ్ స్వాచెస్‌తో</string>
+</resources>

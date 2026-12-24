@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gujarati (gu) translations for the strings extracted from layouts. -->
+<resources>
+    <string name="m3ui_add_java_files_to_your_project">તમારા પ્રોજેક્ટમાં java ફાઇલો ઉમેરો.</string>
+    <string name="m3ui_add_new_global_custom_component">નવું ગ્લોબલ કસ્ટમ કમ્પોનન્ટ ઉમેરો</string>
+    <string name="m3ui_create_a_new_file">નવી ફાઇલ બનાવો</string>
+    <string name="m3ui_custom_view_can_be_used_to_change_the_wa">Custom View નો ઉપયોગ ListView અથવા Spinner ની અંદર વસ્તુઓ પ્રદર્શિત કરવાની રીત બદલવા માટે થઈ શકે છે</string>
+    <string name="m3ui_don_t_use_this_and_don_t_remove_this_but">આનો ઉપયોગ કરશો નહીં અને આ બટનને દૂર કરશો નહીં પરંતુ</string>
+    <string name="m3ui_either_enter_a_hex_color_code_or_pick_a_">કાં તો હેક્સ કલર કોડ દાખલ કરો અથવા નીચેની સૂચિમાંથી રંગ પસંદ કરો.</string>
+    <string name="m3ui_enter_activity_name">activity નું નામ દાખલ કરો</string>
+    <string name="m3ui_enter_image_name">image નું નામ દાખલ કરો</string>
+    <string name="m3ui_enter_max_progress_e_g_100">મહત્તમ પ્રગતિ દાખલ કરો (દા.ત., 100)</string>
+    <string name="m3ui_enter_progress_0_100">પ્રગતિ દાખલ કરો (0-100)</string>
+    <string name="m3ui_enter_sound_name">sound નું નામ દાખલ કરો</string>
+    <string name="m3ui_enter_value">Value દાખલ કરો</string>
+    <string name="m3ui_enter_view_name">view નું નામ દાખલ કરો</string>
+</resources>

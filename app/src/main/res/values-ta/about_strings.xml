@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_title">BlackLogics பற்றி</string>
+    <string name="about_tab_team">குழு உறுப்பினர்கள்</string>
+    <string name="about_tab_changelog">மாற்றப்பதிவு</string>
+    <string name="about_tab_major">முக்கிய மாற்றங்கள்</string>
+    <string name="about_join_discord">எங்கள் Discord-இல் சேருங்கள்</string>
+    <string name="about_refresh">புதுப்பி</string>
+    <string name="about_copy_invite">Discord அழைப்பை நகலெடு</string>
+    <string name="about_updated_on">%1$s அன்று புதுப்பிக்கப்பட்டது</string>
+    <string name="about_loading_title">தரவைப் பெறுகிறது</string>
+    <string name="about_loading_desc">கவலைப்படாதீர்கள், ஒரு விநாடிக்கு மேல் ஆகாது…</string>
+    <string name="about_retry">மீண்டும் முயற்சி</string>
+    <string name="about_error_fetch">குழுத் தரவை ஏற்ற முடியவில்லை. இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="about_error_parse">குழுத் தரவைப் படிக்க முடியவில்லை. பிறகு மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="about_offline">சேமித்த தரவு காட்டப்படுகிறது — சேவையகத்தை அடைய முடியவில்லை</string>
+    <string name="about_empty_team_title">இதுவரை குழு உறுப்பினர்கள் இல்லை</string>
+    <string name="about_empty_team_msg">குழு விவரங்கள் வெளியிடப்பட்டதும் இங்கே தோன்றும்.</string>
+    <string name="about_empty_changelog_title">இந்த வடிகட்டியில் எதுவுமில்லை</string>
+    <string name="about_empty_changelog_msg">வேறு வடிகட்டியை முயற்சிக்கவும் அல்லது புதிய தரவைப் பெறவும்.</string>
+    <string name="about_filter_all">அனைத்தும்</string>
+    <string name="about_filter_official">அதிகாரப்பூர்வம்</string>
+    <string name="about_filter_beta">பீட்டா</string>
+    <string name="about_variant_beta">பீட்டா</string>
+    <string name="about_variant_official">அதிகாரப்பூர்வம்</string>
+    <string name="about_major_changes">BlackLogics-இன் முக்கிய மாற்றங்கள் இங்கே தோன்றும்.</string>
+    <string name="about_cd_toggle_details">விவரங்களை மாற்று</string>
+    <string name="about_discord_unavailable">Discord அழைப்பு இணைப்பு இன்னும் கிடைக்கவில்லை</string>
+    <string name="about_invite_copied">Discord அழைப்பு கிளிப்போர்டில் நகலெடுக்கப்பட்டது</string>
+    <string name="about_invite_missing">நகலெடுக்க அழைப்பு இணைப்பு இன்னும் இல்லை</string>
+</resources>

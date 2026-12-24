@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pr_cd_menu">മെനു തുറക്കുക</string>
+    <string name="pr_cd_logo">BlackLogics</string>
+    <string name="pr_cd_more">പ്രോജക്റ്റ് ഓപ്ഷനുകൾ</string>
+    <string name="pr_new_project">പുതിയ പ്രോജക്റ്റ്</string>
+    <string name="pr_search">തിരയുക</string>
+    <string name="pr_search_hint">പ്രോജക്റ്റുകൾ തിരയുക</string>
+    <string name="pr_sort_by">ക്രമീകരിക്കുക</string>
+    <string name="pr_sort_newest">പുതിയവ ആദ്യം</string>
+    <string name="pr_sort_opened">അടുത്തിടെ തുറന്നവ</string>
+    <string name="pr_sort_name_asc">പേര് A മുതൽ Z വരെ</string>
+    <string name="pr_sort_name_desc">പേര് Z മുതൽ A വരെ</string>
+    <string name="pr_refresh">റിഫ്രഷ്</string>
+    <plurals name="pr_projects">
+        <item quantity="one">%1$d പ്രോജക്റ്റ്</item>
+        <item quantity="other">%1$d പ്രോജക്റ്റുകൾ</item>
+    </plurals>
+    <string name="pr_projects_filtered">%2$d പ്രോജക്റ്റുകളിൽ %1$d</string>
+    <string name="pr_empty_title">ഇതുവരെ പ്രോജക്റ്റുകളില്ല</string>
+    <string name="pr_empty_msg">ആരംഭിക്കാൻ നിങ്ങളുടെ ആദ്യ പ്രോജക്റ്റ് സൃഷ്ടിക്കുക.</string>
+    <string name="pr_no_results_title">പൊരുത്തങ്ങളില്ല</string>
+    <string name="pr_no_results_msg">നിങ്ങളുടെ തിരയലിന് പൊരുത്തപ്പെടുന്ന പ്രോജക്റ്റില്ല.</string>
+    <string name="pr_clear_search">തിരയൽ മായ്ക്കുക</string>
+    <string name="pr_open">തുറക്കുക</string>
+    <string name="pr_edit">പ്രോജക്റ്റ് എഡിറ്റ് ചെയ്യുക</string>
+    <string name="pr_settings">പ്രോജക്റ്റ് ക്രമീകരണങ്ങൾ</string>
+    <string name="pr_copy_package">Package പേര് പകർത്തുക</string>
+    <string name="pr_details">വിശദാംശങ്ങൾ</string>
+    <string name="pr_delete">ഇല്ലാതാക്കുക</string>
+    <string name="pr_copied">പകർത്തി</string>
+    <string name="pr_deleted">%1$s ഇല്ലാതാക്കി</string>
+    <string name="pr_opened_ago">%1$s തുറന്നു</string>
+    <string name="pr_import_failed">ഇറക്കുമതി പരാജയപ്പെട്ടു: %1$s</string>
+    <string name="pr_det_project">പ്രോജക്റ്റ്</string>
+    <string name="pr_det_app">ആപ്പ് പേര്</string>
+    <string name="pr_det_package">Package</string>
+    <string name="pr_det_version">പതിപ്പ്</string>
+    <string name="pr_det_id">പ്രോജക്റ്റ് ID</string>
+    <string name="pr_det_path">പാത്ത്</string>
+    <string name="pr_det_size">ഡിസ്കിലെ വലിപ്പം</string>
+    <string name="pr_det_modified">അവസാനം മാറ്റിയത്</string>
+    <string name="pr_det_calculating">കണക്കാക്കുന്നു…</string>
+    <string name="pr_ok">ശരി</string>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bs_title">Build settings</string>
+    <string name="bs_section_toolchain">Toolchain</string>
+    <string name="bs_section_options">Build options</string>
+    <string name="bs_advanced">Advanced</string>
+    <string name="bs_jar">Custom android.jar</string>
+    <string name="bs_classpath">Classpath (separated by :)</string>
+    <string name="bs_dexer">Dexer</string>
+    <string name="bs_java">Java version</string>
+    <string name="bs_warn">Hide warnings in error log</string>
+    <string name="bs_http">Don\'t include http-legacy-28.dex</string>
+    <string name="bs_logcat">Debug logcat logs viewable in Logcat Reader</string>
+    <string name="bs_logcat_desc">Not enabled in exported AABs/APKs</string>
+    <string name="bs_incremental">Incremental build</string>
+    <string name="bs_incremental_desc">Only recompile changed sources</string>
+    <string name="bs_save">Save</string>
+    <string name="bs_saved">Build settings saved and applied</string>
+    <string name="bs_cd_back">Back</string>
+    <string name="bs_reset">Reset to defaults</string>
+    <string name="bs_reset_done">Reset to defaults</string>
+    <string name="bs_undo">Undo</string>
+    <string name="bs_copy">Copy config path</string>
+    <string name="bs_copied">Config path copied</string>
+    <string name="bs_unsaved_title">Unsaved changes</string>
+    <string name="bs_unsaved_msg">Discard your changes?</string>
+    <string name="bs_discard">Discard</string>
+    <string name="bs_keep">Keep editing</string>
+    <string name="bs_err_jar">Must be a .jar file</string>
+    <string name="bs_err_classpath">Empty entry — check the colons</string>
+    <string name="bs_warn_d8">Don\'t forget to enable D8</string>
+    <string name="bs_warn_sdk">Your Android version isn\'t compatible with this dexer</string>
+    <string name="bs_warn_http">This option may cause problems on old devices</string>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mp_cd_back">উভতি যাওক</string>
+    <string name="mp_search_hint">অনুমতি সন্ধান কৰক</string>
+    <string name="mp_chip_all">সকলো</string>
+    <string name="mp_chip_on">বাছনি কৰা (%1$d)</string>
+    <string name="mp_chip_off">বাছনি কৰা হোৱা নাই</string>
+    <string name="mp_subtitle">%1$d টা বাছনি কৰা \u00B7 মুঠ %2$d</string>
+    <string name="mp_reset">ৰিছেট</string>
+    <string name="mp_selected_first">বাছনি কৰাবোৰ আগত</string>
+    <string name="mp_empty_title">কোনো অনুমতি পোৱা নগ’ল</string>
+    <string name="mp_empty_search">\"%1$s\" ৰ লগত একো নিমিলে।</string>
+    <string name="mp_empty_filter">এই ফিল্টাৰত অনুমতি নাই।</string>
+    <string name="mp_copied">কপি কৰা হ’ল</string>
+    <string name="ml_cd_back">উভতি যাওক</string>
+    <string name="ml_search_hint">Libraries সন্ধান কৰক</string>
+    <string name="ml_chip_all">সকলো</string>
+    <string name="ml_chip_on">সক্ষম কৰা (%1$d)</string>
+    <string name="ml_chip_off">অক্ষম</string>
+    <plurals name="ml_libraries">
+        <item quantity="one">%1$d library</item>
+        <item quantity="other">%1$d libraries</item>
+    </plurals>
+    <string name="ml_enabled_count">%1$d টা সক্ষম</string>
+    <string name="ml_import">আমদানি</string>
+    <string name="ml_menu_import">Library আমদানি কৰক</string>
+    <string name="ml_enabled_first">সক্ষমবোৰ আগত</string>
+    <string name="ml_more">অধিক বিকল্প</string>
+    <string name="ml_delete">মচক</string>
+    <string name="ml_delete_title">Library মচিবনে?</string>
+    <string name="ml_delete_msg">\"%1$s\" সঞ্চয়াগাৰৰ পৰা আৰু এই প্ৰকল্পৰ পৰা আঁতৰোৱা হ’ব।</string>
+    <string name="ml_deleted">সফলভাৱে মচা হ’ল</string>
+    <string name="ml_empty_title">স্থানীয় libraries নাই</string>
+    <string name="ml_empty_msg">আপোনাৰ প্ৰকল্পত ব্যৱহাৰ কৰিবলৈ library এটা আমদানি কৰক।</string>
+    <string name="ml_empty_search_title">একো নিমিলে</string>
+    <string name="ml_empty_search_msg">\"%1$s\" ৰ লগত মিলা library নাই।</string>
+    <string name="ml_empty_filter_title">ইয়াত একো নাই</string>
+    <string name="ml_empty_filter_msg">এই ফিল্টাৰত libraries নাই।</string>
+    <string name="ml_dexer_title">Dexer</string>
+    <string name="ml_dexer_d8">D8</string>
+    <string name="ml_dexer_dx">Dx</string>
+</resources>

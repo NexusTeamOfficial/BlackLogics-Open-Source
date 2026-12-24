@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Shapes for the resource managers.
+
+  Everything here is self-contained: no parent from the Material library is used, so the file
+  compiles with any Material Components version. Corner sizes follow the M3 Expressive scale.
+
+  Component styles in the layouts are explicit Material 3 styles
+  (@style/Widget.Material3.CardView.Filled, ...Button.TonalButton, ...Button.TextButton,
+  ...Button.IconButton, ...Chip.Assist). If you move the app to an M3 Expressive theme, swap those
+  five for @style/Widget.Material3Expressive.* of the same widget - the rest of the screens follows
+  the theme on its own.
+-->
+<resources>
+
+    <!-- Cards in the list: generous, expressive corners. -->
+    <style name="ShapeAppearance.Rm.Card" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+    </style>
+
+    <!-- The same card while it is selected in multi-select mode: a tighter shape. -->
+    <style name="ShapeAppearance.Rm.Card.Selected" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">10dp</item>
+    </style>
+
+    <!-- Filled blocks inside a card, dialog sheets and the colour preview. -->
+    <style name="ShapeAppearance.Rm.Sheet" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+    </style>
+
+    <!-- Colour swatches and other pills. -->
+    <style name="ShapeAppearance.Rm.Pill" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+</resources>

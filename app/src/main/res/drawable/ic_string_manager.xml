@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drawer icon: String Manager (values/strings.xml editor) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- sheet -->
+    <path
+        android:pathData="M5.6,2.9 H13.9 L18.4,7.4 V21.1 H5.6 Z"
+        android:fillColor="#00000000"
+        android:strokeColor="#FF3F51B5"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- folded corner -->
+    <path
+        android:pathData="M13.9,2.9 V7.4 H18.4"
+        android:fillColor="#00000000"
+        android:strokeColor="#FF3F51B5"
+        android:strokeWidth="1.3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- quotation marks -->
+    <path
+        android:pathData="M8.2,10.0 L6.9,12.3 M10.8,10.0 L9.5,12.3"
+        android:fillColor="#00000000"
+        android:strokeColor="#FF3F51B5"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round" />
+
+    <!-- string lines -->
+    <path
+        android:pathData="M8.2,14.9 H15.8 M8.2,18.2 H13.4"
+        android:fillColor="#00000000"
+        android:strokeColor="#FF3F51B5"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round" />
+</vector>

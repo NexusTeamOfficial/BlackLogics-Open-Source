@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lc_title">Logcat</string>
+    <string name="lc_cd_back">பின்செல்</string>
+    <string name="lc_cd_scroll_end">சமீபத்திய பதிவுக்கு உருட்டு</string>
+    <string name="lc_search_hint">பதிவுகளைத் தேடு</string>
+    <string name="lc_level_v">Verbose</string>
+    <string name="lc_level_d">Debug</string>
+    <string name="lc_level_i">Info</string>
+    <string name="lc_level_w">Warn</string>
+    <string name="lc_level_e">Error</string>
+    <string name="lc_pause">இடைநிறுத்து</string>
+    <string name="lc_resume">தொடர்</string>
+    <string name="lc_search">தேடு</string>
+    <string name="lc_clear">அழி</string>
+    <string name="lc_only_project">இந்தத் திட்டம் மட்டும்</string>
+    <string name="lc_expand_all">நீண்ட வரிகளை விரிவாக்கு</string>
+    <string name="lc_show_time">நேரத்தைக் காட்டு</string>
+    <string name="lc_copy">பதிவுகளை நகலெடு</string>
+    <string name="lc_share">பதிவுகளைப் பகிர்</string>
+    <string name="lc_save">கோப்பில் சேமி</string>
+    <string name="lc_share_title">பதிவுகளைப் பகிர்</string>
+    <string name="lc_count">%1$d பதிவுகள்</string>
+    <string name="lc_paused">இடைநிறுத்தப்பட்டது</string>
+    <string name="lc_cleared">பதிவுகள் அழிக்கப்பட்டன</string>
+    <string name="lc_copied">%1$d வரிகள் நகலெடுக்கப்பட்டன</string>
+    <string name="lc_line_copied">வரி நகலெடுக்கப்பட்டது</string>
+    <string name="lc_saved">சேமிக்கப்பட்டது: %1$s</string>
+    <string name="lc_save_failed">சேமிப்பு தோல்வி: %1$s</string>
+    <string name="lc_empty_title">இதுவரை பதிவுகள் இல்லை</string>
+    <string name="lc_empty_msg">உங்கள் ஆப்பை இயக்கினால் அதன் பதிவுகள் இங்கே தோன்றும்.</string>
+    <string name="lc_empty_filtered_title">பொருந்துவது எதுவுமில்லை</string>
+    <string name="lc_empty_filtered_msg">குறைந்த பதிவு நிலையை அல்லது வேறு தேடலை முயற்சிக்கவும்.</string>
+</resources>

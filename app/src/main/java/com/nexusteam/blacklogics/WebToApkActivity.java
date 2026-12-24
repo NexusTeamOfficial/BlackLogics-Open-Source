@@ -1,4 +1,15 @@
 package com.nexusteam.blacklogics;
+import android.content.res.Configuration;
+import com.google.android.material.color.DynamicColors;
+import androidx.core.view.WindowInsetsControllerCompat;
+import androidx.core.view.WindowInsetsCompat;
+import androidx.core.view.WindowCompat;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.OnApplyWindowInsetsListener;
+import androidx.core.graphics.Insets;
+import androidx.annotation.NonNull;
+import com.google.android.material.appbar.MaterialToolbar;
+import com.google.android.material.appbar.AppBarLayout;
 import com.nexusteam.blacklogics.lib.language.LanguageManager;
 import com.nexusteam.internal.StringResourceManager;
 
@@ -57,6 +68,7 @@ public class WebToApkActivity extends AppCompatActivity {
 
     // UI References
     private ScrollView vscroll2;
+    private MaterialToolbar toolbar;
     private LinearLayout linear1;
 
     // App Info
@@ -130,8 +142,19 @@ public class WebToApkActivity extends AppCompatActivity {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
+        DynamicColors.applyToActivityIfAvailable(this);
         super.onCreate(savedInstanceState);
+
+        WindowCompat.setDecorFitsSystemWindows(getWindow(), false);
+        boolean night = (getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK)
+                == Configuration.UI_MODE_NIGHT_YES;
+        WindowInsetsControllerCompat bars =
+                WindowCompat.getInsetsController(getWindow(), getWindow().getDecorView());
+        bars.setAppearanceLightStatusBars(!night);
+        bars.setAppearanceLightNavigationBars(!night);
+
         setContentView(R.layout.web_to_apk);
+        setupM3Bar();
         initialize(savedInstanceState);
 
         MobileAds.initialize(this);
@@ -341,24 +364,31 @@ public class WebToApkActivity extends AppCompatActivity {
         return t.isEmpty() ? defaultValue : t;
     }
 
+    private void setupM3Bar() {
+        final View root = findViewById(R.id.root);
+        final AppBarLayout appBar = (AppBarLayout) findViewById(R.id.app_bar);
+        final View scroll = findViewById(R.id.vscroll2);
+        toolbar = (MaterialToolbar) findViewById(R.id.toolbar);
+        ViewCompat.setOnApplyWindowInsetsListener(root, new OnApplyWindowInsetsListener() {
+            @NonNull
+            @Override
+            public WindowInsetsCompat onApplyWindowInsets(@NonNull View v,
+                                                          @NonNull WindowInsetsCompat insets) {
+                Insets sb = insets.getInsets(WindowInsetsCompat.Type.systemBars()
+                        | WindowInsetsCompat.Type.displayCutout());
+                appBar.setPadding(sb.left, sb.top, sb.right, 0);
+                scroll.setPadding(sb.left, 0, sb.right,
+                        Math.round(24 * getResources().getDisplayMetrics().density) + sb.bottom);
+                return insets;
+            }
+        });
+    }
+
     private void initializeLogic() {
         if (adLayout != null) adLayout.loadBannerAd();
 
-        ImageView back = findViewById(R.id.ig_toolbar_back);
-        TextView title = findViewById(R.id.tx_toolbar_title);
-        ImageView loadFile = findViewById(R.id.ig_toolbar_load_file);
-
-        if (back != null) {
-            Helper.applyRippleToToolbarView(back);
-            back.setOnClickListener(Helper.getBackPressedClickListener(this));
-        }
-        if (title != null) title.setText(StringResourceManager.a().a((Context) this, R.string.ui_web_to_apk_advanced));
-        if (loadFile != null) {
-            loadFile.setColorFilter(0xFFFFFFFF, PorterDuff.Mode.MULTIPLY);
-            loadFile.setImageResource(R.drawable.ic_more_vert_black);
-            loadFile.setVisibility(View.GONE);
-            Helper.applyRippleToToolbarView(loadFile);
-        }
+        toolbar.setTitle(StringResourceManager.a().a((Context) this, R.string.ui_web_to_apk_advanced));
+        toolbar.setNavigationOnClickListener(Helper.getBackPressedClickListener(this));
 
         mLogger = new Logger();
         if (recyclerview1 != null) mLogger.attach(recyclerview1);

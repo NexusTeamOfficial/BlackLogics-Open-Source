@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="vs_search_hint">ভিউ খুঁজুন</string>
+    <string name="vs_no_views">এখনও কোনো ভিউ নেই</string>
+</resources>

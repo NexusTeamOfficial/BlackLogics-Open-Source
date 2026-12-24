@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sc_title">సోర్స్ కోడ్</string>
+    <string name="sc_cd_back">వెనక్కి</string>
+    <string name="sc_copy">కోడ్‌ను కాపీ చేయండి</string>
+    <string name="sc_copied">కోడ్ కాపీ చేయబడింది</string>
+    <string name="sc_wrap">వర్డ్ వ్రాప్</string>
+    <string name="sc_size_up">పెద్ద టెక్స్ట్</string>
+    <string name="sc_size_down">చిన్న టెక్స్ట్</string>
+    <string name="sc_lines">%1$d లైన్లు</string>
+    <string name="sc_close">మూసివేయండి</string>
+</resources>

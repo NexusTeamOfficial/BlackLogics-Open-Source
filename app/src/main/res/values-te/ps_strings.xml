@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ps_section_theme">థీమ్ రంగులు</string>
+    <string name="ps_label_version_code">వెర్షన్ కోడ్</string>
+    <string name="ps_label_version_name">వెర్షన్ పేరు</string>
+    <string name="ps_cd_icon_edit">యాప్ చిహ్నాన్ని మార్చు</string>
+    <string name="ps_cd_help">రంగు గైడ్</string>
+</resources>

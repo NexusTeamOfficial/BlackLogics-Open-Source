@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fb_cd_back">पाछै</string>
+    <string name="fb_cd_console">Firebase कंसोल खोल</string>
+    <string name="fb_cd_app_icon">ऐप का आइकन</string>
+    <string name="fb_cd_selected">चुण्या होया</string>
+    <string name="fb_menu_help">मदद</string>
+    <string name="fb_menu_settings">सेटिंग</string>
+</resources>

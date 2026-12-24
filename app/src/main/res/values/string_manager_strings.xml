@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Screen -->
+    <string name="sm_title">String Manager</string>
+    <string name="sm_subtitle">%1$d strings · %2$d files</string>
+    <string name="sm_subtitle_missing">%1$d strings · %2$d files · %3$d missing</string>
+    <string name="sm_search">Search</string>
+    <string name="sm_search_hint">Search name, text or file</string>
+    <string name="sm_new_string">New string</string>
+    <string name="sm_cd_copy_ref">Copy @string reference</string>
+
+    <!-- Filter chips -->
+    <string name="sm_chip_all">All (%1$d)</string>
+    <string name="sm_chip_issues">Issues (%1$d)</string>
+    <string name="sm_chip_missing">Missing (%1$d)</string>
+    <string name="sm_chip_file">%1$s (%2$d)</string>
+    <string name="sm_file_header">%1$s · %2$d</string>
+
+    <!-- Language folders -->
+    <string name="sm_language">Language</string>
+    <string name="sm_default_language">Default</string>
+    <string name="sm_folder_item">%1$s (%2$s) · %3$d</string>
+    <string name="sm_new_language">New language…</string>
+    <string name="sm_hint_lang_code">Language code</string>
+    <string name="sm_helper_lang_code">For example hi, ta, te, pt-rBR</string>
+    <string name="sm_err_lang_code">Use a code like hi, ta or pt-rBR</string>
+    <string name="sm_err_lang_exists">This language folder already exists</string>
+
+    <!-- Menu -->
+    <string name="sm_sort">Sort</string>
+    <string name="sm_sort_file">File order</string>
+    <string name="sm_sort_name">Name A–Z</string>
+    <string name="sm_sort_name_desc">Name Z–A</string>
+    <string name="sm_sort_value">Text A–Z</string>
+    <string name="sm_find_replace">Find and replace</string>
+    <string name="sm_new_file">New strings file</string>
+    <string name="sm_import_clipboard">Import from clipboard</string>
+    <string name="sm_copy_visible">Copy listed strings as XML</string>
+    <string name="sm_fill_missing">Add missing strings</string>
+    <string name="sm_reload">Reload from disk</string>
+    <string name="sm_reloaded">Reloaded</string>
+
+    <!-- Selection mode -->
+    <string name="sm_selected">%1$d selected</string>
+    <string name="sm_select_all">Select all</string>
+    <string name="sm_delete">Delete</string>
+    <string name="sm_move_to_file">Move to file…</string>
+    <string name="sm_copy_xml">Copy as XML</string>
+    <string name="sm_copy_refs">Copy @string references</string>
+
+    <!-- Item -->
+    <string name="sm_empty_value">(empty)</string>
+    <string name="sm_meta_not_translatable">not translatable</string>
+    <string name="sm_meta_args">%1$d args</string>
+    <string name="sm_missing_meta">Not translated yet · default text from %1$s · tap to translate</string>
+    <string name="sm_issue_duplicate">Duplicate name</string>
+    <string name="sm_issue_empty">Empty text</string>
+    <string name="sm_issue_name">Invalid name</string>
+    <string name="sm_issue_escape">Escaping problem</string>
+    <string name="sm_issue_format">Format arguments differ from default</string>
+
+    <!-- Edit dialog -->
+    <string name="sm_edit_string">Edit string</string>
+    <string name="sm_translate_string">Translate string</string>
+    <string name="sm_hint_name">Name</string>
+    <string name="sm_helper_name">Used as @string/name</string>
+    <string name="sm_hint_value">Text</string>
+    <string name="sm_hint_file">Save in file</string>
+    <string name="sm_default_text">Default text</string>
+    <string name="sm_use_default_text">Use default text</string>
+    <string name="sm_preview">Preview</string>
+    <string name="sm_translatable">Translatable</string>
+    <string name="sm_translatable_hint">Turn off for names, codes and other text that must stay the same</string>
+    <string name="sm_quick_fix">Fix escaping</string>
+    <string name="sm_save">Save</string>
+    <string name="sm_cancel">Cancel</string>
+    <string name="sm_create">Create</string>
+    <string name="sm_rename">Rename</string>
+    <string name="sm_err_name_empty">Enter a name</string>
+    <string name="sm_err_name_invalid">Use letters, digits and underscores, and don’t start with a digit</string>
+    <string name="sm_err_name_exists">“%1$s” already exists in %2$s</string>
+    <string name="sm_err_apostrophe">An apostrophe needs a backslash: \\\'</string>
+    <string name="sm_err_ampersand">A lone &amp; must be written as &amp;amp;</string>
+    <string name="sm_err_markup">A tag is not closed, or a &lt; needs to be written as &amp;lt;</string>
+    <string name="sm_err_file_name">Use letters, digits, underscore, dash or dot</string>
+    <string name="sm_err_file_exists">A file with this name already exists</string>
+
+    <!-- Files -->
+    <string name="sm_hint_file_name">File name</string>
+    <string name="sm_helper_file_name">For example my_strings.xml</string>
+    <string name="sm_file_created">Created %1$s</string>
+    <string name="sm_rename_file">Rename file</string>
+    <string name="sm_delete_file">Delete file</string>
+    <string name="sm_delete_file_title">Delete %1$s?</string>
+    <string name="sm_delete_file_msg">This removes the file with its %1$d strings. You can undo right after.</string>
+    <string name="sm_file_deleted">Deleted %1$s</string>
+
+    <!-- Find and replace -->
+    <string name="sm_hint_find">Find</string>
+    <string name="sm_hint_replace">Replace with</string>
+    <string name="sm_match_case">Match case</string>
+    <string name="sm_only_visible">Only strings in the current list</string>
+    <string name="sm_replace_all">Replace all</string>
+    <string name="sm_replace_count">%1$d matches in %2$d strings</string>
+    <string name="sm_replace_none">Nothing to replace</string>
+    <string name="sm_replace_none_skipped">%1$d strings were skipped because the result would break escaping</string>
+    <string name="sm_replaced">Replaced in %1$d strings</string>
+    <string name="sm_replaced_skipped">Replaced in %1$d strings, skipped %2$d that would break escaping</string>
+
+    <!-- Import / missing -->
+    <string name="sm_import_nothing">No &lt;string&gt; entries found in the clipboard</string>
+    <string name="sm_import_msg">%1$d new (added to %3$s), %2$d will overwrite existing strings.</string>
+    <string name="sm_import_fixed">%1$d had their escaping fixed automatically.</string>
+    <string name="sm_import_all">Import</string>
+    <string name="sm_import_new_only">Only new</string>
+    <string name="sm_imported">Imported %1$d strings</string>
+    <string name="sm_fill_missing_msg">Add %1$d missing strings to %2$s using the default text. You can then translate them one by one.</string>
+    <string name="sm_fill">Add</string>
+    <string name="sm_filled">Added %1$d strings</string>
+
+    <!-- Snackbars -->
+    <string name="sm_undo">Undo</string>
+    <string name="sm_created">Created %1$s</string>
+    <string name="sm_saved">Saved %1$s</string>
+    <string name="sm_moved">Moved %1$s to %2$s</string>
+    <string name="sm_moved_n">Moved %1$d strings to %2$s</string>
+    <string name="sm_deleted_one">Deleted %1$s</string>
+    <string name="sm_deleted_n">Deleted %1$d strings</string>
+    <string name="sm_copied_ref">Copied @string/%1$s</string>
+    <string name="sm_copied_n">Copied %1$d strings</string>
+    <string name="sm_save_failed">Could not save: %1$s</string>
+    <string name="sm_read_failed">Could not read %1$d file(s)</string>
+
+    <!-- Empty states -->
+    <string name="sm_empty_title">No strings yet</string>
+    <string name="sm_empty_msg">Tap New string to add the first one</string>
+    <string name="sm_empty_nofolder_title">No resource folder yet</string>
+    <string name="sm_empty_nofolder_msg">%1$s doesn’t exist yet. Create a string and it will be made for you.</string>
+    <string name="sm_empty_search_title">No matches</string>
+    <string name="sm_empty_search_msg">Nothing found for “%1$s”</string>
+    <string name="sm_empty_clean_title">All clear</string>
+    <string name="sm_empty_clean_msg">Nothing to show in this filter</string>
+</resources>

@@ -2,6 +2,7 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
+	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="wrap_content"
 	android:orientation="vertical"
@@ -25,17 +26,20 @@
 			android:layout_width="match_parent"
 			android:layout_height="wrap_content"
 			android:gravity="center_vertical"
-			android:text="Custom attributes"
+			android:text="@string/m3ui_custom_attributes"
 			android:textSize="16sp"
+			android:textColor="@color/textColor"
 			android:layout_gravity="center_horizontal|center_vertical"
 			android:focusable="false" />
 	</LinearLayout>
-	<EditText
+	<com.google.android.material.textfield.TextInputEditText
 		android:id="@+id/et_attribute"
 		android:layout_width="match_parent"
 		android:layout_height="wrap_content"
 		android:textSize="12sp"
-		android:hint="e.g., android:gravity=center"
+		android:textColor="#000000"
+		android:hint="@string/m3ui_e_g_android_gravity_center"
+		android:textColorHint="#607D8B"
 		android:inputType="textMultiLine"
 		android:focusable="true"
 		android:focusableInTouchMode="true"
@@ -47,17 +51,21 @@
 		android:paddingTop="16dp"
 		android:orientation="horizontal"
 		android:gravity="end">
-		<Button
+		<com.google.android.material.button.MaterialButton
+    style="@style/Widget.Material3.Button"
 			android:id="@+id/btn_cancel"
 			android:layout_width="wrap_content"
 			android:layout_height="wrap_content"
-			android:text="Cancel"
-			android:textSize="12sp" />
-		<Button
+			android:text="@string/m3ui_cancel"
+			android:textSize="12sp"
+			android:textColor="@color/textColor" />
+		<com.google.android.material.button.MaterialButton
+    style="@style/Widget.Material3.Button"
 			android:id="@+id/btn_ok"
 			android:layout_width="wrap_content"
 			android:layout_height="wrap_content"
-			android:text="Save"
-			android:textSize="12sp" />
+			android:text="@string/m3ui_save"
+			android:textSize="12sp"
+			android:textColor="@color/textColor" />
 	</LinearLayout>
 </LinearLayout>

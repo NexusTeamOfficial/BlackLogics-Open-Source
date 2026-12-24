@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ii_title">ഐക്കൺ ഇറക്കുമതി ചെയ്യുക</string>
+    <string name="ii_cd_back">പിന്നോട്ട്</string>
+    <string name="ii_search_hint">ഐക്കണുകൾ തിരയുക</string>
+    <string name="ii_style_outlined">ഔട്ട്‌ലൈൻഡ്</string>
+    <string name="ii_style_filled">നിറച്ചത്</string>
+    <string name="ii_style_rounded">വൃത്താകൃതി</string>
+    <string name="ii_style_sharp">മൂർച്ചയുള്ള</string>
+    <string-array name="ii_style_labels">
+        <item>Outlined</item>
+        <item>Filled</item>
+        <item>Rounded</item>
+        <item>Sharp</item>
+    </string-array>
+
+    <string name="ii_count_all">%1$d icons</string>
+    <string name="ii_count_filtered">%2$d-ൽ %1$d ഐക്കണുകൾ</string>
+    <string name="ii_empty_pack_title">ഐക്കൺ പായ്ക്ക് കണ്ടെത്തിയില്ല</string>
+    <string name="ii_empty_pack_msg">ഐക്കണുകൾ വീണ്ടും എടുക്കാൻ ഈ സ്ക്രീൻ അടച്ച് വീണ്ടും തുറക്കുക.</string>
+    <string name="ii_empty_search_title">ഐക്കണുകളൊന്നും കണ്ടെത്തിയില്ല</string>
+    <string name="ii_empty_search_msg">\"%1$s\"-ന് ഒന്നും പൊരുത്തപ്പെടുന്നില്ല. ചെറിയ വാക്ക് പരീക്ഷിക്കുക.</string>
+    <string name="ii_sheet_title">ഐക്കൺ ഇറക്കുമതി ചെയ്യുക</string>
+    <string name="ii_name_hint">ഐക്കൺ പേര്</string>
+    <string name="ii_name_helper">അക്ഷരങ്ങൾ, അക്കങ്ങൾ, അണ്ടർസ്കോർ എന്നിവ മാത്രം</string>
+    <string name="ii_color_label">നിറം</string>
+    <string name="ii_custom_color">ഇഷ്ടാനുസൃത നിറം</string>
+    <string name="ii_license">Material Symbols \u00B7 Apache 2.0</string>
+    <string name="ii_cancel">റദ്ദാക്കുക</string>
+    <string name="ii_import">ഇറക്കുമതി</string>
+    <string name="ii_err_empty">ഐക്കൺ പേര് നൽകുക</string>
+    <string name="ii_err_digit">പേര് അക്കത്തിൽ തുടങ്ങരുത്</string>
+    <string name="ii_err_chars">അക്ഷരങ്ങൾ, അക്കങ്ങൾ, അണ്ടർസ്കോർ മാത്രം</string>
+    <string name="ii_err_exists">പേര് ഇതിനകം ഉണ്ട്</string>
+    <string name="ii_select_first">ആദ്യം ഒരു ഐക്കൺ തിരഞ്ഞെടുക്കുക</string>
+    <string name="ii_validator_warning">വാലിഡേറ്റർ മുന്നറിയിപ്പ്, എങ്കിലും ഇറക്കുമതി ചെയ്യുന്നു</string>
+    <string name="ii_convert_failed">ഐക്കൺ പരിവർത്തനം ചെയ്യാനായില്ല</string>
+</resources>

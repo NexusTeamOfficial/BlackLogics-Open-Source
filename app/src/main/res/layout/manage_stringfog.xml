@@ -1,23 +1,36 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout
-	android:id="@+id/root"
+<androidx.coordinatorlayout.widget.CoordinatorLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
+	android:id="@+id/root"
 	android:layout_width="match_parent"
 	android:layout_height="match_parent"
-	android:background="?android:colorBackground"
-	android:orientation="vertical">
+	android:background="?attr/colorSurface">
 
-	<!-- Fixed toolbar (same as ManageProguard), stays pinned while content scrolls -->
-	<include layout="@layout/toolbar_improved" />
+	<!-- M3 top app bar: same pattern as Manage Java / Logcat Viewer / Material Manager -->
+	<com.google.android.material.appbar.AppBarLayout
+		android:id="@+id/app_bar"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		app:liftOnScroll="true"
+		app:liftOnScrollTargetViewId="@id/vscroll2">
+
+		<com.google.android.material.appbar.MaterialToolbar
+			android:id="@+id/toolbar"
+			android:layout_width="match_parent"
+			android:layout_height="?attr/actionBarSize"
+			app:navigationContentDescription="@string/m3ui_back"
+			app:navigationIcon="@drawable/ic_appcompat_arrow_back" />
+	</com.google.android.material.appbar.AppBarLayout>
 
 	<ScrollView
+		android:id="@+id/vscroll2"
 		android:layout_width="match_parent"
-		android:layout_height="0dp"
-		android:layout_weight="1"
+		android:layout_height="match_parent"
 		android:clipToPadding="false"
 		android:fillViewport="true"
-		android:scrollbars="none">
+		android:scrollbars="none"
+		app:layout_behavior="@string/appbar_scrolling_view_behavior">
 
 		<LinearLayout
 			android:id="@+id/linear12"
@@ -35,8 +48,10 @@
 				android:layout_marginStart="16dp"
 				android:layout_marginEnd="16dp"
 				android:layout_marginBottom="16dp"
+				style="@style/Widget.Material3.CardView.Filled"
+				app:cardBackgroundColor="?attr/colorSurfaceContainerHigh"
 				app:cardCornerRadius="20dp"
-				app:cardElevation="2dp"
+				app:cardElevation="0dp"
 				app:strokeWidth="0dp">
 
 				<LinearLayout
@@ -142,9 +157,11 @@
 					android:layout_marginStart="16dp"
 					android:layout_marginEnd="16dp"
 					android:layout_marginBottom="20dp"
-					app:cardCornerRadius="20dp"
-					app:cardElevation="1dp"
-					app:strokeWidth="0dp">
+				style="@style/Widget.Material3.CardView.Filled"
+				app:cardBackgroundColor="?attr/colorSurfaceContainerHigh"
+				app:cardCornerRadius="20dp"
+				app:cardElevation="0dp"
+				app:strokeWidth="0dp">
 
 					<RadioGroup
 						android:id="@+id/rg_engine"
@@ -154,7 +171,7 @@
 						android:paddingBottom="6dp"
 						android:orientation="vertical">
 
-						<RadioButton
+						<com.google.android.material.radiobutton.MaterialRadioButton
 							android:id="@+id/rb_xor"
 							android:layout_width="match_parent"
 							android:layout_height="wrap_content"
@@ -175,7 +192,7 @@
 							android:layout_marginEnd="20dp"
 							android:background="?android:listDivider" />
 
-						<RadioButton
+						<com.google.android.material.radiobutton.MaterialRadioButton
 							android:id="@+id/rb_aes"
 							android:layout_width="match_parent"
 							android:layout_height="wrap_content"
@@ -196,7 +213,7 @@
 							android:layout_marginEnd="20dp"
 							android:background="?android:listDivider" />
 
-						<RadioButton
+						<com.google.android.material.radiobutton.MaterialRadioButton
 							android:id="@+id/rb_base64"
 							android:layout_width="match_parent"
 							android:layout_height="wrap_content"
@@ -217,7 +234,7 @@
 							android:layout_marginEnd="20dp"
 							android:background="?android:listDivider" />
 
-						<RadioButton
+						<com.google.android.material.radiobutton.MaterialRadioButton
 							android:id="@+id/rb_official"
 							android:layout_width="match_parent"
 							android:layout_height="wrap_content"
@@ -254,9 +271,11 @@
 					android:layout_marginStart="16dp"
 					android:layout_marginEnd="16dp"
 					android:layout_marginBottom="20dp"
-					app:cardCornerRadius="20dp"
-					app:cardElevation="1dp"
-					app:strokeWidth="0dp">
+				style="@style/Widget.Material3.CardView.Filled"
+				app:cardBackgroundColor="?attr/colorSurfaceContainerHigh"
+				app:cardCornerRadius="20dp"
+				app:cardElevation="0dp"
+				app:strokeWidth="0dp">
 
 					<LinearLayout
 						android:id="@+id/linear19"
@@ -271,7 +290,7 @@
 							android:layout_height="wrap_content"
 							android:orientation="horizontal">
 
-							<RadioButton
+							<com.google.android.material.radiobutton.MaterialRadioButton
 								android:id="@+id/rb_key_random"
 								android:layout_width="0dp"
 								android:layout_height="wrap_content"
@@ -280,7 +299,7 @@
 								android:textSize="14sp"
 								android:focusable="false" />
 
-							<RadioButton
+							<com.google.android.material.radiobutton.MaterialRadioButton
 								android:id="@+id/rb_key_custom"
 								android:layout_width="0dp"
 								android:layout_height="wrap_content"
@@ -343,9 +362,11 @@
 					android:layout_marginStart="16dp"
 					android:layout_marginEnd="16dp"
 					android:layout_marginBottom="20dp"
-					app:cardCornerRadius="20dp"
-					app:cardElevation="1dp"
-					app:strokeWidth="0dp">
+				style="@style/Widget.Material3.CardView.Filled"
+				app:cardBackgroundColor="?attr/colorSurfaceContainerHigh"
+				app:cardCornerRadius="20dp"
+				app:cardElevation="0dp"
+				app:strokeWidth="0dp">
 
 					<LinearLayout
 						android:id="@+id/linear20"
@@ -424,10 +445,11 @@
 					android:layout_marginStart="16dp"
 					android:layout_marginEnd="16dp"
 					android:layout_marginBottom="8dp"
-					app:cardBackgroundColor="?attr/colorPrimaryContainer"
-					app:cardCornerRadius="20dp"
-					app:cardElevation="0dp"
-					app:strokeWidth="0dp">
+				style="@style/Widget.Material3.CardView.Filled"
+				app:cardBackgroundColor="?attr/colorSurfaceContainerHigh"
+				app:cardCornerRadius="20dp"
+				app:cardElevation="0dp"
+				app:strokeWidth="0dp">
 
 					<LinearLayout
 						android:id="@+id/linear22"
@@ -461,4 +483,5 @@
 			</LinearLayout>
 		</LinearLayout>
 	</ScrollView>
-</LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ps_section_theme">থিমৰ ৰং</string>
+    <string name="ps_label_version_code">সংস্কৰণ ক’ড</string>
+    <string name="ps_label_version_name">সংস্কৰণৰ নাম</string>
+    <string name="ps_cd_icon_edit">এপ আইকন সলনি কৰক</string>
+    <string name="ps_cd_help">ৰঙৰ গাইড</string>
+</resources>

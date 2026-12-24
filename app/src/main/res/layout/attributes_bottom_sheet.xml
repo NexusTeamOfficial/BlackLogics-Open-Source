@@ -36,7 +36,7 @@
 			android:background="?attr/selectableItemBackgroundBorderless"
 			android:src="@drawable/ic_edit_black"
 			android:scaleType="fitCenter"
-			android:contentDescription="EditID"
+			android:contentDescription="@string/m3ui_editid"
 			android:focusable="true"
 			app:tint="?attr/colorOnSurfaceVariant" />
 		<ImageView
@@ -47,7 +47,7 @@
 			android:background="?attr/selectableItemBackgroundBorderless"
 			android:src="@drawable/dimention"
 			android:scaleType="fitCenter"
-			android:contentDescription="Commonattributes"
+			android:contentDescription="@string/m3ui_commonattributes"
 			android:focusable="true"
 			app:tint="?attr/colorOnSurfaceVariant" />
 		<com.nexusteam.blacklogics.custom.ViewItems
@@ -67,7 +67,7 @@
 			android:background="?attr/selectableItemBackgroundBorderless"
 			android:src="@drawable/icon_bookmark_baseline"
 			android:scaleType="fitCenter"
-			android:contentDescription="Savetocollection"
+			android:contentDescription="@string/m3ui_savetocollection"
 			android:focusable="true"
 			app:tint="?attr/colorPrimary" />
 		<ImageView

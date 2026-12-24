@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pst_title">Project settings</string>
+    <string name="pst_section_app">Application</string>
+    <string name="pst_section_code">Code generation</string>
+    <string name="pst_section_advanced">Advanced</string>
+    <string name="pst_min_sdk">Minimum SDK version</string>
+    <string name="pst_target_sdk">Target SDK version</string>
+    <string name="pst_app_class">Application class name</string>
+    <string name="pst_view_binding">Enable ViewBinding</string>
+    <string name="pst_remove_deprecated">Remove old deprecated methods</string>
+    <string name="pst_material">Use MaterialComponents</string>
+    <string name="pst_encrypt">Encrypt resources</string>
+    <string name="pst_obfuscate">Obfuscate code</string>
+    <string name="pst_logging">Enable logging</string>
+    <string name="pst_compress">Compress resources</string>
+    <string name="pst_backup">Allow backup</string>
+    <string name="pst_autosave">Auto save</string>
+    <string name="pst_save">Save</string>
+    <string name="pst_saved">Project settings saved</string>
+    <string name="pst_cd_back">Back</string>
+    <string name="pst_err_empty">SDK values can\'t be empty</string>
+    <string name="pst_err_number">SDK values must be valid numbers</string>
+    <string name="pst_unsaved_title">Unsaved changes</string>
+    <string name="pst_unsaved_msg">Discard your changes?</string>
+    <string name="pst_discard">Discard</string>
+    <string name="pst_keep">Keep editing</string>
+</resources>

@@ -2,6 +2,7 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
+	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="match_parent"
 	android:orientation="vertical">
@@ -16,14 +17,16 @@
 			android:layout_height="wrap_content"
 			android:padding="8dp"
 			android:orientation="vertical">
-			<EditText
+			<com.google.android.material.textfield.TextInputEditText
 				android:id="@+id/id"
 				android:layout_width="match_parent"
 				android:layout_height="wrap_content"
 				android:padding="15dp"
 				android:gravity="top"
 				android:textSize="12sp"
-				android:hint="id (not important recently)"
+				android:textColor="#000000"
+				android:hint="@string/m3ui_id_not_important_recently"
+				android:textColorHint="#607D8B"
 				android:focusable="true" />
 			<HorizontalScrollView
 				android:id="@+id/hscroll2"
@@ -43,6 +46,7 @@
 						android:text="%m.e"
 						android:textSize="12sp"
 						android:textStyle="bold"
+						android:textColor="@color/textColor"
 						android:focusable="false" />
 					<TextView
 						android:id="@+id/textview7"
@@ -52,6 +56,7 @@
 						android:text="%image."
 						android:textSize="12sp"
 						android:textStyle="bold"
+						android:textColor="@color/textColor"
 						android:focusable="false" />
 					<TextView
 						android:id="@+id/textview2"
@@ -61,6 +66,7 @@
 						android:text="%m.n"
 						android:textSize="12sp"
 						android:textStyle="bold"
+						android:textColor="@color/textColor"
 						android:focusable="false" />
 					<TextView
 						android:id="@+id/textview5"
@@ -70,6 +76,7 @@
 						android:text="%m.b"
 						android:textSize="12sp"
 						android:textStyle="bold"
+						android:textColor="#000000"
 						android:focusable="false" />
 					<TextView
 						android:id="@+id/textview4"
@@ -79,6 +86,7 @@
 						android:text="%m.io"
 						android:textSize="12sp"
 						android:textStyle="bold"
+						android:textColor="@color/textColor"
 						android:focusable="false" />
 					<TextView
 						android:id="@+id/textview3"
@@ -88,6 +96,7 @@
 						android:text="%m.View"
 						android:textSize="12sp"
 						android:textStyle="bold"
+						android:textColor="@color/textColor"
 						android:focusable="false" />
 					<TextView
 						android:id="@+id/textview6"
@@ -97,17 +106,20 @@
 						android:text="%m.TextView"
 						android:textSize="12sp"
 						android:textStyle="bold"
+						android:textColor="@color/textColor"
 						android:focusable="false" />
 				</LinearLayout>
 			</HorizontalScrollView>
-			<EditText
+			<com.google.android.material.textfield.TextInputEditText
 				android:id="@+id/views"
 				android:layout_width="match_parent"
 				android:layout_height="wrap_content"
 				android:padding="15dp"
 				android:gravity="top"
 				android:textSize="12sp"
-				android:hint="views"
+				android:textColor="@color/textColor"
+				android:hint="@string/m3ui_views"
+				android:textColorHint="#607D8B"
 				android:singleLine="true"
 				android:focusable="true" />
 			<HorizontalScrollView
@@ -119,72 +131,81 @@
 					android:layout_width="wrap_content"
 					android:layout_height="wrap_content"
 					android:padding="3dp">
-					<RadioButton
+					<com.google.android.material.radiobutton.MaterialRadioButton
 						android:id="@+id/radiobutton1"
 						android:layout_width="wrap_content"
 						android:layout_height="wrap_content"
 						android:padding="8dp"
-						android:text="if"
+						android:text="@string/m3ui_if"
 						android:textSize="12sp"
+						android:textColor="@color/textColor"
 						android:focusable="false" />
-					<RadioButton
+					<com.google.android.material.radiobutton.MaterialRadioButton
 						android:id="@+id/radiobutton6"
 						android:layout_width="wrap_content"
 						android:layout_height="wrap_content"
 						android:padding="8dp"
-						android:text="regular"
+						android:text="@string/m3ui_regular"
 						android:textSize="12sp"
+						android:textColor="@color/textColor"
 						android:focusable="false" />
-					<RadioButton
+					<com.google.android.material.radiobutton.MaterialRadioButton
 						android:id="@+id/radiobutton2"
 						android:layout_width="wrap_content"
 						android:layout_height="wrap_content"
 						android:padding="8dp"
-						android:text="p (String)"
+						android:text="@string/m3ui_p_string"
 						android:textSize="12sp"
+						android:textColor="@color/textColor"
 						android:focusable="false" />
-					<RadioButton
+					<com.google.android.material.radiobutton.MaterialRadioButton
 						android:id="@+id/radiobutton7"
 						android:layout_width="wrap_content"
 						android:layout_height="wrap_content"
 						android:padding="8dp"
-						android:text="header"
+						android:text="@string/m3ui_header"
 						android:textSize="12sp"
+						android:textColor="@color/textColor"
 						android:focusable="false" />
-					<RadioButton
+					<com.google.android.material.radiobutton.MaterialRadioButton
 						android:id="@+id/radiobutton3"
 						android:layout_width="wrap_content"
 						android:layout_height="wrap_content"
 						android:padding="8dp"
-						android:text="b (boolean)"
+						android:text="@string/m3ui_b_boolean"
 						android:textSize="12sp"
+						android:textColor="@color/textColor"
 						android:focusable="false" />
-					<RadioButton
+					<com.google.android.material.radiobutton.MaterialRadioButton
 						android:id="@+id/radiobutton4"
 						android:layout_width="wrap_content"
 						android:layout_height="wrap_content"
 						android:padding="8dp"
-						android:text="d (number)"
+						android:text="@string/m3ui_d_number"
 						android:textSize="12sp"
+						android:textColor="@color/textColor"
 						android:focusable="false" />
-					<RadioButton
+					<com.google.android.material.radiobutton.MaterialRadioButton
 						android:id="@+id/radiobutton5"
 						android:layout_width="wrap_content"
 						android:layout_height="wrap_content"
 						android:padding="8dp"
-						android:text="custom"
+						android:text="@string/m3ui_custom"
 						android:textSize="12sp"
+						android:textColor="@color/textColor"
 						android:focusable="false" />
 				</RadioGroup>
 			</HorizontalScrollView>
-			<EditText
+			<com.google.android.material.textfield.TextInputEditText
 				android:id="@+id/type"
 				android:layout_width="match_parent"
 				android:layout_height="wrap_content"
 				android:padding="15dp"
 				android:gravity="top"
 				android:textSize="12sp"
-				android:hint="type"
+				android:textColor="@color/textColor"
+				android:hint="@string/m3ui_type"
+				android:textColorHint="#607D8B"
 				android:focusable="true" />
 			<LinearLayout
 				android:id="@+id/linear3"
@@ -193,14 +214,16 @@
 				android:padding="4dp"
 				android:gravity="center_vertical"
 				android:orientation="horizontal">
-				<EditText
+				<com.google.android.material.textfield.TextInputEditText
 					android:id="@+id/bcolor"
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
 					android:padding="8dp"
-					android:text="#2195f3"
+					android:text="@string/m3ui_2195f3"
 					android:textSize="12sp"
-					android:hint="color"
+					android:textColor="@color/textColor"
+					android:hint="@string/m3ui_color"
+					android:textColorHint="#607D8B"
 					android:enabled="false"
 					android:layout_weight="1"
 					android:focusable="false" />
@@ -212,14 +235,16 @@
 					android:scaleType="fitCenter"
 					android:focusable="false" />
 			</LinearLayout>
-			<EditText
+			<com.google.android.material.textfield.TextInputEditText
 				android:id="@+id/code"
 				android:layout_width="match_parent"
 				android:layout_height="match_parent"
 				android:padding="15dp"
 				android:gravity="top"
 				android:textSize="12sp"
-				android:hint="Code"
+				android:textColor="@color/textColor"
+				android:hint="@string/m3ui_code"
+				android:textColorHint="#607D8B"
 				android:focusable="true" />
 		</LinearLayout>
 	</ScrollView>
@@ -229,23 +254,27 @@
 		android:layout_height="wrap_content"
 		android:padding="2dp"
 		android:orientation="horizontal">
-		<Button
+		<com.google.android.material.button.MaterialButton
+    style="@style/Widget.Material3.Button"
 			android:id="@+id/cancel"
 			android:layout_width="wrap_content"
 			android:layout_height="wrap_content"
 			android:padding="8dp"
-			android:text="Cancel"
+			android:text="@string/m3ui_cancel"
 			android:textSize="12sp"
 			android:textStyle="bold"
+			android:textColor="@color/textColor"
 			android:layout_weight="1" />
-		<Button
+		<com.google.android.material.button.MaterialButton
+    style="@style/Widget.Material3.Button"
 			android:id="@+id/save"
 			android:layout_width="wrap_content"
 			android:layout_height="wrap_content"
 			android:padding="8dp"
-			android:text="Save"
+			android:text="@string/m3ui_save"
 			android:textSize="12sp"
 			android:textStyle="bold"
+			android:textColor="@color/textColor"
 			android:layout_weight="1" />
 	</LinearLayout>
 </LinearLayout>

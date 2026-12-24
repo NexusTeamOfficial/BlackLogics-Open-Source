@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ca_title_add_component">Component జోడించు</string>
+    <string name="ca_hint_component_name">Component పేరు</string>
+    <string name="ca_hint_file_name">ఫైల్ పేరు</string>
+    <string name="ca_hint_firebase_path">డేటా స్థానం / పాత్</string>
+    <string name="ca_hint_mime_type">MIME రకం</string>
+    <string name="ca_btn_add">జోడించు</string>
+    <string name="ca_btn_docs">డాక్యుమెంట్లు</string>
+    <string name="ca_btn_back">వెనక్కి</string>
+    <string name="ca_msg_component_added">Component block జోడించబడింది</string>
+    <string name="ca_msg_docs_soon">డాక్యుమెంటేషన్ త్వరలో నవీకరించబడుతుంది</string>
+    <string name="ca_msg_setup_library_first">దయచేసి ముందు library ని సెటప్ చేయండి</string>
+    <string name="ca_msg_device_not_support">ఈ పరికరం ఈ component కి మద్దతు ఇవ్వదు</string>
+    <string name="ca_msg_chrome_title">Chrome సిఫార్సు చేయబడింది</string>
+    <string name="ca_msg_chrome_body">ఉత్తమ అనుకూలత కోసం Google Chrome ను ఇన్‌స్టాల్ చేయండి లేదా తెరవండి.</string>
+    <string name="ca_msg_ok">సరే</string>
+    <string name="ca_msg_cancel">రద్దు చేయి</string>
+    <string name="ca_desc_firebase_path_example">ఉదాహరణ: /users/uid లేదా projects/demo</string>
+    <string name="ca_desc_file_picker_mime_example">ఉదాహరణ: image/* లేదా application/pdf</string>
+    <string name="ca_search_hint">Components వెతుకు</string>
+    <string name="ca_empty_no_components">Components అందుబాటులో లేవు</string>
+    <string name="ca_empty_no_results">సరిపోలే components లేవు</string>
+    <string name="ca_custom_component">అనుకూల Component</string>
+</resources>

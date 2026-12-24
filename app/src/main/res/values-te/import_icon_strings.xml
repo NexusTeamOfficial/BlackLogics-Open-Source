@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ii_title">చిహ్నాన్ని దిగుమతి చేయి</string>
+    <string name="ii_cd_back">వెనక్కి</string>
+    <string name="ii_search_hint">చిహ్నాలను వెతుకు</string>
+    <string name="ii_style_outlined">అవుట్‌లైన్డ్</string>
+    <string name="ii_style_filled">నింపిన</string>
+    <string name="ii_style_rounded">గుండ్రని</string>
+    <string name="ii_style_sharp">పదునైన</string>
+    <string-array name="ii_style_labels">
+        <item>Outlined</item>
+        <item>Filled</item>
+        <item>Rounded</item>
+        <item>Sharp</item>
+    </string-array>
+
+    <string name="ii_count_all">%1$d icons</string>
+    <string name="ii_count_filtered">%2$d లో %1$d చిహ్నాలు</string>
+    <string name="ii_empty_pack_title">చిహ్న ప్యాక్ కనబడలేదు</string>
+    <string name="ii_empty_pack_msg">చిహ్నాలను మళ్ళీ తీయడానికి ఈ స్క్రీన్‌ను మూసి మళ్ళీ తెరవండి.</string>
+    <string name="ii_empty_search_title">చిహ్నాలు లేవు</string>
+    <string name="ii_empty_search_msg">\"%1$s\" కి ఏదీ సరిపోలలేదు. చిన్న పదాన్ని ప్రయత్నించండి.</string>
+    <string name="ii_sheet_title">చిహ్నాన్ని దిగుమతి చేయి</string>
+    <string name="ii_name_hint">చిహ్నం పేరు</string>
+    <string name="ii_name_helper">అక్షరాలు, సంఖ్యలు మరియు అండర్‌స్కోర్ మాత్రమే</string>
+    <string name="ii_color_label">రంగు</string>
+    <string name="ii_custom_color">అనుకూల రంగు</string>
+    <string name="ii_license">Material Symbols \u00B7 Apache 2.0</string>
+    <string name="ii_cancel">రద్దు చేయి</string>
+    <string name="ii_import">దిగుమతి</string>
+    <string name="ii_err_empty">చిహ్నం పేరును నమోదు చేయండి</string>
+    <string name="ii_err_digit">పేరు సంఖ్యతో మొదలవకూడదు</string>
+    <string name="ii_err_chars">అక్షరాలు, సంఖ్యలు, అండర్‌స్కోర్ మాత్రమే</string>
+    <string name="ii_err_exists">పేరు ఇప్పటికే ఉంది</string>
+    <string name="ii_select_first">ముందు ఒక చిహ్నాన్ని ఎంచుకోండి</string>
+    <string name="ii_validator_warning">వాలిడేటర్ హెచ్చరిక, అయినా దిగుమతి చేస్తోంది</string>
+    <string name="ii_convert_failed">చిహ్నాన్ని మార్చడం విఫలమైంది</string>
+</resources>

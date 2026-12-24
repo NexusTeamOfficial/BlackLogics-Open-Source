@@ -895,6 +895,12 @@ public class LibraryDownloader {
                                 appendLog("\u2713 " + coord.getFull());
                                 cleanExtraFiles(libFolderName + "/");
 
+                                // Exact Maven coordinate save karo (group:artifact:version).
+                                // Isse export ke build.gradle me implementation 'g:a:v'
+                                // 100% sahi banti hai - group guess nahi karna padta.
+                                // cleanExtraFiles ke baad likhte hain, warna wo delete kar deta.
+                                FileUtil.writeFile(libFolderName + "/maven.txt", coord.getFull());
+
                                 // Dex later in batch
                                 FileUtil.deleteFile(zipPath);
 
@@ -989,6 +995,12 @@ public class LibraryDownloader {
             String folder = downloadPath + coord.getFolderName();
             String jar = folder + "/classes.jar";
             if (FileUtil.isExistFile(jar)) {
+                // Pehle download hui libs me maven.txt nahi hota - yahan backfill
+                // kar dete hain, taaki export me unki bhi sahi dependency bane.
+                File mavenFile = new File(folder, "maven.txt");
+                if (!mavenFile.exists() || mavenFile.length() == 0) {
+                    FileUtil.writeFile(mavenFile.getAbsolutePath(), coord.getFull());
+                }
                 jarsToDex.add(jar);
             }
         }
@@ -1232,7 +1244,7 @@ public class LibraryDownloader {
 
     private void cleanExtraFiles(String folderPath) {
         String[] keep = {
-                "res", "classes.dex", "classes.jar", "config",
+                "res", "classes.dex", "classes.jar", "config", "maven.txt",
                 "AndroidManifest.xml", "jni", "assets", "proguard.txt"
         };
         List<String> keepList = Arrays.asList(keep);

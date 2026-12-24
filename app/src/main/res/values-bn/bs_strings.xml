@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bs_title">বিল্ড সেটিংস</string>
+    <string name="bs_section_toolchain">টুলচেইন</string>
+    <string name="bs_section_options">বিল্ড অপশনস</string>
+    <string name="bs_advanced">অ্যাডভান্সড</string>
+    <string name="bs_jar">কাস্টম android.jar</string>
+    <string name="bs_classpath">ক্লাসপাথ (কোলন দিয়ে আলাদা করা)</string>
+    <string name="bs_dexer">ডেক্সার</string>
+    <string name="bs_java">জাভা ভার্সন</string>
+    <string name="bs_warn">এরর লগে ওয়ার্নিং লুকান</string>
+    <string name="bs_http">http-legacy-28.dex অন্তর্ভুক্ত করবেন না</string>
+    <string name="bs_logcat">লগক্যাট রিডারে দেখা যায় এমন ডিবাগ লগক্যাট লগস</string>
+    <string name="bs_logcat_desc">এক্সপোর্ট করা AABs/APKs-এ সক্ষম করা নেই</string>
+    <string name="bs_incremental">ইনক্রিমেন্টাল বিল্ড</string>
+    <string name="bs_incremental_desc">শুধুমাত্র পরিবর্তন করা সোর্সগুলো পুনরায় কম্পাইল করুন</string>
+    <string name="bs_save">সেভ</string>
+    <string name="bs_saved">বিল্ড সেটিংস সেভ করা হয়েছে এবং প্রয়োগ করা হয়েছে</string>
+    <string name="bs_cd_back">ব্যাক</string>
+    <string name="bs_reset">ডিফল্টে রিসেট করুন</string>
+    <string name="bs_reset_done">ডিফল্টে রিসেট করুন</string>
+    <string name="bs_undo">আনডু</string>
+    <string name="bs_copy">কনফিগ পাথ কপি করুন</string>
+    <string name="bs_copied">কনফিগ পাথ কপি করা হয়েছে</string>
+    <string name="bs_unsaved_title">আনসেভ করা পরিবর্তনসমূহ</string>
+    <string name="bs_unsaved_msg">আপনার পরিবর্তনগুলো বাতিল করবেন?</string>
+    <string name="bs_discard">বাতিল করুন</string>
+    <string name="bs_keep">এডিটিং চালিয়ে যান</string>
+    <string name="bs_err_jar">অবশ্যই একটি .jar ফাইল হতে হবে</string>
+    <string name="bs_err_classpath">খালি এন্ট্রি — কোলনগুলো চেক করুন</string>
+    <string name="bs_warn_d8">D8 সক্ষম করতে ভুলবেন না</string>
+    <string name="bs_warn_sdk">আপনার অ্যান্ড্রয়েড ভার্সন এই ডেক্সারের সাথে সামঞ্জস্যপূর্ণ নয়</string>
+    <string name="bs_warn_http">এই অপশনটি পুরোনো ডিভাইসগুলোতে সমস্যা তৈরি করতে পারে</string>
+</resources>

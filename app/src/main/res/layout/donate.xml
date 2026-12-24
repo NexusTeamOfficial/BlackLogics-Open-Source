@@ -2,11 +2,11 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
+	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="match_parent"
 	android:background="@color/md_theme_light_background"
-	android:fillViewport="true"
-	android:id="@+id/_main">
+	android:fillViewport="true">
 	<LinearLayout
 		android:id="@+id/linear7"
 		android:layout_width="match_parent"
@@ -35,7 +35,7 @@
 				android:id="@+id/textview8"
 				android:layout_width="wrap_content"
 				android:layout_height="wrap_content"
-				android:text="Support Us"
+				android:text="@string/m3ui_support_us"
 				android:textSize="26sp"
 				android:textStyle="bold"
 				android:layout_gravity="center_horizontal"
@@ -46,7 +46,7 @@
 				android:layout_height="wrap_content"
 				android:layout_marginTop="6dp"
 				android:gravity="center_horizontal|center_vertical"
-				android:text="Your support keeps this project alive\nand helps us build better features."
+				android:text="@string/m3ui_your_support_keeps_this_project_alive_na"
 				android:textSize="14sp"
 				android:layout_gravity="center_horizontal" />
 		</LinearLayout>
@@ -81,7 +81,7 @@
 					android:layout_width="wrap_content"
 					android:layout_height="wrap_content"
 					android:layout_marginBottom="4dp"
-					android:text="Scan &amp; Pay"
+					android:text="@string/m3ui_scan_amp_pay"
 					android:textSize="18sp"
 					android:textStyle="bold"
 					android:fontFamily="sans-serif-medium" />
@@ -90,7 +90,7 @@
 					android:layout_width="wrap_content"
 					android:layout_height="wrap_content"
 					android:layout_marginBottom="20dp"
-					android:text="Use any UPI app to scan and donate"
+					android:text="@string/m3ui_use_any_upi_app_to_scan_and_donate"
 					android:textSize="13sp" />
 				<com.google.android.material.card.MaterialCardView
 					android:id="@+id/cardview5"
@@ -110,7 +110,7 @@
 						android:layout_margin="12dp"
 						android:src="@drawable/scan_to_pay"
 						android:scaleType="fitCenter"
-						android:contentDescription="ScantoPayQRCode" />
+						android:contentDescription="@string/m3ui_scantopayqrcode" />
 				</com.google.android.material.card.MaterialCardView>
 				<com.google.android.material.chip.Chip
 					android:id="@+id/chip_upi_id"
@@ -127,7 +127,7 @@
 					android:layout_width="wrap_content"
 					android:layout_height="wrap_content"
 					android:layout_marginBottom="4dp"
-					android:text="Tap UPI ID to copy"
+					android:text="@string/m3ui_tap_upi_id_to_copy"
 					android:textSize="11sp"
 					android:layout_gravity="center_horizontal" />
 			</LinearLayout>
@@ -156,10 +156,9 @@
 					android:layout_width="wrap_content"
 					android:layout_height="wrap_content"
 					android:layout_marginBottom="14dp"
-					android:text="Choose Amount"
+					android:text="@string/m3ui_choose_amount"
 					android:textSize="15sp"
 					android:textStyle="bold"
-					android:textColor="@color/md_theme_light_onSurfaceVariant"
 					android:fontFamily="sans-serif-medium" />
 				<com.google.android.material.chip.ChipGroup
 					android:id="@+id/chip_group_amounts"
@@ -173,14 +172,14 @@
 						android:layout_width="wrap_content"
 						android:layout_height="wrap_content"
 						style="@style/Widget.Material3.Chip.Filter"
-						android:text="₹10"
+						android:text="@string/m3ui_10"
 						android:textColor="@color/md_theme_light_onSurfaceVariant" />
 					<com.google.android.material.chip.Chip
 						android:id="@+id/chip_amount_50"
 						android:layout_width="wrap_content"
 						android:layout_height="wrap_content"
 						style="@style/Widget.Material3.Chip.Filter"
-						android:text="₹50"
+						android:text="@string/m3ui_50"
 						android:textColor="@color/md_theme_light_onSurfaceVariant" />
 					<com.google.android.material.chip.Chip
 						android:id="@+id/chip_amount_100"
@@ -188,14 +187,14 @@
 						android:layout_height="wrap_content"
 						style="@style/Widget.Material3.Chip.Filter"
 						android:checked="true"
-						android:text="100"
+						android:text="@string/m3ui_100"
 						android:textColor="@color/md_theme_light_onSurfaceVariant" />
 					<com.google.android.material.chip.Chip
 						android:id="@+id/chip_amount_500"
 						android:layout_width="wrap_content"
 						android:layout_height="wrap_content"
 						style="@style/Widget.Material3.Chip.Filter"
-						android:text="₹500"
+						android:text="@string/m3ui_500"
 						android:textColor="@color/md_theme_light_onSurfaceVariant" />
 				</com.google.android.material.chip.ChipGroup>
 				<com.google.android.material.textfield.TextInputLayout
@@ -212,7 +211,6 @@
 						android:layout_width="match_parent"
 						android:layout_height="wrap_content"
 						android:textSize="12sp"
-						android:textColor="@color/md_theme_light_onSurface"
 						android:inputType="numberDecimal" />
 				</com.google.android.material.textfield.TextInputLayout>
 			</LinearLayout>
@@ -222,7 +220,7 @@
 			android:layout_width="match_parent"
 			android:layout_height="56dp"
 			android:layout_marginBottom="12dp"
-			android:text="Donate Now"
+			android:text="@string/m3ui_donate_now"
 			android:textSize="16sp"
 			android:textStyle="bold"
 			android:layout_marginStart="16dp"
@@ -237,7 +235,7 @@
 			android:layout_width="match_parent"
 			android:layout_height="52dp"
 			android:layout_marginBottom="24dp"
-			android:text="Share This Page"
+			android:text="@string/m3ui_share_this_page"
 			android:textSize="14sp"
 			style="@style/Widget.Material3.Button.OutlinedButton"
 			android:layout_marginStart="16dp"

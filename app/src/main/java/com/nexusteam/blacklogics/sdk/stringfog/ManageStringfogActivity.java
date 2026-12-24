@@ -1,4 +1,6 @@
 package com.nexusteam.sdk.project.stringfog;
+import com.google.android.material.appbar.MaterialToolbar;
+import com.google.android.material.appbar.AppBarLayout;
 import com.nexusteam.internal.StringResourceManager;
 import android.content.Context;
 import android.content.res.Configuration;
@@ -47,6 +49,9 @@ implements CompoundButton.OnCheckedChangeListener {
 	private static final boolean USE_DYNAMIC_COLORS = true;
 
 	private View root;
+	private AppBarLayout appBar;
+	private MaterialToolbar toolbar;
+	private View scroll;
 
 	private StringfogHandler stringfogHandler;
 	
@@ -84,6 +89,9 @@ implements CompoundButton.OnCheckedChangeListener {
 		setContentView(R.layout.manage_stringfog);
 	
 		root = findViewById(R.id.root);
+		appBar = (AppBarLayout) findViewById(R.id.app_bar);
+		toolbar = (MaterialToolbar) findViewById(R.id.toolbar);
+		scroll = findViewById(R.id.vscroll2);
 		applyInsets();
 
 		
@@ -136,15 +144,8 @@ implements CompoundButton.OnCheckedChangeListener {
 	}
 	
 	private void initToolbar() {
-		TextView title = findViewById(R.id.tx_toolbar_title);
-		if (title != null) {
-			title.setText(StringResourceManager.a().a((Context) this, R.string.ui_string_encryption));
-		}
-		ImageView back = findViewById(R.id.ig_toolbar_back);
-		if (back != null) {
-			back.setOnClickListener(Helper.getBackPressedClickListener(this));
-			Helper.applyRippleToToolbarView(back);
-		}
+		toolbar.setTitle(StringResourceManager.a().a((Context) this, R.string.ui_string_encryption));
+		toolbar.setNavigationOnClickListener(Helper.getBackPressedClickListener(this));
 	}
 	
 	private void loadFromHandler() {
@@ -283,10 +284,12 @@ implements CompoundButton.OnCheckedChangeListener {
 			@NonNull
 			@Override
 			public WindowInsetsCompat onApplyWindowInsets(@NonNull View v,
-			                                              @NonNull WindowInsetsCompat insets) {
+														  @NonNull WindowInsetsCompat insets) {
 				Insets sb = insets.getInsets(WindowInsetsCompat.Type.systemBars()
 						| WindowInsetsCompat.Type.displayCutout());
-				root.setPadding(sb.left, sb.top, sb.right, sb.bottom);
+				// status bar space goes to the app bar (so it lifts/tints like the other M3 screens)
+				appBar.setPadding(sb.left, sb.top, sb.right, 0);
+				scroll.setPadding(sb.left, 0, sb.right, dp(24) + sb.bottom);
 				return insets;
 			}
 		});

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ast_cd_back">वापस</string>
+    <string name="ast_cd_next">खोलें</string>
+    <string name="ast_cd_icon">सेक्शन आइकन</string>
+    <string name="ast_events">कस्टम इवेंट</string>
+    <string name="ast_events_sub">अपने इवेंट जोड़ें</string>
+    <string name="ast_listeners">कस्टम लिसनर</string>
+    <string name="ast_listeners_sub">अपने लिसनर जोड़ें</string>
+</resources>

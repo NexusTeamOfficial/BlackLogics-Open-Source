@@ -46,6 +46,9 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
+import com.nexusteam.internal.beans.ProjectFileBean;
+import com.nexusteam.internal.ly;
+import com.nexusteam.internal.ma;
 import java.io.File;
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
@@ -303,7 +306,7 @@ public class AppCompatManagerActivity extends AppCompatActivity {
 
         String direct = getIntent().getStringExtra("layout_name");
         if (direct != null && direct.length() > 0) {
-            if (!new File(injectionDir, direct).exists()) writeDefaults(direct);
+            if (!layoutFile(direct).exists()) writeDefaults(direct);
             openLayout(direct);
         } else {
             render();
@@ -541,11 +544,13 @@ public class AppCompatManagerActivity extends AppCompatActivity {
     // ------------------------------------------------------------------ dialogs
 
     private void showNewLayoutDialog() {
-        View v = getLayoutInflater().inflate(R.layout.appcompat_manager_dialog_input, null);
+        View v = getLayoutInflater().inflate(R.layout.dialog_input_dropdown, null);
         final TextInputLayout til = v.findViewById(R.id.til);
-        final TextInputEditText et = v.findViewById(R.id.et);
+        final MaterialAutoCompleteTextView et = v.findViewById(R.id.et);
         til.setHint(R.string.am_hint_layout_name);
         til.setHelperText(getString(R.string.am_helper_layout_name));
+        et.setSimpleItems(existingLayoutNames());
+        openOnTap(et);
 
         final AlertDialog dialog = new MaterialAlertDialogBuilder(this)
                 .setTitle(R.string.am_dialog_new_layout_title)
@@ -561,7 +566,7 @@ public class AppCompatManagerActivity extends AppCompatActivity {
                     til.setError(getString(R.string.am_error_layout_name));
                     return;
                 }
-                if (!new File(injectionDir, name).exists()) writeDefaults(name);
+                if (!layoutFile(name).exists()) writeDefaults(name);
                 dialog.dismiss();
                 openLayout(name);
             }
@@ -569,11 +574,13 @@ public class AppCompatManagerActivity extends AppCompatActivity {
     }
 
     private void showAddTypeDialog() {
-        View v = getLayoutInflater().inflate(R.layout.appcompat_manager_dialog_input, null);
+        View v = getLayoutInflater().inflate(R.layout.dialog_input_dropdown, null);
         final TextInputLayout til = v.findViewById(R.id.til);
-        final TextInputEditText et = v.findViewById(R.id.et);
+        final MaterialAutoCompleteTextView et = v.findViewById(R.id.et);
         til.setHint(R.string.am_hint_type);
         til.setHelperText(getString(R.string.am_helper_type));
+        et.setSimpleItems(allTypes().toArray(new String[0]));
+        openOnTap(et);
 
         final AlertDialog dialog = new MaterialAlertDialogBuilder(this)
                 .setTitle(R.string.am_dialog_add_type_title)
@@ -814,8 +821,24 @@ public class AppCompatManagerActivity extends AppCompatActivity {
         }
     }
 
+
+    /** "main.xml" -> "main" — user ko extension nahi dikhna chahiye. */
+    private static String stripXml(String name) {
+        if (name == null) return null;
+        String n = name.trim();
+        if (n.toLowerCase().endsWith(".xml")) n = n.substring(0, n.length() - 4);
+        return n;
+    }
+
+    /** "main" -> injection/main.xml — extension andar hi lag jata hai. */
+    private File layoutFile(String name) {
+        String n = stripXml(name);
+        if (n == null || n.length() == 0) n = "layout";
+        return new File(injectionDir, n + ".xml");
+    }
+
     private void openLayout(String name) {
-        File f = new File(injectionDir, name);
+        File f = layoutFile(name);
         List<Entry> parsed = new ArrayList<Entry>();
         String raw = "";
         try {
@@ -858,7 +881,7 @@ public class AppCompatManagerActivity extends AppCompatActivity {
         try {
             //noinspection ResultOfMethodCallIgnored
             injectionDir.mkdirs();
-            Files.write(new File(injectionDir, currentLayout).toPath(),
+            Files.write(layoutFile(currentLayout).toPath(),
                     serialize(false).getBytes(StandardCharsets.UTF_8));
         } catch (IOException ex) {
             Toast.makeText(this, getString(R.string.am_save_failed, ex.getMessage()), Toast.LENGTH_LONG).show();
@@ -943,6 +966,49 @@ public class AppCompatManagerActivity extends AppCompatActivity {
         return n;
     }
 
+    /**
+     * Layout names for the dropdown.
+     *
+     * <p>Manage view ka storage padhta hai — {@code ma.b(sc_id).a()} se har screen ka
+     * {@code getXmlName()} — taaki user apne project ka asli layout chun sake. Injection
+     * folder ki files sirf fallback hain.</p>
+     */
+    private String[] existingLayoutNames() {
+        List<String> names = new ArrayList<String>();
+
+        String projectId = getIntent() == null ? null : getIntent().getStringExtra("sc_id");
+        try {
+            ly store = projectId == null ? null : ma.b(projectId);
+            if (store != null) {
+                List<ProjectFileBean> beans = store.a();
+                if (beans != null) {
+                    for (int i = 0; i < beans.size(); i++) {
+                        ProjectFileBean b = beans.get(i);
+                        if (b == null) continue;
+                        String name = stripXml(b.getXmlName());
+                        if (name != null && name.length() > 0 && !names.contains(name)) {
+                            names.add(name);
+                        }
+                    }
+                }
+            }
+        } catch (Throwable ignore) {
+            // storage padhne me dikkat ho to neeche fallback chalta hai
+        }
+
+        if (names.isEmpty()) {
+            File[] files = injectionDir == null ? null : injectionDir.listFiles();
+            if (files != null) {
+                for (File f : files) {
+                    if (!f.isFile()) continue;
+                    String n = stripXml(f.getName());
+                    if (n != null && n.length() > 0 && !names.contains(n)) names.add(n);
+                }
+            }
+        }
+        return names.toArray(new String[0]);
+    }
+
     private List<String> allTypes() {
         Set<String> s = new LinkedHashSet<String>(Arrays.asList(DEFAULT_TYPES));
         for (Entry e : entries) s.add(e.type);
@@ -959,4 +1025,27 @@ public class AppCompatManagerActivity extends AppCompatActivity {
     private static String text(TextView tv) {
         return tv.getText() == null ? "" : tv.getText().toString().trim();
     }
+
+	/** Tap/focus par hi poori list khol do — warna user ko type karna padta hai. */
+	private void openOnTap(final com.google.android.material.textfield.MaterialAutoCompleteTextView view) {
+		if (view == null) return;
+		view.setOnClickListener(new View.OnClickListener() {
+			@Override
+			public void onClick(View v) {
+				view.showDropDown();
+			}
+		});
+		view.setOnFocusChangeListener(new View.OnFocusChangeListener() {
+			@Override
+			public void onFocusChange(View v, boolean hasFocus) {
+				if (hasFocus) view.showDropDown();
+			}
+		});
+		view.post(new Runnable() {
+			@Override
+			public void run() {
+				view.showDropDown();
+			}
+		});
+	}
 }

@@ -1,5 +1,7 @@
 package com.nexusteam.blacklogics;
 
+import com.google.android.material.appbar.MaterialToolbar;
+import com.google.android.material.color.DynamicColors;
 import android.Manifest;
 import android.animation.*;
 import android.app.*;
@@ -18,10 +20,10 @@ import android.view.*;
 import android.view.View;
 import android.view.View.*;
 import android.view.animation.*;
+import android.webkit.*;
 import android.widget.*;
 import android.widget.Button;
 import android.widget.LinearLayout;
-import androidx.activity.EdgeToEdge;
 import androidx.annotation.*;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.constraintlayout.solver.*;
@@ -44,6 +46,7 @@ import com.example.myapp.*;
 import com.github.angads25.filepicker.*;
 import com.google.android.flexbox.*;
 import com.google.android.gms.ads.MobileAds;
+import com.google.android.gms.ads.RequestConfiguration;
 import com.google.android.gms.auth.api.*;
 import com.google.android.material.*;
 import com.google.android.material.button.*;
@@ -91,18 +94,20 @@ public class JavaToSmaliActivity extends AppCompatActivity {
 	
 	@Override
 	protected void onCreate(Bundle _savedInstanceState) {
+		DynamicColors.applyToActivityIfAvailable(this);
 		super.onCreate(_savedInstanceState);
-		EdgeToEdge.enable(this);
 		setContentView(R.layout.java_to_smali);
 		initialize(_savedInstanceState);
 		
-		// It is causing a noticeable decrease in performance! We recommend you do this in the Application instead here if you know how.
 		MobileAds.initialize(this);
 		
+		List<String> testDeviceIds = Arrays.asList();
+		MobileAds.setRequestConfiguration(new RequestConfiguration.Builder().setTestDeviceIds(testDeviceIds).build());
 		
 		if (ContextCompat.checkSelfPermission(this, Manifest.permission.READ_EXTERNAL_STORAGE) == PackageManager.PERMISSION_DENIED
 		|| ContextCompat.checkSelfPermission(this, Manifest.permission.WRITE_EXTERNAL_STORAGE) == PackageManager.PERMISSION_DENIED) {
-			ActivityCompat.requestPermissions(this, new String[] {Manifest.permission.READ_EXTERNAL_STORAGE, Manifest.permission.WRITE_EXTERNAL_STORAGE}, 1000);} else {
+			ActivityCompat.requestPermissions(this, new String[] {Manifest.permission.READ_EXTERNAL_STORAGE, Manifest.permission.WRITE_EXTERNAL_STORAGE}, 1000);
+		} else {
 			initializeLogic();
 		}
 	}
@@ -352,17 +357,9 @@ new AlertDialog.Builder(JavaToSmaliActivity.this)
 	}
 	
 	private void initializeLogic() {
-		ImageView back = findViewById(R.id.ig_toolbar_back);
-		TextView title = findViewById(R.id.tx_toolbar_title);
-		ImageView loadFile = findViewById(R.id.ig_toolbar_load_file);
-		
-		Helper.applyRippleToToolbarView(back);
-		back.setOnClickListener(Helper.getBackPressedClickListener(this));
-		title.setText("Java to Smali");
-		loadFile.setColorFilter(0xFFFFFFFF, PorterDuff.Mode.MULTIPLY);
-		loadFile.setImageResource(R.drawable.ic_more_vert_black);
-		loadFile.setVisibility(View.GONE);
-		Helper.applyRippleToToolbarView(loadFile);
+		MaterialToolbar toolbar = (MaterialToolbar) findViewById(R.id.toolbar);
+		toolbar.setTitle("Java to Smali");
+		toolbar.setNavigationOnClickListener(Helper.getBackPressedClickListener(this));
 		editor.setTypefaceText(Typeface.MONOSPACE);
 		
 		//editor.setOverScrollEnabled(true);
@@ -374,7 +371,11 @@ new AlertDialog.Builder(JavaToSmaliActivity.this)
 		editor.setColorScheme(new SchemeDarcula());
 		
 		editor.setTextSize(12);
-		if (FileUtil.isExistFile(FileUtil.getPackageDataDir(getApplicationContext()).concat("/bin/Main.java"))) editor.setText(FileUtil.readFile(FileUtil.getPackageDataDir(getApplicationContext()).concat("/bin/Main.java"))); else editor.setText("/*\n@author Hey! Studios DEV\n@notes Do not add your package.\n       Do not change the Main class' name and\n       Do not remove its main method.\n       \n@Edited By Smart India Gaming       \n*/\n\nimport java.util.*;\n\npublic class Main {\n\n	public static void main(String[] args) {\n		\n		System.out.print(\"Hello, World!\");\n		\n	}\n	\n}");
+		if (FileUtil.isExistFile(FileUtil.getPackageDataDir(getApplicationContext()).concat("/bin/Main.java"))) {
+			editor.setText(FileUtil.readFile(FileUtil.getPackageDataDir(getApplicationContext()).concat("/bin/Main.java")));
+		} else {
+			editor.setText("/*\n@author Hey! Studios DEV\n@notes Do not add your package.\n       Do not change the Main class' name and\n       Do not remove its main method.\n       \n@Edited By Smart India Gaming       \n*/\n\nimport java.util.*;\n\npublic class Main {\n\n	public static void main(String[] args) {\n		\n		System.out.print(\"Hello, World!\");\n		\n	}\n	\n}");
+		}
 	}
 	public static void a(StringBuilder var0, int var1) {
 		for (int var2 = 0; var2 < var1; ++var2)
@@ -725,7 +726,8 @@ edi.setEdgeEnabled(false);
 		ArrayList<Double> _result = new ArrayList<Double>();
 		SparseBooleanArray _arr = _list.getCheckedItemPositions();
 		for (int _iIdx = 0; _iIdx < _arr.size(); _iIdx++) {
-			if (_arr.valueAt(_iIdx)) _result.add((double)_arr.keyAt(_iIdx));
+			if (_arr.valueAt(_iIdx))
+			_result.add((double)_arr.keyAt(_iIdx));
 		}
 		return _result;
 	}

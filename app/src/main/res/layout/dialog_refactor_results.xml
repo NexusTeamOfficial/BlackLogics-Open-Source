@@ -19,7 +19,7 @@
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="300dp"
-        android:background="@color/backgroundColor"
+        android:background="?attr/colorSurface"
         android:padding="12dp"
         android:scrollbars="vertical">
 
@@ -33,12 +33,13 @@
             android:lineSpacingExtra="2dp" />
     </ScrollView>
 
-    <Button
+    <com.google.android.material.button.MaterialButton
+    style="@style/Widget.Material3.Button"
         android:id="@+id/btn_ok"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="16dp"
-        android:text="@string/ui_ok"
+        android:text="@string/m3ui_ok"
         android:textColor="?attr/colorOnPrimary"
         android:backgroundTint="@color/colorPrimary"
         android:textSize="14sp"

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cus_events_title">தனிப்பயன் நிகழ்வுகள்</string>
+    <string name="cus_listeners_title">தனிப்பயன் கேட்பிகள்</string>
+    <string name="cus_cd_back">பின்செல்</string>
+    <string name="cus_cd_next">திற</string>
+    <string name="cus_cd_icon">நிகழ்வு ஐகான்</string>
+    <string name="cus_new">புதியது</string>
+    <string name="cus_saved">சேமிக்கப்பட்டது</string>
+    <string name="cus_save_fail">சேமிக்க முடியவில்லை</string>
+    <string name="cus_delete_title">உள்ளீட்டை நீக்கவா?</string>
+    <string name="cus_delete_msg">%1$s அகற்றப்படும்.</string>
+    <string name="cus_deleted">நீக்கப்பட்டது</string>
+    <string name="cus_empty">இன்னும் எதுவும் இல்லை</string>
+    <string name="cus_empty_msg">ஒன்றைச் சேர்க்க + ஐத் தட்டவும்</string>
+    <string name="cus_head_basic">அடிப்படைகள்</string>
+    <string name="cus_head_code">குறியீடு</string>
+    <string name="cus_head_meta">விவரங்கள்</string>
+    <string name="cus_hint_name">பெயர்</string>
+    <string name="cus_hint_spec">தலைப்பு விவரக்குறிப்பு</string>
+    <string name="cus_hint_var">இலக்கு மாறி</string>
+    <string name="cus_hint_listener">கேட்பி</string>
+    <string name="cus_hint_desc">விளக்கம்</string>
+    <string name="cus_hint_params">அளவுருக்கள்</string>
+    <string name="cus_hint_code">குறியீடு வார்ப்புரு</string>
+    <string name="cus_hint_imports">இறக்குமதிகள்</string>
+    <string name="cus_icon_title">ஐகான்</string>
+    <string name="cus_icon_none">ஐகான் தேர்ந்தெடுக்கப்படவில்லை</string>
+    <string name="cus_enabled">இயக்கப்பட்ட</string>
+    <string name="cus_error_name">பெயர் தேவை</string>
+    <string name="cus_error_code">குறியீடு தேவை</string>
+    <string name="cus_dup_name">இந்தப் பெயர் ஏற்கனவே உள்ளது</string>
+    <string name="cus_edit_title">உள்ளீட்டைத் திருத்து</string>
+    <string name="cus_note_code">%s என்பது கட்டமைப்பு உடலால் மாற்றப்படும்</string>
+    <string name="cus_discard_title">சேமிக்கப்படாத மாற்றங்கள்</string>
+    <string name="cus_discard_msg">இந்த உள்ளீட்டை நிராகரிக்கிறீர்களா?</string>
+    <string name="cus_discard">நிராகரி</string>
+</resources>

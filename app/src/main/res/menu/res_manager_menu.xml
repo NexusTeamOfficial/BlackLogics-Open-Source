@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_search"
+        android:icon="@drawable/ic_rm_search"
+        android:title="@string/rm_search"
+        app:actionViewClass="androidx.appcompat.widget.SearchView"
+        app:showAsAction="ifRoom|collapseActionView" />
+
+    <item
+        android:id="@+id/action_undo"
+        android:title="@string/rm_undo_last"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_find_unused"
+        android:title="@string/rm_find_unused"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_add_all_languages"
+        android:title="@string/rm_add_all_languages"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_scale"
+        android:title="@string/rm_scale"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_sort"
+        android:title="@string/rm_sort"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_language"
+        android:title="@string/rm_language"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_new_file"
+        android:title="@string/rm_new_file"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_import"
+        android:title="@string/rm_import_clipboard"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_copy_visible"
+        android:title="@string/rm_copy_visible"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_fill_missing"
+        android:title="@string/rm_fill_missing"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_reload"
+        android:title="@string/rm_reload"
+        app:showAsAction="never" />
+</menu>

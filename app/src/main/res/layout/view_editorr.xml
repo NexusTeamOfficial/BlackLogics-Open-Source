@@ -93,6 +93,6 @@
         android:src="@android:drawable/ic_menu_close_clear_cancel"
         android:background="?attr/selectableItemBackgroundBorderless"
         android:padding="6dp"
-        android:contentDescription="@string/ui_close"/>
+        android:contentDescription="@string/m3ui_close"/>
 
 </RelativeLayout>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ca_title_add_component">Component जोड़</string>
+    <string name="ca_hint_component_name">Component का नाम</string>
+    <string name="ca_hint_file_name">फाइल का नाम</string>
+    <string name="ca_hint_firebase_path">डेटा की जगहा / पाथ</string>
+    <string name="ca_hint_mime_type">MIME किस्म</string>
+    <string name="ca_btn_add">जोड़</string>
+    <string name="ca_btn_docs">दस्तावेज़</string>
+    <string name="ca_btn_back">पाछै</string>
+    <string name="ca_msg_component_added">Component block जुड़ग्या</string>
+    <string name="ca_msg_docs_soon">दस्तावेज़ जल्दी अपडेट होवैंगे</string>
+    <string name="ca_msg_setup_library_first">कृपा करकै पहल्यां library सेट अप कर</string>
+    <string name="ca_msg_device_not_support">यो डिवाइस इस component नै कोनी चलाता</string>
+    <string name="ca_msg_chrome_title">Chrome सुझाया सै</string>
+    <string name="ca_msg_chrome_body">सबतै बढ़िया तालमेल खात्तर Google Chrome इंस्टॉल कर या खोल।</string>
+    <string name="ca_msg_ok">ठीक सै</string>
+    <string name="ca_msg_cancel">रद्द कर</string>
+    <string name="ca_desc_firebase_path_example">उदाहरण: /users/uid या projects/demo</string>
+    <string name="ca_desc_file_picker_mime_example">उदाहरण: image/* या application/pdf</string>
+    <string name="ca_search_hint">Components खोज</string>
+    <string name="ca_empty_no_components">Components कोनी सैं</string>
+    <string name="ca_empty_no_results">मेल खाण आळे components कोनी</string>
+    <string name="ca_custom_component">अपणा Component</string>
+</resources>

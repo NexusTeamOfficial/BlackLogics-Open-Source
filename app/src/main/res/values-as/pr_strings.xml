@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pr_cd_menu">মেনু খোলক</string>
+    <string name="pr_cd_logo">BlackLogics</string>
+    <string name="pr_cd_more">প্ৰকল্পৰ বিকল্প</string>
+    <string name="pr_new_project">নতুন প্ৰকল্প</string>
+    <string name="pr_search">সন্ধান</string>
+    <string name="pr_search_hint">প্ৰকল্প সন্ধান কৰক</string>
+    <string name="pr_sort_by">সজাওক</string>
+    <string name="pr_sort_newest">নতুনবোৰ আগত</string>
+    <string name="pr_sort_opened">শেহতীয়াকৈ খোলা</string>
+    <string name="pr_sort_name_asc">নাম A ৰ পৰা Z</string>
+    <string name="pr_sort_name_desc">নাম Z ৰ পৰা A</string>
+    <string name="pr_refresh">ৰিফ্ৰেচ</string>
+    <plurals name="pr_projects">
+        <item quantity="one">%1$d টা প্ৰকল্প</item>
+        <item quantity="other">%1$d টা প্ৰকল্প</item>
+    </plurals>
+    <string name="pr_projects_filtered">%2$d টা প্ৰকল্পৰ ভিতৰত %1$d</string>
+    <string name="pr_empty_title">এতিয়ালৈকে প্ৰকল্প নাই</string>
+    <string name="pr_empty_msg">আৰম্ভ কৰিবলৈ আপোনাৰ প্ৰথম প্ৰকল্প সৃষ্টি কৰক।</string>
+    <string name="pr_no_results_title">মিল নাই</string>
+    <string name="pr_no_results_msg">আপোনাৰ সন্ধানৰ লগত মিলা প্ৰকল্প নাই।</string>
+    <string name="pr_clear_search">সন্ধান পৰিষ্কাৰ কৰক</string>
+    <string name="pr_open">খোলক</string>
+    <string name="pr_edit">প্ৰকল্প সম্পাদনা কৰক</string>
+    <string name="pr_settings">প্ৰকল্পৰ ছেটিংছ</string>
+    <string name="pr_copy_package">Package ৰ নাম কপি কৰক</string>
+    <string name="pr_details">বিৱৰণ</string>
+    <string name="pr_delete">মচক</string>
+    <string name="pr_copied">কপি কৰা হ’ল</string>
+    <string name="pr_deleted">%1$s মচা হ’ল</string>
+    <string name="pr_opened_ago">%1$s খোলা হ’ল</string>
+    <string name="pr_import_failed">আমদানি ব্যৰ্থ: %1$s</string>
+    <string name="pr_det_project">প্ৰকল্প</string>
+    <string name="pr_det_app">এপৰ নাম</string>
+    <string name="pr_det_package">Package</string>
+    <string name="pr_det_version">সংস্কৰণ</string>
+    <string name="pr_det_id">প্ৰকল্পৰ ID</string>
+    <string name="pr_det_path">পথ</string>
+    <string name="pr_det_size">ডিস্কত আকাৰ</string>
+    <string name="pr_det_modified">শেহতীয়াকৈ সলনি কৰা</string>
+    <string name="pr_det_calculating">গণনা কৰি আছে…</string>
+    <string name="pr_ok">ঠিক আছে</string>
+</resources>

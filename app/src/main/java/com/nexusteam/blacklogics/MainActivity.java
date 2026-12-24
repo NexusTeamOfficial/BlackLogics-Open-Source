@@ -151,56 +151,6 @@ public class MainActivity extends com.nexusteam.blacklogics.lib.base.LocaleBaseA
 	private LinearLayout linear3;
 	private ShapeableImageView imageview1;
 	private MaterialTextView textview1;
-	private LinearLayout _drawer_linear_header;
-	private ScrollView _drawer_vscroll1;
-	private View _drawer_view20;
-	private LinearLayout _drawer_linear21;
-	private CircleImageView _drawer_profileImage;
-	private TextView _drawer_names;
-	private TextView _drawer_userEmail;
-	private LinearLayout _drawer_linear11;
-	private MaterialCardView _drawer_about;
-	private MaterialCardView _drawer_Changelog;
-	private MaterialCardView _drawer_Setting;
-	private MaterialCardView _drawer_Programs;
-	private MaterialCardView _drawer_developer;
-	private MaterialCardView _drawer_Create;
-	private MaterialCardView _drawer_webtoapktool;
-	private MaterialCardView _drawer_cardview3;
-	private MaterialCardView _drawer_donate;
-	private LinearLayout _drawer_linear12;
-	private ImageView _drawer_imageview10;
-	private TextView _drawer_textview18;
-	private LinearLayout _drawer_linear13;
-	private ImageView _drawer_imageview6;
-	private TextView _drawer_textview13;
-	private LinearLayout _drawer_linear14;
-	private ImageView _drawer_imageview12;
-	private TextView _drawer_textview21;
-	private LinearLayout _drawer_linear15;
-	private ImageView _drawer_imageview14;
-	private TextView _drawer_textview23;
-	private LinearLayout _drawer_linear16;
-	private ImageView _drawer_imageview15;
-	private TextView _drawer_textview24;
-	private LinearLayout _drawer_linear17;
-	private ImageView _drawer_imageview16;
-	private TextView _drawer_textview25;
-	private LinearLayout _drawer_linear18;
-	private ImageView _drawer_imagevieejw16;
-	private TextView _drawer_textviesw25;
-	private LinearLayout _drawer_javaToSmali;
-	private ImageView _drawer_imageview19;
-	private TextView _drawer_textview28;
-	private LinearLayout _drawer_linear19;
-	private ImageView _drawer_imageview18;
-	private TextView _drawer_textview27;
-	private MaterialCardView _drawer_facebook;
-	private MaterialCardView _drawer_Program;
-	private MaterialCardView _drawer_youtube;
-	private ImageView _drawer_imageview4;
-	private ImageView _drawer_imageview5;
-	private ImageView _drawer_imageview7;
 	
 	private Intent i = new Intent();
 	private Intent a = new Intent();
@@ -258,56 +208,6 @@ public class MainActivity extends com.nexusteam.blacklogics.lib.base.LocaleBaseA
 		linear3 = findViewById(R.id.linear3);
 		imageview1 = findViewById(R.id.imageview1);
 		textview1 = findViewById(R.id.textview1);
-		_drawer_linear_header = _nav_view.findViewById(R.id.linear_header);
-		_drawer_vscroll1 = _nav_view.findViewById(R.id.vscroll1);
-		_drawer_view20 = _nav_view.findViewById(R.id.view20);
-		_drawer_linear21 = _nav_view.findViewById(R.id.linear21);
-		_drawer_profileImage = _nav_view.findViewById(R.id.profileImage);
-		_drawer_names = _nav_view.findViewById(R.id.names);
-		_drawer_userEmail = _nav_view.findViewById(R.id.userEmail);
-		_drawer_linear11 = _nav_view.findViewById(R.id.linear11);
-		_drawer_about = _nav_view.findViewById(R.id.about);
-		_drawer_Changelog = _nav_view.findViewById(R.id.Changelog);
-		_drawer_Setting = _nav_view.findViewById(R.id.Setting);
-		_drawer_Programs = _nav_view.findViewById(R.id.Programs);
-		_drawer_developer = _nav_view.findViewById(R.id.developer);
-		_drawer_Create = _nav_view.findViewById(R.id.Create);
-		_drawer_webtoapktool = _nav_view.findViewById(R.id.webtoapktool);
-		_drawer_cardview3 = _nav_view.findViewById(R.id.cardview3);
-		_drawer_donate = _nav_view.findViewById(R.id.donate);
-		_drawer_linear12 = _nav_view.findViewById(R.id.linear12);
-		_drawer_imageview10 = _nav_view.findViewById(R.id.imageview10);
-		_drawer_textview18 = _nav_view.findViewById(R.id.textview18);
-		_drawer_linear13 = _nav_view.findViewById(R.id.linear13);
-		_drawer_imageview6 = _nav_view.findViewById(R.id.imageview6);
-		_drawer_textview13 = _nav_view.findViewById(R.id.textview13);
-		_drawer_linear14 = _nav_view.findViewById(R.id.linear14);
-		_drawer_imageview12 = _nav_view.findViewById(R.id.imageview12);
-		_drawer_textview21 = _nav_view.findViewById(R.id.textview21);
-		_drawer_linear15 = _nav_view.findViewById(R.id.linear15);
-		_drawer_imageview14 = _nav_view.findViewById(R.id.imageview14);
-		_drawer_textview23 = _nav_view.findViewById(R.id.textview23);
-		_drawer_linear16 = _nav_view.findViewById(R.id.linear16);
-		_drawer_imageview15 = _nav_view.findViewById(R.id.imageview15);
-		_drawer_textview24 = _nav_view.findViewById(R.id.textview24);
-		_drawer_linear17 = _nav_view.findViewById(R.id.linear17);
-		_drawer_imageview16 = _nav_view.findViewById(R.id.imageview16);
-		_drawer_textview25 = _nav_view.findViewById(R.id.textview25);
-		_drawer_linear18 = _nav_view.findViewById(R.id.linear18);
-		_drawer_imagevieejw16 = _nav_view.findViewById(R.id.imagevieejw16);
-		_drawer_textviesw25 = _nav_view.findViewById(R.id.textviesw25);
-		_drawer_javaToSmali = _nav_view.findViewById(R.id.javaToSmali);
-		_drawer_imageview19 = _nav_view.findViewById(R.id.imageview19);
-		_drawer_textview28 = _nav_view.findViewById(R.id.textview28);
-		_drawer_linear19 = _nav_view.findViewById(R.id.linear19);
-		_drawer_imageview18 = _nav_view.findViewById(R.id.imageview18);
-		_drawer_textview27 = _nav_view.findViewById(R.id.textview27);
-		_drawer_facebook = _nav_view.findViewById(R.id.facebook);
-		_drawer_Program = _nav_view.findViewById(R.id.Program);
-		_drawer_youtube = _nav_view.findViewById(R.id.youtube);
-		_drawer_imageview4 = _nav_view.findViewById(R.id.imageview4);
-		_drawer_imageview5 = _nav_view.findViewById(R.id.imageview5);
-		_drawer_imageview7 = _nav_view.findViewById(R.id.imageview7);
 		
 		baseMenu.setOnClickListener(new View.OnClickListener() {
 			@Override
@@ -359,85 +259,7 @@ public class MainActivity extends com.nexusteam.blacklogics.lib.base.LocaleBaseA
 			}
 		});
 		
-		_drawer_about.setOnClickListener(new View.OnClickListener() {
-			@Override
-			public void onClick(View _view) {
-				Intent intent = new Intent(MainActivity.this, AboutTeamActivity.class);
-				intent.setFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
-				startActivity(intent);
-			}
-		});
-		
-		_drawer_Changelog.setOnClickListener(new View.OnClickListener() {
-			@Override
-			public void onClick(View _view) {
-				Intent aboutModIntent = new Intent();
-				aboutModIntent.setClass(MainActivity.this, AboutTeamActivity.class);
-				aboutModIntent.putExtra("select", "changelog");
-				startActivity(aboutModIntent);
-				
-			}
-		});
-		
-		_drawer_Setting.setOnClickListener(new View.OnClickListener() {
-			@Override
-			public void onClick(View _view) {
-				
-			}
-		});
-		
-		_drawer_Programs.setOnClickListener(new View.OnClickListener() {
-			@Override
-			public void onClick(View _view) {
-				Intent intent = new Intent(getApplicationContext(), ProgramInformationActivity.class);
-				intent.setFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
-				startActivity(intent);
-			}
-		});
-		
-		_drawer_developer.setOnClickListener(new View.OnClickListener() {
-			@Override
-			public void onClick(View _view) {
-				Intent intent = new Intent(getApplicationContext(), AppSettingsActivity.class);
-				intent.setFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
-				startActivity(intent);
-			}
-		});
-		
-		_drawer_Create.setOnClickListener(new View.OnClickListener() {
-			@Override
-			public void onClick(View _view) {
-				Intent intent = new Intent(getApplicationContext(), NewKeyStoreActivity.class);
-				intent.setFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
-				startActivity(intent);
-			}
-		});
-		
-		_drawer_webtoapktool.setOnClickListener(new View.OnClickListener() {
-			@Override
-			public void onClick(View _view) {
-				Intent intent = new Intent(getApplicationContext(), WebToApkActivity.class);
-				intent.setFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
-				startActivity(intent);
-			}
-		});
-		
-		_drawer_javaToSmali.setOnClickListener(new View.OnClickListener() {
-			@Override
-			public void onClick(View _view) {
-				Intent intent = new Intent(getApplicationContext(), JavaToSmaliActivity.class);
-				intent.setFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
-				startActivity(intent);
-			}
-		});
-		
-		_drawer_linear19.setOnClickListener(new View.OnClickListener() {
-			@Override
-			public void onClick(View _view) {
-				ip.setClass(getApplicationContext(), DonateActivity.class);
-				startActivity(ip);
-			}
-		});
+		com.nexusteam.blacklogics.ui.DrawerMenu.setup(this, _drawer, _nav_view, ProgramInformationActivity.class);
 	}
 	
 	private void initializeLogic() {
@@ -464,7 +286,6 @@ public class MainActivity extends com.nexusteam.blacklogics.lib.base.LocaleBaseA
 			}
 		});
 		
-		final LinearLayout _nav_view = (LinearLayout) findViewById(R.id._nav_view); _nav_view.setBackgroundDrawable(new android.graphics.drawable.ColorDrawable(Color.TRANSPARENT));
 		backUpRestore = new BackupManager(this);
 		backUpRestore.setOnImportListener(new BackupManager.OnImportListener() {
 			@Override

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bk_backup">বেকআপ</string>
+    <string name="bk_restore">বেকআপ পুনৰুদ্ধাৰ কৰক</string>
+    <string name="bk_restore_action">পুনৰুদ্ধাৰ কৰক</string>
+    <string name="bk_restore_as_copy">প্ৰতিলিপি হিচাপে পুনৰুদ্ধাৰ কৰক</string>
+    <string name="bk_replace_existing">থকাটো সলনি কৰক</string>
+    <string name="bk_browse">ব্ৰাউজ কৰক…</string>
+    <string name="bk_created">বেকআপৰ তাৰিখ</string>
+    <string name="bk_backing_up">%1$s বেকআপ কৰি আছে…</string>
+    <string name="bk_restoring">%1$s পুনৰুদ্ধাৰ কৰি আছে…</string>
+    <string name="bk_importing">বেকআপ পঢ়ি আছে…</string>
+    <string name="bk_backup_done_title">বেকআপ সৃষ্টি কৰা হ’ল</string>
+    <string name="bk_backup_done_msg">ছেভ কৰা ঠাই:\n%1$s\n\nআকাৰ: %2$s</string>
+    <string name="bk_restored">পুনৰুদ্ধাৰ কৰা: %1$s</string>
+    <string name="bk_no_backups">\n%1$s ত বেকআপ পোৱা নগ’ল\n\n.blb বা Sketchware .swb ফাইল বাছিবলৈ ব্ৰাউজ টিপক।</string>
+    <string name="bk_no_picker">এই ডিভাইচত ফাইল পিকাৰ উপলব্ধ নহয়</string>
+    <string name="bk_busy">আন এটা বেকআপ কাম এতিয়াও চলি আছে</string>
+    <string name="bk_exists_warn">একে ID থকা প্ৰকল্প আগতেই আছে। \"প্ৰতিলিপি হিচাপে পুনৰুদ্ধাৰ কৰক\"এ ইয়াক ৰাখিব, \"থকাটো সলনি কৰক\"এ প্ৰথমে ইয়াক মচিব।</string>
+</resources>

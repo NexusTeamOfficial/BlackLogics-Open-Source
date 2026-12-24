@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bs_title">বিল্ড ছেটিংছ</string>
+    <string name="bs_section_toolchain">টুলচেইন</string>
+    <string name="bs_section_options">বিল্ড অপচন</string>
+    <string name="bs_advanced">এডভান্সড</string>
+    <string name="bs_jar">কাষ্টম android.jar</string>
+    <string name="bs_classpath">ক্লাছপাথ ( : ৰে পৃথক কৰা)</string>
+    <string name="bs_dexer">ডেক্সাৰ</string>
+    <string name="bs_java">জাভা ভাৰ্চন</string>
+    <string name="bs_warn">এৰৰ লগত সতৰ্কবাণী লুকুৱাওক</string>
+    <string name="bs_http">http-legacy-28.dex অন্তৰ্ভুক্ত নকৰিব</string>
+    <string name="bs_logcat">ডিবাগ লগকেট লগসমূহ লগকেট ৰিডাৰত চাব পৰা যাব</string>
+    <string name="bs_logcat_desc">এক্সপোৰ্ট কৰা AABs/APKs ত সক্ষম কৰা হোৱা নাই</string>
+    <string name="bs_incremental">ইনক্ৰিমেণ্টেল বিল্ড</string>
+    <string name="bs_incremental_desc">কেৱল সলনি হোৱা ছ\'ৰ্চসমূহ পুনৰ কম্পাইল কৰক</string>
+    <string name="bs_save">সংৰক্ষণ কৰক</string>
+    <string name="bs_saved">বিল্ড ছেটিংছ সংৰক্ষণ আৰু প্ৰয়োগ কৰা হ\'ল</string>
+    <string name="bs_cd_back">পিছলৈ</string>
+    <string name="bs_reset">ডিফল্টলৈ ৰিছেট কৰক</string>
+    <string name="bs_reset_done">ডিফল্টলৈ ৰিছেট কৰক</string>
+    <string name="bs_undo">আনডু কৰক</string>
+    <string name="bs_copy">কনফিগাৰেশ্যন পাথ কপি কৰক</string>
+    <string name="bs_copied">কনফিগাৰেশ্যন পাথ কপি কৰা হ\'ল</string>
+    <string name="bs_unsaved_title">অসংৰক্ষিত পৰিৱৰ্তন</string>
+    <string name="bs_unsaved_msg">আপোনাৰ পৰিৱৰ্তনসমূহ বাদ দিব নেকি?</string>
+    <string name="bs_discard">বাদ দিয়ক</string>
+    <string name="bs_keep">সম্পাদনা অব্যাহত ৰাখক</string>
+    <string name="bs_err_jar">এটা .jar ফাইল হ\'ব লাগিব</string>
+    <string name="bs_err_classpath">খালী এণ্ট্ৰি — কোলনসমূহ পৰীক্ষা কৰক</string>
+    <string name="bs_warn_d8">D8 সক্ষম কৰিবলৈ নাপাহৰিব</string>
+    <string name="bs_warn_sdk">আপোনাৰ এণ্ড্ৰইড ভাৰ্চন এই ডেক্সাৰৰ সৈতে সামঞ্জস্যপূৰ্ণ নহয়</string>
+    <string name="bs_warn_http">এই অপচনটোৱে পুৰণি ডিভাইচসমূহত সমস্যাৰ সৃষ্টি কৰিব পাৰে</string>
+</resources>

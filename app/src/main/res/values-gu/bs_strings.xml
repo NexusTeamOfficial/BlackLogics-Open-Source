@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bs_title">બિલ્ડ સેટિંગ્સ</string>
+    <string name="bs_section_toolchain">ટૂલચેન</string>
+    <string name="bs_section_options">બિલ્ડ વિકલ્પો</string>
+    <string name="bs_advanced">એડવાન્સ</string>
+    <string name="bs_jar">કસ્ટમ android.jar</string>
+    <string name="bs_classpath">ક્લાસપાથ (: થી અલગ કરો)</string>
+    <string name="bs_dexer">ડેક્સર</string>
+    <string name="bs_java">જાવા આવૃત્તિ</string>
+    <string name="bs_warn">એરર લોગમાં ચેતવણીઓ છુપાવો</string>
+    <string name="bs_http">http-legacy-28.dex સામેલ કરશો નહીં</string>
+    <string name="bs_logcat">ડિબગ logcat લોગ Logcat Reader માં દેખાશે</string>
+    <string name="bs_logcat_desc">એક્સપોર્ટ કરેલ AAB/APK માં સક્ષમ નથી</string>
+    <string name="bs_incremental">ઇન્ક્રિમેન્ટલ બિલ્ડ</string>
+    <string name="bs_incremental_desc">ફક્ત બદલાયેલ સોર્સ ફરી કમ્પાઇલ થશે</string>
+    <string name="bs_save">સેવ કરો</string>
+    <string name="bs_saved">બિલ્ડ સેટિંગ્સ સેવ અને લાગુ થઈ</string>
+    <string name="bs_cd_back">પાછળ</string>
+    <string name="bs_reset">ડિફૉલ્ટ પર રીસેટ</string>
+    <string name="bs_reset_done">ડિફૉલ્ટ પર રીસેટ થયું</string>
+    <string name="bs_undo">પાછું લાવો</string>
+    <string name="bs_copy">કૉન્ફિગ પાથ કૉપી કરો</string>
+    <string name="bs_copied">કૉન્ફિગ પાથ કૉપી થયો</string>
+    <string name="bs_unsaved_title">ફેરફાર સેવ થયા નથી</string>
+    <string name="bs_unsaved_msg">તમારા ફેરફાર છોડી દેવા?</string>
+    <string name="bs_discard">છોડો</string>
+    <string name="bs_keep">એડિટ ચાલુ રાખો</string>
+    <string name="bs_err_jar">.jar ફાઇલ હોવી જોઈએ</string>
+    <string name="bs_err_classpath">ખાલી એન્ટ્રી — કોલન તપાસો</string>
+    <string name="bs_warn_d8">D8 સક્ષમ કરવાનું ભૂલશો નહીં</string>
+    <string name="bs_warn_sdk">તમારું Android સંસ્કરણ આ ડેક્સર સાથે સુસંગત નથી</string>
+    <string name="bs_warn_http">આ વિકલ્પ જૂના ડિવાઇસ પર સમસ્યા આપી શકે છે</string>
+</resources>

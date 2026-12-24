@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mps_seed_title">సీడ్ రంగు</string>
+    <string name="mps_seed_hint">#RRGGBB</string>
+    <string name="mps_seed_gen">జనరేట్</string>
+    <string name="mps_seed_random">రాండమ్</string>
+    <string name="mps_seed_reset">థీమ్‌ను రీసెట్ చేయండి</string>
+    <string name="mps_varieties">మెటీరియల్ వెరైటీలు</string>
+    <string name="mps_varieties_hint">వర్తింపజేయడానికి నొక్కండి</string>
+    <string name="mps_cd_seed">సీడ్ రంగు</string>
+    <string name="mps_copied">హెక్స్ కాపీ చేయబడింది</string>
+    <string name="mps_seed_bad">చెల్లుబాటు అయ్యే హెక్స్ రంగును నమోదు చేయండి</string>
+    <string name="mps_seed_done">థీమ్ జనరేట్ చేయబడింది</string>
+    <string name="mps_reset_done">థీమ్ రీసెట్ చేయబడింది</string>
+    <string name="mps_cd_back">బ్యాక్</string>
+</resources>

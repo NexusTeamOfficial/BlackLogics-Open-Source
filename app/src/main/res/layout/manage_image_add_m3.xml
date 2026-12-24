@@ -1,12 +1,43 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!--
-    Content of AddImageActivity / AddImageCollectionActivity. Title and Save/Cancel belong to
-    BaseDialogActivity and are not touched. Theme attributes only, no fixed colours.
--->
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
     android:layout_width="match_parent"
-    android:layout_height="wrap_content">
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurface">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/app_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:liftOnScroll="true"
+        app:liftOnScrollTargetViewId="@id/vscroll">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            app:navigationContentDescription="@string/common_word_cancel"
+            app:navigationIcon="@drawable/ic_img_back"
+            app:navigationIconTint="?attr/colorOnSurface"
+            app:subtitleTextAppearance="?attr/textAppearanceBodySmall"
+            app:subtitleTextColor="?attr/colorOnSurfaceVariant"
+            app:titleTextAppearance="?attr/textAppearanceTitleLarge"
+            app:titleTextColor="?attr/colorOnSurface" />
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+<ScrollView
+        android:id="@+id/vscroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+        android:paddingBottom="96dp">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -156,3 +187,13 @@
         </LinearLayout>
     </LinearLayout>
 </ScrollView>
+    </FrameLayout>
+
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
+        android:id="@+id/fab_save"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="16dp"
+        app:icon="@drawable/ic_img_save" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

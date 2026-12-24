@@ -2,6 +2,7 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
+	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="wrap_content"
 	android:orientation="vertical"
@@ -11,16 +12,19 @@
 		android:focusable="false"
 		android:layout_width="wrap_content"
 		android:layout_height="wrap_content"
-		android:text="Progress"
+		android:text="@string/m3ui_progress"
 		android:textSize="12sp"
-		android:textStyle="bold" />
-	<EditText
+		android:textStyle="bold"
+		android:textColor="#000000" />
+	<com.google.android.material.textfield.TextInputEditText
 		android:id="@+id/progress_input"
 		android:focusable="false"
 		android:layout_width="match_parent"
 		android:layout_height="wrap_content"
 		android:textSize="12sp"
-		android:hint="Enter progress (0-100)"
+		android:textColor="#000000"
+		android:hint="@string/m3ui_enter_progress_0_100"
+		android:textColorHint="#607D8B"
 		android:inputType="number" />
 	<TextView
 		android:id="@+id/textview5"
@@ -28,16 +32,19 @@
 		android:layout_width="wrap_content"
 		android:layout_height="wrap_content"
 		android:layout_marginTop="8dp"
-		android:text="Max Progress"
+		android:text="@string/m3ui_max_progress"
 		android:textSize="12sp"
-		android:textStyle="bold" />
-	<EditText
+		android:textStyle="bold"
+		android:textColor="#000000" />
+	<com.google.android.material.textfield.TextInputEditText
 		android:id="@+id/max_progress_input"
 		android:focusable="false"
 		android:layout_width="match_parent"
 		android:layout_height="wrap_content"
 		android:textSize="12sp"
-		android:hint="Enter max progress (e.g., 100)"
+		android:textColor="#000000"
+		android:hint="@string/m3ui_enter_max_progress_e_g_100"
+		android:textColorHint="#607D8B"
 		android:inputType="number" />
 	<TextView
 		android:id="@+id/textview6"
@@ -45,9 +52,10 @@
 		android:layout_width="wrap_content"
 		android:layout_height="wrap_content"
 		android:layout_marginTop="8dp"
-		android:text="Progress Type"
+		android:text="@string/m3ui_progress_type"
 		android:textSize="12sp"
-		android:textStyle="bold" />
+		android:textStyle="bold"
+		android:textColor="#000000" />
 	<Spinner
 		android:id="@+id/progress_type_spinner"
 		android:layout_width="match_parent"

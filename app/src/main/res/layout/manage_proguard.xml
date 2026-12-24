@@ -1,26 +1,37 @@
-<LinearLayout
-	android:id="@+id/root"
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
-	xmlns:tools="http://schemas.android.com/tools"
-	android:orientation="vertical"
+	android:id="@+id/root"
 	android:layout_width="match_parent"
 	android:layout_height="match_parent"
 	android:background="?attr/colorSurface">
-	<LinearLayout
-		android:id="@+id/linear7"
+
+	<!-- M3 top app bar: same pattern as Manage Java / Logcat Viewer / Material Manager -->
+	<com.google.android.material.appbar.AppBarLayout
+		android:id="@+id/app_bar"
 		android:layout_width="match_parent"
-		android:layout_height="match_parent"
-		android:orientation="vertical">
-		<include layout="@layout/toolbar_improved" />
-		<ScrollView
+		android:layout_height="wrap_content"
+		app:liftOnScroll="true"
+		app:liftOnScrollTargetViewId="@id/vscroll2">
+
+		<com.google.android.material.appbar.MaterialToolbar
+			android:id="@+id/toolbar"
+			android:layout_width="match_parent"
+			android:layout_height="?attr/actionBarSize"
+			app:navigationContentDescription="@string/m3ui_back"
+			app:navigationIcon="@drawable/ic_appcompat_arrow_back" />
+	</com.google.android.material.appbar.AppBarLayout>
+
+	<ScrollView
 			android:id="@+id/vscroll2"
 			android:layout_width="match_parent"
 			android:layout_height="match_parent"
 			android:paddingBottom="96dp"
 			android:fillViewport="true"
 			android:scrollbars="none"
-			android:clipToPadding="false">
+			android:clipToPadding="false"
+		app:layout_behavior="@string/appbar_scrolling_view_behavior">
 			<LinearLayout
 				android:id="@+id/linear9"
 				android:layout_width="match_parent"
@@ -273,5 +284,5 @@
 					android:focusable="false" />
 			</LinearLayout>
 		</ScrollView>
-	</LinearLayout>
-</LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:fitsSystemWindows="true" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:orientation="vertical" android:id="@+id/layout_drawer" android:background="?attr/colorSurfaceContainerLow" android:layout_width="150dp" android:layout_height="match_parent" android:layout_marginTop="@dimen/action_bar_height">
+    <TextView android:textAppearance="?attr/textAppearanceLabelLarge" android:textColor="?attr/colorOnSurfaceVariant" android:gravity="center" android:id="@+id/tv_block_collection" android:paddingTop="12dp" android:paddingBottom="12dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <View android:background="?attr/colorOutlineVariant" android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginLeft="2dp" android:layout_marginRight="2dp"/>
+    <com.google.android.material.card.MaterialCardView android:id="@+id/cv_shared_blocks" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="8dp" app:cardElevation="0dp"
+        app:cardBackgroundColor="?attr/colorSecondaryContainer"
+        app:cardCornerRadius="16dp"
+        app:strokeWidth="0dp">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:padding="8dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:layout_marginBottom="4dp" android:src="@drawable/globe_96"/>
+            <TextView android:textAppearance="?attr/textAppearanceLabelLarge" android:textColor="?attr/colorOnSecondaryContainer" android:id="@+id/tv_shared_blocks" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.nexusteam.internal.lib.ui.CustomScrollView android:id="@+id/scv" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:id="@+id/layout_favorite" android:padding="12dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    </com.nexusteam.internal.lib.ui.CustomScrollView>
+</LinearLayout>

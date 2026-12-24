@@ -7,6 +7,8 @@ import com.nexusteam.blacklogics.builder.model.Project;
 import com.nexusteam.blacklogics.builder.util.Decompress;
 import com.nexusteam.blacklogics.compiler.exception.CompilerException;
 
+import android.util.Log;
+
 import java.io.File;
 import java.io.FileOutputStream;
 import java.util.ArrayList;
@@ -57,8 +59,7 @@ public final class FirebaseBuildSupport {
         try {
             enableFirebaseLibraries(project, progress);
         } catch (Throwable t) {
-            logErr(project, "enableFirebaseLibraries failed: " + t.getMessage());
-            t.printStackTrace();
+            logErr(project, "enableFirebaseLibraries failed: " + t.getMessage(), t);
         }
 
         keepProgress(progress);
@@ -66,8 +67,7 @@ public final class FirebaseBuildSupport {
         try {
             writeConfigFiles(project, scId);
         } catch (Throwable t) {
-            logErr(project, "writeConfigFiles failed: " + t.getMessage());
-            t.printStackTrace();
+            logErr(project, "writeConfigFiles failed: " + t.getMessage(), t);
         }
 
         keepProgress(progress);
@@ -100,17 +100,26 @@ public final class FirebaseBuildSupport {
         File destinationDir = new File(destinationPath);
         File markerFile = new File(destinationDir, ".extracted_ok");
 
+        // A cache entry only counts if it really holds library folders with classes.jar.
+        // Counting entries alone keeps a bad extraction (dex-only zip, partial unzip) forever.
         boolean alreadyExtracted = markerFile.exists()
-                && destinationDir.exists()
-                && destinationDir.isDirectory()
-                && destinationDir.listFiles() != null
-                && destinationDir.listFiles().length > 5;
+                && countLibrariesWithClassesJar(destinationDir) > 0;
 
         if (alreadyExtracted) {
-            log(project, "Firebase cache hit: " + destinationPath);
+            log(project, "Firebase cache hit: " + destinationPath
+                    + " (" + countLibrariesWithClassesJar(destinationDir) + " libraries)");
         } else {
-            log(project, "Firebase first extract: assets/firebase.zip");
+            log(project, "Firebase extract: assets/firebase.zip -> " + destinationPath);
             keepProgress(progress);
+
+            // Drop a stale marker and any half-extracted content before re-extracting.
+            if (markerFile.exists() && !markerFile.delete()) {
+                logErr(project, "Could not delete stale marker: " + markerFile.getAbsolutePath());
+            }
+            if (destinationDir.exists() && countLibrariesWithClassesJar(destinationDir) == 0) {
+                log(project, "Firebase cache invalid, clearing: " + destinationPath);
+                deleteRecursive(destinationDir);
+            }
 
             if (!destinationDir.exists() && !destinationDir.mkdirs()) {
                 throw new CompilerException("Cannot create Firebase dir: " + destinationPath);
@@ -123,8 +132,18 @@ public final class FirebaseBuildSupport {
                         destinationPath
                 );
             } catch (Exception e) {
-                e.printStackTrace();
+                logErr(project, "Firebase unzip failed: " + e.getMessage(), e);
                 throw new CompilerException("Firebase unzip failed: " + e.getMessage());
+            }
+
+            // Decompress.unzipFromAssets logs IO errors and returns normally, so the
+            // result has to be checked here instead of trusting the call to throw.
+            int extracted = countLibrariesWithClassesJar(destinationDir);
+            if (extracted == 0) {
+                throw new CompilerException("Firebase extraction produced no classes.jar under "
+                        + destinationPath
+                        + ". assets/firebase.zip must contain one folder per library,"
+                        + " each with classes.jar inside it.");
             }
 
             try {
@@ -134,6 +153,7 @@ public final class FirebaseBuildSupport {
             } catch (Exception ignored) {
             }
 
+            log(project, "Firebase extracted: " + extracted + " libraries");
             keepProgress(progress);
         }
 
@@ -144,8 +164,10 @@ public final class FirebaseBuildSupport {
 
         List<Library> firebaseLibraries = Library.fromFile(destinationDir);
         if (firebaseLibraries == null || firebaseLibraries.isEmpty()) {
-            log(project, "No Firebase Library objects from " + destinationPath);
-            return;
+            // Returning here used to let the build continue with zero Firebase libraries,
+            // which surfaces later as "cannot be resolved" in every source file.
+            throw new CompilerException("No Firebase libraries found in " + destinationPath
+                    + ". Each library folder must contain classes.jar.");
         }
 
         List<Library> projectLibraries = project.getLibraries();
@@ -205,6 +227,42 @@ public final class FirebaseBuildSupport {
                 + "/app/google-services.json and .../res/values/firebase_config.xml");
     }
 
+    private static int countLibrariesWithClassesJar(File dir) {
+        if (dir == null || !dir.isDirectory()) {
+            return 0;
+        }
+        File[] children = dir.listFiles();
+        if (children == null) {
+            return 0;
+        }
+        int count = 0;
+        for (int i = 0; i < children.length; i++) {
+            File child = children[i];
+            if (child != null && child.isDirectory()
+                    && new File(child, "classes.jar").exists()) {
+                count++;
+            }
+        }
+        return count;
+    }
+
+    private static void deleteRecursive(File file) {
+        if (file == null || !file.exists()) {
+            return;
+        }
+        if (file.isDirectory()) {
+            File[] children = file.listFiles();
+            if (children != null) {
+                for (int i = 0; i < children.length; i++) {
+                    deleteRecursive(children[i]);
+                }
+            }
+        }
+        if (!file.delete()) {
+            Log.w(TAG, "Could not delete: " + file.getAbsolutePath());
+        }
+    }
+
     private static void keepProgress(Progress progress) {
         if (progress != null) {
             progress.onProgress("Generating source code...");
@@ -212,6 +270,8 @@ public final class FirebaseBuildSupport {
     }
 
     private static void log(Project project, String msg) {
+        // Real android.util.Log so it shows in `adb logcat -s FirebaseBuild`.
+        Log.d(TAG, msg);
         try {
             if (project != null && project.getLogger() != null) {
                 project.getLogger().d(TAG, msg);
@@ -221,11 +281,26 @@ public final class FirebaseBuildSupport {
     }
 
     private static void logErr(Project project, String msg) {
+        // Real android.util.Log so the failure is visible in logcat, not only in the IDE log.
+        Log.e(TAG, msg);
         try {
             if (project != null && project.getLogger() != null) {
                 project.getLogger().e(TAG, msg);
             }
         } catch (Throwable ignored) {
+        }
+    }
+
+    private static void logErr(Project project, String msg, Throwable t) {
+        Log.e(TAG, msg, t);
+        try {
+            if (project != null && project.getLogger() != null) {
+                project.getLogger().e(TAG, msg);
+            }
+        } catch (Throwable ignored) {
+        }
+        if (t != null) {
+            t.printStackTrace();
         }
     }
 }

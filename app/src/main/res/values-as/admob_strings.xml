@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="admob_edit">সম্পাদনা</string>
+    <string name="admob_no_ad_units">দেখুৱাবলৈ Ad Units নাই</string>
+    <string name="admob_cd_back">উভতি যাওক</string>
+    <string name="admob_cd_console">AdMob কনছোল খোলক</string>
+    <string name="admob_cd_add_ad_unit">Ad unit যোগ কৰক</string>
+    <string name="admob_cd_import_ad_units">Ad units আমদানি কৰক</string>
+    <string name="admob_cd_add_test_device">পৰীক্ষামূলক ডিভাইচ যোগ কৰক</string>
+    <string name="admob_cd_app_icon">এপ আইকন</string>
+    <string name="admob_cd_selected">বাছনি কৰা</string>
+    <string name="admob_cd_delete">মচক</string>
+    <string name="admob_cd_delete_device">ডিভাইচ মচক</string>
+    <string name="admob_hint_name">নাম</string>
+    <string name="admob_hint_ad_unit_id">Ad Unit ID</string>
+    <string name="admob_hint_device_id">ডিভাইচ ID</string>
+    <string name="admob_menu_help">সহায়</string>
+    <string name="admob_menu_settings">ছেটিংছ</string>
+    <string name="admob_subscription_required">AdMob ৰ বাবে সক্ৰিয় ছাবস্ক্ৰিপশ্বন লাগিব। অন কৰিবলৈ ছাবস্ক্ৰাইব কৰক।</string>
+</resources>

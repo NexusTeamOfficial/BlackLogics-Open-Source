@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pst_title">प्रोजेक्ट सेटिंग्स</string>
+    <string name="pst_section_app">एप्लिकेशन</string>
+    <string name="pst_section_code">कोड जनरेशन</string>
+    <string name="pst_section_advanced">प्रगत</string>
+    <string name="pst_min_sdk">किमान SDK आवृत्ती</string>
+    <string name="pst_target_sdk">लक्ष्य SDK आवृत्ती</string>
+    <string name="pst_app_class">एप्लिकेशन क्लास नाव</string>
+    <string name="pst_view_binding">ViewBinding सक्षम करा</string>
+    <string name="pst_remove_deprecated">जुन्या डेप्रिकेटेड मेथड काढा</string>
+    <string name="pst_material">MaterialComponents वापरा</string>
+    <string name="pst_encrypt">संसाधनं एन्क्रिप्ट करा</string>
+    <string name="pst_obfuscate">कोड ओब्फस्केट करा</string>
+    <string name="pst_logging">लॉगिंग सक्षम करा</string>
+    <string name="pst_compress">संसाधनं कंप्रेस करा</string>
+    <string name="pst_backup">बॅकअपला परवानगी द्या</string>
+    <string name="pst_autosave">ऑटो सेव्ह</string>
+    <string name="pst_save">सेव्ह करा</string>
+    <string name="pst_saved">प्रोजेक्ट सेटिंग्ज सेव्ह जाल्यां</string>
+    <string name="pst_cd_back">मागे</string>
+    <string name="pst_err_empty">SDK मूल्यं रिकामी असू शकत नाय</string>
+    <string name="pst_err_number">SDK मूल्यं बरोबर संख्या असावी</string>
+    <string name="pst_unsaved_title">बदल सेव्ह जाले नाय</string>
+    <string name="pst_unsaved_msg">तुमचे बदल सोडायचे?</string>
+    <string name="pst_discard">सोडा</string>
+    <string name="pst_keep">एडिट सुरू ठेवा</string>
+</resources>

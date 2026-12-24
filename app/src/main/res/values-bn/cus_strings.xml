@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cus_events_title">কাস্টম ইভেন্টস</string>
+    <string name="cus_listeners_title">কাস্টম লিসেনার</string>
+    <string name="cus_cd_back">ব্যাক</string>
+    <string name="cus_cd_next">খোলা</string>
+    <string name="cus_cd_icon">ইভেন্ট আইকন</string>
+    <string name="cus_new">নতুন</string>
+    <string name="cus_saved">সেভ করা হয়েছে</string>
+    <string name="cus_save_fail">সেভ করা যায়নি</string>
+    <string name="cus_delete_title">এন্ট্রি মুছে ফেলবেন?</string>
+    <string name="cus_delete_msg">%1$s মুছে ফেলা হবে।</string>
+    <string name="cus_deleted">মুছে ফেলা হয়েছে</string>
+    <string name="cus_empty">এখানে এখনও কিছু নেই</string>
+    <string name="cus_empty_msg">একটি যোগ করতে +-এ ট্যাপ করুন</string>
+    <string name="cus_head_basic">বেসিকস</string>
+    <string name="cus_head_code">কোড</string>
+    <string name="cus_head_meta">বিস্তারিত</string>
+    <string name="cus_hint_name">নাম</string>
+    <string name="cus_hint_spec">হেডার স্পেক</string>
+    <string name="cus_hint_var">টার্গেট ভ্যারিয়েবল</string>
+    <string name="cus_hint_listener">লিসেনার</string>
+    <string name="cus_hint_desc">বিবরণ</string>
+    <string name="cus_hint_params">প্যারামিটারসমূহ</string>
+    <string name="cus_hint_code">কোড টেমপ্লেট</string>
+    <string name="cus_hint_imports">ইমপোর্টস</string>
+    <string name="cus_icon_title">আইকন</string>
+    <string name="cus_icon_none">কোনো আইকন নির্বাচন করা হয়নি</string>
+    <string name="cus_enabled">সক্ষম করা আছে</string>
+    <string name="cus_error_name">নাম প্রয়োজন</string>
+    <string name="cus_error_code">কোড প্রয়োজন</string>
+    <string name="cus_dup_name">এই নামটি আগে থেকেই বিদ্যমান</string>
+    <string name="cus_edit_title">এন্ট্রি এডিট করুন</string>
+    <string name="cus_note_code">%s-এর জায়গায় ব্লক বডি বসানো হয়</string>
+    <string name="cus_discard_title">আনসেভ করা পরিবর্তনসমূহ</string>
+    <string name="cus_discard_msg">এই এন্ট্রিটি বাতিল করবেন?</string>
+    <string name="cus_discard">বাতিল করুন</string>
+</resources>

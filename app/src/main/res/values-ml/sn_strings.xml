@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sn_add">ചേർക്കുക</string>
+    <string name="sn_delete">ഇല്ലാതാക്കുക</string>
+    <string name="sn_cd_back">പിന്നോട്ട്</string>
+    <string name="sn_cd_play">പ്ലേ ചെയ്യുക അല്ലെങ്കിൽ താൽക്കാലികമായി നിർത്തുക</string>
+    <string name="sn_cd_album">ആൽബം ആർട്ട്</string>
+</resources>

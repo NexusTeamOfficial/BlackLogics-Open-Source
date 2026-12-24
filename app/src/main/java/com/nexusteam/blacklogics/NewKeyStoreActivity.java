@@ -1,5 +1,6 @@
 package com.nexusteam.blacklogics;
 
+import com.google.android.material.color.DynamicColors;
 import android.animation.*;
 import android.app.*;
 import android.app.Activity;
@@ -18,11 +19,11 @@ import android.view.*;
 import android.view.View;
 import android.view.View.*;
 import android.view.animation.*;
+import android.webkit.*;
 import android.widget.*;
 import android.widget.LinearLayout;
 import android.widget.ScrollView;
 import android.widget.TextView;
-import androidx.activity.EdgeToEdge;
 import androidx.annotation.*;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.constraintlayout.solver.*;
@@ -43,6 +44,7 @@ import com.example.myapp.*;
 import com.github.angads25.filepicker.*;
 import com.google.android.flexbox.*;
 import com.google.android.gms.ads.MobileAds;
+import com.google.android.gms.ads.RequestConfiguration;
 import com.google.android.gms.auth.api.*;
 import com.google.android.material.*;
 import com.google.android.material.button.*;
@@ -107,14 +109,15 @@ public class NewKeyStoreActivity extends com.nexusteam.blacklogics.lib.base.Loca
 	
 	@Override
 	protected void onCreate(Bundle _savedInstanceState) {
+		DynamicColors.applyToActivityIfAvailable(this);
 		super.onCreate(_savedInstanceState);
-		EdgeToEdge.enable(this);
 		setContentView(R.layout.new_key_store);
 		initialize(_savedInstanceState);
 		
-		// It is causing a noticeable decrease in performance! We recommend you do this in the Application instead here if you know how.
 		MobileAds.initialize(this);
 		
+		List<String> testDeviceIds = Arrays.asList();
+		MobileAds.setRequestConfiguration(new RequestConfiguration.Builder().setTestDeviceIds(testDeviceIds).build());
 		initializeLogic();
 	}
 	
@@ -258,7 +261,8 @@ public class NewKeyStoreActivity extends com.nexusteam.blacklogics.lib.base.Loca
 		ArrayList<Double> _result = new ArrayList<Double>();
 		SparseBooleanArray _arr = _list.getCheckedItemPositions();
 		for (int _iIdx = 0; _iIdx < _arr.size(); _iIdx++) {
-			if (_arr.valueAt(_iIdx)) _result.add((double)_arr.keyAt(_iIdx));
+			if (_arr.valueAt(_iIdx))
+			_result.add((double)_arr.keyAt(_iIdx));
 		}
 		return _result;
 	}

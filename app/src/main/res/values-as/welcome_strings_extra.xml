@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="welcome_back">উভতি যাওক</string>
+    <string name="welcome_page_of">%2$d ৰ ভিতৰত %1$d</string>
+</resources>

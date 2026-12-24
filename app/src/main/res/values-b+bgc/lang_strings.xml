@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lang_title">ऐप भाषा</string>
+    <string name="lang_cd_back">वापस</string>
+    <string name="lang_cd_selected">चुना गया</string>
+    <string name="lang_note">भाषा लागू करने के खातर ऐप फिर से खुलेगा</string>
+</resources>

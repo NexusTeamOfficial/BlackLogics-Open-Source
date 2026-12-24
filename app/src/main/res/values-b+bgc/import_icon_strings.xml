@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ii_title">आइकन इम्पोर्ट कर</string>
+    <string name="ii_cd_back">पाछै</string>
+    <string name="ii_search_hint">आइकन खोज</string>
+    <string name="ii_style_outlined">आउटलाइन आळा</string>
+    <string name="ii_style_filled">भर्या होया</string>
+    <string name="ii_style_rounded">गोल</string>
+    <string name="ii_style_sharp">नुकीला</string>
+    <string-array name="ii_style_labels">
+        <item>Outlined</item>
+        <item>Filled</item>
+        <item>Rounded</item>
+        <item>Sharp</item>
+    </string-array>
+
+    <string name="ii_count_all">%1$d icons</string>
+    <string name="ii_count_filtered">%2$d म्हं तै %1$d आइकन</string>
+    <string name="ii_empty_pack_title">आइकन पैक कोनी मिल्या</string>
+    <string name="ii_empty_pack_msg">आइकन फेर काढण खात्तर यो स्क्रीन बंद कर कै दोबारा खोल।</string>
+    <string name="ii_empty_search_title">कोये आइकन कोनी मिल्या</string>
+    <string name="ii_empty_search_msg">\"%1$s\" गैल कुछ कोनी मिल्या। छोट्टा शब्द आजमा।</string>
+    <string name="ii_sheet_title">आइकन इम्पोर्ट कर</string>
+    <string name="ii_name_hint">आइकन का नाम</string>
+    <string name="ii_name_helper">सिर्फ अक्षर, नम्बर अर अंडरस्कोर</string>
+    <string name="ii_color_label">रंग</string>
+    <string name="ii_custom_color">अपणा रंग</string>
+    <string name="ii_license">Material Symbols \u00B7 Apache 2.0</string>
+    <string name="ii_cancel">रद्द कर</string>
+    <string name="ii_import">इम्पोर्ट</string>
+    <string name="ii_err_empty">आइकन का नाम लिख</string>
+    <string name="ii_err_digit">नाम नम्बर तै शुरू कोनी हो सकदा</string>
+    <string name="ii_err_chars">सिर्फ अक्षर, नम्बर, अंडरस्कोर</string>
+    <string name="ii_err_exists">नाम पहल्यां तै सै</string>
+    <string name="ii_select_first">पहल्यां एक आइकन चुण</string>
+    <string name="ii_validator_warning">वैलिडेटर की चेतावनी, फेर भी इम्पोर्ट कर रह्या सै</string>
+    <string name="ii_convert_failed">आइकन बदलण म्हं नाकाम</string>
+</resources>

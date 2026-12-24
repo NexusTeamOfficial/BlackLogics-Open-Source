@@ -2,6 +2,7 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
+	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="match_parent"
 	android:orientation="vertical">
@@ -40,8 +41,9 @@
 		android:layout_height="wrap_content"
 		android:padding="8dp"
 		android:gravity="center_horizontal"
-		android:text="ommmmmm\nits easy in programming but how to make the picture 🤔🤔🤔"
+		android:text="@string/m3ui_ommmmmm_nits_easy_in_programming_but_how"
 		android:textSize="12sp"
 		android:textStyle="bold"
+		android:textColor="#000000"
 		android:focusable="false" />
 </LinearLayout>

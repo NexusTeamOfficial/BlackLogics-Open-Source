@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lc_title">Logcat</string>
+    <string name="lc_cd_back">पाछै</string>
+    <string name="lc_cd_scroll_end">नए लॉग पै स्क्रोल कर</string>
+    <string name="lc_search_hint">लॉग खोज</string>
+    <string name="lc_level_v">Verbose</string>
+    <string name="lc_level_d">Debug</string>
+    <string name="lc_level_i">Info</string>
+    <string name="lc_level_w">Warn</string>
+    <string name="lc_level_e">Error</string>
+    <string name="lc_pause">रोक</string>
+    <string name="lc_resume">फेर चालू कर</string>
+    <string name="lc_search">खोज</string>
+    <string name="lc_clear">साफ कर</string>
+    <string name="lc_only_project">सिर्फ यो प्रोजेक्ट</string>
+    <string name="lc_expand_all">लम्बी लाइन फैला</string>
+    <string name="lc_show_time">टैम दिखा</string>
+    <string name="lc_copy">लॉग कॉपी कर</string>
+    <string name="lc_share">लॉग शेयर कर</string>
+    <string name="lc_save">फाइल म्हं सेव कर</string>
+    <string name="lc_share_title">लॉग शेयर कर</string>
+    <string name="lc_count">%1$d लॉग</string>
+    <string name="lc_paused">रुक्या होया</string>
+    <string name="lc_cleared">लॉग साफ होगे</string>
+    <string name="lc_copied">%1$d लाइन कॉपी होई</string>
+    <string name="lc_line_copied">लाइन कॉपी होगी</string>
+    <string name="lc_saved">सेव होग्या: %1$s</string>
+    <string name="lc_save_failed">सेव नाकाम: %1$s</string>
+    <string name="lc_empty_title">इब तक कोये लॉग कोनी</string>
+    <string name="lc_empty_msg">अपणा ऐप चला, इसकै लॉग उरै दिखैंगे।</string>
+    <string name="lc_empty_filtered_title">कुछ भी मेल कोनी खाया</string>
+    <string name="lc_empty_filtered_msg">नीच्चे का लॉग लेवल या दूसरी खोज आजमा।</string>
+</resources>

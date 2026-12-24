@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Color guide strings (Material Manager). Keys: mcg_* -->
+<resources>
+    <string name="mcg_s_text">TEXT</string>
+    <string name="mcg_body_text">உடல் உரை</string>
+    <string name="mcg_secondary_text">இரண்டாம் நிலை உரை</string>
+    <string name="mcg_input_hint">உள்ளீட்டு குறிப்பு</string>
+    <string name="mcg_error_text">பிழை உரை</string>
+    <string name="mcg_s_background">BACKGROUND</string>
+    <string name="mcg_screen_bg">திரை பின்புலம்</string>
+    <string name="mcg_card">அட்டை / பேனல்</string>
+    <string name="mcg_divider">வகுப்பான் / கோடு</string>
+    <string name="mcg_s_button">BUTTON</string>
+    <string name="mcg_btn_filled_bg">நிரப்பப்பட்ட பொத்தான் — பின்புலம்</string>
+    <string name="mcg_btn_filled_label">நிரப்பப்பட்ட பொத்தான் — லேபிள்</string>
+    <string name="mcg_btn_tonal_bg">டோனல் பொத்தான் — பின்புலம்</string>
+    <string name="mcg_btn_tonal_label">டோனல் பொத்தான் — லேபிள்</string>
+    <string name="mcg_btn_outlined_stroke">வெளிப்படுத்தப்பட்ட பொத்தான் — அவுட்லைன்</string>
+    <string name="mcg_btn_outlined_label">வெளிப்படுத்தப்பட்ட பொத்தான் — லேபிள்</string>
+    <string name="mcg_fab_bg">FAB — பின்புலம்</string>
+    <string name="mcg_fab_icon">FAB — ஐகான்</string>
+    <string name="mcg_s_icon">ICON / CONTROL</string>
+    <string name="mcg_icon_default">ஐகான் (இயல்புநிலை)</string>
+    <string name="mcg_icon_active">ஐகான் (செயலில் / தேர்ந்தெடுக்கப்பட்டது)</string>
+    <string name="mcg_switch">ஸ்விட்ச் / செக்பாக்ஸ் / ரேடியோ</string>
+    <string name="mcg_slider_thumb">ஸ்லைடர் — தம்ப்</string>
+    <string name="mcg_slider_track">ஸ்லைடர் — ட்ராக்</string>
+    <string name="mcg_ripple">ரிப்பிள் (தொடு பின்னூட்டம்)</string>
+    <string name="mcg_s_appbar">APP BAR / NAVIGATION</string>
+    <string name="mcg_toolbar">டூல்பார் / ஆப் பார்</string>
+    <string name="mcg_bottom_nav_items">கீழ் வழிசெலுத்தல் — உருப்படிகள்</string>
+    <string name="mcg_bottom_nav_selected">கீழ் வழிசெலுத்தல் — தேர்ந்தெடுக்கப்பட்டது</string>
+    <string name="mcg_tab_indicator">டேப் குறியீட்டாளர்</string>
+    <string name="mcg_s_chip">CHIP</string>
+    <string name="mcg_chip_bg">சிப் — பின்புலம்</string>
+    <string name="mcg_chip_label">சிப் — லேபிள்</string>
+    <string name="mcg_chip_border">சிப் — எல்லை</string>
+    <string name="mcg_s_project">YOUR PROJECT COLORS (from resources)</string>
+    <string name="mcg_title">வண்ண வழிகாட்டி</string>
+    <string name="mcg_empty">திட்ட வண்ணத் தட்டு எதுவும் கிடைக்கவில்லை. மெட்டீரியல் மேனேஜரைத் திறந்து வண்ணங்களை ஒருமுறை சேமிக்கவும்.</string>
+    <string name="mcg_dialog_intro">இதை லேஅவுட் XML-இல் ஒட்டவும்:</string>
+    <string name="mcg_dialog_current">தற்போதைய நிறம்</string>
+    <string name="mcg_dialog_hint">இந்த மதிப்பு ஒளி மற்றும் இருண்ட பயன்முறையைப் பின்பற்றி தானாகவே மாறும்.</string>
+    <string name="mcg_close">மூடு</string>
+    <string name="mcg_copy">குறிப்பைக் நகலெடு</string>
+    <string name="mcg_copied">நகலெடுக்கப்பட்டது</string>
+    <string name="mcg_project_note">colors.xml-லிருந்து</string>
+    <string name="mcg_attr_title">வண்ணப் பண்புகள்</string>
+    <string name="mcg_attr_on">ON — லேஅவுட் XML ?attr/colorPrimary போன்ற தீம் பண்புகளைப் பயன்படுத்துகிறது, எனவே வெளிர் மற்றும் இருண்ட மோட் இரண்டுமே வேலை செய்யும்</string>
+    <string name="mcg_attr_off">OFF — லேஅவுட் XML நிலையான ஹெக்ஸ் வண்ணங்களைப் பயன்படுத்துகிறது (#FF6750A4)</string>
+    <string name="mcg_guide_sub">ஒவ்வொரு விட்ஜெட் மற்றும் பண்புக்கும் எந்த மெட்டீரியல் பண்பைப் பயன்படுத்த வேண்டும், நேரடி ஸ்வாட்சுகளுடன்</string>
+</resources>

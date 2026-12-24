@@ -1,5 +1,11 @@
 package com.nexusteam.blacklogics;
 
+import androidx.appcompat.widget.Toolbar;
+import android.view.MenuItem;
+import android.graphics.drawable.Drawable;
+import com.google.android.material.color.MaterialColors;
+import com.google.android.material.appbar.MaterialToolbar;
+import com.google.android.material.color.DynamicColors;
 import android.animation.*;
 import android.app.*;
 import android.content.*;
@@ -19,13 +25,13 @@ import android.view.*;
 import android.view.View;
 import android.view.View.*;
 import android.view.animation.*;
+import android.webkit.*;
 import android.widget.*;
 import android.widget.AdapterView;
 import android.widget.ArrayAdapter;
 import android.widget.BaseAdapter;
 import android.widget.LinearLayout;
 import android.widget.ListView;
-import androidx.activity.EdgeToEdge;
 import androidx.annotation.*;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.constraintlayout.solver.*;
@@ -46,6 +52,7 @@ import com.example.myapp.*;
 import com.github.angads25.filepicker.*;
 import com.google.android.flexbox.*;
 import com.google.android.gms.ads.MobileAds;
+import com.google.android.gms.ads.RequestConfiguration;
 import com.google.android.gms.auth.api.*;
 import com.google.android.material.*;
 import com.google.android.material.floatingactionbutton.FloatingActionButton;
@@ -111,14 +118,15 @@ public class BlocksManagerDetailsActivity extends AppCompatActivity {
 	
 	@Override
 	protected void onCreate(Bundle _savedInstanceState) {
+		DynamicColors.applyToActivityIfAvailable(this);
 		super.onCreate(_savedInstanceState);
-		EdgeToEdge.enable(this);
 		setContentView(R.layout.blocks_manager_details);
 		initialize(_savedInstanceState);
 		
-		// It is causing a noticeable decrease in performance! We recommend you do this in the Application instead here if you know how.
 		MobileAds.initialize(this);
 		
+		List<String> testDeviceIds = Arrays.asList();
+		MobileAds.setRequestConfiguration(new RequestConfiguration.Builder().setTestDeviceIds(testDeviceIds).build());
 		initializeLogic();
 	}
 	
@@ -153,21 +161,19 @@ public class BlocksManagerDetailsActivity extends AppCompatActivity {
 	
 	private void initializeLogic() {
 		dip = ViewHelper.a(this, 1.0f);
-		ImageView back = findViewById(R.id.ig_toolbar_back);
-		TextView title = findViewById(R.id.tx_toolbar_title);
-		ImageView loadFile = findViewById(R.id.ig_toolbar_load_file);
-		
-		Helper.applyRippleToToolbarView(back);
-		back.setOnClickListener(Helper.getBackPressedClickListener(this));
-		title.setText("Manage Block");
-		loadFile.setColorFilter(0xFFFFFFFF, PorterDuff.Mode.MULTIPLY);
-		loadFile.setImageResource(R.drawable.ic_more_vert_black);
-		loadFile.setVisibility(View.VISIBLE);
-		Helper.applyRippleToToolbarView(loadFile);
-		loadFile.setOnClickListener(new View.OnClickListener() {
+		MaterialToolbar toolbar = (MaterialToolbar) findViewById(R.id.toolbar);
+		toolbar.setTitle("Manage Block");
+		toolbar.setNavigationOnClickListener(Helper.getBackPressedClickListener(this));
+		Drawable moreIcon = ContextCompat.getDrawable(this, R.drawable.ic_more_vert_black).mutate();
+		moreIcon.setTint(MaterialColors.getColor(toolbar, com.google.android.material.R.attr.colorOnSurfaceVariant));
+		MenuItem moreItem = toolbar.getMenu().add("More");
+		moreItem.setIcon(moreIcon);
+		moreItem.setShowAsAction(MenuItem.SHOW_AS_ACTION_ALWAYS);
+		toolbar.setOnMenuItemClickListener(new Toolbar.OnMenuItemClickListener() {
 			@Override
-			public void onClick(View v) {
+			public boolean onMenuItemClick(MenuItem item) {
 				showImportExportMenu();
+				return true;
 			}
 		});
 		paletteIndex = getIntent().getStringExtra("paletteIndex");
@@ -261,7 +267,7 @@ public class BlocksManagerDetailsActivity extends AppCompatActivity {
 	
 	
 	private void showImportExportMenu() {
-		PopupMenu popup = new PopupMenu(this, findViewById(R.id.ig_toolbar_load_file));
+		PopupMenu popup = new PopupMenu(this, findViewById(R.id.toolbar), android.view.Gravity.END);
 		popup.getMenu().add("Export Blocks");
 		popup.getMenu().add("Import Blocks");
 		
@@ -575,7 +581,8 @@ public class BlocksManagerDetailsActivity extends AppCompatActivity {
 		ArrayList<Double> _result = new ArrayList<Double>();
 		SparseBooleanArray _arr = _list.getCheckedItemPositions();
 		for (int _iIdx = 0; _iIdx < _arr.size(); _iIdx++) {
-			if (_arr.valueAt(_iIdx)) _result.add((double)_arr.keyAt(_iIdx));
+			if (_arr.valueAt(_iIdx))
+			_result.add((double)_arr.keyAt(_iIdx));
 		}
 		return _result;
 	}

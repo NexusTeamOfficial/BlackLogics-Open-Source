@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ld_title">Library যোগ কৰক</string>
+    <string name="ld_subtitle">Maven repositories ৰ পৰা ডাউনলোড কৰক</string>
+    <string name="ld_hint">নিৰ্ভৰশীলতা</string>
+    <string name="ld_helper">group:artifact:version</string>
+    <string name="ld_error_format">group:artifact:version ব্যৱহাৰ কৰক</string>
+    <string name="ld_paste">পেষ্ট কৰক</string>
+    <string name="ld_info">Library ৰ GitHub Readme ত নিৰ্ভৰশীলতা বিচাৰক। ভিতৰৰ নিৰ্ভৰশীলতাবোৰো (২ স্তৰলৈকে) ডাউনলোড হয়; আপোনাৰ আগতেই থকা libraries এৰি যোৱা হয়।</string>
+    <string name="ld_start">আৰম্ভ কৰক</string>
+    <string name="ld_pause">বিৰতি দিয়ক</string>
+    <string name="ld_resume">পুনৰ আৰম্ভ কৰক</string>
+    <string name="ld_cancel">বাতিল কৰক</string>
+</resources>

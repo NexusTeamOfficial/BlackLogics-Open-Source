@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drw_section_app">App</string>
+    <string name="drw_section_tools">Tools</string>
+    <string name="drw_section_support">Support</string>
+</resources>

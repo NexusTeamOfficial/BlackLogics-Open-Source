@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pst_title">પ્રોજેક્ટ સેટિંગ્સ</string>
+    <string name="pst_section_app">એપ્લિકેશન</string>
+    <string name="pst_section_code">કોડ જનરેશન</string>
+    <string name="pst_section_advanced">એડવાન્સ</string>
+    <string name="pst_min_sdk">ન્યૂનતમ SDK આવૃત્તિ</string>
+    <string name="pst_target_sdk">લક્ષ્ય SDK આવૃત્તિ</string>
+    <string name="pst_app_class">એપ્લિકેશન ક્લાસ નામ</string>
+    <string name="pst_view_binding">ViewBinding સક્ષમ કરો</string>
+    <string name="pst_remove_deprecated">જૂની ડેપ્રિકેટેડ મેથડ દૂર કરો</string>
+    <string name="pst_material">MaterialComponents વાપરો</string>
+    <string name="pst_encrypt">સંસાધનો એન્ક્રિપ્ટ કરો</string>
+    <string name="pst_obfuscate">કોડ ઓબ્ફસ્કેટ કરો</string>
+    <string name="pst_logging">લોગિંગ સક્ષમ કરો</string>
+    <string name="pst_compress">સંસાધનો કોમ્પ્રેસ કરો</string>
+    <string name="pst_backup">બેકઅપની પરવાનગી આપો</string>
+    <string name="pst_autosave">ઓટો સેવ</string>
+    <string name="pst_save">સેવ કરો</string>
+    <string name="pst_saved">પ્રોજેક્ટ સેટિંગ્સ સેવ થઈ</string>
+    <string name="pst_cd_back">પાછળ</string>
+    <string name="pst_err_empty">SDK મૂલ્યો ખાલી ન હોઈ શકે</string>
+    <string name="pst_err_number">SDK મૂલ્યો માન્ય સંખ્યા હોવા જોઈએ</string>
+    <string name="pst_unsaved_title">ફેરફાર સેવ થયા નથી</string>
+    <string name="pst_unsaved_msg">તમારા ફેરફાર છોડી દેવા?</string>
+    <string name="pst_discard">છોડો</string>
+    <string name="pst_keep">એડિટ ચાલુ રાખો</string>
+</resources>

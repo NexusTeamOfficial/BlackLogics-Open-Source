@@ -1,4 +1,16 @@
 package com.nexusteam.sdk.project.keystore;
+import androidx.appcompat.app.AppCompatActivity;
+import android.content.res.Configuration;
+import com.google.android.material.color.DynamicColors;
+import androidx.core.view.WindowInsetsControllerCompat;
+import androidx.core.view.WindowInsetsCompat;
+import androidx.core.view.WindowCompat;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.OnApplyWindowInsetsListener;
+import androidx.core.graphics.Insets;
+import androidx.annotation.NonNull;
+import com.google.android.material.appbar.MaterialToolbar;
+import com.google.android.material.appbar.AppBarLayout;
 import com.nexusteam.internal.StringResourceManager;
 import android.content.Context;
 
@@ -38,7 +50,7 @@ import java.io.OutputStream;
  * AndroidManifest me register karna mat bhoolna:
  * <activity android:name="com.nexusteam.sdk.project.keystore.ManageKeystoreActivity" />
  */
-public class ManageKeystoreActivity extends Activity
+public class ManageKeystoreActivity extends AppCompatActivity
 implements View.OnClickListener, CompoundButton.OnCheckedChangeListener {
 
 	private static final int REQ_PICK = 4101;
@@ -56,10 +68,34 @@ implements View.OnClickListener, CompoundButton.OnCheckedChangeListener {
 
 	private boolean updatingUi = false;
 
+	/** Set false to always use the static palette. */
+	private static final boolean USE_DYNAMIC_COLORS = true;
+
+	private View root;
+	private AppBarLayout appBar;
+	private MaterialToolbar toolbar;
+	private View scroll;
+
 	@Override
 	protected void onCreate(Bundle savedInstanceState) {
+		if (USE_DYNAMIC_COLORS) DynamicColors.applyToActivityIfAvailable(this);
 		super.onCreate(savedInstanceState);
+
+		WindowCompat.setDecorFitsSystemWindows(getWindow(), false);
+		boolean night = (getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK)
+				== Configuration.UI_MODE_NIGHT_YES;
+		WindowInsetsControllerCompat bars =
+				WindowCompat.getInsetsController(getWindow(), getWindow().getDecorView());
+		bars.setAppearanceLightStatusBars(!night);
+		bars.setAppearanceLightNavigationBars(!night);
+
 		setContentView(R.layout.manage_keystore);
+
+		root = findViewById(R.id.root);
+		appBar = (AppBarLayout) findViewById(R.id.app_bar);
+		toolbar = (MaterialToolbar) findViewById(R.id.toolbar);
+		scroll = findViewById(R.id.vscroll2);
+		applyInsets();
 
 		swUse = (MaterialSwitch) findViewById(R.id.sw_use_keystore);
 		tvTitle = (TextView) findViewById(R.id.tv_ks_title);
@@ -75,11 +111,13 @@ implements View.OnClickListener, CompoundButton.OnCheckedChangeListener {
 		btnExport.setOnClickListener(this);
 		btnRemove.setOnClickListener(this);
 
-		ImageView back = (ImageView) findViewById(R.id.ig_toolbar_back);
-		back.setOnClickListener(this);
-		Helper.applyRippleToToolbarView(back);
-
-		((TextView) findViewById(R.id.tx_toolbar_title)).setText(StringResourceManager.a().a((Context) this, R.string.design_drawer_menu_keystore));
+		toolbar.setNavigationOnClickListener(new View.OnClickListener() {
+			@Override
+			public void onClick(View v) {
+				finish();
+			}
+		});
+		toolbar.setTitle(StringResourceManager.a().a((Context) this, R.string.design_drawer_menu_keystore));
 
 		String scId = getIntent().getStringExtra("sc_id");
 		if (scId == null || scId.trim().isEmpty()) {
@@ -114,6 +152,25 @@ implements View.OnClickListener, CompoundButton.OnCheckedChangeListener {
 		}
 	}
 
+	// ------------------------------------------------------------
+	// Edge-to-edge insets (same plumbing as the other M3 manager screens)
+	// ------------------------------------------------------------
+
+	private void applyInsets() {
+		ViewCompat.setOnApplyWindowInsetsListener(root, new OnApplyWindowInsetsListener() {
+			@NonNull
+			@Override
+			public WindowInsetsCompat onApplyWindowInsets(@NonNull View v,
+			                                              @NonNull WindowInsetsCompat insets) {
+				Insets sb = insets.getInsets(WindowInsetsCompat.Type.systemBars()
+						| WindowInsetsCompat.Type.displayCutout());
+				appBar.setPadding(sb.left, sb.top, sb.right, 0);
+				scroll.setPadding(sb.left, 0, sb.right, dp(24) + sb.bottom);
+				return insets;
+			}
+		});
+	}
+
 	@Override
 	public void onCheckedChanged(CompoundButton buttonView, boolean isChecked) {
 		if (updatingUi) {
@@ -127,9 +184,7 @@ implements View.OnClickListener, CompoundButton.OnCheckedChangeListener {
 	@Override
 	public void onClick(View v) {
 		int id = v.getId();
-		if (id == R.id.ig_toolbar_back) {
-			finish();
-		} else if (id == R.id.btn_import) {
+		if (id == R.id.btn_import) {
 			Intent i = new Intent(Intent.ACTION_OPEN_DOCUMENT);
 			i.addCategory(Intent.CATEGORY_OPENABLE);
 			i.setType("*/*");

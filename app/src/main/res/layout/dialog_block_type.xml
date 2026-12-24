@@ -2,6 +2,7 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
+	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="wrap_content"
 	android:orientation="vertical"
@@ -13,78 +14,87 @@
 		android:layout_width="wrap_content"
 		android:layout_height="wrap_content"
 		android:layout_marginBottom="16dp"
-		android:text="Block type"
+		android:text="@string/m3ui_block_type"
 		android:textSize="18sp"
-		android:textStyle="bold" />
+		android:textStyle="bold"
+		android:textColor="@color/textColor" />
 	<RadioGroup
 		android:id="@+id/radioGroupBlockType"
 		android:layout_width="match_parent"
 		android:layout_height="wrap_content"
 		android:orientation="vertical">
-		<RadioButton
+		<com.google.android.material.radiobutton.MaterialRadioButton
 			android:id="@+id/radioRegular"
 			android:focusable="false"
 			android:layout_width="wrap_content"
 			android:layout_height="wrap_content"
 			android:layout_marginBottom="8dp"
-			android:text="Regular block (regular)"
-			android:textSize="12sp" />
-		<RadioButton
+			android:text="@string/m3ui_regular_block_regular"
+			android:textSize="12sp"
+			android:textColor="@color/textColor" />
+		<com.google.android.material.radiobutton.MaterialRadioButton
 			android:id="@+id/radioIf"
 			android:focusable="false"
 			android:layout_width="wrap_content"
 			android:layout_height="wrap_content"
 			android:layout_marginBottom="8dp"
-			android:text="if block (c)"
-			android:textSize="12sp" />
-		<RadioButton
+			android:text="@string/m3ui_if_block_c"
+			android:textSize="12sp"
+			android:textColor="@color/textColor" />
+		<com.google.android.material.radiobutton.MaterialRadioButton
 			android:id="@+id/radioIfElse"
 			android:focusable="false"
 			android:layout_width="wrap_content"
 			android:layout_height="wrap_content"
 			android:layout_marginBottom="8dp"
-			android:text="if-else block (e)"
-			android:textSize="12sp" />
-		<RadioButton
+			android:text="@string/m3ui_if_else_block_e"
+			android:textSize="12sp"
+			android:textColor="@color/textColor" />
+		<com.google.android.material.radiobutton.MaterialRadioButton
 			android:id="@+id/radioString"
 			android:focusable="false"
 			android:layout_width="wrap_content"
 			android:layout_height="wrap_content"
 			android:layout_marginBottom="8dp"
-			android:text="String (s)"
-			android:textSize="12sp" />
-		<RadioButton
+			android:text="@string/m3ui_string_s"
+			android:textSize="12sp"
+			android:textColor="@color/textColor" />
+		<com.google.android.material.radiobutton.MaterialRadioButton
 			android:id="@+id/radioBoolean"
 			android:focusable="false"
 			android:layout_width="wrap_content"
 			android:layout_height="wrap_content"
 			android:layout_marginBottom="8dp"
-			android:text="Boolean (b)"
-			android:textSize="12sp" />
-		<RadioButton
+			android:text="@string/m3ui_boolean_b"
+			android:textSize="12sp"
+			android:textColor="@color/textColor" />
+		<com.google.android.material.radiobutton.MaterialRadioButton
 			android:id="@+id/radioNumber"
 			android:focusable="false"
 			android:layout_width="wrap_content"
 			android:layout_height="wrap_content"
 			android:layout_marginBottom="8dp"
-			android:text="Number (d)"
-			android:textSize="12sp" />
-		<RadioButton
+			android:text="@string/m3ui_number_d"
+			android:textSize="12sp"
+			android:textColor="@color/textColor" />
+		<com.google.android.material.radiobutton.MaterialRadioButton
 			android:id="@+id/radioVariable"
 			android:focusable="false"
 			android:layout_width="wrap_content"
 			android:layout_height="wrap_content"
 			android:layout_marginBottom="8dp"
-			android:text="Variable (v)"
-			android:textSize="12sp" />
-		<RadioButton
+			android:text="@string/m3ui_variable_v"
+			android:textSize="12sp"
+			android:textColor="@color/textColor" />
+		<com.google.android.material.radiobutton.MaterialRadioButton
 			android:id="@+id/radioMap"
 			android:focusable="false"
 			android:layout_width="wrap_content"
 			android:layout_height="wrap_content"
 			android:layout_marginBottom="8dp"
-			android:text="Map (a)"
-			android:textSize="12sp" />
+			android:text="@string/m3ui_map_a"
+			android:textSize="12sp"
+			android:textColor="@color/textColor" />
 	</RadioGroup>
 	<LinearLayout
 		android:id="@+id/linear4"
@@ -93,20 +103,22 @@
 		android:layout_marginTop="16dp"
 		android:orientation="horizontal"
 		android:gravity="end">
-		<Button
+		<com.google.android.material.button.MaterialButton
+    style="@style/Widget.Material3.Button"
 			android:id="@+id/btnCancel"
 			android:layout_width="wrap_content"
 			android:layout_height="wrap_content"
 			android:background="@android:color/transparent"
-			android:text="Cancel"
+			android:text="@string/m3ui_cancel"
 			android:textSize="12sp"
 			android:textColor="#666666"
 			android:layout_marginEnd="8dp" />
-		<Button
+		<com.google.android.material.button.MaterialButton
+    style="@style/Widget.Material3.Button"
 			android:id="@+id/btnSave"
 			android:layout_width="wrap_content"
 			android:layout_height="wrap_content"
-			android:text="Save"
+			android:text="@string/m3ui_save"
 			android:textSize="12sp"
 			android:textColor="@android:color/white"
 			android:backgroundTint="#1E88E5" />

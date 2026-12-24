@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="admob_edit">సవరించు</string>
+    <string name="admob_no_ad_units">చూపడానికి Ad Units లేవు</string>
+    <string name="admob_cd_back">వెనక్కి</string>
+    <string name="admob_cd_console">AdMob కన్సోల్ తెరువు</string>
+    <string name="admob_cd_add_ad_unit">Ad unit జోడించు</string>
+    <string name="admob_cd_import_ad_units">Ad units దిగుమతి చేయి</string>
+    <string name="admob_cd_add_test_device">పరీక్ష పరికరాన్ని జోడించు</string>
+    <string name="admob_cd_app_icon">యాప్ చిహ్నం</string>
+    <string name="admob_cd_selected">ఎంచుకున్నవి</string>
+    <string name="admob_cd_delete">తొలగించు</string>
+    <string name="admob_cd_delete_device">పరికరాన్ని తొలగించు</string>
+    <string name="admob_hint_name">పేరు</string>
+    <string name="admob_hint_ad_unit_id">Ad Unit ID</string>
+    <string name="admob_hint_device_id">పరికర ID</string>
+    <string name="admob_menu_help">సహాయం</string>
+    <string name="admob_menu_settings">సెట్టింగ్‌లు</string>
+    <string name="admob_subscription_required">AdMobకి క్రియాశీల సభ్యత్వం అవసరం. ఆన్ చేయడానికి సభ్యత్వం తీసుకోండి.</string>
+</resources>

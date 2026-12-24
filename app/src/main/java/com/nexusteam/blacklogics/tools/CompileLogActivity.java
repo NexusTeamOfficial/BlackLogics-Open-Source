@@ -1,5 +1,6 @@
 package com.nexusteam.blacklogics.tools;
 
+import com.google.android.material.color.DynamicColors;
 import com.nexusteam.internal.StringResourceManager;
 
 import android.content.ClipData;
@@ -167,6 +168,7 @@ public class CompileLogActivity extends AppCompatActivity {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
+        DynamicColors.applyToActivityIfAvailable(this);
         super.onCreate(savedInstanceState);
         setContentView(R.layout.compile_log_build);
 

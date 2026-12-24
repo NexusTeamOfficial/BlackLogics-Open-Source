@@ -9,12 +9,13 @@
         android:id="@+id/_coordinator"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:background="?attr/colorSurface">
+        android:background="@color/xmas_bg">
 
         <com.google.android.material.appbar.AppBarLayout
             android:id="@+id/app_bar"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:background="@color/xmas_bg"
             app:liftOnScroll="true"
             app:liftOnScrollTargetViewId="@id/myprojects">
 
@@ -24,7 +25,7 @@
                 android:layout_height="?attr/actionBarSize"
                 app:navigationContentDescription="@string/pr_cd_menu"
                 app:navigationIcon="@drawable/ic_menu_sharp"
-                app:navigationIconTint="?attr/colorOnSurface">
+                app:navigationIconTint="@color/xmas_red">
 
                 <ImageView
                     android:id="@+id/baseTop"
@@ -46,6 +47,8 @@
                 android:layout_marginBottom="8dp"
                 android:hint="@string/pr_search_hint"
                 android:visibility="gone"
+                app:boxStrokeColor="@color/xmas_red"
+                app:startIconTint="@color/xmas_green"
                 app:endIconMode="clear_text"
                 app:startIconDrawable="@drawable/ic_pr_search">
 
@@ -67,7 +70,7 @@
                 android:paddingEnd="20dp"
                 android:paddingBottom="8dp"
                 android:textAppearance="?attr/textAppearanceLabelLarge"
-                android:textColor="?attr/colorOnSurfaceVariant" />
+                android:textColor="@color/xmas_green" />
         </com.google.android.material.appbar.AppBarLayout>
 
         <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
@@ -107,7 +110,7 @@
                         android:layout_height="72dp"
                         android:importantForAccessibility="no"
                         android:src="@drawable/ic_folder_48dp"
-                        app:tint="?attr/colorOutline" />
+                        app:tint="@color/xmas_green" />
 
                     <TextView
                         android:id="@+id/empty_title"
@@ -144,7 +147,10 @@
             android:layout_gravity="bottom|end"
             android:layout_margin="16dp"
             android:text="@string/pr_new_project"
-            app:icon="@drawable/ic_pr_add" />
+            app:icon="@drawable/ic_pr_add"
+            android:textColor="#FFFFFF"
+            app:iconTint="#FFFFFF"
+            app:backgroundTint="@color/xmas_shape" />
     </androidx.coordinatorlayout.widget.CoordinatorLayout>
 
     <!-- Same drawer content as before (ids are bound in code) -->

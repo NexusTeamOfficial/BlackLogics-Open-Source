@@ -2,6 +2,7 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
+	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="match_parent"
 	android:orientation="vertical">
@@ -21,7 +22,7 @@
 				android:layout_height="wrap_content"
 				android:padding="8dp"
 				android:orientation="vertical">
-				<RadioButton
+				<com.google.android.material.radiobutton.MaterialRadioButton
 					android:id="@+id/width_match_parent"
 					android:focusable="false"
 					android:layout_width="match_parent"
@@ -29,8 +30,9 @@
 					android:padding="8dp"
 					android:text="match_parent"
 					android:textSize="12sp"
+					android:textColor="@color/textColor"
 					android:checked="true" />
-				<RadioButton
+				<com.google.android.material.radiobutton.MaterialRadioButton
 					android:id="@+id/width_wrap_content"
 					android:focusable="false"
 					android:layout_width="match_parent"
@@ -38,28 +40,32 @@
 					android:padding="8dp"
 					android:text="wrap_content"
 					android:textSize="12sp"
+					android:textColor="@color/textColor"
 					android:checked="true" />
-				<RadioButton
+				<com.google.android.material.radiobutton.MaterialRadioButton
 					android:id="@+id/width_custom"
 					android:focusable="false"
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
 					android:padding="8dp"
-					android:text="Value in Dp"
-					android:textSize="12sp" />
+					android:text="@string/m3ui_value_in_dp"
+					android:textSize="12sp"
+					android:textColor="@color/textColor" />
 				<LinearLayout
 					android:id="@+id/linear13"
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
 					android:padding="8dp"
 					android:orientation="horizontal">
-					<EditText
+					<com.google.android.material.textfield.TextInputEditText
 						android:id="@+id/edittext_width"
 						android:focusable="false"
 						android:layout_width="wrap_content"
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:textSize="12sp"
+						android:textColor="@color/textColor"
+						android:textColorHint="#607D8B"
 						android:layout_weight="1" />
 					<TextView
 						android:id="@+id/textview8"
@@ -68,7 +74,8 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:text="dp"
-						android:textSize="12sp" />
+						android:textSize="12sp"
+						android:textColor="@color/textColor" />
 				</LinearLayout>
 			</RadioGroup>
 			<RadioGroup
@@ -77,7 +84,7 @@
 				android:layout_height="wrap_content"
 				android:padding="8dp"
 				android:orientation="vertical">
-				<RadioButton
+				<com.google.android.material.radiobutton.MaterialRadioButton
 					android:id="@+id/height_match_parent"
 					android:focusable="false"
 					android:layout_width="match_parent"
@@ -85,8 +92,9 @@
 					android:padding="8dp"
 					android:text="match_parent"
 					android:textSize="12sp"
+					android:textColor="@color/textColor"
 					android:checked="true" />
-				<RadioButton
+				<com.google.android.material.radiobutton.MaterialRadioButton
 					android:id="@+id/height_wrap_content"
 					android:focusable="false"
 					android:layout_width="match_parent"
@@ -94,28 +102,32 @@
 					android:padding="8dp"
 					android:text="wrap_content"
 					android:textSize="12sp"
+					android:textColor="@color/textColor"
 					android:checked="true" />
-				<RadioButton
+				<com.google.android.material.radiobutton.MaterialRadioButton
 					android:id="@+id/height_custom"
 					android:focusable="false"
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
 					android:padding="8dp"
-					android:text="Value in Dp"
-					android:textSize="12sp" />
+					android:text="@string/m3ui_value_in_dp"
+					android:textSize="12sp"
+					android:textColor="@color/textColor" />
 				<LinearLayout
 					android:id="@+id/linear10"
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
 					android:padding="8dp"
 					android:orientation="horizontal">
-					<EditText
+					<com.google.android.material.textfield.TextInputEditText
 						android:id="@+id/edittext_height"
 						android:focusable="false"
 						android:layout_width="wrap_content"
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:textSize="12sp"
+						android:textColor="@color/textColor"
+						android:textColorHint="#607D8B"
 						android:layout_weight="1" />
 					<TextView
 						android:id="@+id/textview7"
@@ -124,7 +136,8 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:text="dp"
-						android:textSize="12sp" />
+						android:textSize="12sp"
+						android:textColor="@color/textColor" />
 				</LinearLayout>
 			</RadioGroup>
 			<LinearLayout
@@ -139,14 +152,16 @@
 					android:layout_height="wrap_content"
 					android:padding="8dp"
 					android:orientation="horizontal">
-					<EditText
+					<com.google.android.material.textfield.TextInputEditText
 						android:id="@+id/padding_all"
 						android:focusable="false"
 						android:layout_width="wrap_content"
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:textSize="12sp"
-						android:hint="All"
+						android:textColor="@color/textColor"
+						android:hint="@string/m3ui_all"
+						android:textColorHint="#607D8B"
 						android:layout_weight="1" />
 					<TextView
 						android:id="@+id/textview2"
@@ -155,16 +170,18 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:text="dp"
-						android:textSize="12sp" />
-					<CheckBox
+						android:textSize="12sp"
+						android:textColor="#000000" />
+					<com.google.android.material.checkbox.MaterialCheckBox
 						android:id="@+id/cb_padding_all"
 						android:focusable="false"
 						android:layout_width="wrap_content"
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:gravity="center_horizontal|center_vertical"
-						android:text="All"
-						android:textSize="12sp" />
+						android:text="@string/m3ui_all"
+						android:textSize="12sp"
+						android:textColor="#000000" />
 				</LinearLayout>
 				<LinearLayout
 					android:id="@+id/linear7"
@@ -172,14 +189,16 @@
 					android:layout_height="wrap_content"
 					android:padding="8dp"
 					android:orientation="horizontal">
-					<EditText
+					<com.google.android.material.textfield.TextInputEditText
 						android:id="@+id/padding_left"
 						android:focusable="false"
 						android:layout_width="80dp"
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:textSize="12sp"
-						android:hint="left"
+						android:textColor="#000000"
+						android:hint="@string/m3ui_left"
+						android:textColorHint="#607D8B"
 						android:layout_weight="1" />
 					<TextView
 						android:id="@+id/textview3"
@@ -188,15 +207,18 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:text="dp"
-						android:textSize="12sp" />
-					<EditText
+						android:textSize="12sp"
+						android:textColor="#000000" />
+					<com.google.android.material.textfield.TextInputEditText
 						android:id="@+id/padding_top"
 						android:focusable="false"
 						android:layout_width="80dp"
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:textSize="12sp"
-						android:hint="top"
+						android:textColor="#000000"
+						android:hint="@string/m3ui_top"
+						android:textColorHint="#607D8B"
 						android:layout_weight="1" />
 					<TextView
 						android:id="@+id/textview4"
@@ -205,7 +227,8 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:text="dp"
-						android:textSize="12sp" />
+						android:textSize="12sp"
+						android:textColor="#000000" />
 				</LinearLayout>
 				<LinearLayout
 					android:id="@+id/linear8"
@@ -213,14 +236,16 @@
 					android:layout_height="wrap_content"
 					android:padding="8dp"
 					android:orientation="horizontal">
-					<EditText
+					<com.google.android.material.textfield.TextInputEditText
 						android:id="@+id/padding_right"
 						android:focusable="false"
 						android:layout_width="80dp"
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:textSize="12sp"
-						android:hint="right"
+						android:textColor="#000000"
+						android:hint="@string/m3ui_right"
+						android:textColorHint="#607D8B"
 						android:layout_weight="1" />
 					<TextView
 						android:id="@+id/textview5"
@@ -229,15 +254,18 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:text="dp"
-						android:textSize="12sp" />
-					<EditText
+						android:textSize="12sp"
+						android:textColor="#000000" />
+					<com.google.android.material.textfield.TextInputEditText
 						android:id="@+id/padding_bottom"
 						android:focusable="false"
 						android:layout_width="80dp"
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:textSize="12sp"
-						android:hint="bottom"
+						android:textColor="#000000"
+						android:hint="@string/m3ui_bottom"
+						android:textColorHint="#607D8B"
 						android:layout_weight="1" />
 					<TextView
 						android:id="@+id/textview6"
@@ -246,7 +274,8 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:text="dp"
-						android:textSize="12sp" />
+						android:textSize="12sp"
+						android:textColor="#000000" />
 				</LinearLayout>
 			</LinearLayout>
 			<LinearLayout
@@ -261,14 +290,16 @@
 					android:layout_height="wrap_content"
 					android:padding="8dp"
 					android:orientation="horizontal">
-					<EditText
+					<com.google.android.material.textfield.TextInputEditText
 						android:id="@+id/margin_all"
 						android:focusable="false"
 						android:layout_width="wrap_content"
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:textSize="12sp"
-						android:hint="All"
+						android:textColor="#000000"
+						android:hint="@string/m3ui_all"
+						android:textColorHint="#607D8B"
 						android:layout_weight="1" />
 					<TextView
 						android:id="@+id/textview9"
@@ -277,16 +308,18 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:text="dp"
-						android:textSize="12sp" />
-					<CheckBox
+						android:textSize="12sp"
+						android:textColor="#000000" />
+					<com.google.android.material.checkbox.MaterialCheckBox
 						android:id="@+id/cb_margin_all"
 						android:focusable="false"
 						android:layout_width="wrap_content"
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:gravity="center_horizontal|center_vertical"
-						android:text="All"
-						android:textSize="12sp" />
+						android:text="@string/m3ui_all"
+						android:textSize="12sp"
+						android:textColor="#000000" />
 				</LinearLayout>
 				<LinearLayout
 					android:id="@+id/linear16"
@@ -294,14 +327,16 @@
 					android:layout_height="wrap_content"
 					android:padding="8dp"
 					android:orientation="horizontal">
-					<EditText
+					<com.google.android.material.textfield.TextInputEditText
 						android:id="@+id/margin_left"
 						android:focusable="false"
 						android:layout_width="80dp"
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:textSize="12sp"
-						android:hint="left"
+						android:textColor="#000000"
+						android:hint="@string/m3ui_left"
+						android:textColorHint="#607D8B"
 						android:layout_weight="1" />
 					<TextView
 						android:id="@+id/textview10"
@@ -310,15 +345,18 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:text="dp"
-						android:textSize="12sp" />
-					<EditText
+						android:textSize="12sp"
+						android:textColor="#000000" />
+					<com.google.android.material.textfield.TextInputEditText
 						android:id="@+id/margin_top"
 						android:focusable="false"
 						android:layout_width="80dp"
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:textSize="12sp"
-						android:hint="top"
+						android:textColor="#000000"
+						android:hint="@string/m3ui_top"
+						android:textColorHint="#607D8B"
 						android:layout_weight="1" />
 					<TextView
 						android:id="@+id/textview11"
@@ -327,7 +365,8 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:text="dp"
-						android:textSize="12sp" />
+						android:textSize="12sp"
+						android:textColor="#000000" />
 				</LinearLayout>
 				<LinearLayout
 					android:id="@+id/linear17"
@@ -335,14 +374,16 @@
 					android:layout_height="wrap_content"
 					android:padding="8dp"
 					android:orientation="horizontal">
-					<EditText
+					<com.google.android.material.textfield.TextInputEditText
 						android:id="@+id/margin_right"
 						android:focusable="false"
 						android:layout_width="80dp"
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:textSize="12sp"
-						android:hint="right"
+						android:textColor="#000000"
+						android:hint="@string/m3ui_right"
+						android:textColorHint="#607D8B"
 						android:layout_weight="1" />
 					<TextView
 						android:id="@+id/textview12"
@@ -351,15 +392,18 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:text="dp"
-						android:textSize="12sp" />
-					<EditText
+						android:textSize="12sp"
+						android:textColor="#000000" />
+					<com.google.android.material.textfield.TextInputEditText
 						android:id="@+id/margin_bottom"
 						android:focusable="false"
 						android:layout_width="80dp"
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:textSize="12sp"
-						android:hint="bottom"
+						android:textColor="#000000"
+						android:hint="@string/m3ui_bottom"
+						android:textColorHint="#607D8B"
 						android:layout_weight="1" />
 					<TextView
 						android:id="@+id/textview13"
@@ -368,7 +412,8 @@
 						android:layout_height="wrap_content"
 						android:padding="8dp"
 						android:text="dp"
-						android:textSize="12sp" />
+						android:textSize="12sp"
+						android:textColor="#000000" />
 				</LinearLayout>
 			</LinearLayout>
 		</LinearLayout>

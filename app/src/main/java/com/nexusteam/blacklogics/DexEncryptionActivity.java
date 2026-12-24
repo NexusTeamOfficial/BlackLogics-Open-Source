@@ -1,5 +1,14 @@
 package com.nexusteam.blacklogics;
 
+import androidx.annotation.NonNull;
+import androidx.core.view.WindowInsetsCompat;
+import androidx.core.view.WindowCompat;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.OnApplyWindowInsetsListener;
+import androidx.core.graphics.Insets;
+import com.google.android.material.appbar.AppBarLayout;
+import com.google.android.material.appbar.MaterialToolbar;
+import com.google.android.material.color.DynamicColors;
 import android.animation.*;
 import android.app.*;
 import android.content.*;
@@ -15,13 +24,13 @@ import android.util.*;
 import android.view.*;
 import android.view.View.*;
 import android.view.animation.*;
+import android.webkit.*;
 import android.widget.*;
 import android.widget.CompoundButton;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.ScrollView;
 import android.widget.TextView;
-import androidx.activity.EdgeToEdge;
 import androidx.annotation.*;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.constraintlayout.solver.*;
@@ -42,6 +51,7 @@ import com.example.myapp.*;
 import com.github.angads25.filepicker.*;
 import com.google.android.flexbox.*;
 import com.google.android.gms.ads.MobileAds;
+import com.google.android.gms.ads.RequestConfiguration;
 import com.google.android.gms.auth.api.*;
 import com.google.android.material.*;
 import com.google.android.material.card.*;
@@ -95,14 +105,16 @@ public class DexEncryptionActivity extends com.nexusteam.blacklogics.lib.base.Lo
 	
 	@Override
 	protected void onCreate(Bundle _savedInstanceState) {
+		DynamicColors.applyToActivityIfAvailable(this);
 		super.onCreate(_savedInstanceState);
-		EdgeToEdge.enable(this);
-		setContentView(R.layout.dex_encryption);
+		setContentView(R.layout.dex_encryption_m3);
+		setupM3Insets();
 		initialize(_savedInstanceState);
 		
-		// It is causing a noticeable decrease in performance! We recommend you do this in the Application instead here if you know how.
 		MobileAds.initialize(this);
 		
+		List<String> testDeviceIds = Arrays.asList();
+		MobileAds.setRequestConfiguration(new RequestConfiguration.Builder().setTestDeviceIds(testDeviceIds).build());
 		initializeLogic();
 	}
 	
@@ -138,18 +150,28 @@ public class DexEncryptionActivity extends com.nexusteam.blacklogics.lib.base.Lo
 		});
 	}
 	
+	private void setupM3Insets() {
+		WindowCompat.setDecorFitsSystemWindows(getWindow(), false);
+		final View appBar = findViewById(R.id.app_bar);
+		final View scroll = findViewById(R.id.vscroll2);
+		ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.root), new OnApplyWindowInsetsListener() {
+			@NonNull
+			@Override
+			public WindowInsetsCompat onApplyWindowInsets(@NonNull View v, @NonNull WindowInsetsCompat insets) {
+				Insets sb = insets.getInsets(WindowInsetsCompat.Type.systemBars()
+						| WindowInsetsCompat.Type.displayCutout());
+				appBar.setPadding(sb.left, sb.top, sb.right, 0);
+				scroll.setPadding(sb.left, 0, sb.right,
+						Math.round(24 * getResources().getDisplayMetrics().density) + sb.bottom);
+				return insets;
+			}
+		});
+	}
+
 	private void initializeLogic() {
-		ImageView back = findViewById(R.id.ig_toolbar_back);
-		TextView title = findViewById(R.id.tx_toolbar_title);
-		ImageView loadFile = findViewById(R.id.ig_toolbar_load_file);
-		
-		Helper.applyRippleToToolbarView(back);
-		back.setOnClickListener(Helper.getBackPressedClickListener(this));
-		title.setText("Dex Encryption");
-		loadFile.setColorFilter(0xFFFFFFFF, PorterDuff.Mode.MULTIPLY);
-		loadFile.setImageResource(R.drawable.ic_more_vert_black);
-		loadFile.setVisibility(View.GONE);
-		Helper.applyRippleToToolbarView(loadFile);
+		MaterialToolbar toolbar = (MaterialToolbar) findViewById(R.id.toolbar);
+		toolbar.setTitle("Dex Encryption");
+		toolbar.setNavigationOnClickListener(Helper.getBackPressedClickListener(this));
 		isEncryptEnabled = projectSettings.isObfuscateCode();
 		sw_dex_protect.setChecked(isEncryptEnabled);
 	}
@@ -185,7 +207,8 @@ public class DexEncryptionActivity extends com.nexusteam.blacklogics.lib.base.Lo
 		ArrayList<Double> _result = new ArrayList<Double>();
 		SparseBooleanArray _arr = _list.getCheckedItemPositions();
 		for (int _iIdx = 0; _iIdx < _arr.size(); _iIdx++) {
-			if (_arr.valueAt(_iIdx)) _result.add((double)_arr.keyAt(_iIdx));
+			if (_arr.valueAt(_iIdx))
+			_result.add((double)_arr.keyAt(_iIdx));
 		}
 		return _result;
 	}

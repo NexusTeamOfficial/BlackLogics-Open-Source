@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="im_import">সংগ্ৰহৰ পৰা আমদানি কৰক</string>
+    <string name="im_delete">মচক</string>
+    <string name="im_cd_image">প্ৰতিচ্ছবি</string>
+    <string name="im_cd_rotate">ঘূৰাওক</string>
+    <string name="im_cd_flip_h">অনুভূমিকভাৱে লুটিয়াওক</string>
+    <string name="im_cd_flip_v">উলম্বভাৱে লুটিয়াওক</string>
+    <string name="im_cd_ninepatch">9-patch প্ৰতিচ্ছবি</string>
+</resources>

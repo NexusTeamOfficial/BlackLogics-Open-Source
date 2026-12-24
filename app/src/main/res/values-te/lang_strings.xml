@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lang_title">యాప్ భాష</string>
+    <string name="lang_cd_back">బ్యాక్</string>
+    <string name="lang_cd_selected">ఎంపిక చేయబడింది</string>
+    <string name="lang_note">కొత్త భాషను వర్తింపజేయడానికి యాప్ తిరిగి తెరవబడుతుంది</string>
+</resources>

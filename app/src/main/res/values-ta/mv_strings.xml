@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mv_delete">நீக்கு</string>
+    <string name="mv_add">சேர்</string>
+    <string name="mv_add_view">+ View சேர்</string>
+    <string name="mv_add_custom_view">+ தனிப்பயன் view சேர்</string>
+    <string name="mv_cd_add">View சேர்</string>
+    <string name="mv_cd_add_view">View சேர்</string>
+    <string name="mv_cd_delete">நீக்கு</string>
+    <string name="mv_cd_settings">View அமைப்புகள்</string>
+    <string name="mv_cd_previous">முந்தைய preset</string>
+    <string name="mv_cd_next">அடுத்த preset</string>
+    <string name="mv_cd_preset_preview">Preset முன்னோட்டம்</string>
+    <string name="mv_cd_thumbnail">திரை சிறுபடம்</string>
+</resources>

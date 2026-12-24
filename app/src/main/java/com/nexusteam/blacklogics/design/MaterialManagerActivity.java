@@ -229,6 +229,49 @@ public class MaterialManagerActivity extends AppCompatActivity {
                     }
                 }));
 
+        // ---- Color attributes (XML me hex ki jagah ?attr/...) ----
+        // ON: layout XML me har colour theme attribute ban jata hai, to light / dark / DayNight
+        // apne aap sahi colour deta hai. OFF: purana behaviour, hex colours.
+        items.add(Item.toggle(tr("mcg_attr_title", "Color attributes"),
+                config.isColorAttrs()
+                        ? tr("mcg_attr_on", "ON — layout XML uses theme attributes such as ?attr/colorPrimary, so light and dark mode both work")
+                        : tr("mcg_attr_off", "OFF — layout XML uses fixed hex colors (#FF6750A4)"),
+                config.isColorAttrs(), new Item.ToggleListener() {
+                    @Override public void onChanged(boolean on) {
+                        config.setColorAttrs(on);
+                        // Turant asar: generator file save ka intezaar na kare.
+                        try {
+                            com.nexusteam.blacklogics.sdk.layouteditor.MaterialColorAttrs
+                                    .setEnabledOverride(Boolean.valueOf(on));
+                        } catch (Throwable ignored) {}
+                        // Turant save: user save kiye bina back aaye to bhi setting na jaye.
+                        try {
+                            config.save(scId);
+                        } catch (Throwable ignored) {}
+                        dirty = true;
+                        rebuildList();
+                    }
+                }));
+
+        // ---- Colour guide (alag screen: kis attribute ke liye kaunsa role) ----
+        items.add(Item.action(tr("mcg_title", "Color guide"),
+                tr("mcg_guide_sub", "Which Material attribute to use for each widget and attribute, with live swatches"),
+                new Runnable() {
+                    @Override public void run() {
+                        try {
+                            android.content.Intent i = new android.content.Intent(
+                                    MaterialManagerActivity.this,
+                                    com.nexusteam.blacklogics.design.MaterialColorGuideActivity.class);
+                            i.putExtra("sc_id", scId);
+                            startActivity(i);
+                        } catch (Throwable t) {
+                            Toast.makeText(MaterialManagerActivity.this,
+                                    "Could not open the guide screen: " + t,
+                                    Toast.LENGTH_LONG).show();
+                        }
+                    }
+                }));
+
         // ---- Seed & palette ----
         items.add(Item.header(getString(R.string.mm_section_seed)));
         items.add(Item.color(getString(R.string.mm_seed_color), config.getSeedColor(),
@@ -501,6 +544,10 @@ public class MaterialManagerActivity extends AppCompatActivity {
         // One write path: palette -> material_theme_data + resource_data + the
         // project's five theme colours, so Project Settings and colors.xml match.
         config.save(scId, this);
+        // XML generator colour cache (toggle / palette) turant naye values padhe.
+        try {
+            com.nexusteam.blacklogics.sdk.layouteditor.MaterialColorAttrs.invalidate();
+        } catch (Throwable ignored) {}
         dirty = false;
         Snackbar.make(root, R.string.mm_saved, Snackbar.LENGTH_SHORT).show();
         // brief delay so user sees the snackbar, then finish
@@ -560,6 +607,22 @@ public class MaterialManagerActivity extends AppCompatActivity {
             return true;
         }
         return super.onOptionsItemSelected(item);
+    }
+
+    /**
+     * Looks a guide string up in the current language (values-xx/strings_guide.xml).
+     * Missing key -> English fallback, so the screen never breaks without translations.
+     */
+    private String tr(String key, String fallback) {
+        try {
+            int id = getResources().getIdentifier(key, "string", getPackageName());
+            if (id != 0) {
+                String s = getString(id);
+                if (s != null && s.trim().length() > 0) return s;
+            }
+        } catch (Throwable ignored) {
+        }
+        return fallback;
     }
 
     private int dp(int v) {

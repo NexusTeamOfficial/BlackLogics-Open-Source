@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bk_backup">ബാക്കപ്പ്</string>
+    <string name="bk_restore">ബാക്കപ്പ് പുനഃസ്ഥാപിക്കുക</string>
+    <string name="bk_restore_action">പുനഃസ്ഥാപിക്കുക</string>
+    <string name="bk_restore_as_copy">പകർപ്പായി പുനഃസ്ഥാപിക്കുക</string>
+    <string name="bk_replace_existing">നിലവിലുള്ളത് മാറ്റിസ്ഥാപിക്കുക</string>
+    <string name="bk_browse">ബ്രൗസ് ചെയ്യുക…</string>
+    <string name="bk_created">ബാക്കപ്പ് തീയതി</string>
+    <string name="bk_backing_up">%1$s ബാക്കപ്പ് ചെയ്യുന്നു…</string>
+    <string name="bk_restoring">%1$s പുനഃസ്ഥാപിക്കുന്നു…</string>
+    <string name="bk_importing">ബാക്കപ്പ് വായിക്കുന്നു…</string>
+    <string name="bk_backup_done_title">ബാക്കപ്പ് സൃഷ്ടിച്ചു</string>
+    <string name="bk_backup_done_msg">സേവ് ചെയ്ത സ്ഥലം:\n%1$s\n\nവലിപ്പം: %2$s</string>
+    <string name="bk_restored">പുനഃസ്ഥാപിച്ചത്: %1$s</string>
+    <string name="bk_no_backups">\n%1$s-ൽ ബാക്കപ്പുകൾ കണ്ടെത്തിയില്ല\n\n.blb അല്ലെങ്കിൽ Sketchware .swb ഫയൽ തിരഞ്ഞെടുക്കാൻ ബ്രൗസ് ടാപ്പ് ചെയ്യുക.</string>
+    <string name="bk_no_picker">ഈ ഉപകരണത്തിൽ ഫയൽ പിക്കർ ലഭ്യമല്ല</string>
+    <string name="bk_busy">മറ്റൊരു ബാക്കപ്പ് ജോലി ഇപ്പോഴും പ്രവർത്തിക്കുന്നു</string>
+    <string name="bk_exists_warn">ഇതേ ID ഉള്ള പ്രോജക്റ്റ് ഇതിനകം ഉണ്ട്. \"പകർപ്പായി പുനഃസ്ഥാപിക്കുക\" അത് നിലനിർത്തും, \"നിലവിലുള്ളത് മാറ്റിസ്ഥാപിക്കുക\" ആദ്യം അത് ഇല്ലാതാക്കും.</string>
+</resources>

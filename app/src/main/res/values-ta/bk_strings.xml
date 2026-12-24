@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bk_backup">காப்புப்பிரதி</string>
+    <string name="bk_restore">காப்புப்பிரதியை மீட்டெடு</string>
+    <string name="bk_restore_action">மீட்டெடு</string>
+    <string name="bk_restore_as_copy">நகலாக மீட்டெடு</string>
+    <string name="bk_replace_existing">உள்ளதை மாற்று</string>
+    <string name="bk_browse">உலாவு…</string>
+    <string name="bk_created">காப்புப்பிரதி தேதி</string>
+    <string name="bk_backing_up">%1$s காப்புப்பிரதி எடுக்கிறது…</string>
+    <string name="bk_restoring">%1$s மீட்டெடுக்கிறது…</string>
+    <string name="bk_importing">காப்புப்பிரதியைப் படிக்கிறது…</string>
+    <string name="bk_backup_done_title">காப்புப்பிரதி உருவாக்கப்பட்டது</string>
+    <string name="bk_backup_done_msg">சேமிக்கப்பட்ட இடம்:\n%1$s\n\nஅளவு: %2$s</string>
+    <string name="bk_restored">மீட்டெடுக்கப்பட்டது: %1$s</string>
+    <string name="bk_no_backups">\n%1$s-இல் காப்புப்பிரதிகள் இல்லை\n\n.blb அல்லது Sketchware .swb கோப்பைத் தேர்ந்தெடுக்க உலாவு என்பதைத் தட்டவும்.</string>
+    <string name="bk_no_picker">இந்தச் சாதனத்தில் கோப்புத் தேர்வி இல்லை</string>
+    <string name="bk_busy">மற்றொரு காப்புப்பிரதிப் பணி இன்னும் இயங்குகிறது</string>
+    <string name="bk_exists_warn">அதே ID கொண்ட திட்டம் ஏற்கனவே உள்ளது. \"நகலாக மீட்டெடு\" அதை வைத்திருக்கும், \"உள்ளதை மாற்று\" முதலில் அதை நீக்கும்.</string>
+</resources>

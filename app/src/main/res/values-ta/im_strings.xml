@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="im_import">தொகுப்பிலிருந்து இறக்குமதி செய்</string>
+    <string name="im_delete">நீக்கு</string>
+    <string name="im_cd_image">படம்</string>
+    <string name="im_cd_rotate">சுழற்று</string>
+    <string name="im_cd_flip_h">கிடைமட்டமாகப் புரட்டு</string>
+    <string name="im_cd_flip_v">செங்குத்தாகப் புரட்டு</string>
+    <string name="im_cd_ninepatch">9-patch படம்</string>
+</resources>

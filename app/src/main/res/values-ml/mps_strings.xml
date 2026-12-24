@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mps_seed_title">സീഡ് നിറം</string>
+    <string name="mps_seed_hint">#RRGGBB</string>
+    <string name="mps_seed_gen">ഉണ്ടാക്കുക</string>
+    <string name="mps_seed_random">ക്രമരഹിതം</string>
+    <string name="mps_seed_reset">തീം റീസെറ്റ് ചെയ്യുക</string>
+    <string name="mps_varieties">മെറ്റീരിയൽ വകഭേദങ്ങൾ</string>
+    <string name="mps_varieties_hint">പ്രയോഗിക്കാൻ ടാപ്പ് ചെയ്യുക</string>
+    <string name="mps_cd_seed">സീഡ് നിറം</string>
+    <string name="mps_copied">ഹെക്സ് പകർത്തി</string>
+    <string name="mps_seed_bad">സാധുവായ ഒരു ഹെക്സ് നിറം നൽകുക</string>
+    <string name="mps_seed_done">തീം സൃഷ്ടിച്ചു</string>
+    <string name="mps_reset_done">തീം റീസെറ്റ് ചെയ്തു</string>
+    <string name="mps_cd_back">പിന്നിലേക്ക്</string>
+</resources>

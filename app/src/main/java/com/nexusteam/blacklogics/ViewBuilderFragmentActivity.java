@@ -1,6 +1,9 @@
 package com.nexusteam.blacklogics;
 
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
 import android.animation.ObjectAnimator;
+import android.animation.ValueAnimator;
 import android.app.Activity;
 import android.app.Dialog;
 import android.content.BroadcastReceiver;
@@ -85,6 +88,10 @@ public class ViewBuilderFragmentActivity extends Fragment {
 	private ProjectFileBean pendingBean;
 	private ObjectAnimator showAnim;
 	private ObjectAnimator hideAnim;
+	private ValueAnimator panelAnim;
+	private boolean panelAnimCancelled = false;
+	/** Panel wrap_content hai; ye sirf pehle layout se pehle wali max doori hai (Event tab sabse lamba). */
+	private static final int PANEL_HEIGHT_DP = 208;
 	private boolean propertyShown = false;
 	private boolean dragging = false;
 	private Dialog loadingDialog;
@@ -146,6 +153,21 @@ public class ViewBuilderFragmentActivity extends Fragment {
 		
 		viewEditor = root.findViewById(R.id.viewEditor);
 		viewProperty = requireActivity().findViewById(R.id.view_property);
+		// Panel ki height tab badalti hai jab rows ya events tab dikhte hain. Closed state me
+		// translationY ko hamesha asli height par rakho, warna neeche se ek patti dikhti hai.
+		if (viewProperty != null) {
+			viewProperty.addOnLayoutChangeListener(new View.OnLayoutChangeListener() {
+				@Override
+				public void onLayoutChange(View v, int left, int top, int right, int bottom,
+										   int oldLeft, int oldTop, int oldRight, int oldBottom) {
+					if (propertyShown) return;
+					int height = v.getHeight();
+					if (height > 0 && Math.abs(v.getTranslationY() - height) > 0.5f) {
+						v.setTranslationY(height);
+					}
+				}
+			});
+		}
 		
 		setupListeners();
 		
@@ -594,6 +616,7 @@ public class ViewBuilderFragmentActivity extends Fragment {
 	}
 	
 	public void loadLayout() {
+		android.util.Log.d("BL_VIEW", "loadLayout() start");
 		if (viewEditor == null) return;
 		final int myGen = ++loadGeneration;
 		
@@ -1202,7 +1225,6 @@ public class ViewBuilderFragmentActivity extends Fragment {
             case eFrameLayout:
             case eConstraintLayout:
             case eRadioGroup:
-            case eLinearLayoutCompat:
                 return PaletteWidget.Category.lContainer;
         }
 		return PaletteWidget.Category.lContainer;
@@ -1229,7 +1251,9 @@ public class ViewBuilderFragmentActivity extends Fragment {
             case eSeekBar:
             case eProgressBar:
             case eImageButton:
-            case eSpace:
+            case eMaterialCheckBox:
+            case eMaterialRadioButton:
+            case eMaterialSwitch:
                 return PaletteWidget.Category.wBasic;
 
             case eTextInputLayout:
@@ -1247,10 +1271,10 @@ public class ViewBuilderFragmentActivity extends Fragment {
             case eSuggestionChip:
             case eRatingBar:
             case eSearchView:
-            case eNumberPicker:
-            case eCheckedTextView:
-            case eMultiAutoComplete:
             case eAutoCompleteTextView:
+            case eCalendarView:
+            case eDatePicker:
+            case eTimePicker:
                 return PaletteWidget.Category.wInput;
 
             case eWebView:
@@ -1268,21 +1292,16 @@ public class ViewBuilderFragmentActivity extends Fragment {
             case eYoutubePlayer:
             case eBadgeView:
             case eSignInButton:
-            case eContentLoadingProgressBar:
             case eShapeableImageView:
                 return PaletteWidget.Category.wDisplay;
 
             case eSwipeRefresh:
-            case eMaterialCheckBox:
-            case eMaterialRadioButton:
-            case eMaterialSwitch:
-            case eSwitchMaterial:
             case eMaterialToolbar:
             case eCollapsingToolbar:
             case eExtendedFab:
             case eFloatingActionButton:
             case eExtendedFloatingActionButton:
-            case eToolbar:
+            case eBottomAppBar:
                 return PaletteWidget.Category.wMaterial;
 
             case eRecyclerView:
@@ -1290,39 +1309,13 @@ public class ViewBuilderFragmentActivity extends Fragment {
             case eBottomNavigationView:
             case eViewPager2:
             case eListView:
-            case eCalendarView:
-            case eViewPager:
             case eBottomNav:
-            case eDatePicker:
-            case eTimePicker:
-            case eAnalogClock:
-            case eDigitalClock:
-            case eChronometer:
             case eGridView:
-            case eBottomAppBar:
             case eNavigationView:
             case eTabItem:
                 return PaletteWidget.Category.wLists;
 
-            case eSwitchCompat:
-            case eAppCompatButton:
-            case eAppCompatTextView:
-            case eAppCompatEditText:
-            case eAppCompatImageView:
-            case eAppCompatImageButton:
-            case eAppCompatCheckBox:
-            case eAppCompatRadioButton:
-            case eAppCompatAutoCompleteTextView:
-            case eAppCompatMultiAutoCompleteTextView:
-            case eAppCompatSpinner:
-            case eAppCompatSeekBar:
-            case eAppCompatRatingBar:
-            case eAppCompatToggleButton:
-            case eAppCompatCheckedTextView:
-                return PaletteWidget.Category.wCompat;
 
-            case eCardView:
-                return PaletteWidget.Category.wOther;
         }
 		return PaletteWidget.Category.wOther;
 	}
@@ -1645,71 +1638,95 @@ public class ViewBuilderFragmentActivity extends Fragment {
 	// ================= PROPERTIES PANEL (original) =================
 	
 	/**
-	 * Tells the canvas chrome how much of the canvas the properties panel is covering, so the RUN
-	 * bar / zoom pill / blueprint toggle move above the panel instead of hiding behind it.
+	 * Property panel ab layout ke flow me hai (design.xml: canvas ke neeche, RUN bar ke upar) —
+	 * canvas ke upar overlay nahi hota. Panel dikhne par ViewPager (canvas) khud chhota ho jata
+	 * hai, isliye chrome inset ki zarurat bhi nahi.
 	 */
-	private void applyChromeInset(boolean panelShown) {
-		try {
-			if (viewEditor == null) return;
-			com.nexusteam.internal.editor.view.chrome.CanvasChrome chrome = viewEditor.getCanvasChrome();
-			if (chrome == null) return;
-			int reserved = 0;
-			if (panelShown) {
-				// the panel slides over the whole activity; the canvas ends above the 56dp control panel
-				reserved = Math.max(0, Math.round(hiddenY()) - getDp(56));
-			}
-			chrome.setBottomReserved(reserved);
-		} catch (Throwable ignored) {
-		}
-	}
-
-	private float hiddenY() {
-		if (viewProperty == null) return getDp(156);
-		int h = viewProperty.getHeight();
-		int lp = 0;
-		if (viewProperty.getLayoutParams() instanceof android.view.ViewGroup.MarginLayoutParams) {
-			lp = ((android.view.ViewGroup.MarginLayoutParams) viewProperty.getLayoutParams()).bottomMargin;
-		}
-		return Math.max(h, getDp(156)) + lp + getDp(24);
-	}
-	
 	private void cancelPanelAnims() {
 		if (showAnim != null && showAnim.isRunning()) showAnim.cancel();
 		if (hideAnim != null && hideAnim.isRunning()) hideAnim.cancel();
+		if (panelAnim != null && panelAnim.isRunning()) {
+			panelAnimCancelled = true;
+			panelAnim.cancel();
+		}
 	}
 	
+	/**
+	 * Property panel RUN bar ko dhak leta hai — bar ko GONE nahi karte, panel bas neeche se
+	 * slide hokar uske upar aa jata hai (design.xml: main_container me alignParentBottom +
+	 * translationY). Khula: translationY = 0. Band: translationY = panel ki height (screen ke neeche).
+	 */
 	private void showProperties(boolean show) {
-		applyChromeInset(show);
+		propertyShown = show;
 		if (viewProperty == null) return;
 		cancelPanelAnims();
-		propertyShown = show;
-		float target = show ? 0f : hiddenY();
-		if (viewProperty.getVisibility() != View.VISIBLE || viewProperty.getTranslationY() == target) {
+		int panelPx = panelHeightPx();
+		viewProperty.setVisibility(View.VISIBLE);
+		slidePanelTo(show ? 0f : panelPx);
+		if (!show) {
+			// agar panel abhi laid out nahi hua to animation ka target purani height par tha
+			viewProperty.post(new Runnable() {
+				@Override
+				public void run() {
+					if (propertyShown || viewProperty == null) return;
+					int height = viewProperty.getHeight();
+					if (height > 0 && Math.abs(viewProperty.getTranslationY() - height) > 0.5f) {
+						viewProperty.setTranslationY(height);
+					}
+				}
+			});
+		}
+	}
+	
+	/** Tab switch: View tab par panel purani state me wapas, Event/Component par neeche slide hokar chhupa. */
+	public void setPropertyPanelVisible(boolean visible) {
+		if (viewProperty == null) return;
+		if (!visible) {
+			showProperties(false);
+			return;
+		}
+		cancelPanelAnims();
+		viewProperty.setVisibility(View.VISIBLE);
+		viewProperty.setTranslationY(propertyShown ? 0f : panelHeightPx());
+	}
+	
+	private void slidePanelTo(final float target) {
+		if (Math.abs(viewProperty.getTranslationY() - target) < 0.5f) {
 			viewProperty.setTranslationY(target);
 			return;
 		}
-		ObjectAnimator a = ObjectAnimator.ofFloat(viewProperty, View.TRANSLATION_Y, target);
-		a.setDuration(show ? 400L : 250L);
-		a.setInterpolator(new DecelerateInterpolator());
-		if (show) showAnim = a; else hideAnim = a;
-		a.start();
+		panelAnimCancelled = false;
+		panelAnim = ValueAnimator.ofFloat(viewProperty.getTranslationY(), target);
+		panelAnim.setDuration(220L);
+		panelAnim.setInterpolator(new DecelerateInterpolator());
+		panelAnim.addUpdateListener(new ValueAnimator.AnimatorUpdateListener() {
+			@Override
+			public void onAnimationUpdate(ValueAnimator anim) {
+				viewProperty.setTranslationY((Float) anim.getAnimatedValue());
+			}
+		});
+		panelAnim.addListener(new AnimatorListenerAdapter() {
+			@Override
+			public void onAnimationEnd(Animator anim) {
+				if (panelAnimCancelled) return;
+				viewProperty.setTranslationY(target);
+			}
+		});
+		panelAnim.start();
 	}
 	
-	public void setPropertyPanelVisible(boolean visible) {
-		applyChromeInset(visible);
-		if (viewProperty == null) return;
-		cancelPanelAnims();
-		if (!visible) {
-			propertyShown = false;
-			viewProperty.setTranslationY(hiddenY());
-			viewProperty.setVisibility(View.GONE);
-		} else {
-			viewProperty.setVisibility(View.VISIBLE);
-			viewProperty.setTranslationY(propertyShown ? 0f : hiddenY());
-			viewProperty.post(new Runnable() { public void run() {
-					if (!propertyShown && viewProperty != null) viewProperty.setTranslationY(hiddenY());
-				}});
+	/** Panel ki asli height (px); view abhi laid out na ho to XML wali 156dp. */
+	private int panelHeightPx() {
+		if (viewProperty != null) {
+			if (viewProperty.getHeight() > 0) return viewProperty.getHeight();
+			if (viewProperty.getMeasuredHeight() > 0) return viewProperty.getMeasuredHeight();
 		}
+		return dpToPx(PANEL_HEIGHT_DP);
+	}
+	
+	private int dpToPx(int dp) {
+		return Math.round(TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_DIP, dp,
+		requireContext().getResources().getDisplayMetrics()));
 	}
 	
 	/**

@@ -49,7 +49,7 @@
 					android:src="@drawable/icon_menu_sharp"
 					android:scaleType="fitCenter"
 					android:layout_gravity="start|center_vertical"
-					android:contentDescription="Menu"
+					android:contentDescription="@string/m3ui_menu"
 					app:tint="?attr/colorOnSurface" />
 				<ImageView
 					android:id="@+id/baseTop"
@@ -58,7 +58,7 @@
 					android:src="@drawable/ic_blacklogic_68dp"
 					android:scaleType="centerInside"
 					android:layout_gravity="center_horizontal|center_vertical"
-					android:contentDescription="BlackLogics" />
+					android:contentDescription="@string/m3ui_blacklogics" />
 				<ImageView
 					android:id="@+id/baseSearch"
 					android:layout_width="48dp"
@@ -68,7 +68,7 @@
 					android:src="@drawable/icon_search_sharp"
 					android:scaleType="fitCenter"
 					android:layout_gravity="end|center_vertical"
-					android:contentDescription="Search"
+					android:contentDescription="@string/m3ui_search"
 					app:tint="?attr/colorOnSurface" />
 			</com.google.android.material.appbar.MaterialToolbar>
 			<androidx.swiperefreshlayout.widget.SwipeRefreshLayout
@@ -161,7 +161,7 @@
 							android:layout_height="0dp"
 							android:layout_marginTop="4dp"
 							app:adSize="BANNER"
-							app:adUnitId="ca-app-pub-2903137488772866~9885828915"
+							app:adUnitId="ca-app-pub-3940256099942544/6300978111"
 							android:layout_marginHorizontal="12dp" />
 						<de.hdodenhof.circleimageview.CircleImageView
 							android:id="@+id/circleimageview2"

@@ -85,7 +85,9 @@
 					<com.google.android.material.progressindicator.LinearProgressIndicator
 						android:id="@+id/compile_progress"
 						android:layout_width="match_parent"
-						android:layout_height="wrap_content" />
+						android:layout_height="wrap_content"
+						android:indeterminate="true"
+                    app:trackCornerRadius="2dp" />
 					<LinearLayout
 						android:id="@+id/linear2"
 						android:layout_width="match_parent"
@@ -99,7 +101,7 @@
 							android:id="@+id/compile_status"
 							android:layout_width="0dp"
 							android:layout_height="wrap_content"
-							android:text="@string/hc_6ab1588fa7"
+							android:text="Starting build..."
 							android:textSize="12sp"
 							android:layout_weight="1"
 							android:maxLines="1"
@@ -109,7 +111,7 @@
 							android:id="@+id/compile_cancel"
 							android:layout_width="wrap_content"
 							android:layout_height="wrap_content"
-							android:text="@string/hc_ea4788705e"
+							android:text="Cancel"
 							android:textSize="12sp"
 							style="@style/Widget.Material3.Button.TextButton" />
 					</LinearLayout>
@@ -126,11 +128,11 @@
 					<androidx.appcompat.widget.LinearLayoutCompat
 						android:id="@+id/control_panel"
 						android:layout_width="match_parent"
-						android:layout_height="56dp"
+						android:layout_height="64dp"
 						android:gravity="center_vertical"
 						android:orientation="horizontal"
-						android:paddingStart="12dp"
-						android:paddingEnd="12dp">
+						android:paddingStart="16dp"
+						android:paddingEnd="16dp">
 						<com.nexusteam.internal.editor.view.ProjectFileSelector
 							android:id="@+id/file_selector"
 							android:layout_width="0dp"
@@ -142,37 +144,38 @@
 							android:paddingEnd="8dp" />
 						<ImageView
 							android:id="@+id/project_detail"
-							android:layout_width="48dp"
-							android:layout_height="48dp"
-							android:padding="12dp"
-							android:background="?attr/selectableItemBackgroundBorderless"
-							android:src="@drawable/ic_ve_build"
+							android:layout_width="40dp"
+							android:layout_height="40dp"
+							android:padding="9dp"
+							android:background="@drawable/bg_tonal_circle"
+							android:src="@drawable/ic_detail_setting_48dp"
 							android:scaleType="fitCenter"
-							android:layout_marginEnd="4dp"
+							android:layout_marginEnd="8dp"
 							android:contentDescription="@string/project_detail_description"
 							android:tooltipText="@string/project_detail_description"
-							app:tint="?attr/colorOnSurfaceVariant"
+							app:tint="?attr/colorOnSecondaryContainer"
 							android:focusable="true" />
-						<com.google.android.material.button.MaterialButton
+						<com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
 							android:id="@+id/execute_button"
 							android:layout_width="wrap_content"
 							android:layout_height="40dp"
-							android:insetTop="0dp"
-							android:insetBottom="0dp"
-							android:minHeight="0dp"
 							android:text="@string/run_button_text"
-							android:textSize="14sp"
+							android:textSize="13sp"
+							android:maxLines="1"
+							android:ellipsize="end"
 							app:icon="@drawable/ic_ve_play"
-							app:iconSize="20dp"
-							style="@style/Widget.Material3.Button" />
+							app:iconSize="18dp"
+							app:iconPadding="6dp" />
 					</androidx.appcompat.widget.LinearLayoutCompat>
 				</com.google.android.material.card.MaterialCardView>
 			</LinearLayout>
 			<com.nexusteam.internal.editor.view.ViewProperty
 				android:id="@+id/view_property"
 				android:layout_width="match_parent"
-				android:layout_height="156dp"
-				android:translationY="156.0dp"
+				android:layout_height="wrap_content"
+				android:translationY="208.0dp"
+				android:background="?attr/colorSurface"
+				android:elevation="8dp"
 				android:layout_alignParentBottom="true" />
 			<androidx.recyclerview.widget.RecyclerView
 				android:id="@+id/ah"

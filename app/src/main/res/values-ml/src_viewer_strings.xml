@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="src_title">സോഴ്സ് കോഡ്</string>
+    <string name="src_cd_back">പിന്നോട്ട്</string>
+    <string name="src_cd_close">തിരയൽ അടയ്ക്കുക</string>
+    <string name="src_cd_prev">മുൻ പൊരുത്തം</string>
+    <string name="src_cd_next">അടുത്ത പൊരുത്തം</string>
+    <string name="src_status">വരി %1$d:%2$d · %3$d വരികൾ</string>
+    <string name="src_generating">// സോഴ്സ് സൃഷ്ടിക്കുന്നു…</string>
+    <string name="src_no_file">// ഫയൽ തിരഞ്ഞെടുത്തിട്ടില്ല.</string>
+    <string name="src_hint_search">ഫയലിൽ കണ്ടെത്തുക</string>
+    <string name="src_matches">%1$d/%2$d</string>
+    <string name="src_no_matches">0</string>
+    <string name="src_find">ഫയലിൽ കണ്ടെത്തുക</string>
+    <string name="src_word_wrap">വേഡ് റാപ്പ്</string>
+    <string name="src_copy">കോഡ് പകർത്തുക</string>
+    <string name="src_share">ഫയൽ പങ്കിടുക</string>
+    <string name="src_text_size">ടെക്സ്റ്റ് വലിപ്പം</string>
+    <string name="src_theme">എഡിറ്റർ തീം</string>
+    <string name="src_theme_auto">ഓട്ടോ (ആപ്പിനെ പിന്തുടരുക)</string>
+    <string name="src_theme_darcula">Darcula (ഡാർക്ക്)</string>
+    <string name="src_theme_eclipse">Eclipse (ലൈറ്റ്)</string>
+    <string name="src_theme_github">GitHub (ലൈറ്റ്)</string>
+    <string name="src_theme_vs2019">VS2019 (ഡാർക്ക്)</string>
+    <string name="src_cancel">റദ്ദാക്കുക</string>
+    <string name="src_font_value">%1$d sp</string>
+    <string name="src_font_minus">A−</string>
+    <string name="src_font_plus">A+</string>
+    <string name="src_done">കഴിഞ്ഞു</string>
+    <string name="src_empty_title">ഇതുവരെ സോഴ്സ് ഫയലുകളില്ല</string>
+    <string name="src_empty_desc">പ്രോജക്റ്റ് സൃഷ്ടിക്കുക, തുടർന്ന് Java, XML ഫയലുകൾ ഇവിടെ കാണാം.</string>
+    <string name="src_retry">വീണ്ടും ശ്രമിക്കുക</string>
+    <string name="src_lang_java">Java</string>
+    <string name="src_lang_xml">XML</string>
+    <string name="src_lang_text">ടെക്സ്റ്റ്</string>
+    <string name="src_copied">കോഡ് ക്ലിപ്പ്ബോർഡിലേക്ക് പകർത്തി</string>
+    <string name="src_copy_failed">കോഡ് പകർത്താനായില്ല</string>
+    <string name="src_share_title">സോഴ്സ് ഫയൽ പങ്കിടുക</string>
+    <string name="src_share_failed">പങ്കിടാൻ ആപ്പ് ലഭ്യമല്ല</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pst_title">প্ৰকল্পৰ ছেটিংছ</string>
+    <string name="pst_section_app">এপ্লিকেচন</string>
+    <string name="pst_section_code">ক\'ড সৃষ্টি</string>
+    <string name="pst_section_advanced">উন্নত</string>
+    <string name="pst_min_sdk">নূন্যতম SDK সংস্কৰণ</string>
+    <string name="pst_target_sdk">লক্ষ্য SDK সংস্কৰণ</string>
+    <string name="pst_app_class">এপ্লিকেচন শ্ৰেণীৰ নাম</string>
+    <string name="pst_view_binding">ViewBinding সক্ৰিয় কৰক</string>
+    <string name="pst_remove_deprecated">পুৰণি অৱমূল্যায়িত পদ্ধতিসমূহ আঁতৰাওক</string>
+    <string name="pst_material">MaterialComponents ব্যৱহাৰ কৰক</string>
+    <string name="pst_encrypt">সম্পদসমূহ এনক্ৰিপ্ট কৰক</string>
+    <string name="pst_obfuscate">ক\'ড অস্পষ্ট কৰক</string>
+    <string name="pst_logging">লগিং সক্ৰিয় কৰক</string>
+    <string name="pst_compress">সম্পদসমূহ সংকুচিত কৰক</string>
+    <string name="pst_backup">বেকআপৰ অনুমতি দিয়ক</string>
+    <string name="pst_autosave">স্বয়ংক্ৰিয়ভাৱে সংৰক্ষণ কৰক</string>
+    <string name="pst_save">সংৰক্ষণ কৰক</string>
+    <string name="pst_saved">প্ৰকল্পৰ ছেটিংছ সংৰক্ষিত হ\'ল</string>
+    <string name="pst_cd_back">পিছলৈ যাওক</string>
+    <string name="pst_err_empty">SDK মানসমূহ খালী হ\'ব নোৱাৰে</string>
+    <string name="pst_err_number">SDK মানসমূহ বৈধ সংখ্যা হ\'ব লাগিব</string>
+    <string name="pst_unsaved_title">অসংৰক্ষিত পৰিৱৰ্তনসমূহ</string>
+    <string name="pst_unsaved_msg">আপুনি পৰিৱৰ্তনসমূহ বাদ দিব বিচাৰে নেকি?</string>
+    <string name="pst_discard">বাদ দিয়ক</string>
+    <string name="pst_keep">সম্পাদনা অব্যাহত ৰাখক</string>
+</resources>

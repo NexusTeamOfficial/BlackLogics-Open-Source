@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="xmas_bg">#FFF7F3</color>
+    <color name="xmas_shape">#B3202E</color>
+    <color name="xmas_snow">#8CBAEB</color>
+    <color name="xmas_red">#B3202E</color>
+    <color name="xmas_green">#146B3A</color>
+    <color name="xmas_track">#CDE8D6</color>
+    <color name="xmas_leaf">#146B3A</color>
+</resources>

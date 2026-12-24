@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="src_title">సోర్స్ కోడ్</string>
+    <string name="src_cd_back">వెనక్కి</string>
+    <string name="src_cd_close">శోధనను మూసివేయి</string>
+    <string name="src_cd_prev">మునుపటి సరిపోలిక</string>
+    <string name="src_cd_next">తదుపరి సరిపోలిక</string>
+    <string name="src_status">లైన్ %1$d:%2$d · %3$d లైన్లు</string>
+    <string name="src_generating">// సోర్స్ రూపొందిస్తోంది…</string>
+    <string name="src_no_file">// ఫైల్ ఎంచుకోలేదు.</string>
+    <string name="src_hint_search">ఫైల్‌లో కనుగొను</string>
+    <string name="src_matches">%1$d/%2$d</string>
+    <string name="src_no_matches">0</string>
+    <string name="src_find">ఫైల్‌లో కనుగొను</string>
+    <string name="src_word_wrap">వర్డ్ ర్యాప్</string>
+    <string name="src_copy">కోడ్ కాపీ చేయి</string>
+    <string name="src_share">ఫైల్ షేర్ చేయి</string>
+    <string name="src_text_size">టెక్స్ట్ పరిమాణం</string>
+    <string name="src_theme">ఎడిటర్ థీమ్</string>
+    <string name="src_theme_auto">ఆటో (యాప్‌ను అనుసరించు)</string>
+    <string name="src_theme_darcula">Darcula (డార్క్)</string>
+    <string name="src_theme_eclipse">Eclipse (లైట్)</string>
+    <string name="src_theme_github">GitHub (లైట్)</string>
+    <string name="src_theme_vs2019">VS2019 (డార్క్)</string>
+    <string name="src_cancel">రద్దు చేయి</string>
+    <string name="src_font_value">%1$d sp</string>
+    <string name="src_font_minus">A−</string>
+    <string name="src_font_plus">A+</string>
+    <string name="src_done">పూర్తయింది</string>
+    <string name="src_empty_title">ఇంకా సోర్స్ ఫైళ్లు లేవు</string>
+    <string name="src_empty_desc">ప్రాజెక్ట్‌ను రూపొందించండి, అప్పుడు Java మరియు XML ఫైళ్లు ఇక్కడ కనిపిస్తాయి.</string>
+    <string name="src_retry">మళ్ళీ ప్రయత్నించు</string>
+    <string name="src_lang_java">Java</string>
+    <string name="src_lang_xml">XML</string>
+    <string name="src_lang_text">టెక్స్ట్</string>
+    <string name="src_copied">కోడ్ క్లిప్‌బోర్డ్‌కు కాపీ చేయబడింది</string>
+    <string name="src_copy_failed">కోడ్ కాపీ చేయలేకపోయాం</string>
+    <string name="src_share_title">సోర్స్ ఫైల్ షేర్ చేయి</string>
+    <string name="src_share_failed">షేర్ చేయడానికి యాప్ లేదు</string>
+</resources>

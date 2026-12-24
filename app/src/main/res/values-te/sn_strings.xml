@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sn_add">జోడించు</string>
+    <string name="sn_delete">తొలగించు</string>
+    <string name="sn_cd_back">వెనక్కి</string>
+    <string name="sn_cd_play">ప్లే చేయి లేదా పాజ్ చేయి</string>
+    <string name="sn_cd_album">ఆల్బమ్ ఆర్ట్</string>
+</resources>

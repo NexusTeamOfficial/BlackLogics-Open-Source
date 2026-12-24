@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sn_add">যোগ কৰক</string>
+    <string name="sn_delete">মচক</string>
+    <string name="sn_cd_back">উভতি যাওক</string>
+    <string name="sn_cd_play">বজাওক বা বিৰতি দিয়ক</string>
+    <string name="sn_cd_album">এলবাম আৰ্ট</string>
+</resources>

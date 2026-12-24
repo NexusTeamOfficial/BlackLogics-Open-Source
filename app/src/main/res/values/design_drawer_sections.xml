@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drawer_section_content">Content &amp; resources</string>
+    <string name="drawer_section_code">Code &amp; project</string>
+    <string name="drawer_section_look">Look &amp; feel</string>
+    <string name="drawer_section_build">Build &amp; release</string>
+    <string name="drawer_section_protect">Protection</string>
+    <string name="drawer_section_tools">Tools</string>
+</resources>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cus_events_title">কাষ্টম ইভেণ্ট</string>
+    <string name="cus_listeners_title">কাষ্টম লিছনাৰ</string>
+    <string name="cus_cd_back">পিছলৈ</string>
+    <string name="cus_cd_next">খোলক</string>
+    <string name="cus_cd_icon">ইভেণ্ট আইকন</string>
+    <string name="cus_new">নতুন</string>
+    <string name="cus_saved">সংৰক্ষিত</string>
+    <string name="cus_save_fail">সংৰক্ষণ কৰিব পৰা নগ\'ল</string>
+    <string name="cus_delete_title">এণ্ট্ৰি মচি পেলাব নেকি?</string>
+    <string name="cus_delete_msg">%1$s আঁতৰোৱা হ\'ব।</string>
+    <string name="cus_deleted">মচলা হ\'ল</string>
+    <string name="cus_empty">ইয়াত এতিয়ালৈকে একো নাই</string>
+    <string name="cus_empty_msg">এটা যোগ কৰিবলৈ + ত টেপ কৰক</string>
+    <string name="cus_head_basic">মৌলিক কথা</string>
+    <string name="cus_head_code">ক\'ড</string>
+    <string name="cus_head_meta">বিৱৰণ</string>
+    <string name="cus_hint_name">নাম</string>
+    <string name="cus_hint_spec">হেডাৰ স্পেক</string>
+    <string name="cus_hint_var">টাৰ্গেট ভেৰিয়েবল</string>
+    <string name="cus_hint_listener">লিছনাৰ</string>
+    <string name="cus_hint_desc">বিৱৰণ</string>
+    <string name="cus_hint_params">পেৰামিটাৰসমূহ</string>
+    <string name="cus_hint_code">ক\'ড টেমপ্লেট</string>
+    <string name="cus_hint_imports">ইমপোৰ্টসমূহ</string>
+    <string name="cus_icon_title">আইকন</string>
+    <string name="cus_icon_none">কোনো আইকন নিৰ্বাচিত কৰা হোৱা নাই</string>
+    <string name="cus_enabled">সক্ষম কৰা হৈছে</string>
+    <string name="cus_error_name">নাম প্ৰয়োজনীয়</string>
+    <string name="cus_error_code">ক\'ড প্ৰয়োজনীয়</string>
+    <string name="cus_dup_name">এই নামটো ইতিমধ্যে আছে</string>
+    <string name="cus_edit_title">এণ্ট্ৰি সম্পাদনা কৰক</string>
+    <string name="cus_note_code">%s ক ব্লক বডীৰ দ্বাৰা সলনি কৰা হয়</string>
+    <string name="cus_discard_title">অসংৰক্ষিত পৰিৱৰ্তন</string>
+    <string name="cus_discard_msg">এই এণ্ট্ৰিটো বাদ দিব নেকি?</string>
+    <string name="cus_discard">বাদ দিয়ক</string>
+</resources>

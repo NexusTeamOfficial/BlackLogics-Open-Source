@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sc_title">উৎস ক\'ড</string>
+    <string name="sc_cd_back">পিছলৈ</string>
+    <string name="sc_copy">ক\'ড কপি কৰক</string>
+    <string name="sc_copied">ক\'ড কপি কৰা হ\'ল</string>
+    <string name="sc_wrap">শব্দ মেৰিওৱা</string>
+    <string name="sc_size_up">ডাঙৰ পাঠ</string>
+    <string name="sc_size_down">সৰু পাঠ</string>
+    <string name="sc_lines">%1$d শাৰী</string>
+    <string name="sc_close">বন্ধ কৰক</string>
+</resources>

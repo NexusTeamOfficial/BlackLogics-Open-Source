@@ -234,10 +234,7 @@ public class FileUtil {
     }
 
     public static String getPackageDataDir(Context context) {
-        String path = context.getExternalFilesDir(null).getAbsolutePath();
-        if (path != null)
-            return path;
-        return "/sdcard/Android/data/com.nexusteam.blacklogics/files";
+        return context.getExternalFilesDir(null).getAbsolutePath();
     }
 
     public static String getPublicDir(String type) {

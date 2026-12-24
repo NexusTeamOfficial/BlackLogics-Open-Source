@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sn_add">जोड़</string>
+    <string name="sn_delete">मिटा दे</string>
+    <string name="sn_cd_back">पाछै</string>
+    <string name="sn_cd_play">चला या रोक</string>
+    <string name="sn_cd_album">एल्बम आर्ट</string>
+</resources>

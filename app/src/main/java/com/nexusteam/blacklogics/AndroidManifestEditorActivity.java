@@ -42,6 +42,7 @@ import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton;
 import com.google.android.material.progressindicator.CircularProgressIndicator;
 import com.google.android.material.snackbar.Snackbar;
+import com.google.android.material.textfield.MaterialAutoCompleteTextView;
 import com.google.android.material.textfield.TextInputEditText;
 import com.google.android.material.textfield.TextInputLayout;
 
@@ -55,6 +56,9 @@ import com.nexusteam.blacklogics.ui.SourceCodeDialog;
 
 import java.io.File;
 import java.io.IOException;
+import com.nexusteam.internal.beans.ProjectFileBean;
+import com.nexusteam.internal.ly;
+import com.nexusteam.internal.ma;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
@@ -337,11 +341,15 @@ public class AndroidManifestEditorActivity extends AppCompatActivity {
 	}
 
 	private void showAddActivityDialog() {
-		View body = getLayoutInflater().inflate(R.layout.appcompat_manager_dialog_input, null);
+		View body = getLayoutInflater().inflate(R.layout.dialog_input_dropdown, null);
 		final TextInputLayout til = body.findViewById(R.id.til);
-		final TextInputEditText edit = body.findViewById(R.id.et);
+		final MaterialAutoCompleteTextView edit = body.findViewById(R.id.et);
 		til.setHint(R.string.mf_hint_activity);
 		til.setHelperText(getString(R.string.mf_helper_activity));
+		// purane activity naam suggest karo, par naya type karne ki chhoot bani rahe
+		// manifest ki apni list — iska role alag hai
+		edit.setSimpleItems(activities.toArray(new String[0]));
+		openOnTap(edit);
 		edit.setText("");
 
 		final androidx.appcompat.app.AlertDialog dialog = new MaterialAlertDialogBuilder(this)
@@ -560,10 +568,12 @@ public class AndroidManifestEditorActivity extends AppCompatActivity {
 	}
 
 	private void showLauncherDialog() {
-		View body = getLayoutInflater().inflate(R.layout.appcompat_manager_dialog_input, null);
+		View body = getLayoutInflater().inflate(R.layout.dialog_input_dropdown, null);
 		final TextInputLayout til = body.findViewById(R.id.til);
-		final TextInputEditText edit = body.findViewById(R.id.et);
+		final MaterialAutoCompleteTextView edit = body.findViewById(R.id.et);
 		til.setHint(R.string.mf_launcher_hint);
+		edit.setSimpleItems(projectActivityNames());
+		openOnTap(edit);
 		edit.setText(androidManifestGenerator.getLauncherActivity());
 		if (edit.getText() != null) edit.setSelection(edit.getText().length());
 
@@ -645,5 +655,62 @@ public class AndroidManifestEditorActivity extends AppCompatActivity {
 
 	private int dp(int v) {
 		return Math.round(v * getResources().getDisplayMetrics().density);
+	}
+
+	/** Tap/focus par hi poori list khol do — warna user ko type karna padta hai. */
+	private void openOnTap(final com.google.android.material.textfield.MaterialAutoCompleteTextView view) {
+		if (view == null) return;
+		view.setOnClickListener(new View.OnClickListener() {
+			@Override
+			public void onClick(View v) {
+				view.showDropDown();
+			}
+		});
+		view.setOnFocusChangeListener(new View.OnFocusChangeListener() {
+			@Override
+			public void onFocusChange(View v, boolean hasFocus) {
+				if (hasFocus) view.showDropDown();
+			}
+		});
+		view.post(new Runnable() {
+			@Override
+			public void run() {
+				view.showDropDown();
+			}
+		});
+	}
+
+	/**
+	 * Activity names for the dropdown.
+	 *
+	 * <p>Manifest ki apni list ke saath manage view ka storage bhi padhta hai —
+	 * {@code ma.b(sc_id).a()} layouts deta hai aur {@code .b()} custom views.
+	 * Dono se {@code getJavaName()} liya jata hai, kyunki manifest me wahi naam jata hai.</p>
+	 */
+	private String[] projectActivityNames() {
+		List<String> names = new ArrayList<String>();
+		for (String n : activities) {
+			if (n != null && n.trim().length() > 0 && !names.contains(n)) names.add(n);
+		}
+		try {
+			ly store = ma.b(sc_id);
+			if (store != null) {
+				addJavaNames(names, store.a());
+				addJavaNames(names, store.b());
+			}
+		} catch (Throwable ignore) {
+			// storage kharab ho to bhi manifest ki list chalti rahe
+		}
+		return names.toArray(new String[0]);
+	}
+
+	private void addJavaNames(List<String> out, List<ProjectFileBean> beans) {
+		if (beans == null) return;
+		for (int i = 0; i < beans.size(); i++) {
+			ProjectFileBean b = beans.get(i);
+			if (b == null) continue;
+			String name = b.getJavaName();
+			if (name != null && name.trim().length() > 0 && !out.contains(name)) out.add(name);
+		}
 	}
 }

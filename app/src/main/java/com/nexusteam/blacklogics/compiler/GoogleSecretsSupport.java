@@ -1,5 +1,6 @@
 package com.nexusteam.blacklogics.compiler;
 
+import com.nexusteam.blacklogics.builder.model.Library;
 import com.nexusteam.blacklogics.builder.model.Project;
 import com.nexusteam.blacklogics.utils.FileUtil;
 
@@ -36,7 +37,12 @@ public final class GoogleSecretsSupport {
     /** Legacy value (fg.java). Agar libs ke AAR me ye integer already hai aur
      *  "duplicate value" error aaye to isko false kar do. */
     private static final boolean WRITE_PLAY_SERVICES_VERSION = true;
-    private static final int PLAY_SERVICES_VERSION = 12451000;
+    /**
+     * Fallback jab library folder se version padha na ja sake.
+     * 18.9.0 -> 18 * 1000000 + 9 * 100000 + 0 * 1000 = 18900000.
+     * Ye value play-services-basement ke version se match karni chahiye.
+     */
+    private static final int DEFAULT_PLAY_SERVICES_VERSION = 18900000;
 
     private GoogleSecretsSupport() {}
 
@@ -87,8 +93,10 @@ public final class GoogleSecretsSupport {
             xml.append("<resources>\n");
 
             if (WRITE_PLAY_SERVICES_VERSION && !definedElsewhere(valuesDir, "google_play_services_version")) {
+                int playServicesVersion = playServicesVersion(project);
+                log(project, "google_play_services_version = " + playServicesVersion);
                 xml.append("    <integer name=\"google_play_services_version\">")
-                   .append(PLAY_SERVICES_VERSION).append("</integer>\n");
+                   .append(playServicesVersion).append("</integer>\n");
             }
             for (Map.Entry<String, String> e : strings.entrySet()) {
                 if (definedElsewhere(valuesDir, e.getKey())) {
@@ -118,6 +126,62 @@ public final class GoogleSecretsSupport {
     private static boolean isOn(com.nexusteam.internal.beans.ProjectLibraryBean b) {
         return b != null
                 && com.nexusteam.internal.beans.ProjectLibraryBean.LIB_USE_Y.equals(b.useYn);
+    }
+
+    /**
+     * play-services-basement ke version se google_play_services_version nikalta hai.
+     * Library folder me jo play-services-basement.properties hoti hai, wahi padhi jaati hai,
+     * taaki value aur actual library version kabhi mismatch na ho.
+     */
+    private static int playServicesVersion(Project project) {
+        try {
+            if (project != null && project.getLibraries() != null) {
+                for (Library lib : project.getLibraries()) {
+                    if (lib == null || lib.getPath() == null) {
+                        continue;
+                    }
+                    File props = new File(lib.getPath(), "play-services-basement.properties");
+                    if (!props.exists()) {
+                        continue;
+                    }
+                    String text = new String(Files.readAllBytes(props.toPath()), StandardCharsets.UTF_8);
+                    String version = null;
+                    String[] lines = text.split("\\r?\\n");
+                    for (int i = 0; i < lines.length; i++) {
+                        String line = lines[i].trim();
+                        if (line.startsWith("version=")) {
+                            version = line.substring("version=".length()).trim();
+                            break;
+                        }
+                    }
+                    int code = encodePlayServicesVersion(version);
+                    if (code > 0) {
+                        return code;
+                    }
+                }
+            }
+        } catch (Throwable ignored) {
+        }
+        return DEFAULT_PLAY_SERVICES_VERSION;
+    }
+
+    /** 18.9.0 -> 18900000 (wahi encoding jo Google google_play_services_version ke liye use karta hai). */
+    private static int encodePlayServicesVersion(String version) {
+        if (version == null || version.trim().isEmpty()) {
+            return -1;
+        }
+        try {
+            String[] parts = version.trim().split("\\.");
+            if (parts.length < 2) {
+                return -1;
+            }
+            int major = Integer.parseInt(parts[0].trim());
+            int minor = Integer.parseInt(parts[1].trim());
+            int patch = parts.length > 2 ? Integer.parseInt(parts[2].trim()) : 0;
+            return major * 1000000 + minor * 100000 + patch * 1000;
+        } catch (Throwable t) {
+            return -1;
+        }
     }
 
     /** res/values ki baaki xml files me name="key" already hai? */

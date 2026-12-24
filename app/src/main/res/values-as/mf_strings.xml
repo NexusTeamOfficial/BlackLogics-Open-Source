@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mf_title_manager">ফণ্ট মেনেজাৰ</string>
+    <string name="mf_tab_project">এই প্ৰকল্প</string>
+    <string name="mf_tab_collection">মোৰ সংগ্ৰহ</string>
+    <string name="mf_title_add">ফণ্ট যোগ কৰক</string>
+    <string name="mf_title_edit">ফণ্ট সম্পাদনা কৰক</string>
+    <string name="mf_title_edit_name">ফণ্টৰ নাম সম্পাদনা কৰক</string>
+    <string name="mf_hint_name">ফণ্টৰ নাম</string>
+    <string name="mf_add_to_collection">সংগ্ৰহত যোগ কৰক</string>
+    <string name="mf_preview_sample">দ্ৰুতগামী মটীয়া শিয়ালটোৱে অলস কুকুৰটোৰ ওপৰেদি জপিয়ায়</string>
+    <string name="mf_empty_project_title">এতিয়ালৈকে ফণ্ট নাই</string>
+    <string name="mf_empty_project_msg">এই প্ৰকল্পত .ttf বা .otf ফণ্ট যোগ কৰক</string>
+    <string name="mf_empty_collection_title">সংগ্ৰহ খালী</string>
+    <string name="mf_empty_collection_msg">সংগ্ৰহত ছেভ কৰা ফণ্ট ইয়াত দেখা যাব</string>
+    <string name="mf_empty_search_title">মিল নাই</string>
+    <string name="mf_empty_search_msg">বেলেগ নাম চেষ্টা কৰক</string>
+    <string name="mf_import">আমদানি</string>
+    <string name="mf_import_count">আমদানি (%d)</string>
+    <string name="mf_change_name">নাম সলনি কৰক</string>
+    <string name="mf_same_naming">সকলোতে একেধৰণে নামকৰণ প্ৰয়োগ কৰক</string>
+    <string name="mf_search_hint">ফণ্ট সন্ধান কৰক</string>
+    <string name="mf_selected_count">%d টা বাছনি কৰা</string>
+    <string name="mf_add_fab">যোগ কৰক</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ll_search_hint">ഇവന്റുകൾ തിരയുക</string>
+    <string name="ll_no_matches">നിങ്ങളുടെ തിരയലിന് പൊരുത്തപ്പെടുന്ന ഇവന്റുകളില്ല</string>
+    <string name="ll_add_event">ഇവന്റ് ചേർക്കുക</string>
+    <string name="ll_cd_expand">ഇവന്റ് പ്രവർത്തനങ്ങൾ കാണിക്കുക</string>
+    <string name="ll_favorite">പ്രിയപ്പെട്ടത്</string>
+    <string name="ll_reset">പുനഃസജ്ജമാക്കുക</string>
+    <string name="ll_delete">ഇല്ലാതാക്കുക</string>
+    <string name="ll_reset_title">Blocks പുനഃസജ്ജമാക്കണോ?</string>
+    <string name="ll_reset_message">%1$s-ലെ എല്ലാ blocks-ഉം നീക്കം ചെയ്യപ്പെടും. ഇവന്റ് അതേപടി നിലനിൽക്കും.</string>
+    <string name="ll_delete_title">ഇല്ലാതാക്കണോ?</string>
+    <string name="ll_delete_message_event">%1$s-ഉം അതിന്റെ എല്ലാ blocks-ഉം ഇല്ലാതാക്കപ്പെടും.</string>
+    <string name="ll_delete_message_block">more block %1$s ഇല്ലാതാക്കപ്പെടും.</string>
+</resources>

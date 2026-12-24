@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cus_events_title">కస్టమ్ ఈవెంట్స్</string>
+    <string name="cus_listeners_title">కస్టమ్ లిజనర్లు</string>
+    <string name="cus_cd_back">బ్యాక్</string>
+    <string name="cus_cd_next">ఓపెన్</string>
+    <string name="cus_cd_icon">ఈవెంట్ ఐకాన్</string>
+    <string name="cus_new">కొత్తది</string>
+    <string name="cus_saved">సేవ్ చేయబడింది</string>
+    <string name="cus_save_fail">సేవ్ చేయలేకపోయాము</string>
+    <string name="cus_delete_title">ఎంట్రీని డిలీట్ చేయాలా?</string>
+    <string name="cus_delete_msg">%1$s తొలగించబడుతుంది.</string>
+    <string name="cus_deleted">డిలీట్ చేయబడింది</string>
+    <string name="cus_empty">ఇక్కడ ఇంకా ఏమీ లేదు</string>
+    <string name="cus_empty_msg">ఒకటి జోడించడానికి + నొక్కండి</string>
+    <string name="cus_head_basic">బేసిక్స్</string>
+    <string name="cus_head_code">కోడ్</string>
+    <string name="cus_head_meta">వివరాలు</string>
+    <string name="cus_hint_name">పేరు</string>
+    <string name="cus_hint_spec">హెడర్ స్పెక్</string>
+    <string name="cus_hint_var">టార్గెట్ వేరియబుల్</string>
+    <string name="cus_hint_listener">లిజనర్</string>
+    <string name="cus_hint_desc">వివరణ</string>
+    <string name="cus_hint_params">పారామితులు</string>
+    <string name="cus_hint_code">కోడ్ టెంప్లేట్</string>
+    <string name="cus_hint_imports">ఇంపోర్ట్స్</string>
+    <string name="cus_icon_title">ఐకాన్</string>
+    <string name="cus_icon_none">ఐకాన్ ఎంపిక చేయబడలేదు</string>
+    <string name="cus_enabled">ఎనేబుల్ చేయబడింది</string>
+    <string name="cus_error_name">పేరు అవసరం</string>
+    <string name="cus_error_code">కోడ్ అవసరం</string>
+    <string name="cus_dup_name">ఈ పేరు ఇప్పటికే ఉంది</string>
+    <string name="cus_edit_title">ఎంట్రీని ఎడిట్ చేయండి</string>
+    <string name="cus_note_code">%s బ్లాక్ బాడీతో భర్తీ చేయబడుతుంది</string>
+    <string name="cus_discard_title">సేవ్ చేయని మార్పులు</string>
+    <string name="cus_discard_msg">ఈ ఎంట్రీని డిస్కార్డ్ చేయాలా?</string>
+    <string name="cus_discard">డిస్కార్డ్</string>
+</resources>

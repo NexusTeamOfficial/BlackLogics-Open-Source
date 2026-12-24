@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ae_title">ఈవెంట్ జోడించు</string>
+    <string name="ae_cd_close">మూసివేయి</string>
+    <string name="ae_search_hint">ఈవెంట్‌లను వెతుకు</string>
+    <string name="ae_no_matches">మీ శోధనకు సరిపోలే ఈవెంట్‌లు లేవు</string>
+    <string name="ae_select_all">చూపినవన్నీ ఎంచుకో</string>
+    <string name="ae_clear_selection">ఎంపికను క్లియర్ చేయి</string>
+    <string name="ae_nothing_selected">కనీసం ఒక ఈవెంట్‌ను ఎంచుకోండి</string>
+    <string name="ae_finish_block">ముందు more block ని పూర్తి చేయండి (పేరు మరియు చెల్లుబాటు అయ్యే blocks)</string>
+    <string name="ae_discard_title">మార్పులను విస్మరించాలా?</string>
+    <string name="ae_discard_message">మీరు ఎంచుకున్న ఈవెంట్‌లు జోడించబడవు.</string>
+    <string name="ae_discard">విస్మరించు</string>
+    <string name="ae_keep_editing">సవరణ కొనసాగించు</string>
+</resources>

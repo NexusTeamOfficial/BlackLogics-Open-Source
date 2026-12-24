@@ -1,0 +1,433 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bl_spec_nbTxtFirstChar" formatted="false">%s మొదటి అక్షరం</string>
+    <string name="bl_spec_nbTxtLastChar" formatted="false">%s చివరి అక్షరం</string>
+    <string name="bl_spec_nbTxtIsNumber" formatted="false">%s ఒక సంఖ్యా</string>
+    <string name="bl_spec_nbTxtIsAlpha" formatted="false">%s కేవలం అక్షరాలేనా</string>
+    <string name="bl_spec_nbTxtDigitCount" formatted="false">%s లో అంకెల సంఖ్య</string>
+    <string name="bl_spec_nbTxtWordCount" formatted="false">%s లో పదాల సంఖ్య</string>
+    <string name="bl_spec_nbTxtToChars" formatted="false">%s అక్షరాలు</string>
+    <string name="bl_spec_nbTxtCapitalize" formatted="false">%s ని పెద్ద అక్షరాలలో రాయి</string>
+    <string name="bl_spec_nbTxtStartsWith" formatted="false">%s, %s తో మొదలవుతుందా</string>
+    <string name="bl_spec_nbTxtEndsWith" formatted="false">%s, %s తో ముగుస్తుందా</string>
+    <string name="bl_spec_nbTxtEqualsIgnoreCase" formatted="false">%s మరియు %s అక్షర రూపం చూడకుండా ఒకటేనా</string>
+    <string name="bl_spec_nbTxtCompare" formatted="false">%s ని %s తో పోల్చు</string>
+    <string name="bl_spec_nbTxtSplitCount" formatted="false">%s ని %s తో విడగొట్టిన భాగాల సంఖ్య</string>
+    <string name="bl_spec_nbTxtSplitAt" formatted="false">%s ని %s తో విడగొట్టగా %d వ భాగం</string>
+    <string name="bl_spec_nbTxtRepeat" formatted="false">%d ని %s సార్లు పునరావృతం చేయి</string>
+    <string name="bl_spec_nbTxtPadLeft" formatted="false">%d కి ఎడమవైపు %s వెడల్పు వరకు నింపు</string>
+    <string name="bl_spec_nbTxtPadRight" formatted="false">%d కి కుడివైపు %s వెడల్పు వరకు నింపు</string>
+    <string name="bl_spec_nbTxtRemoveSpaces" formatted="false">%s నుండి అన్ని ఖాళీలను తొలగించు</string>
+    <string name="bl_spec_nbTxtKeepDigits" formatted="false">%s లోని అంకెలను మాత్రమే ఉంచు</string>
+    <string name="bl_spec_nbTxtKeepLetters" formatted="false">%s లోని అక్షరాలను మాత్రమే ఉంచు</string>
+    <string name="bl_spec_nbTxtIsEmail" formatted="false">%s చెల్లుబాటు అయ్యే ఇమెయిలా</string>
+    <string name="bl_spec_nbTxtIsPhone" formatted="false">%s సరైన మొబైల్ నంబరా</string>
+    <string name="bl_spec_nbTxtIsUrl" formatted="false">%s సరైన లింకా</string>
+    <string name="bl_spec_nbNumCbrt" formatted="false">%d ఘనమూలం</string>
+    <string name="bl_spec_nbNumSignum" formatted="false">%d గుర్తు</string>
+    <string name="bl_spec_nbNumIsEven" formatted="false">%d సరి సంఖ్యా</string>
+    <string name="bl_spec_nbNumIsOdd" formatted="false">%d బేసి సంఖ్యా</string>
+    <string name="bl_spec_nbNumIsPositive" formatted="false">%d ధనాత్మకమా</string>
+    <string name="bl_spec_nbNumIsNegative" formatted="false">%d రుణాత్మకమా</string>
+    <string name="bl_spec_nbNumIsZero" formatted="false">%d సున్నానా</string>
+    <string name="bl_spec_nbNumDigitCount" formatted="false">%d లోని అంకెల సంఖ్య</string>
+    <string name="bl_spec_nbNumReverseDigits" formatted="false">%d అంకెలను తిరగేయి</string>
+    <string name="bl_spec_nbNumFactorial" formatted="false">%d ఫ్యాక్టోరియల్</string>
+    <string name="bl_spec_nbNumSumDigits" formatted="false">%d అంకెల మొత్తం</string>
+    <string name="bl_spec_nbNumHypot" formatted="false">%d మరియు %d కర్ణం</string>
+    <string name="bl_spec_nbNumFloorMod" formatted="false">%d ని %d తో భాగించగా శేషం</string>
+    <string name="bl_spec_nbNumPercentOf" formatted="false">%d లో శాతం %d</string>
+    <string name="bl_spec_nbNumClamp" formatted="false">%d ని %d మరియు %d మధ్య ఉంచు</string>
+    <string name="bl_spec_nbNumGcd" formatted="false">%d మరియు %d గసాభా</string>
+    <string name="bl_spec_nbNumLcm" formatted="false">%d మరియు %d క.సా.గు</string>
+    <string name="bl_spec_nbNumAverage" formatted="false">%d మరియు %d సగటు</string>
+    <string name="bl_spec_nbNumSumOfRange" formatted="false">%d నుండి %d వరకు సంఖ్యల మొత్తం</string>
+    <string name="bl_spec_nbNumRandomBetween" formatted="false">%d మరియు %d మధ్య యాదృచ్ఛిక సంఖ్య</string>
+    <string name="bl_spec_nbNumCompare" formatted="false">%d ని %d తో పోల్చు</string>
+    <string name="bl_spec_nbListSize" formatted="false">%m.list పరిమాణం</string>
+    <string name="bl_spec_nbListIsEmpty" formatted="false">%m.list ఖాళీగా ఉందా</string>
+    <string name="bl_spec_nbListAdd" formatted="false">%m.list ని %s కి జోడించు</string>
+    <string name="bl_spec_nbListAddAt" formatted="false">%m.list ని %s లో %d వద్ద చేర్చు</string>
+    <string name="bl_spec_nbListRemove" formatted="false">%m.list ని %s నుండి తొలగించు</string>
+    <string name="bl_spec_nbListRemoveAt" formatted="false">%m.list లో %d వ అంశాన్ని తొలగించు</string>
+    <string name="bl_spec_nbListGet" formatted="false">%m.list యొక్క %d వ అంశం</string>
+    <string name="bl_spec_nbListSet" formatted="false">%m.list యొక్క %d వ అంశాన్ని %s గా సెట్ చేయి</string>
+    <string name="bl_spec_nbListClear" formatted="false">%m.list ని క్లియర్ చేయి</string>
+    <string name="bl_spec_nbListContains" formatted="false">%m.list లో %s ఉందా</string>
+    <string name="bl_spec_nbListIndexOf" formatted="false">%s లో %m.list స్థానం</string>
+    <string name="bl_spec_nbListFirst" formatted="false">%m.list మొదటి అంశం</string>
+    <string name="bl_spec_nbListLast" formatted="false">%m.list చివరి అంశం</string>
+    <string name="bl_spec_nbListSub" formatted="false">%m.list అంశాలు %d నుండి %d వరకు</string>
+    <string name="bl_spec_nbListMax" formatted="false">%m.list లో అతిపెద్ద అంశం</string>
+    <string name="bl_spec_nbListMin" formatted="false">%m.list లో అతిచిన్న అంశం</string>
+    <string name="bl_spec_nbListJoin" formatted="false">%m.list ని %s తో కలుపు</string>
+    <string name="bl_spec_nbListToArray" formatted="false">%m.list అంశాలు array గా</string>
+    <string name="bl_spec_nbListSum" formatted="false">%m.list లోని సంఖ్యల మొత్తం</string>
+    <string name="bl_spec_nbListAvg" formatted="false">%m.list లోని సంఖ్యల సగటు</string>
+    <string name="bl_spec_nbListDistinct" formatted="false">%m.list నుండి నకిలీలను తొలగించు</string>
+    <string name="bl_spec_nbListCountOf" formatted="false">%s లో %m.list ఎన్నిసార్లు ఉంది</string>
+    <string name="bl_spec_nbMapRemove" formatted="false">%s నుండి key %m.varMap తొలగించు</string>
+    <string name="bl_spec_nbMapContainsKey" formatted="false">%m.varMap లో key %s ఉందా</string>
+    <string name="bl_spec_nbMapContainsValue" formatted="false">%m.varMap లో విలువ %s ఉందా</string>
+    <string name="bl_spec_nbMapSize" formatted="false">%m.varMap పరిమాణం</string>
+    <string name="bl_spec_nbMapKeys" formatted="false">%m.varMap keys</string>
+    <string name="bl_spec_nbMapValues" formatted="false">%m.varMap విలువలు</string>
+    <string name="bl_spec_nbMapClear" formatted="false">%m.varMap ని క్లియర్ చేయి</string>
+    <string name="bl_spec_nbMapIsEmpty" formatted="false">%m.varMap ఖాళీనా</string>
+    <string name="bl_spec_nbMapGetOrDefault" formatted="false">%s విలువ %s లో లేదా %s</string>
+    <string name="bl_spec_nbMapPutAll" formatted="false">%m.varMap యొక్క అన్ని keys ని %s లో జోడించు</string>
+    <string name="bl_spec_nbTimeNowSeconds" formatted="false">ప్రస్తుత సమయం సెకన్లలో</string>
+    <string name="bl_spec_nbTimeFormatMillis" formatted="false">సమయం %s గా %d</string>
+    <string name="bl_spec_nbTimeYear" formatted="false">ప్రస్తుత సంవత్సరం</string>
+    <string name="bl_spec_nbTimeMonth" formatted="false">ప్రస్తుత నెల సంఖ్య</string>
+    <string name="bl_spec_nbTimeDay" formatted="false">నెలలో ప్రస్తుత రోజు</string>
+    <string name="bl_spec_nbTimeHour" formatted="false">ప్రస్తుత గంట</string>
+    <string name="bl_spec_nbTimeMinute" formatted="false">ప్రస్తుత నిమిషం</string>
+    <string name="bl_spec_nbTimeSecond" formatted="false">ప్రస్తుత సెకను</string>
+    <string name="bl_spec_nbTimeDayOfWeek" formatted="false">వారంలో రోజు సంఖ్య</string>
+    <string name="bl_spec_nbTimeAddDays" formatted="false">సమయం %d కి %d రోజులు కలుపు</string>
+    <string name="bl_spec_nbTimeAddHours" formatted="false">సమయం %d కి %d గంటలు కలుపు</string>
+    <string name="bl_spec_nbTimeAddMinutes" formatted="false">సమయం %d కి %d నిమిషాలు కలుపు</string>
+    <string name="bl_spec_nbTimeDiffDays" formatted="false">%d మరియు %d మధ్య రోజులు</string>
+    <string name="bl_spec_nbTimeDiffHours" formatted="false">%d మరియు %d మధ్య గంటలు</string>
+    <string name="bl_spec_nbTimeIsToday" formatted="false">%d ఈ రోజేనా</string>
+    <string name="bl_spec_nbFileSize" formatted="false">%s ఫైల్ పరిమాణం</string>
+    <string name="bl_spec_nbFileName" formatted="false">%s ఫైల్ పేరు</string>
+    <string name="bl_spec_nbFilePathParent" formatted="false">%s ఫోల్డర్</string>
+    <string name="bl_spec_nbFileExt" formatted="false">%s పొడిగింపు</string>
+    <string name="bl_spec_nbDevPaste" formatted="false">%m.activity క్లిప్‌బోర్డ్ టెక్స్ట్</string>
+    <string name="bl_spec_nbDevVibrate" formatted="false">%m.activity %d ms కంపించు</string>
+    <string name="bl_spec_nbDevShare" formatted="false">%m.activity నుండి %s ని %s గా షేర్ చేయి</string>
+    <string name="bl_spec_nbDevOpenUrl" formatted="false">%m.activity నుండి లింక్ తెరువు %s</string>
+    <string name="bl_spec_nbDevDial" formatted="false">%m.activity నుండి %s కి డయల్ చేయి</string>
+    <string name="bl_spec_nbDevScreenWidth" formatted="false">%m.activity స్క్రీన్ వెడల్పు</string>
+    <string name="bl_spec_nbDevScreenHeight" formatted="false">%m.activity స్క్రీన్ ఎత్తు</string>
+    <string name="bl_spec_nbDevDensity" formatted="false">%m.activity స్క్రీన్ సాంద్రత</string>
+    <string name="bl_spec_nbDevDpToPx" formatted="false">%d dp పిక్సెల్స్‌లో %m.activity</string>
+    <string name="bl_spec_nbDevPxToDp" formatted="false">%d పిక్సెల్స్ dpలో %m.activity</string>
+    <string name="bl_spec_nbDevLocale" formatted="false">పరికర భాష</string>
+    <string name="bl_spec_nbDevSdk" formatted="false">android sdk వెర్షన్</string>
+    <string name="bl_spec_nbDevModel" formatted="false">పరికర మోడల్</string>
+    <string name="bl_spec_nbDevBrand" formatted="false">పరికర బ్రాండ్</string>
+    <string name="bl_spec_nbDevIsOnline" formatted="false">%m.activity ఆన్‌లైన్‌లో ఉందా</string>
+    <string name="bl_spec_nbDevIsWifi" formatted="false">%m.activity వైఫైలో ఉందా</string>
+    <string name="bl_spec_nbDevBattery" formatted="false">%m.activity బ్యాటరీ శాతం</string>
+    <string name="bl_spec_nbDevUptime" formatted="false">పరికరం పనిచేసిన సమయం ms లో</string>
+    <string name="bl_spec_nbDevRandomString" formatted="false">యాదృచ్ఛిక ప్రత్యేక id</string>
+    <string name="bl_spec_nbDevKeyboardHide" formatted="false">%m.activity లో %m.activity కోసం కీబోర్డ్ దాచు</string>
+    <string name="bl_spec_nbDevRunOnUi" formatted="false">%s యొక్క ui పై %m.activity రన్ చేయి</string>
+    <string name="bl_spec_nbDevDelay" formatted="false">%d ms తర్వాత %s రన్ చేయి</string>
+    <string name="bl_spec_nbCvToInt" formatted="false">%s పూర్ణ సంఖ్యగా</string>
+    <string name="bl_spec_nbCvToDouble" formatted="false">%s దశాంశ సంఖ్యగా</string>
+    <string name="bl_spec_nbCvToString" formatted="false">%s టెక్స్ట్‌గా</string>
+    <string name="bl_spec_nbCvToBool" formatted="false">%s నిజం/తప్పుగా</string>
+    <string name="bl_spec_nbCvToHex" formatted="false">%d హెక్స్‌లో</string>
+    <string name="bl_spec_nbCvFromHex" formatted="false">హెక్స్ %s సంఖ్యగా</string>
+    <string name="bl_spec_nbCvToBinary" formatted="false">%d బైనరీలో</string>
+    <string name="bl_spec_nbCvBase64Encode" formatted="false">%s base64</string>
+    <string name="bl_spec_nbCvBase64Decode" formatted="false">base64 %s టెక్స్ట్</string>
+    <string name="bl_spec_nbCvUrlEncode" formatted="false">url ఎన్‌కోడ్ %s</string>
+    <string name="bl_spec_nbCvUrlDecode" formatted="false">url డీకోడ్ %s</string>
+    <string name="bl_spec_nbCvMd5" formatted="false">%s md5</string>
+    <string name="bl_spec_nbCvSha1" formatted="false">%s sha1</string>
+    <string name="bl_spec_nbCvSha256" formatted="false">%s sha256</string>
+    <string name="bl_spec_nbCvFormatNumber" formatted="false">%s ఫార్మాట్ %d గా</string>
+    <string name="bl_spec_nbCvFormatCurrency" formatted="false">%d డబ్బుగా</string>
+    <string name="bl_spec_nbCvRound2" formatted="false">%d 2 దశాంశాలతో</string>
+    <string name="bl_spec_nbCvIsNull" formatted="false">%s null ఆ</string>
+    <string name="bl_spec_nbCvDefaultIfNull" formatted="false">%s ఖాళీగా ఉంటే %s</string>
+    <string name="bl_spec_nbCvJsonGet" formatted="false">json %s లో %s</string>
+    <string name="bl_spec_nbCvJsonPut" formatted="false">json %s లో %s = %s సెట్ చేయి</string>
+    <string name="bl_spec_nbCvJsonArraySize" formatted="false">json %s లో అంశాలు</string>
+    <string name="bl_spec_nbCvJsonArrayItem" formatted="false">json %d అంశం %s</string>
+    <string name="bl_spec_nbCvRandomColor" formatted="false">యాదృచ్ఛిక రంగు</string>
+    <string name="bl_spec_nbCvColorToHex" formatted="false">రంగు %d హెక్స్‌గా</string>
+    <string name="bl_spec_nbCvHexToColor" formatted="false">%s రంగు సంఖ్య</string>
+    <string name="bl_spec_nbCvAlphaOfColor" formatted="false">రంగు %d పారదర్శకత</string>
+    <string name="bl_spec_nbCvRedOfColor" formatted="false">రంగు %d ఎరుపు భాగం</string>
+    <string name="bl_spec_nbCvGreenOfColor" formatted="false">రంగు %d ఆకుపచ్చ భాగం</string>
+    <string name="bl_spec_nbCvBlueOfColor" formatted="false">రంగు %d నీలం భాగం</string>
+    <string name="bl_spec_nbCvRandomPick" formatted="false">randomPick %s a %s b %s c</string>
+    <string name="bl_spec_nbCvCoalesce" formatted="false">firstNonNull %s మొదటి %s రెండవ %s మూడవ</string>
+    <string name="bl_spec_nbCvBetween" formatted="false">%d %d మరియు %d మధ్య</string>
+    <string name="bl_spec_nbCvInList" formatted="false">%s %s a %s b %s cలో ఉందా</string>
+    <string name="bl_spec_nbCvDefaultNumber" formatted="false">ఖాళీగా ఉంటే %d లేదా %d</string>
+    <string name="bl_spec_nbCvSafeDivide" formatted="false">%d ని %d తో సురక్షితంగా భాగించు</string>
+    <string name="bl_spec_nbCvCounter" formatted="false">%s కౌంటర్ విలువ</string>
+    <string name="bl_spec_nbCvIncrementCounter" formatted="false">కౌంటర్ %s పెంచు</string>
+    <string name="bl_spec_nbCvResetCounter" formatted="false">కౌంటర్ %s రీసెట్ చేయి</string>
+    <string name="bl_spec_nbCvRestart" formatted="false">స్క్రీన్ %m.activity రీస్టార్ట్ చేయి</string>
+    <string name="bl_spec_nbNxMedian" formatted="false">మధ్యగతం %d a %d b %d c</string>
+    <string name="bl_spec_nbNxStdDev" formatted="false">విస్తరణ %d a %d b %d c</string>
+    <string name="bl_spec_nbNxVariance" formatted="false">విచలనం %d a %d b %d c</string>
+    <string name="bl_spec_nbNxSum3" formatted="false">మొత్తం %d a %d b %d c</string>
+    <string name="bl_spec_nbNxProduct3" formatted="false">లబ్ధం %d a %d b %d c</string>
+    <string name="bl_spec_nbNxPercentChange" formatted="false">%d నుండి %d కి %d పై శాతం మార్పు</string>
+    <string name="bl_spec_nbNxRatio" formatted="false">%d ÷ %d</string>
+    <string name="bl_spec_nbNxRemainder" formatted="false">%d ని %d తో భాగించగా శేషం</string>
+    <string name="bl_spec_nbNxIsMultiple" formatted="false">%d, %d యొక్క గుణకమా</string>
+    <string name="bl_spec_nbNxNextMultiple" formatted="false">%d తర్వాత %d యొక్క తదుపరి గుణకం స్టెప్ %d</string>
+    <string name="bl_spec_nbNxRoundUpTo" formatted="false">%d ని %d స్టెప్‌లకు పైకి రౌండ్ చేయి %d</string>
+    <string name="bl_spec_nbNxClampPercent" formatted="false">%d ని 0 నుండి 100 లోపల ఉంచు</string>
+    <string name="bl_spec_nbNxFormatBytes" formatted="false">%d KB MB GB గా</string>
+    <string name="bl_spec_nbNxFormatTimeAgo" formatted="false">%d ఎంత సమయం క్రితమో</string>
+    <string name="bl_spec_nbNxFormatDuration" formatted="false">%d mm:ss గా</string>
+    <string name="bl_spec_nbNxPow10" formatted="false">10 యొక్క ఘాతం %d</string>
+    <string name="bl_spec_nbNxDigitAt" formatted="false">%d యొక్క అంకె %d</string>
+    <string name="bl_spec_nbNxSumToN" formatted="false">1 నుండి %d వరకు మొత్తం</string>
+    <string name="bl_spec_nbNxIsPrime" formatted="false">%d ప్రధాన సంఖ్యా</string>
+    <string name="bl_spec_nbNxNextPrime" formatted="false">%d తర్వాత తదుపరి ప్రధాన సంఖ్య</string>
+    <string name="bl_spec_nbNxFibonacci" formatted="false">ఫిబొనాచ్చి సంఖ్య %d</string>
+    <string name="bl_spec_nbNxGcd3" formatted="false">గసాభా gcd %d a %d b %d c</string>
+    <string name="bl_spec_nbNxDegreesToCompass" formatted="false">%d డిగ్రీల దిక్సూచి దిశ</string>
+    <string name="bl_spec_nbNxMapRange" formatted="false">%d ని %d-%d నుండి %d-%d కి మ్యాప్ చేయి</string>
+    <string name="bl_spec_nbNxIsBetween" formatted="false">%d, %d మరియు %d మధ్య ఖచ్చితంగా ఉందా</string>
+    <string name="bl_spec_nbNxMinOf3" formatted="false">చిన్నది %d a %d b %d c</string>
+    <string name="bl_spec_nbNxMaxOf3" formatted="false">పెద్దది %d a %d b %d c</string>
+    <string name="bl_spec_nbNxAbsDiff" formatted="false">%d మరియు %d భేదం</string>
+    <string name="bl_spec_nbNxSign" formatted="false">%d గుర్తు చిహ్నం</string>
+    <string name="bl_spec_nbNxZeroPad" formatted="false">%d కి %d వరకు సున్నాలు చేర్చబడింది</string>
+    <string name="bl_spec_nbNxToWords" formatted="false">%d పదాలలో</string>
+    <string name="bl_spec_nbNxOrdinal" formatted="false">%d 1వ 2వ 3వ గా</string>
+    <string name="bl_spec_nbNxStep" formatted="false">%d నుండి %d స్టెప్‌తో %d</string>
+    <string name="bl_spec_nbNxSumEvenTo" formatted="false">%d వరకు సరి సంఖ్యల మొత్తం</string>
+    <string name="bl_spec_nbNxSumOddTo" formatted="false">%d వరకు బేసి సంఖ్యల మొత్తం</string>
+    <string name="bl_spec_nbNxCountDivisors" formatted="false">%d భాజకాలు</string>
+    <string name="bl_spec_nbNxSumDivisors" formatted="false">%d భాజకాల మొత్తం</string>
+    <string name="bl_spec_nbNxIsPerfectSquare" formatted="false">%d పరిపూర్ణ వర్గమా</string>
+    <string name="bl_spec_nbNxSqrtInt" formatted="false">%d పూర్ణ వర్గమూలం</string>
+    <string name="bl_spec_nbTxRegexMatch" formatted="false">%s నమూనా %s తో సరిపోతుందా</string>
+    <string name="bl_spec_nbTxRegexExtract" formatted="false">%s లో %s మొదటి సరిపోలిక</string>
+    <string name="bl_spec_nbTxRegexAll" formatted="false">%s లో %s అన్ని సరిపోలికలు</string>
+    <string name="bl_spec_nbTxRemoveRegex" formatted="false">%s నుండి నమూనా %s తొలగించు</string>
+    <string name="bl_spec_nbTxEscapeRegex" formatted="false">%s ప్రత్యేక అక్షరాలను escape చేయి</string>
+    <string name="bl_spec_nbTxSnakeCase" formatted="false">%s snake_caseలో</string>
+    <string name="bl_spec_nbTxCamelCase" formatted="false">%s camelCaseలో</string>
+    <string name="bl_spec_nbTxKebabCase" formatted="false">%s kebab-caseలో</string>
+    <string name="bl_spec_nbTxTitleCase" formatted="false">%s Title Caseలో</string>
+    <string name="bl_spec_nbTxCountWords" formatted="false">%s పదాల సంఖ్య</string>
+    <string name="bl_spec_nbTxCountChar" formatted="false">%s లో %s ఎన్ని</string>
+    <string name="bl_spec_nbTxCountLines" formatted="false">%s లైన్ల సంఖ్య</string>
+    <string name="bl_spec_nbTxFirstLine" formatted="false">%s మొదటి లైన్</string>
+    <string name="bl_spec_nbTxLastLine" formatted="false">%s చివరి లైన్</string>
+    <string name="bl_spec_nbTxTruncate" formatted="false">%d యొక్క మొదటి %s అక్షరాలు</string>
+    <string name="bl_spec_nbTxEllipsis" formatted="false">%s ని %d కి కుదించారు</string>
+    <string name="bl_spec_nbTxMaskEmail" formatted="false">ఇమెయిల్ %s భాగాలను దాచు</string>
+    <string name="bl_spec_nbTxMaskPhone" formatted="false">సంఖ్య %s మధ్య భాగాన్ని దాచు</string>
+    <string name="bl_spec_nbTxInitials" formatted="false">%s ఇనీషియల్స్</string>
+    <string name="bl_spec_nbTxWrapText" formatted="false">%s ని %d వద్ద చుట్టారు</string>
+    <string name="bl_spec_nbTxRemoveDiacritics" formatted="false">%s ఉచ్ఛారణ గుర్తులు లేకుండా</string>
+    <string name="bl_spec_nbTxAsciiOnly" formatted="false">%s లో ఇంగ్లీష్ అక్షరాలు మాత్రమే</string>
+    <string name="bl_spec_nbTxNormalizeSpace" formatted="false">%s లో ఒకే ఖాళీలు</string>
+    <string name="bl_spec_nbTxCompareNatural" formatted="false">%s ని %s తో సహజంగా పోల్చు</string>
+    <string name="bl_spec_nbTxSimilarity" formatted="false">%s మరియు %s ఎంత సారూప్యం</string>
+    <string name="bl_spec_nbTxLevenshtein" formatted="false">%s మరియు %s సవరణ దూరం</string>
+    <string name="bl_spec_nbTxCommonPrefix" formatted="false">%s మరియు %s ఉమ్మడి ఆరంభం</string>
+    <string name="bl_spec_nbTxContainsAny" formatted="false">%s లో %s లేదా %s ఉందా</string>
+    <string name="bl_spec_nbTxStartsAny" formatted="false">%s, %s లేదా %s తో మొదలవుతుందా</string>
+    <string name="bl_spec_nbTxReverseWords" formatted="false">%s పదాలు తిరగేసి</string>
+    <string name="bl_spec_nbTxShuffleChars" formatted="false">%s అక్షరాలు కలిపి</string>
+    <string name="bl_spec_nbTxSoundex" formatted="false">%s ధ్వని కోడ్</string>
+    <string name="bl_spec_nbTxToRoman" formatted="false">%d రోమన్ సంఖ్యలలో</string>
+    <string name="bl_spec_nbTxFromRoman" formatted="false">రోమన్ %s సంఖ్యగా</string>
+    <string name="bl_spec_nbTxBinaryToText" formatted="false">%s బైనరీ నుండి</string>
+    <string name="bl_spec_nbTxTextToBinary" formatted="false">%s బైనరీగా</string>
+    <string name="bl_spec_nbTxRot13" formatted="false">%s 13 తో తిప్పారు</string>
+    <string name="bl_spec_nbTxCharAt" formatted="false">%d లోని అక్షరం %s</string>
+    <string name="bl_spec_nbTxCharCode" formatted="false">%d లోని అక్షరం %s కోడ్</string>
+    <string name="bl_spec_nbTxFromCharCode" formatted="false">కోడ్ %d అక్షరం</string>
+    <string name="bl_spec_nbTxJoinLines" formatted="false">%s నుండి కలిపిన లైన్లు</string>
+    <string name="bl_spec_nbTxStripHtml" formatted="false">%s html ట్యాగ్‌లు లేకుండా</string>
+    <string name="bl_spec_nbTxToHtml" formatted="false">%s html గా</string>
+    <string name="bl_spec_nbTxIsPalindrome" formatted="false">%s పాలిండ్రోమా</string>
+    <string name="bl_spec_nbTxAnagram" formatted="false">%s మరియు %s అనగ్రామ్‌లా</string>
+    <string name="bl_spec_nbLxAddIfMissing" formatted="false">%m.list ని %s లో లేకపోతే మాత్రమే జోడించు</string>
+    <string name="bl_spec_nbLxRemoveAll" formatted="false">%m.list నుండి %m.list అన్నింటినీ తొలగించు</string>
+    <string name="bl_spec_nbLxRetainAll" formatted="false">%m.list మరియు %m.list లోని ఉమ్మడి వాటిని మాత్రమే ఉంచు</string>
+    <string name="bl_spec_nbLxSwap" formatted="false">%m.list అంశాలు %d మరియు %d మార్చు</string>
+    <string name="bl_spec_nbLxRotate" formatted="false">%m.list ని %d తో తిప్పు</string>
+    <string name="bl_spec_nbLxFill" formatted="false">%m.list ని %s తో నింపు</string>
+    <string name="bl_spec_nbLxIndexOfLast" formatted="false">%s లో %m.list చివరి స్థానం</string>
+    <string name="bl_spec_nbLxAnyMatch" formatted="false">%m.list లోని ఏదైనా అంశం %s కలిగి ఉందా</string>
+    <string name="bl_spec_nbLxAllMatch" formatted="false">%m.list లోని అన్ని అంశాలు %s కలిగి ఉన్నాయా</string>
+    <string name="bl_spec_nbLxFilter" formatted="false">%s కలిగిన %m.list అంశాలు</string>
+    <string name="bl_spec_nbLxMapJoin" formatted="false">%m.varMap అంశాలు %s తో కలిపారు</string>
+    <string name="bl_spec_nbLxToList" formatted="false">%s జాబితా</string>
+    <string name="bl_spec_nbLxSplitToList" formatted="false">%s జాబితా %s తో విడగొట్టారు</string>
+    <string name="bl_spec_nbLxCountIf" formatted="false">%s కలిగిన %m.list అంశాలు ఎన్ని</string>
+    <string name="bl_spec_nbLxGroupBy" formatted="false">%m.list ని మొదటి %d అక్షరాల ద్వారా సమూహపరచు</string>
+    <string name="bl_spec_nbLxSlice" formatted="false">%m.list అంశాలు %d నుండి %d వరకు</string>
+    <string name="bl_spec_nbLxChunk" formatted="false">%m.list %d సమూహాలలో</string>
+    <string name="bl_spec_nbLxRemoveDuplicates" formatted="false">%m.list నకిలీలు లేకుండా</string>
+    <string name="bl_spec_nbLxSortDesc" formatted="false">%m.list ని అవరోహణ క్రమంలో క్రమబద్ధీకరించు</string>
+    <string name="bl_spec_nbLxSortByLength" formatted="false">%m.list ని పొడవు ప్రకారం క్రమబద్ధీకరించు</string>
+    <string name="bl_spec_nbLxFirstN" formatted="false">%d లో %m.list మొదటి అంశాలు</string>
+    <string name="bl_spec_nbLxLastN" formatted="false">%d లో %m.list చివరి అంశాలు</string>
+    <string name="bl_spec_nbLxTotal" formatted="false">%m.list మొత్తం</string>
+    <string name="bl_spec_nbLxMostFrequent" formatted="false">%m.list లో ఎక్కువసార్లు వచ్చిన అంశం</string>
+    <string name="bl_spec_nbLxLeastFrequent" formatted="false">%m.list లో తక్కువసార్లు వచ్చిన అంశం</string>
+    <string name="bl_spec_nbLxMapToKeys" formatted="false">map %m.varMap keys</string>
+    <string name="bl_spec_nbLxMapToValues" formatted="false">map %m.varMap విలువలు</string>
+    <string name="bl_spec_nbLxMapSizeOf" formatted="false">map %m.varMap పరిమాణం</string>
+    <string name="bl_spec_nbLxStateGet" formatted="false">%s యొక్క స్థితి %s</string>
+    <string name="bl_spec_nbLxStateSet" formatted="false">%s యొక్క స్థితి %s ని %s గా సెట్ చేయి</string>
+    <string name="bl_spec_nbLxFlagOn" formatted="false">%s యొక్క ఫ్లాగ్ %s ఆన్‌లో ఉంది</string>
+    <string name="bl_spec_nbLxFlagSet" formatted="false">%s యొక్క ఫ్లాగ్ %s ని %s గా సెట్ చేయి</string>
+    <string name="bl_spec_nbLxTimestamp" formatted="false">ప్రస్తుత టైమ్‌స్టాంప్</string>
+    <string name="bl_spec_nbLxElapsedSince" formatted="false">%d నుండి గడిచిన సమయం</string>
+    <string name="bl_spec_nbLxStartTimer" formatted="false">టైమర్ ప్రారంభించు %s</string>
+    <string name="bl_spec_nbLxStopTimer" formatted="false">టైమర్ %s ఆపి ms పొందు</string>
+    <string name="bl_spec_nbLxUniqueId" formatted="false">కొత్త ప్రత్యేక id</string>
+    <string name="bl_spec_nbLxShortId" formatted="false">చిన్న ప్రత్యేక id</string>
+    <string name="bl_spec_nbLxRetry" formatted="false">%s ని %d సార్లు వరకు మళ్ళీ ప్రయత్నించు</string>
+    <string name="bl_spec_nbLxDebounce" formatted="false">%s ని %d ms లో ఒక్కసారి మాత్రమే అనుమతించు</string>
+    <string name="bl_spec_nbLxThrottleReset" formatted="false">throttle %s రీసెట్ చేయి</string>
+    <string name="bl_spec_nbLxCachePut" formatted="false">%s ని మెమరీలో %s గా కాష్ చేయి</string>
+    <string name="bl_spec_nbLxCacheGet" formatted="false">కాష్ చేసిన విలువ %s</string>
+    <string name="bl_spec_nbLxCacheClear" formatted="false">మెమరీ కాష్ క్లియర్ చేయి</string>
+    <string name="bl_spec_nbLxRunOnce" formatted="false">%s ని ఒక్కసారి మాత్రమే రన్ చేయి</string>
+    <string name="bl_spec_nbLxSleep" formatted="false">%d మిల్లీసెకన్లు వేచి ఉండు</string>
+    <string name="bl_spec_nbLxThread" formatted="false">%s ని నేపథ్యంలో రన్ చేయి</string>
+    <string name="bl_spec_nbLxAsyncResult" formatted="false">నేపథ్య %s ఫలితం</string>
+    <string name="bl_spec_nbLxLogWarn" formatted="false">హెచ్చరిక లాగ్ %s</string>
+    <string name="bl_spec_nbLxLogError" formatted="false">లోపం లాగ్ %s</string>
+    <string name="bl_spec_nbLxTry" formatted="false">%s పనిచేసిందా</string>
+    <string name="bl_spec_nbLxSafeValue" formatted="false">%s క్రాష్ లేకుండా</string>
+    <string name="bl_spec_nbLxConfirm" formatted="false">%s లో నిర్ధారణ డైలాగ్</string>
+    <string name="bl_spec_nbLxInput" formatted="false">%m.activity ని %s లో అడుగు</string>
+    <string name="bl_spec_nbLxNotify" formatted="false">%m.activity activity ని తెలియజేయి %s శీర్షిక %s టెక్స్ట్</string>
+    <string name="bl_spec_nbLxPermission" formatted="false">%m.activity కి అనుమతి %s ఉందా</string>
+    <string name="bl_spec_nbLxAskPermission" formatted="false">%m.activity ని అనుమతి %s అడుగు code %d</string>
+    <string name="bl_spec_nbLxService" formatted="false">%m.activity యొక్క సేవ %s</string>
+    <string name="bl_spec_nbLxReceiver" formatted="false">%m.activity ని %s లో %s కోసం వినిపించు</string>
+    <string name="bl_spec_nbLxSms" formatted="false">%s కి sms పంపు %s</string>
+    <string name="bl_spec_nbLxCall" formatted="false">%s నుండి %m.activity కాల్ చేయి</string>
+    <string name="bl_spec_nbLxEmail" formatted="false">%s నుండి %m.activity ఇమెయిల్ చేయి</string>
+    <string name="bl_spec_nbLxMapOpen" formatted="false">%s నుండి %m.activity ని మ్యాప్‌లో చూపించు</string>
+    <string name="bl_spec_nbLxAppInfo" formatted="false">%m.activity నుండి యాప్ సెట్టింగ్‌లు తెరువు</string>
+    <string name="bl_spec_nbLxWifiSettings" formatted="false">%m.activity నుండి వైఫై సెట్టింగ్‌లు తెరువు</string>
+    <string name="bl_spec_nbLxBluetoothSettings" formatted="false">%m.activity నుండి బ్లూటూత్ సెట్టింగ్‌లు తెరువు</string>
+    <string name="bl_spec_nbLxDatePicker" formatted="false">%m.activity లో తేదీ ఎంపిక</string>
+    <string name="bl_spec_nbLxTimePicker" formatted="false">%m.activity లో సమయ ఎంపిక</string>
+    <string name="bl_spec_nbLxVibratePattern" formatted="false">%m.activity లో కంపన నమూనా</string>
+    <string name="bl_spec_nbLxBeep" formatted="false">%d ms బీప్ శబ్దం</string>
+    <string name="bl_spec_nbLxFlashLight" formatted="false">ఫ్లాష్‌లైట్ %m.activity %b</string>
+    <string name="bl_spec_nbLxVolume" formatted="false">%m.activity వాల్యూమ్ స్థాయి</string>
+    <string name="bl_spec_nbLxSetVolume" formatted="false">వాల్యూమ్ సెట్ చేయి %m.activity %d</string>
+    <string name="bl_spec_nbLxBrightness" formatted="false">%m.activity ప్రకాశం</string>
+    <string name="bl_spec_nbLxSetBrightness" formatted="false">ప్రకాశం సెట్ చేయి %m.activity %d</string>
+    <string name="bl_spec_nbLxScreenOn" formatted="false">%m.activity లో స్క్రీన్ ఆన్‌లో ఉంచు</string>
+    <string name="bl_spec_nbLxFullScreen" formatted="false">%m.activity లో పూర్తి స్క్రీన్</string>
+    <string name="bl_spec_nbLxExit" formatted="false">%m.activity నుండి యాప్‌ను మూసివేయి</string>
+    <string name="bl_spec_nbExDateFormatList" formatted="false">అన్ని తేదీ ఫార్మాట్‌లు</string>
+    <string name="bl_spec_nbExDayName" formatted="false">%d రోజు పేరు</string>
+    <string name="bl_spec_nbExMonthName" formatted="false">%d నెల పేరు</string>
+    <string name="bl_spec_nbExIsWeekend" formatted="false">%d వారాంతమా</string>
+    <string name="bl_spec_nbExStartOfDay" formatted="false">రోజు %d ప్రారంభం</string>
+    <string name="bl_spec_nbExEndOfDay" formatted="false">రోజు %d ముగింపు</string>
+    <string name="bl_spec_nbExAgeFromDob" formatted="false">పుట్టిన తేదీ %d నుండి వయస్సు</string>
+    <string name="bl_spec_nbExParseDate" formatted="false">%s సమయం ఫార్మాట్ %s లో</string>
+    <string name="bl_spec_nbExSameDay" formatted="false">%d మరియు %d ఒకే రోజా</string>
+    <string name="bl_spec_nbExNextWeekday" formatted="false">%d తర్వాత తదుపరి పని దినం</string>
+    <string name="bl_spec_nbExMonthDays" formatted="false">సంవత్సరం %d లో నెల %d రోజులు</string>
+    <string name="bl_spec_nbExIsLeapYear" formatted="false">%d లీప్ సంవత్సరమా</string>
+    <string name="bl_spec_nbExWeekOfYear" formatted="false">%d వారం సంఖ్య</string>
+    <string name="bl_spec_nbExQuarter" formatted="false">%d త్రైమాసికం</string>
+    <string name="bl_spec_nbExToIso" formatted="false">%d iso ఫార్మాట్‌లో</string>
+    <string name="bl_spec_nbExTimeAgoShort" formatted="false">%d 5m 3h 2d గా</string>
+    <string name="bl_spec_nbExFileReadLines" formatted="false">ఫైల్ %s లైన్లు</string>
+    <string name="bl_spec_nbExFileAppend" formatted="false">%s ని ఫైల్ %s చివరన జోడించు</string>
+    <string name="bl_spec_nbExFileWriteLines" formatted="false">లైన్లు %s ని %s కి రాయి</string>
+    <string name="bl_spec_nbExFileSearch" formatted="false">ఫైల్ %s లో %s ఉన్న లైన్లు</string>
+    <string name="bl_spec_nbExFileReplace" formatted="false">ఫైల్ %s లో %s ని %s తో భర్తీ చేయి</string>
+    <string name="bl_spec_nbExFileCount" formatted="false">ఫోల్డర్ %s లో ఫైళ్ల సంఖ్య</string>
+    <string name="bl_spec_nbExFileNewest" formatted="false">%s లో కొత్త ఫైల్</string>
+    <string name="bl_spec_nbExFileIsText" formatted="false">%s టెక్స్ట్ ఫైలా</string>
+    <string name="bl_spec_nbExFileZip" formatted="false">ఫోల్డర్ %s ని %s లో zip చేయి</string>
+    <string name="bl_spec_nbExFileUnzip" formatted="false">%s ని %s లో unzip చేయి</string>
+    <string name="bl_spec_nbExAssetRead" formatted="false">asset %s యొక్క %s</string>
+    <string name="bl_spec_nbExUiSetTextColorRes" formatted="false">టెక్స్ట్ రంగు resource %m.view యొక్క %m.color</string>
+    <string name="bl_spec_nbExUiBgResource" formatted="false">నేపథ్య resource %m.view యొక్క %m.resource</string>
+    <string name="bl_spec_nbExUiRoundedBg" formatted="false">గుండ్రని నేపథ్యం %m.view యొక్క %d</string>
+    <string name="bl_spec_nbExUiBorder" formatted="false">అంచు %m.view యొక్క %d</string>
+    <string name="bl_spec_nbExUiGradient" formatted="false">గ్రేడియంట్ %m.view యొక్క %d</string>
+    <string name="bl_spec_nbExUiShadow" formatted="false">నీడ %m.view యొక్క %d</string>
+    <string name="bl_spec_nbExUiMinWidth" formatted="false">కనిష్ట వెడల్పు %m.view యొక్క %d</string>
+    <string name="bl_spec_nbExUiLayoutParams" formatted="false">పరిమాణం %m.view యొక్క %d</string>
+    <string name="bl_spec_nbExUiMargin" formatted="false">%m.view యొక్క మార్జిన్</string>
+    <string name="bl_spec_nbExUiCenterInParent" formatted="false">%m.view ని parentలో మధ్యలో ఉంచు</string>
+    <string name="bl_spec_nbExUiAddView" formatted="false">%m.view ని %m.view లోపల జోడించు</string>
+    <string name="bl_spec_nbExUiAddViewAt" formatted="false">%m.view ని %m.view లోపల %d వద్ద జోడించు</string>
+    <string name="bl_spec_nbExUiRemoveAll" formatted="false">%m.view యొక్క అన్ని child లను తొలగించు</string>
+    <string name="bl_spec_nbExUiChildCount" formatted="false">%m.view యొక్క child సంఖ్య</string>
+    <string name="bl_spec_nbExUiChildAt" formatted="false">child %m.view యొక్క %d</string>
+    <string name="bl_spec_nbExUiFindById" formatted="false">view %m.view ని %s లోపల</string>
+    <string name="bl_spec_nbExUiMarquee" formatted="false">%m.view లో కదిలే టెక్స్ట్</string>
+    <string name="bl_spec_nbExUiMaxLines" formatted="false">గరిష్ట లైన్లు %m.textview యొక్క %d</string>
+    <string name="bl_spec_nbExUiInputType" formatted="false">ఇన్‌పుట్ రకం %m.edittext యొక్క %d</string>
+    <string name="bl_spec_nbExUiClearText" formatted="false">%m.edittext టెక్స్ట్ క్లియర్ చేయి</string>
+    <string name="bl_spec_nbExUiSelectAllText" formatted="false">%m.edittext లోని మొత్తం టెక్స్ట్ ఎంచుకో</string>
+    <string name="bl_spec_nbExUiScrollBottom" formatted="false">%m.view ని కిందకు స్క్రోల్ చేయి</string>
+    <string name="bl_spec_nbExUiScrollTop" formatted="false">%m.view ని పైకి స్క్రోల్ చేయి</string>
+    <string name="bl_spec_nbExUiListScrollTo" formatted="false">జాబితా %m.recyclerview ని %d కి స్క్రోల్ చేయి</string>
+    <string name="bl_spec_nbExUiPagerNext" formatted="false">%m.viewpager2 తదుపరి పేజీ</string>
+    <string name="bl_spec_nbExUiPagerPrev" formatted="false">%m.viewpager2 మునుపటి పేజీ</string>
+    <string name="bl_spec_nbExUiTabSelect" formatted="false">tab %m.tablayout యొక్క %d</string>
+    <string name="bl_spec_nbExUiCheckboxSet" formatted="false">%m.checkbox ని %b గా ఎంచుకో</string>
+    <string name="bl_spec_nbExUiCheckboxGet" formatted="false">%m.checkbox ఎంచుకున్నారా</string>
+    <string name="bl_spec_nbExUiProgressMax" formatted="false">గరిష్ట పురోగతి %m.progressbar యొక్క %d</string>
+    <string name="bl_spec_nbExUiImageRes" formatted="false">చిత్ర వనరు %m.imageview ని %m.resource పై</string>
+    <string name="bl_spec_nbExUiImageUrl" formatted="false">చిత్రం లోడ్ చేయి %m.imageview ని %s లో</string>
+    <string name="bl_spec_nbExUiCircleImage" formatted="false">గుండ్రని చిత్రం %m.imageview ని %s పై</string>
+    <string name="bl_spec_nbExUiAnimate" formatted="false">%m.view ని %d కి %d ms లో మసకబారు</string>
+    <string name="bl_spec_nbExUiShake" formatted="false">%m.view ని కదిలించు</string>
+    <string name="bl_spec_nbExUiFlash" formatted="false">%m.view ని మెరిపించు</string>
+    <string name="bl_spec_nbExUiSlideIn" formatted="false">%m.view ని %d నుండి లోపలికి జరుపు</string>
+    <string name="bl_spec_nbExUiSlideOut" formatted="false">%m.view ని %d కి బయటకు జరుపు</string>
+    <string name="bl_spec_nbExUiRipple" formatted="false">%m.view పై టచ్ అలల ప్రభావం</string>
+    <string name="bl_spec_nbNumIsDivisible" formatted="false">%d ని %d తో భాగించవచ్చా</string>
+    <string name="bl_spec_nbTxtTrimAll" formatted="false">%s ఏ ఖాళీ లేకుండా</string>
+    <string name="bl_spec_nbListSizeOf" formatted="false">%m.list లో ఎన్ని అంశాలు</string>
+    <string name="bl_spec_nbMapKeyAt" formatted="false">key %m.varMap map %d యొక్క</string>
+    <string name="bl_spec_nbTpdSetTitle" formatted="false">%m.timepickerdialog setTitle %s</string>
+    <string name="bl_spec_nbTpdSetCancelable" formatted="false">%m.timepickerdialog setCancelable %b</string>
+    <string name="bl_spec_nbTpdIsShowing" formatted="false">%m.timepickerdialog isShowing</string>
+    <string name="bl_spec_nbTpdDismiss" formatted="false">%m.timepickerdialog dismiss</string>
+    <string name="bl_spec_nbDpdSetTitle" formatted="false">%m.datepickerdialog setTitle %s</string>
+    <string name="bl_spec_nbDpdSetCancelable" formatted="false">%m.datepickerdialog setCancelable %b</string>
+    <string name="bl_spec_nbDpdIsShowing" formatted="false">%m.datepickerdialog isShowing</string>
+    <string name="bl_spec_nbDpdDismiss" formatted="false">%m.datepickerdialog dismiss</string>
+    <string name="bl_spec_nbPdgSetIndeterminate" formatted="false">%m.progressdialog setIndeterminate %b</string>
+    <string name="bl_spec_nbPdgIsShowing" formatted="false">%m.progressdialog isShowing</string>
+    <string name="bl_spec_nbNtSetTitle" formatted="false">%m.notification setTitle %s</string>
+    <string name="bl_spec_nbNtSetText" formatted="false">%m.notification setText %s</string>
+    <string name="bl_spec_nbNtSetSmallIcon" formatted="false">%m.notification setSmallIcon %m.resource</string>
+    <string name="bl_spec_nbNtShow" formatted="false">%m.notification show</string>
+    <string name="bl_spec_nbNtCancel" formatted="false">%m.notification cancel</string>
+    <string name="bl_spec_nbNtCancelAll" formatted="false">%m.notification cancelAll</string>
+    <string name="bl_spec_nbFaSetTabCount" formatted="false">%m.fragmentadapter setTabCount %d</string>
+    <string name="bl_spec_nbFaNotifyChanged" formatted="false">%m.fragmentadapter notifyDataSetChanged</string>
+    <string name="bl_spec_nbFaSetOnViewPager" formatted="false">%m.viewpager2 setAdapter %m.fragmentadapter</string>
+    <string name="bl_spec_nbFcmSubscribe" formatted="false">%m.firebasecloudmessage subscribeToTopic %s</string>
+    <string name="bl_spec_nbFcmUnsubscribe" formatted="false">%m.firebasecloudmessage unsubscribeFromTopic %s</string>
+    <string name="bl_spec_nbGlSignIn" formatted="false">%m.firebasegooglelogin %m.activity లో signIn</string>
+    <string name="bl_spec_nbGlSignOut" formatted="false">%m.firebasegooglelogin signOut</string>
+    <string name="bl_spec_nbPhaSendCode" formatted="false">%m.activity లో %s కి ధృవీకరణ కోడ్ పంపు</string>
+    <string name="bl_spec_nbPhaSignIn" formatted="false">%m.firebaseauth signIn with verificationId %s and code %s</string>
+    <string name="bl_spec_nbAtCancel" formatted="false">%m.asynctask cancel</string>
+    <string name="bl_spec_nbAtIsCancelled" formatted="false">%m.asynctask isCancelled</string>
+    <string name="bl_spec_nbTsSetLanguage" formatted="false">%m.texttospeech setLanguage %m.locale</string>
+    <string name="bl_spec_nbTsLanguageAvailable" formatted="false">%m.texttospeech కి %m.locale అందుబాటులో ఉందా</string>
+    <string name="bl_spec_nbStSetLanguage" formatted="false">%m.speechtotext setLanguage %m.locale</string>
+    <string name="bl_spec_nbFaEmailVerified" formatted="false">%m.firebaseauth లో ఇమెయిల్ ధృవీకరించబడిందా</string>
+    <string name="bl_spec_nbFaDisplayName" formatted="false">%m.firebaseauth ప్రదర్శన పేరు సెట్ చేయి %s</string>
+    <string name="bl_spec_nbFaUpdateEmail" formatted="false">%m.firebaseauth updateEmail %s</string>
+    <string name="bl_spec_nbFaUpdatePassword" formatted="false">%m.firebaseauth updatePassword %s</string>
+    <string name="bl_spec_nbFaSendVerification" formatted="false">%m.firebaseauth ఇమెయిల్ ధృవీకరణ పంపు</string>
+    <string name="bl_spec_nbFaReload" formatted="false">%m.firebaseauth వినియోగదారుని రీలోడ్ చేయి</string>
+    <string name="bl_spec_nbFaDeleteUser" formatted="false">%m.firebaseauth ప్రస్తుత వినియోగదారుని తొలగించు</string>
+    <string name="bl_spec_nbFaProvider" formatted="false">%m.firebaseauth ప్రొవైడర్</string>
+    <string name="bl_spec_nbFdbChild" formatted="false">%m.firebase %s ని పాత్ %s child %s లో సేవ్ చేయి</string>
+    <string name="bl_spec_nbFdbOffline" formatted="false">%m.firebase ఆఫ్‌లైన్‌కి వెళ్ళు</string>
+    <string name="bl_spec_nbFdbOnline" formatted="false">%m.firebase ఆన్‌లైన్‌కి వెళ్ళు</string>
+</resources>

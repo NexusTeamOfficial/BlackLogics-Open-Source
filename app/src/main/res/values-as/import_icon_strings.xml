@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ii_title">আইকন আমদানি কৰক</string>
+    <string name="ii_cd_back">উভতি যাওক</string>
+    <string name="ii_search_hint">আইকন সন্ধান কৰক</string>
+    <string name="ii_style_outlined">ৰেখাযুক্ত</string>
+    <string name="ii_style_filled">ভৰোৱা</string>
+    <string name="ii_style_rounded">গোলাকাৰ</string>
+    <string name="ii_style_sharp">তীক্ষ্ণ</string>
+    <string-array name="ii_style_labels">
+        <item>Outlined</item>
+        <item>Filled</item>
+        <item>Rounded</item>
+        <item>Sharp</item>
+    </string-array>
+
+    <string name="ii_count_all">%1$d icons</string>
+    <string name="ii_count_filtered">%2$d ৰ ভিতৰত %1$d টা আইকন</string>
+    <string name="ii_empty_pack_title">আইকন পেক পোৱা নগ’ল</string>
+    <string name="ii_empty_pack_msg">আইকন পুনৰ উলিয়াবলৈ এই স্ক্ৰীণ বন্ধ কৰি পুনৰ খোলক।</string>
+    <string name="ii_empty_search_title">কোনো আইকন পোৱা নগ’ল</string>
+    <string name="ii_empty_search_msg">\"%1$s\" ৰ লগত একো নিমিলে। চুটি শব্দ চেষ্টা কৰক।</string>
+    <string name="ii_sheet_title">আইকন আমদানি কৰক</string>
+    <string name="ii_name_hint">আইকনৰ নাম</string>
+    <string name="ii_name_helper">কেৱল আখৰ, সংখ্যা আৰু আণ্ডাৰস্ক’ৰ</string>
+    <string name="ii_color_label">ৰং</string>
+    <string name="ii_custom_color">নিজা ৰং</string>
+    <string name="ii_license">Material Symbols \u00B7 Apache 2.0</string>
+    <string name="ii_cancel">বাতিল কৰক</string>
+    <string name="ii_import">আমদানি</string>
+    <string name="ii_err_empty">আইকনৰ নাম দিয়ক</string>
+    <string name="ii_err_digit">নাম সংখ্যাৰে আৰম্ভ হ’ব নোৱাৰে</string>
+    <string name="ii_err_chars">কেৱল আখৰ, সংখ্যা, আণ্ডাৰস্ক’ৰ</string>
+    <string name="ii_err_exists">নাম আগতেই আছে</string>
+    <string name="ii_select_first">প্ৰথমে এটা আইকন বাছক</string>
+    <string name="ii_validator_warning">ভেলিডেটৰ সতৰ্কবাণী, তথাপি আমদানি কৰি আছে</string>
+    <string name="ii_convert_failed">আইকন ৰূপান্তৰ কৰিব পৰা নগ’ল</string>
+</resources>

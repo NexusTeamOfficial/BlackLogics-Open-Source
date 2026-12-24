@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Color guide strings (Material Manager). Keys: mcg_* -->
+<resources>
+    <string name="mcg_s_text">TEXT</string>
+    <string name="mcg_body_text">ബോഡി ടെക്സ്റ്റ്</string>
+    <string name="mcg_secondary_text">സെക്കൻഡറി ടെക്സ്റ്റ്</string>
+    <string name="mcg_input_hint">ഇൻപുട്ട് ഹിന്റ്</string>
+    <string name="mcg_error_text">എറർ ടെക്സ്റ്റ്</string>
+    <string name="mcg_s_background">BACKGROUND</string>
+    <string name="mcg_screen_bg">സ്ക്രീൻ ബാക്ക്ഗ്രൗണ്ട്</string>
+    <string name="mcg_card">കാർഡ് / പാനൽ</string>
+    <string name="mcg_divider">ഡിവൈഡർ / ലൈൻ</string>
+    <string name="mcg_s_button">BUTTON</string>
+    <string name="mcg_btn_filled_bg">ഫിൽഡ് ബട്ടൺ — ബാക്ക്ഗ്രൗണ്ട്</string>
+    <string name="mcg_btn_filled_label">ഫിൽഡ് ബട്ടൺ — ലേബൽ</string>
+    <string name="mcg_btn_tonal_bg">ടോണൽ ബട്ടൺ — ബാക്ക്ഗ്രൗണ്ട്</string>
+    <string name="mcg_btn_tonal_label">ടോണൽ ബട്ടൺ — ലേബൽ</string>
+    <string name="mcg_btn_outlined_stroke">ഔട്ട്‌ലൈൻഡ് ബട്ടൺ — സ്ട്രോക്ക്</string>
+    <string name="mcg_btn_outlined_label">ഔട്ട്‌ലൈൻഡ് ബട്ടൺ — ലേബൽ</string>
+    <string name="mcg_fab_bg">FAB — ബാക്ക്ഗ്രൗണ്ട്</string>
+    <string name="mcg_fab_icon">FAB — ഐക്കൺ</string>
+    <string name="mcg_s_icon">ICON / CONTROL</string>
+    <string name="mcg_icon_default">ഐക്കൺ (ഡിഫോൾട്ട്)</string>
+    <string name="mcg_icon_active">ഐക്കൺ (ആക്ടീവ് / സെലക്റ്റഡ്)</string>
+    <string name="mcg_switch">സ്വിച്ച് / ചെക്ക്ബോക്സ് / റേഡിയോ</string>
+    <string name="mcg_slider_thumb">സ്ലൈഡർ — തമ്പ്</string>
+    <string name="mcg_slider_track">സ്ലൈഡർ — ട്രാക്ക്</string>
+    <string name="mcg_ripple">റിപ്പിൾ (ടച്ച് ഫീഡ്ബാക്ക്)</string>
+    <string name="mcg_s_appbar">APP BAR / NAVIGATION</string>
+    <string name="mcg_toolbar">ടൂൾബാർ / ആപ്പ് ബാർ</string>
+    <string name="mcg_bottom_nav_items">ബോട്ടം നാവിഗേഷൻ — ഐറ്റംസ്</string>
+    <string name="mcg_bottom_nav_selected">ബോട്ടം നാവിഗേഷൻ — സെലക്റ്റഡ്</string>
+    <string name="mcg_tab_indicator">ടാബ് ഇൻഡിക്കേറ്റർ</string>
+    <string name="mcg_s_chip">CHIP</string>
+    <string name="mcg_chip_bg">ചിപ്പ് — ബാക്ക്ഗ്രൗണ്ട്</string>
+    <string name="mcg_chip_label">ചിപ്പ് — ലേബൽ</string>
+    <string name="mcg_chip_border">ചിപ്പ് — ബോർഡർ</string>
+    <string name="mcg_s_project">YOUR PROJECT COLORS (ഫ്രം റിസോഴ്സസ്)</string>
+    <string name="mcg_title">കളർ ഗൈഡ്</string>
+    <string name="mcg_empty">പ്രോജക്റ്റ് പാലറ്റ് കണ്ടെത്തിയില്ല. മെറ്റീരിയൽ മാനേജർ തുറന്ന് നിറങ്ങൾ ഒരിക്കൽ സേവ് ചെയ്യുക.</string>
+    <string name="mcg_dialog_intro">ഇത് ലേഔട്ട് XML-ൽ പേസ്റ്റ് ചെയ്യുക:</string>
+    <string name="mcg_dialog_current">നിലവിലെ നിറം</string>
+    <string name="mcg_dialog_hint">ഈ മൂല്യം ലൈറ്റ്, ഡാർക്ക് മോഡ് എന്നിവയിലേക്ക് സ്വയമേവ മാറുന്നു.</string>
+    <string name="mcg_close">അടയ്ക്കുക</string>
+    <string name="mcg_copy">റഫറൻസ് കോപ്പി ചെയ്യുക</string>
+    <string name="mcg_copied">കോപ്പി ചെയ്തു</string>
+    <string name="mcg_project_note">colors.xml-ൽ നിന്ന്</string>
+    <string name="mcg_attr_title">വർണ്ണ സവിശേഷതകൾ</string>
+    <string name="mcg_attr_on">ON — ലേഔട്ട് XML ?attr/colorPrimary പോലുള്ള തീം സവിശേഷതകൾ ഉപയോഗിക്കുന്നു, അതിനാൽ ലൈറ്റ്, ഡാർക്ക് മോഡുകളിൽ രണ്ടും പ്രവർത്തിക്കും</string>
+    <string name="mcg_attr_off">OFF — ലേഔട്ട് XML സ്ഥിരമായ ഹെക്സ് നിറങ്ങൾ (#FF6750A4) ഉപയോഗിക്കുന്നു</string>
+    <string name="mcg_guide_sub">ഓരോ വിഡ്ജറ്റിനും ആട്രിബ്യൂട്ടിനുമായി ഏത് മെറ്റീരിയൽ സവിശേഷത ഉപയോഗിക്കണം, ലൈവ് സ്വാച്ചുകൾ സഹിതം</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mf_title_manager">फॉन्ट मैनेजर</string>
+    <string name="mf_tab_project">यो प्रोजेक्ट</string>
+    <string name="mf_tab_collection">म्हारा कलेक्शन</string>
+    <string name="mf_title_add">फॉन्ट जोड़</string>
+    <string name="mf_title_edit">फॉन्ट एडिट कर</string>
+    <string name="mf_title_edit_name">फॉन्ट का नाम एडिट कर</string>
+    <string name="mf_hint_name">फॉन्ट का नाम</string>
+    <string name="mf_add_to_collection">कलेक्शन म्हं जोड़</string>
+    <string name="mf_preview_sample">फुर्तीली भूरी लोमड़ी आलसी कुत्ते कै ऊपर तै कूद जावै सै</string>
+    <string name="mf_empty_project_title">इब तक कोये फॉन्ट कोनी</string>
+    <string name="mf_empty_project_msg">इस प्रोजेक्ट म्हं .ttf या .otf फॉन्ट जोड़</string>
+    <string name="mf_empty_collection_title">कलेक्शन खाली सै</string>
+    <string name="mf_empty_collection_msg">कलेक्शन म्हं सेव करे होए फॉन्ट उरै दिखैंगे</string>
+    <string name="mf_empty_search_title">कोये मेल कोनी</string>
+    <string name="mf_empty_search_msg">दूसरा नाम आजमा</string>
+    <string name="mf_import">इम्पोर्ट</string>
+    <string name="mf_import_count">इम्पोर्ट (%d)</string>
+    <string name="mf_change_name">नाम बदल</string>
+    <string name="mf_same_naming">सारया पै यो ए नाम बरत</string>
+    <string name="mf_search_hint">फॉन्ट खोज</string>
+    <string name="mf_selected_count">%d चुणे</string>
+    <string name="mf_add_fab">जोड़</string>
+</resources>

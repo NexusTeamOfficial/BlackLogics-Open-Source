@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Marathi (mr) translations for the strings extracted from layouts. -->
+<resources>
+    <string name="m3ui_add_java_files_to_your_project">तुमच्या प्रोजेक्टमध्ये java फाइल्स जोडा.</string>
+    <string name="m3ui_add_new_global_custom_component">नवीन ग्लोबल कस्टम कंपोनंट जोडा</string>
+    <string name="m3ui_add_to_my_collection">माझ्या कलेक्शनमध्ये जोडा</string>
+    <string name="m3ui_additional_variables">अतिरिक्त व्हेरिएबल्स</string>
+    <string name="m3ui_all">सर्व</string>
+    <string name="m3ui_create_a_new_file">नवीन फाइल तयार करा</string>
+    <string name="m3ui_create_new_block">नवीन ब्लॉक तयार करा</string>
+    <string name="m3ui_create_new_view">नवीन व्ह्यू तयार करा</string>
+    <string name="m3ui_either_enter_a_hex_color_code_or_pick_a_">एकतर हेक्स कलर कोड प्रविष्ट करा किंवा खालील सूचीमधून रंग निवडा.</string>
+    <string name="m3ui_enter_activity_name">Activity चे नाव प्रविष्ट करा</string>
+    <string name="m3ui_enter_image_name">Image चे नाव प्रविष्ट करा</string>
+    <string name="m3ui_enter_max_progress_e_g_100">कमाल प्रगती प्रविष्ट करा (उदा., 100)</string>
+    <string name="m3ui_enter_progress_0_100">प्रगती प्रविष्ट करा (0-100)</string>
+    <string name="m3ui_enter_sound_name">Sound चे नाव प्रविष्ट करा</string>
+    <string name="m3ui_enter_value">Value प्रविष्ट करा</string>
+    <string name="m3ui_enter_view_name">View चे नाव प्रविष्ट करा</string>
+</resources>

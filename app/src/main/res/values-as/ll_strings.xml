@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ll_search_hint">ইভেণ্ট বিচাৰক</string>
+    <string name="ll_no_matches">আপোনাৰ সন্ধানৰ লগত মিলা ইভেণ্ট নাই</string>
+    <string name="ll_add_event">ইভেণ্ট যোগ কৰক</string>
+    <string name="ll_cd_expand">ইভেণ্টৰ কাৰ্য দেখুৱাওক</string>
+    <string name="ll_favorite">প্ৰিয়</string>
+    <string name="ll_reset">ৰিছেট</string>
+    <string name="ll_delete">মচক</string>
+    <string name="ll_reset_title">Blocks ৰিছেট কৰিবনে?</string>
+    <string name="ll_reset_message">%1$s ৰ সকলো blocks আঁতৰোৱা হ’ব। ইভেণ্ট নিজে থাকিব।</string>
+    <string name="ll_delete_title">মচিবনে?</string>
+    <string name="ll_delete_message_event">%1$s আৰু ইয়াৰ সকলো blocks মচা হ’ব।</string>
+    <string name="ll_delete_message_block">more block %1$s মচা হ’ব।</string>
+</resources>

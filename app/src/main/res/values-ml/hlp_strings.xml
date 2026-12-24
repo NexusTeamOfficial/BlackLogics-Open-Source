@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hlp_cd_back">പിന്നിലേക്ക്</string>
+    <string name="hlp_cd_next">തുറക്കുക</string>
+    <string name="hlp_cd_reset">സിസ്റ്റം റീസെറ്റ് ചെയ്യുക</string>
+    <string name="hlp_cd_update">അപ്ഡേറ്റ് ഉണ്ടോയെന്ന് പരിശോധിക്കുക</string>
+</resources>

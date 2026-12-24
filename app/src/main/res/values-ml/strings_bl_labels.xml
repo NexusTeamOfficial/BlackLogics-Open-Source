@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- BlackLogics: Firebase event labels (root_label_<specKey>).
+     Alag file hai, tumhari strings.xml ko chhoota nahi. Android ise merge kar leta hai.
+     formatted="false" zaroori hai kyunki label me %b.success jaise slot tokens hain. -->
+<resources>
+	<string name="root_label_on_auth_state_changed" formatted="false">Firebase Auth സ്റ്റേറ്റ് മാറി ലോഗിൻ ആയി %b.isLoggedIn uid %s.uid email %s.email</string>
+	<string name="root_label_on_child_moved" formatted="false">Firebase DB ചൈൽഡ് മൂവ്ഡ് കീ %s.childKey വാല്യൂ %m.varMap.childValue</string>
+	<string name="root_label_on_create_user_complete" formatted="false">Firebase Auth യൂസർ സൃഷ്ടിച്ചത് പൂർത്തിയായി വിജയിച്ചു %b.success എറർ %s.errorMessage</string>
+	<string name="root_label_on_create_user_failed" formatted="false">Firebase Auth യൂസർ സൃഷ്ടിക്കുന്നത് പരാജയപ്പെട്ടു എറർ %s.errorMessage</string>
+	<string name="root_label_on_data_cancelled" formatted="false">Firebase DB data cancelled error %s.errorMessage code %d.errorCode</string>
+	<string name="root_label_on_data_changed" formatted="false">Firebase DB data changed key %s.key value %m.varMap.value</string>
+	<string name="root_label_on_delete_failed" formatted="false">Firebase സ്റ്റോറേജ് ഡിലീറ്റ് പരാജയപ്പെട്ടു എറർ %s.errorMessage</string>
+	<string name="root_label_on_download_failed" formatted="false">Firebase സ്റ്റോറേജ് ഡൗൺലോഡ് പരാജയപ്പെട്ടു എറർ %s.errorMessage</string>
+	<string name="root_label_on_email_verification_sent" formatted="false">Firebase Auth വെരിഫിക്കേഷൻ ഇമെയിൽ അയച്ചു വിജയകരമായി %b.success എറർ %s.errorMessage</string>
+	<string name="root_label_on_id_token_changed" formatted="false">Firebase Auth ഐഡി ടോക്കൺ മാറി ലോഗിൻ ആയി %b.isLoggedIn uid %s.uid email %s.email</string>
+	<string name="root_label_on_phone_sign_in_failed" formatted="false">Firebase Phone sign in failed success %b.success error %s.errorMessage</string>
+	<string name="root_label_on_phone_sign_in_success" formatted="false">Firebase Phone sign in complete success %b.success error %s.errorMessage</string>
+	<string name="root_label_on_profile_updated" formatted="false">Firebase Auth പ്രൊഫൈൽ അപ്‌ഡേറ്റ് ചെയ്തു വിജയകരമായി %b.success എറർ %s.errorMessage</string>
+	<string name="root_label_on_reset_password_email_sent" formatted="false">Firebase Auth പാസ്‌വേഡ് റീസെറ്റ് ചെയ്യാനുള്ള ഇമെയിൽ അയച്ചു വിജയിച്ചു %b.success</string>
+	<string name="root_label_on_reset_password_failed" formatted="false">Firebase Auth പാസ്‌വേഡ് റീസെറ്റ് ചെയ്യുന്നത് പരാജയപ്പെട്ടു എറർ %s.errorMessage</string>
+	<string name="root_label_on_sign_in_anonymously_complete" formatted="false">Firebase Auth അജ്ഞാതമായി സൈൻ ഇൻ പൂർത്തിയായി വിജയിച്ചു %b.success എറർ %s.errorMessage uid %s.uid</string>
+	<string name="root_label_on_sign_in_failed" formatted="false">Firebase Auth സൈൻ ഇൻ പരാജയപ്പെട്ടു എറർ %s.errorMessage</string>
+	<string name="root_label_on_sign_in_user_complete" formatted="false">Firebase Auth സൈൻ ഇൻ പൂർത്തിയായി വിജയിച്ചു %b.success എറർ %s.errorMessage</string>
+	<string name="root_label_on_update_email_complete" formatted="false">Firebase Auth ഇമെയിൽ അപ്‌ഡേറ്റ് ചെയ്തു വിജയകരമായി %b.success എറർ %s.errorMessage</string>
+	<string name="root_label_on_update_password_complete" formatted="false">Firebase Auth പാസ്‌വേഡ് അപ്‌ഡേറ്റ് ചെയ്തു വിജയകരമായി %b.success എറർ %s.errorMessage</string>
+	<string name="root_label_on_upload_failed" formatted="false">Firebase സ്റ്റോറേജ് അപ്‌ലോഡ് പരാജയപ്പെട്ടു എറർ %s.errorMessage</string>
+	<string name="root_label_on_user_deleted" formatted="false">Firebase Auth യൂസർ ഡിലീറ്റ് ചെയ്തു വിജയകരമായി %b.success എറർ %s.errorMessage</string>
+</resources>

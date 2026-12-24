@@ -67,6 +67,7 @@ public class ApplicationLoader extends Application {
     @Override
     public void onCreate() {
         super.onCreate();
+        com.nexusteam.blacklogics.ui.ChristmasTheme.install(this);
 
         applicationContext = this;
         if (applicationHandler == null) {

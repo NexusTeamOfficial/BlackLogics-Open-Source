@@ -2,6 +2,7 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
+	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="wrap_content"
 	android:orientation="vertical"
@@ -47,9 +48,8 @@
 						android:id="@+id/app_name"
 						android:layout_width="wrap_content"
 						android:layout_height="wrap_content"
-						android:text="LinearColorPicker"
+						android:text="@string/m3ui_linearcolorpicker"
 						android:textSize="12sp"
-						android:textColor="?attr/colorOnSurface"
 						android:textAppearance="?attr/textAppearanceTitleMedium"
 						android:maxLines="1"
 						android:ellipsize="end"
@@ -59,18 +59,16 @@
 						android:layout_width="wrap_content"
 						android:layout_height="wrap_content"
 						android:layout_marginTop="2dp"
-						android:text="ColorPicker - 1.0 (1)"
+						android:text="@string/m3ui_colorpicker_1_0_1"
 						android:textSize="12sp"
-						android:textColor="?attr/colorOnSurfaceVariant"
 						android:textAppearance="?attr/textAppearanceBodyMedium"
 						android:focusable="false" />
 					<TextView
 						android:id="@+id/package_name"
 						android:layout_width="wrap_content"
 						android:layout_height="wrap_content"
-						android:text="com.nexusteam.color.os.colorpicker"
+						android:text="@string/m3ui_com_nexusteam_color_os_colorpicker"
 						android:textSize="12sp"
-						android:textColor="?attr/colorOnSurfaceVariant"
 						android:textAppearance="?attr/textAppearanceBodySmall"
 						android:alpha="0.7"
 						android:maxLines="1"
@@ -82,9 +80,8 @@
 					android:layout_width="wrap_content"
 					android:layout_height="wrap_content"
 					android:background="@drawable/bg_id_badge"
-					android:text="682"
+					android:text="@string/m3ui_682"
 					android:textSize="12sp"
-					android:textColor="?attr/colorOnSecondaryContainer"
 					android:paddingHorizontal="10dp"
 					android:paddingVertical="4dp"
 					android:textAppearance="?attr/textAppearanceLabelMedium"
@@ -96,7 +93,7 @@
 					android:src="@drawable/ic_expand_more"
 					android:scaleType="fitCenter"
 					android:layout_marginStart="8dp"
-					android:contentDescription="Expand"
+					android:contentDescription="@string/m3ui_expand"
 					android:focusable="false"
 					app:tint="?attr/colorOnSurfaceVariant" />
 			</LinearLayout>
@@ -116,7 +113,7 @@
 					android:src="@drawable/ic_edit"
 					android:scaleType="fitCenter"
 					android:layout_weight="1"
-					android:contentDescription="Edit"
+					android:contentDescription="@string/m3ui_edit"
 					android:focusable="false" />
 				<ImageView
 					android:id="@+id/btn_backup"
@@ -127,7 +124,7 @@
 					android:src="@drawable/ic_backup"
 					android:scaleType="fitCenter"
 					android:layout_weight="1"
-					android:contentDescription="Backup"
+					android:contentDescription="@string/m3ui_backup"
 					android:focusable="false" />
 				<ImageView
 					android:id="@+id/export_project"
@@ -138,7 +135,7 @@
 					android:src="@drawable/export_project_512_by_512"
 					android:scaleType="fitCenter"
 					android:layout_weight="1"
-					android:contentDescription="Export"
+					android:contentDescription="@string/m3ui_export"
 					android:focusable="false" />
 				<ImageView
 					android:id="@+id/btn_delete"
@@ -149,7 +146,7 @@
 					android:src="@drawable/ic_delete"
 					android:scaleType="fitCenter"
 					android:layout_weight="1"
-					android:contentDescription="Delete"
+					android:contentDescription="@string/m3ui_delete"
 					android:focusable="false" />
 				<ImageView
 					android:id="@+id/configLayout"
@@ -160,7 +157,7 @@
 					android:src="@drawable/icon_settings_round_blue"
 					android:scaleType="fitCenter"
 					android:layout_weight="1"
-					android:contentDescription="Config"
+					android:contentDescription="@string/m3ui_config"
 					android:focusable="false" />
 			</LinearLayout>
 		</LinearLayout>

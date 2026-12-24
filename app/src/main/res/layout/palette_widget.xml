@@ -21,12 +21,12 @@
         android:layout_marginEnd="4dp"
         android:hint="@string/hc_13348442cc"
         app:boxBackgroundColor="?attr/colorSurfaceContainerHigh"
-        app:boxCornerRadiusBottomEnd="12dp"
-        app:boxCornerRadiusBottomStart="12dp"
-        app:boxCornerRadiusTopEnd="12dp"
-        app:boxCornerRadiusTopStart="12dp"
+        app:boxCornerRadiusBottomEnd="24dp"
+        app:boxCornerRadiusBottomStart="24dp"
+        app:boxCornerRadiusTopEnd="24dp"
+        app:boxCornerRadiusTopStart="24dp"
         app:boxStrokeWidth="0dp"
-        app:boxStrokeWidthFocused="1dp"
+        app:boxStrokeWidthFocused="0dp"
         app:endIconMode="clear_text">
 
         <com.google.android.material.textfield.TextInputEditText
@@ -56,11 +56,6 @@
             android:orientation="horizontal" />
     </HorizontalScrollView>
 
-    <View
-        android:layout_width="match_parent"
-        android:layout_height="1dp"
-        android:background="?attr/colorOutlineVariant" />
-
     <com.nexusteam.internal.lib.ui.CustomScrollView
         android:id="@+id/scv"
         android:layout_width="match_parent"
@@ -76,15 +71,15 @@
 
             <TextView
                 android:id="@+id/tv_layout"
-                android:textAppearance="?attr/textAppearanceLabelMedium"
+                android:textAppearance="?attr/textAppearanceTitleSmall"
                 android:textColor="?attr/colorPrimary"
-                android:letterSpacing="0.04"
-                android:textAllCaps="true"
+                android:letterSpacing="0"
+                android:textAllCaps="false"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="8dp"
-                android:layout_marginTop="8dp"
-                android:layout_marginBottom="2dp" />
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="4dp" />
 
             <LinearLayout
                 android:orientation="vertical"
@@ -101,20 +96,22 @@
                 android:background="?attr/colorOutlineVariant"
                 android:layout_width="match_parent"
                 android:layout_height="1dp"
-                android:layout_marginTop="2dp"
-                android:layout_marginBottom="2dp" />
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="2dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp" />
 
             <TextView
                 android:id="@+id/tv_widget"
-                android:textAppearance="?attr/textAppearanceLabelMedium"
+                android:textAppearance="?attr/textAppearanceTitleSmall"
                 android:textColor="?attr/colorPrimary"
-                android:letterSpacing="0.04"
-                android:textAllCaps="true"
+                android:letterSpacing="0"
+                android:textAllCaps="false"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="8dp"
-                android:layout_marginTop="8dp"
-                android:layout_marginBottom="2dp" />
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="4dp" />
 
             <LinearLayout
                 android:orientation="vertical"

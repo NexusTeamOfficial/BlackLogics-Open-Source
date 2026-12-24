@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mp_cd_back">వెనక్కి</string>
+    <string name="mp_search_hint">అనుమతులు వెతుకు</string>
+    <string name="mp_chip_all">అన్నీ</string>
+    <string name="mp_chip_on">ఎంచుకున్నవి (%1$d)</string>
+    <string name="mp_chip_off">ఎంచుకోలేదు</string>
+    <string name="mp_subtitle">%1$d ఎంచుకున్నవి \u00B7 మొత్తం %2$d</string>
+    <string name="mp_reset">రీసెట్</string>
+    <string name="mp_selected_first">ఎంచుకున్నవి ముందు</string>
+    <string name="mp_empty_title">అనుమతులు కనబడలేదు</string>
+    <string name="mp_empty_search">\"%1$s\" కి ఏదీ సరిపోలలేదు.</string>
+    <string name="mp_empty_filter">ఈ ఫిల్టర్‌లో అనుమతులు లేవు.</string>
+    <string name="mp_copied">కాపీ చేయబడింది</string>
+    <string name="ml_cd_back">వెనక్కి</string>
+    <string name="ml_search_hint">Libraries వెతుకు</string>
+    <string name="ml_chip_all">అన్నీ</string>
+    <string name="ml_chip_on">ప్రారంభించినవి (%1$d)</string>
+    <string name="ml_chip_off">నిలిపివేయబడింది</string>
+    <plurals name="ml_libraries">
+        <item quantity="one">%1$d library</item>
+        <item quantity="other">%1$d libraries</item>
+    </plurals>
+    <string name="ml_enabled_count">%1$d ప్రారంభించినవి</string>
+    <string name="ml_import">దిగుమతి</string>
+    <string name="ml_menu_import">Library దిగుమతి చేయి</string>
+    <string name="ml_enabled_first">ప్రారంభించినవి ముందు</string>
+    <string name="ml_more">మరిన్ని ఎంపికలు</string>
+    <string name="ml_delete">తొలగించు</string>
+    <string name="ml_delete_title">Library ని తొలగించాలా?</string>
+    <string name="ml_delete_msg">\"%1$s\" నిల్వ నుండి మరియు ఈ ప్రాజెక్ట్ నుండి తొలగించబడుతుంది.</string>
+    <string name="ml_deleted">విజయవంతంగా తొలగించబడింది</string>
+    <string name="ml_empty_title">స్థానిక libraries లేవు</string>
+    <string name="ml_empty_msg">మీ ప్రాజెక్ట్‌లలో వాడడానికి ఒక library ని దిగుమతి చేయండి.</string>
+    <string name="ml_empty_search_title">ఏదీ సరిపోలలేదు</string>
+    <string name="ml_empty_search_msg">\"%1$s\" కి సరిపోలే library లేదు.</string>
+    <string name="ml_empty_filter_title">ఇక్కడ ఏమీ లేదు</string>
+    <string name="ml_empty_filter_msg">ఈ ఫిల్టర్‌లో libraries లేవు.</string>
+    <string name="ml_dexer_title">Dexer</string>
+    <string name="ml_dexer_d8">D8</string>
+    <string name="ml_dexer_dx">Dx</string>
+</resources>

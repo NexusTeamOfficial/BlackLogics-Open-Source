@@ -1,4 +1,5 @@
 package com.nexusteam.blacklogics.block_manager;
+import com.google.android.material.color.DynamicColors;
 import com.nexusteam.internal.StringResourceManager;
 import android.content.Context;
 
@@ -79,6 +80,7 @@ public class BlocksManagerActivity extends AppCompatActivity {
 
 	@Override
 	protected void onCreate(Bundle savedInstanceState) {
+		DynamicColors.applyToActivityIfAvailable(this);
 		super.onCreate(savedInstanceState);
 		setContentView(R.layout.blocks_manager);
 		initialize();

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ca_title_add_component">Component যোগ কৰক</string>
+    <string name="ca_hint_component_name">Component ৰ নাম</string>
+    <string name="ca_hint_file_name">ফাইলৰ নাম</string>
+    <string name="ca_hint_firebase_path">ডাটাৰ অৱস্থান / পথ</string>
+    <string name="ca_hint_mime_type">MIME প্ৰকাৰ</string>
+    <string name="ca_btn_add">যোগ কৰক</string>
+    <string name="ca_btn_docs">নথি</string>
+    <string name="ca_btn_back">উভতি যাওক</string>
+    <string name="ca_msg_component_added">Component block যোগ কৰা হ’ল</string>
+    <string name="ca_msg_docs_soon">নথিপত্ৰ শীঘ্ৰে আপডেট কৰা হ’ব</string>
+    <string name="ca_msg_setup_library_first">অনুগ্ৰহ কৰি প্ৰথমে library ছেট আপ কৰক</string>
+    <string name="ca_msg_device_not_support">এই ডিভাইচে এই component সমৰ্থন নকৰে</string>
+    <string name="ca_msg_chrome_title">Chrome পৰামৰ্শ দিয়া হৈছে</string>
+    <string name="ca_msg_chrome_body">উত্তম সামঞ্জস্যৰ বাবে Google Chrome ইনষ্টল কৰক বা খোলক।</string>
+    <string name="ca_msg_ok">ঠিক আছে</string>
+    <string name="ca_msg_cancel">বাতিল কৰক</string>
+    <string name="ca_desc_firebase_path_example">উদাহৰণ: /users/uid বা projects/demo</string>
+    <string name="ca_desc_file_picker_mime_example">উদাহৰণ: image/* বা application/pdf</string>
+    <string name="ca_search_hint">Components সন্ধান কৰক</string>
+    <string name="ca_empty_no_components">Components উপলব্ধ নহয়</string>
+    <string name="ca_empty_no_results">মিলা components নাই</string>
+    <string name="ca_custom_component">নিজা Component</string>
+</resources>

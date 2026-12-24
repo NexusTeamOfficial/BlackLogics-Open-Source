@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- BlackLogics: Firebase event labels (root_label_<specKey>).
+     Alag file hai, tumhari strings.xml ko chhoota nahi. Android ise merge kar leta hai.
+     formatted="false" zaroori hai kyunki label me %b.success jaise slot tokens hain. -->
+<resources>
+	<string name="root_label_on_auth_state_changed" formatted="false">ফায়াৰবেচ অথ অৱস্থা পৰিৱৰ্তিত লগ ইন %b.isLoggedIn ইউআইডি %s.uid ইমেইল %s.email</string>
+	<string name="root_label_on_child_moved" formatted="false">Firebase DB চাইল্ড মুভড কী %s.childKey ভেল্যু %m.varMap.childValue</string>
+	<string name="root_label_on_create_user_complete" formatted="false">ফায়াৰবেচ অথ ইউজাৰ সৃষ্টি সম্পূৰ্ণ সফলতা %b.success ত্ৰুটি %s.errorMessage</string>
+	<string name="root_label_on_create_user_failed" formatted="false">ফায়াৰবেচ অথ ইউজাৰ সৃষ্টি বিফল ত্ৰুটি %s.errorMessage</string>
+	<string name="root_label_on_data_cancelled" formatted="false">Firebase DB data cancelled error %s.errorMessage code %d.errorCode</string>
+	<string name="root_label_on_data_changed" formatted="false">Firebase DB data changed key %s.key value %m.varMap.value</string>
+	<string name="root_label_on_delete_failed" formatted="false">Firebase Storage ডিলিট ফেইলড এৰৰ %s.errorMessage</string>
+	<string name="root_label_on_download_failed" formatted="false">Firebase Storage ডাউনলোড ফেইলড এৰৰ %s.errorMessage</string>
+	<string name="root_label_on_email_verification_sent" formatted="false">Firebase Auth ভেৰিফিকেচন ইমেইল চেন্ট সাকচেছ %b.success এৰৰ %s.errorMessage</string>
+	<string name="root_label_on_id_token_changed" formatted="false">ফায়াৰবেচ অথ আইডি টোকেন পৰিৱৰ্তিত লগ ইন %b.isLoggedIn ইউআইডি %s.uid ইমেইল %s.email</string>
+	<string name="root_label_on_phone_sign_in_failed" formatted="false">Firebase Phone sign in failed success %b.success error %s.errorMessage</string>
+	<string name="root_label_on_phone_sign_in_success" formatted="false">Firebase Phone sign in complete success %b.success error %s.errorMessage</string>
+	<string name="root_label_on_profile_updated" formatted="false">Firebase Auth প্ৰফাইল আপডেটড সাকচেছ %b.success এৰৰ %s.errorMessage</string>
+	<string name="root_label_on_reset_password_email_sent" formatted="false">ফায়াৰবেচ অথ পাছৱৰ্ড ৰিছেট ইমেইল প্ৰেৰণ সফলতা %b.success</string>
+	<string name="root_label_on_reset_password_failed" formatted="false">ফায়াৰবেচ অথ পাছৱৰ্ড ৰিছেট বিফল ত্ৰুটি %s.errorMessage</string>
+	<string name="root_label_on_sign_in_anonymously_complete" formatted="false">ফায়াৰবেচ অথ বেনামীভাৱে ছাইন ইন সম্পূৰ্ণ সফলতা %b.success ত্ৰুটি %s.errorMessage ইউআইডি %s.uid</string>
+	<string name="root_label_on_sign_in_failed" formatted="false">ফায়াৰবেচ অথ ছাইন ইন বিফল ত্ৰুটি %s.errorMessage</string>
+	<string name="root_label_on_sign_in_user_complete" formatted="false">ফায়াৰবেচ অথ ছাইন ইন সম্পূৰ্ণ সফলতা %b.success ত্ৰুটি %s.errorMessage</string>
+	<string name="root_label_on_update_email_complete" formatted="false">Firebase Auth ইমেইল আপডেটড সাকচেছ %b.success এৰৰ %s.errorMessage</string>
+	<string name="root_label_on_update_password_complete" formatted="false">Firebase Auth পাছৱৰ্ড আপডেটড সাকচেছ %b.success এৰৰ %s.errorMessage</string>
+	<string name="root_label_on_upload_failed" formatted="false">Firebase Storage আপলোড ফেইলড এৰৰ %s.errorMessage</string>
+	<string name="root_label_on_user_deleted" formatted="false">Firebase Auth ইউজাৰ ডিলিটেড সাকচেছ %b.success এৰৰ %s.errorMessage</string>
+</resources>

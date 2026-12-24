@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="vs_search_hint">వ్యూల కోసం వెతకండి</string>
+    <string name="vs_no_views">ఇంకా వ్యూలు లేవు</string>
+</resources>

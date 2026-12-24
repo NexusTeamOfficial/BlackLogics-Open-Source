@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ld_title">Library జోడించు</string>
+    <string name="ld_subtitle">Maven repositories నుండి డౌన్‌లోడ్ చేయి</string>
+    <string name="ld_hint">డిపెండెన్సీ</string>
+    <string name="ld_helper">group:artifact:version</string>
+    <string name="ld_error_format">group:artifact:version వాడండి</string>
+    <string name="ld_paste">పేస్ట్ చేయి</string>
+    <string name="ld_info">Library యొక్క GitHub Readme లో డిపెండెన్సీని కనుగొనండి. లోపలి డిపెండెన్సీలు (2 స్థాయిల వరకు) కూడా డౌన్‌లోడ్ అవుతాయి; ఇప్పటికే ఉన్న libraries దాటవేయబడతాయి.</string>
+    <string name="ld_start">ప్రారంభించు</string>
+    <string name="ld_pause">పాజ్ చేయి</string>
+    <string name="ld_resume">కొనసాగించు</string>
+    <string name="ld_cancel">రద్దు చేయి</string>
+</resources>

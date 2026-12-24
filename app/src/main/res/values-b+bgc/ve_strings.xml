@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ve_edit_properties">इस widget की सारी विशेषता</string>
+    <string name="ve_select_widget">एडिट करण खात्तर widget पै टैप कर</string>
+    <string name="ve_save_to_favorite">पसंदीदा म्हं सेव कर</string>
+</resources>

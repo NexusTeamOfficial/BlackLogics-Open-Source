@@ -2,6 +2,7 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
+	android:fitsSystemWindows="true"
 	android:layout_width="match_parent"
 	android:layout_height="wrap_content"
 	android:orientation="vertical"
@@ -12,9 +13,10 @@
 		android:layout_width="match_parent"
 		android:layout_height="wrap_content"
 		android:paddingBottom="8dp"
-		android:text="Select Component"
+		android:text="@string/m3ui_select_component"
 		android:textSize="18sp"
 		android:textStyle="bold"
+		android:textColor="@color/textColor"
 		android:focusable="false" />
 	<GridView
 		android:id="@+id/component_grid"

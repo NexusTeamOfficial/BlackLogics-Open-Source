@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pst_title">പ്രോജക്റ്റ് സെറ്റിംഗ്സ്</string>
+    <string name="pst_section_app">ആപ്ലിക്കേഷൻ</string>
+    <string name="pst_section_code">കോഡ് ജനറേഷൻ</string>
+    <string name="pst_section_advanced">അഡ്വാൻസ്ഡ്</string>
+    <string name="pst_min_sdk">മിനിമം SDK വേർഷൻ</string>
+    <string name="pst_target_sdk">ടാർഗെറ്റ് SDK വേർഷൻ</string>
+    <string name="pst_app_class">ആപ്ലിക്കേഷൻ ക്ലാസ് പേര്</string>
+    <string name="pst_view_binding">വ്യൂബൈൻഡിംഗ് എനേബിൾ ചെയ്യുക</string>
+    <string name="pst_remove_deprecated">പഴയ ഡെപ്രിക്കേറ്റഡ് മെത്തേഡുകൾ നീക്കം ചെയ്യുക</string>
+    <string name="pst_material">മെറ്റീരിയൽ കോമ്പോണന്റ്സ് ഉപയോഗിക്കുക</string>
+    <string name="pst_encrypt">റിസോഴ്സുകൾ എൻക്രിപ്റ്റ് ചെയ്യുക</string>
+    <string name="pst_obfuscate">കോഡ് ഒബ്ഫസ്കേറ്റ് ചെയ്യുക</string>
+    <string name="pst_logging">ലോഗിംഗ് എനേബിൾ ചെയ്യുക</string>
+    <string name="pst_compress">റിസോഴ്സുകൾ കംപ്രസ് ചെയ്യുക</string>
+    <string name="pst_backup">ബാക്കപ്പ് അനുവദിക്കുക</string>
+    <string name="pst_autosave">ഓട്ടോ സേവ്</string>
+    <string name="pst_save">സേവ്</string>
+    <string name="pst_saved">പ്രോജക്റ്റ് സെറ്റിംഗ്സ് സേവ് ചെയ്തു</string>
+    <string name="pst_cd_back">ബാക്ക്</string>
+    <string name="pst_err_empty">SDK മൂല്യങ്ങൾ ശൂന്യമാകാൻ പാടില്ല</string>
+    <string name="pst_err_number">SDK മൂല്യങ്ങൾ സാധുവായ സംഖ്യകളായിരിക്കണം</string>
+    <string name="pst_unsaved_title">സേവ് ചെയ്യാത്ത മാറ്റങ്ങൾ</string>
+    <string name="pst_unsaved_msg">മാറ്റങ്ങൾ ഒഴിവാക്കണോ?</string>
+    <string name="pst_discard">ഒഴിവാക്കുക</string>
+    <string name="pst_keep">എഡിറ്റിംഗ് തുടരുക</string>
+</resources>

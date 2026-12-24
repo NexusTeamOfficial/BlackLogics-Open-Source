@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- rm-13 strings. English only for now: other languages fall back to these. -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="rm_apply">Apply</string>
+
+    <!-- Colour -->
+    <string name="rm_hue">Hue</string>
+    <string name="rm_saturation">Saturation</string>
+    <string name="rm_brightness">Brightness</string>
+    <string name="rm_harmony">Harmony</string>
+    <string name="rm_h_complement">Complement</string>
+    <string name="rm_h_analog_minus">Analogous −30°</string>
+    <string name="rm_h_analog_plus">Analogous +30°</string>
+    <string name="rm_h_triad_1">Triad +120°</string>
+    <string name="rm_h_triad_2">Triad +240°</string>
+    <string name="rm_h_lighter">Lighter</string>
+    <string name="rm_h_darker">Darker</string>
+    <string name="rm_contrast">Text contrast on this colour</string>
+    <string name="rm_sample">Aa  %1$s:1 · %2$s</string>
+    <string name="rm_resolved">→ %1$s</string>
+    <string name="rm_unresolved">Reference not found, or it loops</string>
+    <string name="rm_night_title">Different colour in dark mode</string>
+    <string name="rm_night_hint">Saved in values-night</string>
+    <string name="rm_hint_night">Dark mode colour</string>
+    <string name="rm_sort_hue">Hue</string>
+    <string name="rm_sort_luma">Brightness</string>
+
+    <!-- Dimension -->
+    <string name="rm_dimen_info">%1$s px · %2$s dp · %3$s sp · %4$s mm (screen %5$s×)</string>
+    <string name="rm_dimen_invalid">Use a number with dp, sp, px, pt, in or mm</string>
+    <string name="rm_scale">Scale dimensions</string>
+    <string name="rm_hint_factor">Scale factor</string>
+    <string name="rm_round_to">Round to</string>
+    <string name="rm_round_none">None</string>
+    <string name="rm_round_half">0.5</string>
+    <string name="rm_round_one">1</string>
+    <string name="rm_scale_count">%1$d of %2$d values will change</string>
+    <string name="rm_scale_none">No literal dimensions in this list</string>
+    <string name="rm_scaled">Scaled %1$d dimensions</string>
+
+    <!-- Arrays, styles, plurals -->
+    <string name="rm_tool_bulk">Edit as text</string>
+    <string name="rm_tool_sort">Sort</string>
+    <string name="rm_tool_dedupe">Remove duplicates</string>
+    <string name="rm_tool_quantities">Add required quantities</string>
+    <string name="rm_dedupe_done">%1$d duplicates removed</string>
+    <string name="rm_quantities_complete">All required quantities are present</string>
+    <string name="rm_bulk_hint_field">Rows</string>
+    <string name="rm_bulk_hint_array">One item per line.</string>
+    <string name="rm_bulk_hint_plurals">One line per quantity, for example: one = %d file</string>
+    <string name="rm_bulk_hint_style">One line per attribute, for example: colorPrimary = @color/brand</string>
+    <string name="rm_bulk_count">%1$d rows</string>
+    <string name="rm_chain">Inheritance: %1$s</string>
+    <string name="rm_chain_cycle">Inheritance loop: %1$s</string>
+
+    <!-- Issues, usage, rename -->
+    <string name="rm_issue_plural">Missing plural quantities</string>
+    <string name="rm_issue_plural_detail">Missing quantities: %1$s</string>
+    <string name="rm_issue_cycle">Inheritance loop</string>
+    <string name="rm_meta_used">%1$s · %2$s · used %3$d×</string>
+    <string name="rm_rename_refs_title">Update references?</string>
+    <string name="rm_rename_refs_msg">“%1$s” is used %3$d times in %4$d files. Rename it to “%2$s” everywhere?</string>
+    <string name="rm_rename_update">Update references</string>
+    <string name="rm_rename_only">Rename only</string>
+</resources>

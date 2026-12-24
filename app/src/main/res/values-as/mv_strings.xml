@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mv_delete">মচক</string>
+    <string name="mv_add">যোগ কৰক</string>
+    <string name="mv_add_view">+ View যোগ কৰক</string>
+    <string name="mv_add_custom_view">+ নিজা view যোগ কৰক</string>
+    <string name="mv_cd_add">View যোগ কৰক</string>
+    <string name="mv_cd_add_view">View যোগ কৰক</string>
+    <string name="mv_cd_delete">মচক</string>
+    <string name="mv_cd_settings">View ছেটিংছ</string>
+    <string name="mv_cd_previous">পূৰ্বৰ preset</string>
+    <string name="mv_cd_next">পৰৱৰ্তী preset</string>
+    <string name="mv_cd_preset_preview">Preset প্ৰিভিউ</string>
+    <string name="mv_cd_thumbnail">স্ক্ৰীণ থাম্বনেইল</string>
+</resources>

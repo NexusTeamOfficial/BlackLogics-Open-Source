@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Resource managers: colour, style, dimen, integer, bool, array, plurals.
+  Translated copies live in values-as, values-b+ahr, values-b+bgc, values-bn, values-gu,
+  values-hi, values-ml, values-mr, values-ta and values-te.
+-->
+<resources>
+
+    <!-- Design drawer: subtitles of the resource managers -->
+    <string name="design_drawer_menu_color_subtitle">Edit @color values in every language folder</string>
+    <string name="design_drawer_menu_style_subtitle">Edit @style values, their parent and items</string>
+    <string name="design_drawer_menu_dimen_subtitle">Edit @dimen values like 16dp and 12sp</string>
+    <string name="design_drawer_menu_integer_subtitle">Edit @integer values</string>
+    <string name="design_drawer_menu_bool_subtitle">Edit @bool values</string>
+    <string name="design_drawer_menu_array_subtitle">Edit string, integer and plain arrays</string>
+    <string name="design_drawer_menu_plurals_subtitle">Edit @plurals for one, few and many</string>
+
+    <!-- Design section -->
+    <string name="design_title">Design</string>
+    <string name="design_subtitle">Project %1$s</string>
+    <string name="design_open_drawer">Open navigation</string>
+    <string name="design_close_drawer">Close navigation</string>
+    <string name="design_hint_counts">%1$d entries · %2$d files</string>
+    <string name="design_hint_empty">No entries yet</string>
+
+    <!-- Titles -->
+    <string name="rm_title_color">Colour Manager</string>
+    <string name="rm_title_style">Style Manager</string>
+    <string name="rm_title_dimen">Dimension Manager</string>
+    <string name="rm_title_integer">Integer Manager</string>
+    <string name="rm_title_bool">Boolean Manager</string>
+    <string name="rm_title_array">Array Manager</string>
+    <string name="rm_title_plurals">Plurals Manager</string>
+
+    <!-- Resource type names used inside messages -->
+    <string name="rm_kind_string">string</string>
+    <string name="rm_kind_color">colour</string>
+    <string name="rm_kind_style">style</string>
+    <string name="rm_kind_dimen">dimension</string>
+    <string name="rm_kind_integer">integer</string>
+    <string name="rm_kind_bool">boolean</string>
+    <string name="rm_kind_array">array</string>
+    <string name="rm_kind_plurals">plurals</string>
+
+    <!-- Floating button -->
+    <string name="rm_fab_new">New</string>
+    <string name="rm_new_color">New colour</string>
+    <string name="rm_new_style">New style</string>
+    <string name="rm_new_dimen">New dimension</string>
+    <string name="rm_new_integer">New integer</string>
+    <string name="rm_new_bool">New boolean</string>
+    <string name="rm_new_array">New array</string>
+    <string name="rm_new_plurals">New plurals</string>
+
+    <!-- Screen -->
+    <string name="rm_search">Search</string>
+    <string name="rm_search_hint">Search name, value or file</string>
+    <string name="rm_cd_copy_ref">Copy reference</string>
+    <string name="rm_cd_remove_row">Remove row</string>
+
+    <!-- Filter chips -->
+    <string name="rm_chip_all">All (%1$d)</string>
+    <string name="rm_chip_issues">Issues (%1$d)</string>
+    <string name="rm_chip_missing">Missing (%1$d)</string>
+    <string name="rm_chip_file">%1$s (%2$d)</string>
+
+    <!-- Language folders -->
+    <string name="rm_language">Language</string>
+    <string name="rm_default_language">Default</string>
+    <string name="rm_folder_item">%1$s (%2$s) · %3$d</string>
+    <string name="rm_new_language">New language…</string>
+    <string name="rm_hint_lang_code">Language code</string>
+    <string name="rm_helper_lang_code">For example hi, ta, te, pt-rBR</string>
+    <string name="rm_err_lang_code">Use a code like hi, ta or pt-rBR</string>
+    <string name="rm_err_lang_exists">This language folder already exists</string>
+    <string name="rm_err_folder_create">Could not create the folder</string>
+
+    <!-- Menu -->
+    <string name="rm_sort">Sort</string>
+    <string name="rm_sort_file">File order</string>
+    <string name="rm_sort_name">Name A–Z</string>
+    <string name="rm_sort_name_desc">Name Z–A</string>
+    <string name="rm_sort_value">Value A–Z</string>
+    <string name="rm_new_file">New file</string>
+    <string name="rm_import_clipboard">Import from clipboard</string>
+    <string name="rm_copy_visible">Copy listed entries as XML</string>
+    <string name="rm_fill_missing">Add missing entries</string>
+    <string name="rm_reload">Reload from disk</string>
+    <string name="rm_reloaded">Reloaded</string>
+
+    <!-- Selection mode -->
+    <string name="rm_selected">%1$d selected</string>
+    <string name="rm_select_all">Select all</string>
+    <string name="rm_delete">Delete</string>
+    <string name="rm_move_to_file">Move to file…</string>
+    <string name="rm_copy_xml">Copy as XML</string>
+    <string name="rm_copy_refs">Copy references</string>
+
+    <!-- Item -->
+    <string name="rm_empty_value">(empty)</string>
+    <string name="rm_meta">%1$s · %2$s</string>
+    <string name="rm_items">%1$d items</string>
+    <string name="rm_missing_meta">Not translated yet · default from %1$s · tap to translate this %2$s</string>
+    <string name="rm_issue_duplicate">Duplicate name</string>
+    <string name="rm_issue_empty">Empty value</string>
+    <string name="rm_issue_name">Invalid name</string>
+    <string name="rm_issue_value">Invalid value</string>
+
+    <!-- Edit dialog -->
+    <string name="rm_new">New %1$s</string>
+    <string name="rm_edit">Edit %1$s</string>
+    <string name="rm_translate">Translate %1$s</string>
+    <string name="rm_hint_name">Name</string>
+    <string name="rm_helper_name">Used as @color/name, @dimen/name, @style/name and so on</string>
+    <string name="rm_hint_value">Value</string>
+    <string name="rm_hint_file">Save in file</string>
+    <string name="rm_default_value">Default value</string>
+    <string name="rm_use_default_value">Use default value</string>
+    <string name="rm_preview">Preview</string>
+    <string name="rm_translatable">Translatable</string>
+    <string name="rm_translatable_hint">Turn off for values that must stay the same in every language</string>
+    <string name="rm_save">Save</string>
+    <string name="rm_cancel">Cancel</string>
+    <string name="rm_create">Create</string>
+    <string name="rm_rename">Rename</string>
+    <string name="rm_parent">Parent</string>
+    <string name="rm_helper_parent">Leave empty for no parent, for example Widget.Material3.Button</string>
+    <string name="rm_array_type">Type</string>
+    <string name="rm_items_label">Items</string>
+    <string name="rm_add_item">Add item</string>
+    <string name="rm_quantity">Quantity</string>
+    <string name="rm_hint_item_name">Attribute</string>
+    <string name="rm_hint_item">Item</string>
+    <string name="rm_hint_item_value">Value</string>
+
+    <!-- Validation -->
+    <string name="rm_err_name_empty">Enter a name</string>
+    <string name="rm_err_name_invalid">Use letters, digits and underscores, and don’t start with a digit</string>
+    <string name="rm_err_name_exists">“%1$s” already exists in %2$s</string>
+    <string name="rm_err_value_empty">Enter a value</string>
+    <string name="rm_err_value_color">Use #RGB, #ARGB, #RRGGBB, #AARRGGBB or a reference like @color/name</string>
+    <string name="rm_err_value_dimen">Use a number with a unit, like 16dp, 12sp, 1px or a reference</string>
+    <string name="rm_err_value_integer">Use a whole number or a reference like @integer/name</string>
+    <string name="rm_err_value_bool">Use true, false or a reference like @bool/name</string>
+    <string name="rm_err_value_generic">This value is not valid</string>
+    <string name="rm_err_ampersand">A lone &amp; must be written as &amp;amp;</string>
+    <string name="rm_err_markup">A tag is not closed, or a &lt; needs to be written as &amp;lt;</string>
+    <string name="rm_err_item_key">Enter an attribute or quantity</string>
+    <string name="rm_err_item_dup">This one is already in the list</string>
+    <string name="rm_err_no_items">Add at least one item</string>
+    <string name="rm_err_parent_self">A style cannot be its own parent</string>
+    <string name="rm_err_file_name">Use letters, digits, underscore, dash or dot</string>
+    <string name="rm_err_file_exists">A file with this name already exists</string>
+    <string name="rm_err_file_rename">Could not rename the file</string>
+
+    <!-- Files -->
+    <string name="rm_hint_file_name">File name</string>
+    <string name="rm_helper_file_name">For example my_colors.xml</string>
+    <string name="rm_file_created">Created %1$s</string>
+    <string name="rm_rename_file">Rename file</string>
+    <string name="rm_delete_file">Delete file</string>
+    <string name="rm_delete_file_title">Delete %1$s?</string>
+    <string name="rm_delete_file_msg">This removes the file with its %1$d %2$s entries. You can undo right after.</string>
+    <string name="rm_file_deleted">Deleted %1$s</string>
+
+    <!-- Import / missing -->
+    <string name="rm_import_nothing">No &lt;%1$s&gt; entries found in the clipboard</string>
+    <string name="rm_import_msg">%1$d %4$s entries found, %2$d already exist. They go into %3$s.</string>
+    <string name="rm_import_all">Import all</string>
+    <string name="rm_import_new_only">Only new</string>
+    <string name="rm_imported">Imported %1$d %2$s</string>
+    <string name="rm_fill_missing_msg">Add %1$d missing %3$s to %2$s using the default value. You can translate them one by one after that.</string>
+    <string name="rm_fill">Add</string>
+    <string name="rm_filled">Added %1$d %2$s</string>
+
+    <!-- Snackbars -->
+    <string name="rm_undo">Undo</string>
+    <string name="rm_created">Created %1$s</string>
+    <string name="rm_saved">Saved %1$s</string>
+    <string name="rm_moved_n">Moved %1$d to %2$s</string>
+    <string name="rm_deleted_one">Deleted %1$s</string>
+    <string name="rm_deleted_n">Deleted %1$d entries</string>
+    <string name="rm_copied_ref">Copied %1$s</string>
+    <string name="rm_copied_n">Copied %1$d entries</string>
+    <string name="rm_save_failed">Could not save: %1$s</string>
+    <string name="rm_read_failed">Could not read %1$d file(s)</string>
+
+    <!-- Toolbar subtitle -->
+    <string name="rm_subtitle">%1$d %2$s · %3$d files</string>
+    <string name="rm_subtitle_missing">%1$d %2$s · %3$d files · %4$d missing</string>
+
+    <!-- Undo history -->
+    <string name="rm_undo_last">Undo last change</string>
+    <string name="rm_nothing_to_undo">Nothing to undo</string>
+    <string name="rm_undone">Reverted the last change</string>
+
+    <!-- Duplicate -->
+    <string name="rm_duplicate">Duplicate</string>
+    <string name="rm_duplicated">Duplicated as %1$s</string>
+
+    <!-- Unused entries -->
+    <string name="rm_find_unused">Find unused entries</string>
+    <string name="rm_chip_unused">Unused (%1$d)</string>
+    <string name="rm_unused_found">%1$d unused %2$s</string>
+    <string name="rm_unused_none">No unused %1$s found</string>
+    <string name="rm_unused_meta">Not referenced anywhere in the project</string>
+
+    <!-- All languages at once -->
+    <string name="rm_add_all_languages">Add missing to all languages</string>
+    <string name="rm_add_all_msg">Add %1$d missing %2$s to all %3$d language folders?</string>
+    <string name="rm_added_languages">Added %1$d %2$s to %3$d folders</string>
+    <string name="rm_no_languages">There is no values-xx folder yet</string>
+
+    <!-- Colour picker and quick values -->
+    <string name="rm_pick_color">Pick a colour</string>
+    <string name="rm_hint_hex">Hex value</string>
+    <string name="rm_alpha">Opacity</string>
+    <string name="rm_presets">Presets</string>
+    <string name="rm_true">True</string>
+    <string name="rm_false">False</string>
+    <string name="rm_copy_value">Copy value</string>
+    <string name="rm_copied_value">Copied the value of %1$s</string>
+
+    <!-- Empty states -->
+    <string name="rm_empty_title">No %1$s yet</string>
+    <string name="rm_empty_msg">Tap New %1$s to add the first one</string>
+    <string name="rm_empty_nofolder_title">No resource folder yet</string>
+    <string name="rm_empty_nofolder_msg">%1$s doesn’t exist yet. Create an entry and it will be made for you.</string>
+    <string name="rm_empty_search_title">No matches</string>
+    <string name="rm_empty_search_msg">Nothing found for “%1$s”</string>
+    <string name="rm_empty_clean_title">All clear</string>
+    <string name="rm_empty_clean_msg">Nothing to show in this filter</string>
+</resources>

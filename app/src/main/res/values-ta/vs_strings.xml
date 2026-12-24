@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="vs_search_hint">காட்சிகளைத் தேடு</string>
+    <string name="vs_no_views">இன்னும் காட்சிகள் இல்லை</string>
+</resources>

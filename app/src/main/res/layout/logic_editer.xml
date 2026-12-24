@@ -13,7 +13,7 @@
         
         <com.besome.blacklogics.logic.editor.BlockCopyInterface 
         android:id="@+id/block_copy_interface" 
-        android:background="@color/backgroundColor" 
+        android:background="?attr/colorSurface" 
         android:layout_width="fill_parent" 
         android:layout_height="fill_parent">
         
@@ -27,7 +27,7 @@
             
             <com.besome.blacklogics.logic.editor.ViewLogicEditor 
             android:id="@+id/editor" 
-            android:background="@color/backgroundColor" 
+            android:background="?attr/colorSurface" 
             android:layout_width="fill_parent" 
             android:layout_height="fill_parent" 
             android:layout_margin="4.0dip" />

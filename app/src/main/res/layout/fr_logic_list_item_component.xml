@@ -1,4 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+  Component card.
+  FIX: pehle event chips (events_preview) header ke andar hi the, name TextView ke
+  saath ek hi horizontal row me. Expanded hone par chips poori width le lete the aur
+  naam/ID ka block (0dp + weight 1) 0 width par sikud jaata tha — isliye kuch cards me
+  naam gayab dikhta tha. Ab chips apni alag row me hain (scrollable), header me sirf
+  icon + naam/ID + chevron hain, isliye naam hamesha dikhega.
+-->
 <com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     style="@style/Widget.Material3.CardView.Filled"
@@ -21,7 +29,7 @@
         android:layout_height="wrap_content"
         android:orientation="vertical">
 
-        <!-- header -->
+        <!-- header: icon + naam/ID + chevron (chips yahan nahi hain) -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -31,7 +39,7 @@
             android:paddingStart="16dp"
             android:paddingTop="12dp"
             android:paddingEnd="4dp"
-            android:paddingBottom="12dp">
+            android:paddingBottom="8dp">
 
             <FrameLayout
                 android:layout_width="40dp"
@@ -74,13 +82,6 @@
                     android:textColor="?attr/colorOnSurfaceVariant" />
             </LinearLayout>
 
-            <LinearLayout
-                android:id="@+id/events_preview"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="8dp"
-                android:orientation="horizontal" />
-
             <ImageView
                 android:id="@+id/img_menu"
                 android:layout_width="48dp"
@@ -93,6 +94,24 @@
                 android:src="@drawable/ic_cm_expand"
                 app:tint="?attr/colorOnSurfaceVariant" />
         </LinearLayout>
+
+        <!-- event chips ki apni row (scrollable, header ko squeeze nahi karti) -->
+        <HorizontalScrollView
+            android:id="@+id/sv_events_preview"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:overScrollMode="never"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="8dp"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:id="@+id/events_preview"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal" />
+        </HorizontalScrollView>
 
         <!-- expanded area -->
         <LinearLayout

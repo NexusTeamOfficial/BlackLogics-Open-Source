@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mv_delete">मिटा दे</string>
+    <string name="mv_add">जोड़</string>
+    <string name="mv_add_view">+ View जोड़</string>
+    <string name="mv_add_custom_view">+ अपणा view जोड़</string>
+    <string name="mv_cd_add">View जोड़</string>
+    <string name="mv_cd_add_view">View जोड़</string>
+    <string name="mv_cd_delete">मिटा दे</string>
+    <string name="mv_cd_settings">View सेटिंग</string>
+    <string name="mv_cd_previous">पिछला preset</string>
+    <string name="mv_cd_next">अगला preset</string>
+    <string name="mv_cd_preset_preview">Preset प्रीव्यू</string>
+    <string name="mv_cd_thumbnail">स्क्रीन का थंबनेल</string>
+</resources>

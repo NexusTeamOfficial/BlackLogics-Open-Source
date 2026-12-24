@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="admob_edit">एडिट</string>
+    <string name="admob_no_ad_units">दिखाण खात्तर Ad Units कोनी</string>
+    <string name="admob_cd_back">पाछै</string>
+    <string name="admob_cd_console">AdMob कंसोल खोल</string>
+    <string name="admob_cd_add_ad_unit">Ad unit जोड़</string>
+    <string name="admob_cd_import_ad_units">Ad units इम्पोर्ट कर</string>
+    <string name="admob_cd_add_test_device">टेस्ट डिवाइस जोड़</string>
+    <string name="admob_cd_app_icon">ऐप का आइकन</string>
+    <string name="admob_cd_selected">चुण्या होया</string>
+    <string name="admob_cd_delete">मिटा दे</string>
+    <string name="admob_cd_delete_device">डिवाइस मिटा दे</string>
+    <string name="admob_hint_name">नाम</string>
+    <string name="admob_hint_ad_unit_id">Ad Unit ID</string>
+    <string name="admob_hint_device_id">डिवाइस ID</string>
+    <string name="admob_menu_help">मदद</string>
+    <string name="admob_menu_settings">सेटिंग</string>
+    <string name="admob_subscription_required">AdMob खात्तर चालू सब्सक्रिप्शन चाहिए। चालू करण खात्तर सब्सक्राइब कर।</string>
+</resources>

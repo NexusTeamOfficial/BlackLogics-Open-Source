@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Color guide strings (Material Manager). Keys: mcg_* -->
+<resources>
+    <string name="mcg_s_text">TEXT</string>
+    <string name="mcg_body_text">Body text</string>
+    <string name="mcg_secondary_text">Secondary text</string>
+    <string name="mcg_input_hint">Input hint</string>
+    <string name="mcg_error_text">Error text</string>
+    <string name="mcg_s_background">BACKGROUND</string>
+    <string name="mcg_screen_bg">Screen background</string>
+    <string name="mcg_card">Card / panel</string>
+    <string name="mcg_divider">Divider / line</string>
+    <string name="mcg_s_button">BUTTON</string>
+    <string name="mcg_btn_filled_bg">Filled button — background</string>
+    <string name="mcg_btn_filled_label">Filled button — label</string>
+    <string name="mcg_btn_tonal_bg">Tonal button — background</string>
+    <string name="mcg_btn_tonal_label">Tonal button — label</string>
+    <string name="mcg_btn_outlined_stroke">Outlined button — stroke</string>
+    <string name="mcg_btn_outlined_label">Outlined button — label</string>
+    <string name="mcg_fab_bg">FAB — background</string>
+    <string name="mcg_fab_icon">FAB — icon</string>
+    <string name="mcg_s_icon">ICON / CONTROL</string>
+    <string name="mcg_icon_default">Icon (default)</string>
+    <string name="mcg_icon_active">Icon (active / selected)</string>
+    <string name="mcg_switch">Switch / CheckBox / Radio</string>
+    <string name="mcg_slider_thumb">Slider — thumb</string>
+    <string name="mcg_slider_track">Slider — track</string>
+    <string name="mcg_ripple">Ripple (touch feedback)</string>
+    <string name="mcg_s_appbar">APP BAR / NAVIGATION</string>
+    <string name="mcg_toolbar">Toolbar / app bar</string>
+    <string name="mcg_bottom_nav_items">Bottom navigation — items</string>
+    <string name="mcg_bottom_nav_selected">Bottom navigation — selected</string>
+    <string name="mcg_tab_indicator">Tab indicator</string>
+    <string name="mcg_s_chip">CHIP</string>
+    <string name="mcg_chip_bg">Chip — background</string>
+    <string name="mcg_chip_label">Chip — label</string>
+    <string name="mcg_chip_border">Chip — border</string>
+    <string name="mcg_s_project">YOUR PROJECT COLORS (from resources)</string>
+    <string name="mcg_title">Color guide</string>
+    <string name="mcg_empty">No project palette found. Open Material Manager and save the colors once.</string>
+    <string name="mcg_dialog_intro">Paste this into the layout XML:</string>
+    <string name="mcg_dialog_current">Current color</string>
+    <string name="mcg_dialog_hint">This value follows light and dark mode automatically.</string>
+    <string name="mcg_close">Close</string>
+    <string name="mcg_copy">Copy reference</string>
+    <string name="mcg_copied">copied</string>
+    <string name="mcg_project_note">from colors.xml</string>
+    <string name="mcg_attr_title">Color attributes</string>
+    <string name="mcg_attr_on">ON — layout XML uses theme attributes such as ?attr/colorPrimary, so light and dark mode both work</string>
+    <string name="mcg_attr_off">OFF — layout XML uses fixed hex colors (#FF6750A4)</string>
+    <string name="mcg_guide_sub">Which Material attribute to use for each widget and attribute, with live swatches</string>
+</resources>

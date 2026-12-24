@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="img_copy_path">ছবিৰ পাথ কপি কৰক</string>
+    <string name="img_preview">ছবি চাওক</string>
+</resources>

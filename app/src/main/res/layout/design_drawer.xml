@@ -1,85 +1,36 @@
-<LinearLayout
-	xmlns:android="http://schemas.android.com/apk/res/android"
-	xmlns:app="http://schemas.android.com/apk/res-auto"
-	xmlns:tools="http://schemas.android.com/tools"
-	android:id="@+id/layout_drawer"
-	android:orientation="vertical"
-	android:layout_width="match_parent"
-	android:layout_height="match_parent"
-	android:background="?attr/colorSurfaceContainerLow">
-	<ScrollView
-		android:id="@+id/vscroll2"
-		android:layout_width="match_parent"
-		android:layout_height="0dp"
-		android:layout_weight="1"
-		android:fillViewport="true"
-		android:scrollbars="none"
-		android:clipToPadding="false">
-		<LinearLayout
-			android:id="@+id/linear5"
-			android:layout_width="match_parent"
-			android:layout_height="wrap_content"
-			android:orientation="vertical">
-			<TextView
-				android:id="@+id/tv_title_configuration"
-				android:layout_width="match_parent"
-				android:layout_height="wrap_content"
-				android:layout_marginTop="20dp"
-				android:layout_marginBottom="8dp"
-				android:textSize="12sp"
-				android:gravity="start"
-				android:layout_marginStart="20dp"
-				android:layout_marginEnd="20dp"
-				android:textAppearance="?attr/textAppearanceTitleSmall"
-				android:letterSpacing="0.1"
-				android:focusable="false" />
-			<View
-				android:id="@+id/view6"
-				android:layout_width="match_parent"
-				android:layout_height="1dp"
-				android:background="?attr/colorOutlineVariant"
-				android:layout_marginStart="20dp"
-				android:layout_marginEnd="20dp" />
-			<LinearLayout
-				android:id="@+id/layout_menus"
-				android:layout_width="match_parent"
-				android:layout_height="wrap_content"
-				android:paddingTop="8dp"
-				android:paddingBottom="8dp"
-				android:orientation="vertical" />
-		</LinearLayout>
-	</ScrollView>
-	<LinearLayout
-		android:id="@+id/linear7"
-		android:layout_width="match_parent"
-		android:layout_height="wrap_content"
-		android:orientation="vertical">
-		<TextView
-			android:id="@+id/tv_title_global"
-			android:layout_width="match_parent"
-			android:layout_height="wrap_content"
-			android:layout_marginTop="12dp"
-			android:layout_marginBottom="4dp"
-			android:textSize="12sp"
-			android:gravity="start"
-			android:layout_marginStart="20dp"
-			android:layout_marginEnd="20dp"
-			android:textAppearance="?attr/textAppearanceTitleSmall"
-			android:letterSpacing="0.1"
-			android:focusable="false" />
-		<View
-			android:id="@+id/view8"
-			android:layout_width="match_parent"
-			android:layout_height="1dp"
-			android:background="?attr/colorOutlineVariant"
-			android:layout_marginStart="20dp"
-			android:layout_marginEnd="20dp" />
-	</LinearLayout>
-	<LinearLayout
-		android:id="@+id/layout_bottom_menus"
-		android:layout_width="match_parent"
-		android:layout_height="wrap_content"
-		android:paddingTop="8dp"
-		android:paddingBottom="16dp"
-		android:orientation="vertical" />
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/layout_drawer"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurfaceContainerLow"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_title_configuration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textAppearance="?attr/textAppearanceTitleLarge"
+            android:textColor="?attr/colorOnSurface"
+            android:paddingStart="28dp"
+            android:paddingEnd="28dp"
+            android:paddingTop="24dp"
+            android:paddingBottom="16dp" />
+
+    <com.google.android.material.divider.MaterialDivider
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:dividerInsetEnd="28dp"
+        app:dividerInsetStart="28dp" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/drawer_list"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingBottom="16dp" />
 </LinearLayout>

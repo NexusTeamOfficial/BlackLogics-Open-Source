@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lang_title">ആപ്പ് ഭാഷ</string>
+    <string name="lang_cd_back">പിന്നിലേക്ക്</string>
+    <string name="lang_cd_selected">തിരഞ്ഞെടുത്തത്</string>
+    <string name="lang_note">പുതിയ ഭാഷ പ്രയോഗിക്കാൻ ആപ്പ് വീണ്ടും തുറക്കും</string>
+</resources>

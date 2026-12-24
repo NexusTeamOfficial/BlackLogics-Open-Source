@@ -2,6 +2,7 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
+	android:fitsSystemWindows="true"
 	android:orientation="horizontal"
 	android:layout_width="match_parent"
 	android:layout_height="wrap_content"
@@ -12,16 +13,15 @@
 	android:paddingBottom="8dp"
 	android:gravity="center_vertical"
 	android:background="?attr/selectableItemBackground">
-	<CheckBox
+	<com.google.android.material.checkbox.MaterialCheckBox
 		android:id="@+id/checkbox_content"
 		android:layout_width="match_parent"
 		android:layout_height="wrap_content"
 		android:paddingTop="8dp"
 		android:paddingBottom="8dp"
 		android:gravity="center_vertical"
-		android:text="android.permission.WRITE_EXTERNAL_STORAGE"
+		android:text="@string/m3ui_android_permission_write_external_storag"
 		android:textSize="12sp"
-		android:textColor="?attr/colorOnSurface"
 		android:textAppearance="?attr/textAppearanceBodyMedium"
 		android:buttonTint="?attr/colorPrimary"
 		android:paddingStart="12dp"

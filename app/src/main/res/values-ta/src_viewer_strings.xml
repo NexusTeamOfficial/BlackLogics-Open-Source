@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="src_title">மூலக் குறியீடு</string>
+    <string name="src_cd_back">பின்செல்</string>
+    <string name="src_cd_close">தேடலை மூடு</string>
+    <string name="src_cd_prev">முந்தைய பொருத்தம்</string>
+    <string name="src_cd_next">அடுத்த பொருத்தம்</string>
+    <string name="src_status">வரி %1$d:%2$d · %3$d வரிகள்</string>
+    <string name="src_generating">// மூலத்தை உருவாக்குகிறது…</string>
+    <string name="src_no_file">// எந்தக் கோப்பும் தேர்ந்தெடுக்கப்படவில்லை.</string>
+    <string name="src_hint_search">கோப்பில் தேடு</string>
+    <string name="src_matches">%1$d/%2$d</string>
+    <string name="src_no_matches">0</string>
+    <string name="src_find">கோப்பில் தேடு</string>
+    <string name="src_word_wrap">சொல் மடிப்பு</string>
+    <string name="src_copy">குறியீட்டை நகலெடு</string>
+    <string name="src_share">கோப்பைப் பகிர்</string>
+    <string name="src_text_size">உரை அளவு</string>
+    <string name="src_theme">எடிட்டர் தீம்</string>
+    <string name="src_theme_auto">தானியங்கி (ஆப்பைப் பின்பற்று)</string>
+    <string name="src_theme_darcula">Darcula (இருள்)</string>
+    <string name="src_theme_eclipse">Eclipse (ஒளி)</string>
+    <string name="src_theme_github">GitHub (ஒளி)</string>
+    <string name="src_theme_vs2019">VS2019 (இருள்)</string>
+    <string name="src_cancel">ரத்து செய்</string>
+    <string name="src_font_value">%1$d sp</string>
+    <string name="src_font_minus">A−</string>
+    <string name="src_font_plus">A+</string>
+    <string name="src_done">முடிந்தது</string>
+    <string name="src_empty_title">இதுவரை மூலக் கோப்புகள் இல்லை</string>
+    <string name="src_empty_desc">திட்டத்தை உருவாக்கினால் Java மற்றும் XML கோப்புகள் இங்கே தோன்றும்.</string>
+    <string name="src_retry">மீண்டும் முயற்சி</string>
+    <string name="src_lang_java">Java</string>
+    <string name="src_lang_xml">XML</string>
+    <string name="src_lang_text">உரை</string>
+    <string name="src_copied">குறியீடு கிளிப்போர்டில் நகலெடுக்கப்பட்டது</string>
+    <string name="src_copy_failed">குறியீட்டை நகலெடுக்க முடியவில்லை</string>
+    <string name="src_share_title">மூலக் கோப்பைப் பகிர்</string>
+    <string name="src_share_failed">பகிர ஆப் எதுவும் இல்லை</string>
+</resources>

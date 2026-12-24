@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="src_title">উৎস ক’ড</string>
+    <string name="src_cd_back">উভতি যাওক</string>
+    <string name="src_cd_close">সন্ধান বন্ধ কৰক</string>
+    <string name="src_cd_prev">আগৰ মিল</string>
+    <string name="src_cd_next">পিছৰ মিল</string>
+    <string name="src_status">শাৰী %1$d:%2$d · %3$d শাৰী</string>
+    <string name="src_generating">// উৎস সৃষ্টি কৰি আছে…</string>
+    <string name="src_no_file">// কোনো ফাইল বাছনি কৰা হোৱা নাই।</string>
+    <string name="src_hint_search">ফাইলত বিচাৰক</string>
+    <string name="src_matches">%1$d/%2$d</string>
+    <string name="src_no_matches">0</string>
+    <string name="src_find">ফাইলত বিচাৰক</string>
+    <string name="src_word_wrap">শব্দ মেৰুৱা</string>
+    <string name="src_copy">ক’ড কপি কৰক</string>
+    <string name="src_share">ফাইল শ্বেয়াৰ কৰক</string>
+    <string name="src_text_size">টেক্সটৰ আকাৰ</string>
+    <string name="src_theme">এডিটৰ থিম</string>
+    <string name="src_theme_auto">স্বয়ংক্ৰিয় (এপ অনুসৰণ কৰক)</string>
+    <string name="src_theme_darcula">Darcula (আন্ধাৰ)</string>
+    <string name="src_theme_eclipse">Eclipse (পোহৰ)</string>
+    <string name="src_theme_github">GitHub (পোহৰ)</string>
+    <string name="src_theme_vs2019">VS2019 (আন্ধাৰ)</string>
+    <string name="src_cancel">বাতিল কৰক</string>
+    <string name="src_font_value">%1$d sp</string>
+    <string name="src_font_minus">A−</string>
+    <string name="src_font_plus">A+</string>
+    <string name="src_done">হ’ল</string>
+    <string name="src_empty_title">এতিয়ালৈকে উৎস ফাইল নাই</string>
+    <string name="src_empty_desc">প্ৰকল্প সৃষ্টি কৰক, তেতিয়া Java আৰু XML ফাইল ইয়াত দেখা যাব।</string>
+    <string name="src_retry">পুনৰ চেষ্টা কৰক</string>
+    <string name="src_lang_java">Java</string>
+    <string name="src_lang_xml">XML</string>
+    <string name="src_lang_text">টেক্সট</string>
+    <string name="src_copied">ক’ড ক্লিপব’ৰ্ডলৈ কপি কৰা হ’ল</string>
+    <string name="src_copy_failed">ক’ড কপি কৰিব নোৱাৰিলোঁ</string>
+    <string name="src_share_title">উৎস ফাইল শ্বেয়াৰ কৰক</string>
+    <string name="src_share_failed">শ্বেয়াৰ কৰিবলৈ এপ উপলব্ধ নহয়</string>
+</resources>

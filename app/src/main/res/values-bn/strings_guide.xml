@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Color guide strings (Material Manager). Keys: mcg_* -->
+<resources>
+    <string name="mcg_s_text">TEXT</string>
+    <string name="mcg_body_text">বডি টেক্সট</string>
+    <string name="mcg_secondary_text">সেকেন্ডারি টেক্সট</string>
+    <string name="mcg_input_hint">ইনপুট হিন্ট</string>
+    <string name="mcg_error_text">এরর টেক্সট</string>
+    <string name="mcg_s_background">BACKGROUND</string>
+    <string name="mcg_screen_bg">স্ক্রিন ব্যাকগ্রাউন্ড</string>
+    <string name="mcg_card">কার্ড / প্যানেল</string>
+    <string name="mcg_divider">ডিভাইডার / লাইন</string>
+    <string name="mcg_s_button">BUTTON</string>
+    <string name="mcg_btn_filled_bg">ফিল্ড বাটন — ব্যাকগ্রাউন্ড</string>
+    <string name="mcg_btn_filled_label">ফিল্ড বাটন — লেবেল</string>
+    <string name="mcg_btn_tonal_bg">টোনাল বাটন — ব্যাকগ্রাউন্ড</string>
+    <string name="mcg_btn_tonal_label">টোনাল বাটন — লেবেল</string>
+    <string name="mcg_btn_outlined_stroke">আউটলাইন্ড বাটন — স্ট্রোক</string>
+    <string name="mcg_btn_outlined_label">আউটলাইন্ড বাটন — লেবেল</string>
+    <string name="mcg_fab_bg">FAB — ব্যাকগ্রাউন্ড</string>
+    <string name="mcg_fab_icon">FAB — আইকন</string>
+    <string name="mcg_s_icon">ICON / CONTROL</string>
+    <string name="mcg_icon_default">আইকন (ডিফল্ট)</string>
+    <string name="mcg_icon_active">আইকন (অ্যাক্টিভ / সিলেক্টেড)</string>
+    <string name="mcg_switch">সুইচ / চেক বক্স / রেডিও</string>
+    <string name="mcg_slider_thumb">স্লাইডার — থাম্ব</string>
+    <string name="mcg_slider_track">স্লাইডার — ট্র্যাক</string>
+    <string name="mcg_ripple">রিপল (টাচ ফিডব্যাক)</string>
+    <string name="mcg_s_appbar">APP BAR / NAVIGATION</string>
+    <string name="mcg_toolbar">টুলবার / অ্যাপ বার</string>
+    <string name="mcg_bottom_nav_items">বটম নেভিগেশন — আইটেম</string>
+    <string name="mcg_bottom_nav_selected">বটম নেভিগেশন — সিলেক্টেড</string>
+    <string name="mcg_tab_indicator">ট্যাব ইন্ডিকেটর</string>
+    <string name="mcg_s_chip">CHIP</string>
+    <string name="mcg_chip_bg">চিপ — ব্যাকগ্রাউন্ড</string>
+    <string name="mcg_chip_label">চিপ — লেবেল</string>
+    <string name="mcg_chip_border">চিপ — বর্ডার</string>
+    <string name="mcg_s_project">YOUR PROJECT COLORS (from resources)</string>
+    <string name="mcg_title">কালার গাইড</string>
+    <string name="mcg_empty">কোনো প্রজেক্ট প্যালেট পাওয়া যায়নি। ম্যাটেরিয়াল ম্যানেজার খুলুন এবং একবার রঙগুলো সেভ করুন।</string>
+    <string name="mcg_dialog_intro">লেআউট XML-এ এটি পেস্ট করুন:</string>
+    <string name="mcg_dialog_current">বর্তমান রঙ</string>
+    <string name="mcg_dialog_hint">এই মানটি স্বয়ংক্রিয়ভাবে লাইট এবং ডার্ক মোড অনুসরণ করে।</string>
+    <string name="mcg_close">ক্লোজ</string>
+    <string name="mcg_copy">রেফারেন্স কপি করুন</string>
+    <string name="mcg_copied">কপি করা হয়েছে</string>
+    <string name="mcg_project_note">colors.xml থেকে</string>
+    <string name="mcg_attr_title">রঙের বৈশিষ্ট্যসমূহ</string>
+    <string name="mcg_attr_on">অন — লেআউট XML থিম অ্যাট্রিবিউট ব্যবহার করে যেমন ?attr/colorPrimary, তাই লাইট এবং ডার্ক মোড উভয়ই কাজ করে</string>
+    <string name="mcg_attr_off">অফ — লেআউট XML নির্দিষ্ট হেক্স রঙ ব্যবহার করে (#FF6750A4)</string>
+    <string name="mcg_guide_sub">প্রতিটি উইজেট এবং অ্যাট্রিবিউটের জন্য কোন Material অ্যাট্রিবিউট ব্যবহার করতে হবে, সাথে লাইভ সোয়াচ</string>
+</resources>

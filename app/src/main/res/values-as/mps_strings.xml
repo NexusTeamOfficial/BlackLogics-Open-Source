@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mps_seed_title">বীজৰ ৰং</string>
+    <string name="mps_seed_hint">#RRGGBB</string>
+    <string name="mps_seed_gen">উৎপাদন কৰক</string>
+    <string name="mps_seed_random">যাদৃচ্ছিক</string>
+    <string name="mps_seed_reset">থিম ৰিছেট কৰক</string>
+    <string name="mps_varieties">মেটেৰিয়েলৰ প্ৰকাৰসমূহ</string>
+    <string name="mps_varieties_hint">প্ৰয়োগ কৰিবলৈ টেপ কৰক</string>
+    <string name="mps_cd_seed">বীজৰ ৰং</string>
+    <string name="mps_copied">হেক্স কপি কৰা হ\'ল</string>
+    <string name="mps_seed_bad">এটা বৈধ হেক্স ৰং প্ৰৱেশ কৰক</string>
+    <string name="mps_seed_done">থিম উৎপন্ন কৰা হ\'ল</string>
+    <string name="mps_reset_done">থিম ৰিছেট কৰা হ\'ল</string>
+    <string name="mps_cd_back">পিছলৈ</string>
+</resources>

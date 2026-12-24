@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hlp_cd_back">পিছলৈ</string>
+    <string name="hlp_cd_next">খোলক</string>
+    <string name="hlp_cd_reset">চিষ্টেম ৰিছেট কৰক</string>
+    <string name="hlp_cd_update">আপডেটৰ বাবে পৰীক্ষা কৰক</string>
+</resources>

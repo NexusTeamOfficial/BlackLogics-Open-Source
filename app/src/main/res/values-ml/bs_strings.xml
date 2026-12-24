@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bs_title">ബിൽഡ് സെറ്റിംഗ്സ്</string>
+    <string name="bs_section_toolchain">ടൂൾചെയിൻ</string>
+    <string name="bs_section_options">ബിൽഡ് ഓപ്ഷനുകൾ</string>
+    <string name="bs_advanced">അഡ്വാൻസ്ഡ്</string>
+    <string name="bs_jar">കസ്റ്റം android.jar</string>
+    <string name="bs_classpath">ക്ലാസ്പാത്ത് (:) ഉപയോഗിച്ച് വേർതിരിച്ചത്</string>
+    <string name="bs_dexer">ഡെക്സർ</string>
+    <string name="bs_java">ജാവ വേർഷൻ</string>
+    <string name="bs_warn">എറർ ലോഗിൽ മുന്നറിയിപ്പുകൾ മറയ്ക്കുക</string>
+    <string name="bs_http">http-legacy-28.dex ഉൾപ്പെടുത്തരുത്</string>
+    <string name="bs_logcat">ലോഗ്ക്യാറ്റ് റീഡറിൽ കാണാൻ കഴിയുന്ന ഡീബഗ് ലോഗ്ക്യാറ്റ് ലോഗുകൾ</string>
+    <string name="bs_logcat_desc">എക്സ്പോർട്ട് ചെയ്ത AABs/APKs-ൽ പ്രവർത്തനക്ഷമമല്ല</string>
+    <string name="bs_incremental">ഇൻക്രിമെന്റൽ ബിൽഡ്</string>
+    <string name="bs_incremental_desc">മാറ്റം വരുത്തിയ സോഴ്സുകൾ മാത്രം വീണ്ടും കമ്പൈൽ ചെയ്യുക</string>
+    <string name="bs_save">സേവ് ചെയ്യുക</string>
+    <string name="bs_saved">ബിൽഡ് സെറ്റിംഗ്സ് സേവ് ചെയ്യുകയും പ്രയോഗിക്കുകയും ചെയ്തു</string>
+    <string name="bs_cd_back">പിന്നിലേക്ക്</string>
+    <string name="bs_reset">ഡിഫോൾട്ടുകളിലേക്ക് റീസെറ്റ് ചെയ്യുക</string>
+    <string name="bs_reset_done">ഡിഫോൾട്ടുകളിലേക്ക് റീസെറ്റ് ചെയ്യുക</string>
+    <string name="bs_undo">അൺഡൂ ചെയ്യുക</string>
+    <string name="bs_copy">കോൺഫിഗ് പാത്ത് പകർത്തുക</string>
+    <string name="bs_copied">കോൺഫിഗ് പാത്ത് പകർത്തി</string>
+    <string name="bs_unsaved_title">സേവ് ചെയ്യാത്ത മാറ്റങ്ങൾ</string>
+    <string name="bs_unsaved_msg">നിങ്ങളുടെ മാറ്റങ്ങൾ ഒഴിവാക്കണോ?</string>
+    <string name="bs_discard">ഒഴിവാക്കുക</string>
+    <string name="bs_keep">എഡിറ്റിംഗ് തുടരുക</string>
+    <string name="bs_err_jar">ഇതൊരു .jar ഫയൽ ആയിരിക്കണം</string>
+    <string name="bs_err_classpath">ശൂന്യമായ എൻട്രി — കോളനുകൾ പരിശോധിക്കുക</string>
+    <string name="bs_warn_d8">D8 പ്രവർത്തനക്ഷമമാക്കാൻ മറക്കരുത്</string>
+    <string name="bs_warn_sdk">നിങ്ങളുടെ ആൻഡ്രോയിഡ് വേർഷൻ ഈ ഡെക്സറുമായി പൊരുത്തപ്പെടുന്നില്ല</string>
+    <string name="bs_warn_http">ഈ ഓപ്ഷൻ പഴയ ഉപകരണങ്ങളിൽ പ്രശ്നങ്ങൾ ഉണ്ടാക്കിയേക്കാം</string>
+</resources>

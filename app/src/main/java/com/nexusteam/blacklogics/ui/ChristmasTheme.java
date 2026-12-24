@@ -1,0 +1,88 @@
+package com.nexusteam.blacklogics.ui;
+
+import android.app.Activity;
+import android.app.Application;
+import android.os.Bundle;
+import android.content.Context;
+import android.util.TypedValue;
+import android.view.View;
+import android.view.ViewGroup;
+
+import com.nexusteam.blacklogics.R;
+import com.nexusteam.blacklogics.SnowView;
+
+/** App-wide Christmas colours. Set ENABLED to false after the season. Java 7 safe. */
+public final class ChristmasTheme {
+
+    public static final boolean ENABLED = true;
+
+    private static final String PREFS = "christmas_prefs";
+    private static final String KEY_SNOW = "snow";
+    private static final String SNOW_TAG = "christmas_snow";
+
+    public static boolean isSnowEnabled(Context context) {
+        return context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+                .getBoolean(KEY_SNOW, true);
+    }
+
+    public static void setSnowEnabled(Activity activity, boolean on) {
+        activity.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+                .edit().putBoolean(KEY_SNOW, on).apply();
+        syncSnow(activity);
+    }
+
+    /** Adds or removes the snow layer above the whole screen. Touches pass through it. */
+    public static void syncSnow(Activity activity) {
+        // Skip third party screens such as ads.
+        if (activity.getClass().getName().startsWith("com.google.")) return;
+        TypedValue value = new TypedValue();
+        if (activity.getTheme().resolveAttribute(android.R.attr.windowIsTranslucent, value, true)
+                && value.data != 0) {
+            return;
+        }
+        ViewGroup decor = (ViewGroup) activity.getWindow().getDecorView();
+        View snow = decor.findViewWithTag(SNOW_TAG);
+        boolean wanted = ENABLED && isSnowEnabled(activity);
+        if (wanted && snow == null) {
+            snow = new SnowView(activity, null);
+            snow.setTag(SNOW_TAG);
+            snow.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
+            decor.addView(snow, new ViewGroup.LayoutParams(
+                    ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+        } else if (!wanted && snow != null) {
+            decor.removeView(snow);
+        }
+    }
+
+    private ChristmasTheme() {
+    }
+
+    public static void apply(Activity activity) {
+        if (!ENABLED) return;
+        activity.getTheme().applyStyle(R.style.ThemeOverlay_Christmas, true);
+        TypedValue value = new TypedValue();
+        boolean translucent = activity.getTheme().resolveAttribute(
+                android.R.attr.windowIsTranslucent, value, true) && value.data != 0;
+        if (!translucent) {
+            activity.getTheme().applyStyle(R.style.ThemeOverlay_Christmas_Bars, true);
+        }
+    }
+
+    public static void install(Application app) {
+        app.registerActivityLifecycleCallbacks(new Application.ActivityLifecycleCallbacks() {
+            @Override
+            public void onActivityCreated(Activity activity, Bundle savedInstanceState) {
+                apply(activity);
+            }
+
+            @Override public void onActivityStarted(Activity activity) {}
+            @Override public void onActivityResumed(Activity activity) {
+                syncSnow(activity);
+            }
+            @Override public void onActivityPaused(Activity activity) {}
+            @Override public void onActivityStopped(Activity activity) {}
+            @Override public void onActivitySaveInstanceState(Activity activity, Bundle outState) {}
+            @Override public void onActivityDestroyed(Activity activity) {}
+        });
+    }
+}

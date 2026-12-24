@@ -148,9 +148,23 @@ public class FirebaseConfigGenerator {
 				bucket = projectId + ".appspot.com";
 			}
 			
+			// Realtime Database URL. Agar user ne sirf project id daala hai (jaise
+			// "fb-test-233c5") to host adhura reh jaata hai aur FirebaseDatabase.getInstance()
+			// "Invalid Firebase Database URL" pe crash karta hai. Aise case me default
+			// Realtime Database host bana dete hain.
 			String dbUrl = rawData;
-			if (!dbUrl.startsWith("http")) {
-				dbUrl = "https://" + dbUrl;
+			if (!dbUrl.isEmpty()) {
+				if (!dbUrl.startsWith("http")) {
+					dbUrl = "https://" + dbUrl;
+				}
+				String host = dbUrl.substring(dbUrl.indexOf("://") + 3);
+				int slash = host.indexOf('/');
+				if (slash >= 0) {
+					host = host.substring(0, slash);
+				}
+				if (host.indexOf('.') < 0) {
+					dbUrl = "https://" + host + "-default-rtdb.firebaseio.com";
+				}
 			}
 			
 			StringBuilder xml = new StringBuilder();
@@ -164,8 +178,10 @@ public class FirebaseConfigGenerator {
 			.append(esc(projectNumber)).append("</string>\n");
 			xml.append("    <string name=\"google_api_key\" translatable=\"false\">")
 			.append(esc(apiKey)).append("</string>\n");
-			xml.append("    <string name=\"firebase_database_url\" translatable=\"false\">")
-			.append(esc(dbUrl)).append("</string>\n");
+			if (!dbUrl.isEmpty()) {
+				xml.append("    <string name=\"firebase_database_url\" translatable=\"false\">")
+				.append(esc(dbUrl)).append("</string>\n");
+			}
 			xml.append("    <string name=\"project_id\" translatable=\"false\">")
 			.append(esc(projectId)).append("</string>\n");
 			xml.append("    <string name=\"google_storage_bucket\" translatable=\"false\">")
@@ -254,6 +270,6 @@ public class FirebaseConfigGenerator {
 		.replace("<", "&lt;")
 		.replace(">", "&gt;")
 		.replace("\"", "&quot;")
-		.replace("'", "\\'");
+		.replace("'", "&apos;");
 	}
 }

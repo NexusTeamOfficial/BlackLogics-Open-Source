@@ -83,11 +83,10 @@ public class ProjectBuilder {
     public boolean buildProject() {
         try {
             createDirectories();
-            // BlockRuntime must exist for EVERY project: the palette blocks call its methods, and
-            // it used to be written only deep inside extractJavaFiles() (after a step that can
-            // throw). A project whose root_logic failed to parse therefore got no BlockRuntime at
-            // all and javac reported "cannot find symbol BlockRuntime" for every block using it.
-            writeBlockRuntime();
+            // BlockRuntime extra class hata di gayi hai — NewBlocks ke saare 174 blocks ab plain
+            // Java code generate karte hain, isliye koi runtime helper class likhne ki zarurat
+            // nahi. Purane projects me pada BlockRuntime.java yahan se delete ho jaata hai.
+            removeBlockRuntime();
             extractManifest();
             generateDebug();
             dataManager.extractAllJavaCodes();
@@ -214,13 +213,19 @@ public class ProjectBuilder {
         }
     }
 
-    /** Writes app/src/main/java/com/nexusteam/blacklogics/BlockRuntime.java (always). */
-    private void writeBlockRuntime() {
+    /**
+     * BlockRuntime.java ab generate nahi hota (blocks inline plain Java hain). Purane project
+     * folder me pada file delete kar dete hain, warna wo compile me confusion deta hai.
+     */
+    private void removeBlockRuntime() {
         String dir = projectPath + "app/src/main/java/com/nexusteam/blacklogics/" + File.separator;
-        if (!writeGeneratedFile(dir + "BlockRuntime.java", Lx.m())) {
-            Log.e(TAG, "BlockRuntime.java could not be written to " + dir);
-        } else {
-            Log.d(TAG, "BlockRuntime.java written to " + dir);
+        try {
+            File old = new File(dir + "BlockRuntime.java");
+            if (old.isFile() && old.delete()) {
+                Log.d(TAG, "old BlockRuntime.java deleted from " + dir);
+            }
+        } catch (Throwable t) {
+            Log.e(TAG, "BlockRuntime.java delete failed", t);
         }
     }
 

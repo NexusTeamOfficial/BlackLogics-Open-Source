@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sn_add">சேர்</string>
+    <string name="sn_delete">நீக்கு</string>
+    <string name="sn_cd_back">பின்செல்</string>
+    <string name="sn_cd_play">இயக்கு அல்லது இடைநிறுத்து</string>
+    <string name="sn_cd_album">ஆல்பம் படம்</string>
+</resources>

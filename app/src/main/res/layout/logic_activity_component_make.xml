@@ -2,6 +2,7 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
+	android:fitsSystemWindows="true"
 	android:id="@+id/scroll_container"
 	android:layout_width="match_parent"
 	android:layout_height="match_parent"
@@ -41,7 +42,7 @@
 						android:src="@drawable/default_image"
 						android:scaleType="fitCenter"
 						android:focusable="false"
-						android:contentDescription="Back" />
+						android:contentDescription="@string/m3ui_back" />
 					<View
 						android:id="@+id/view10"
 						android:layout_width="0dp"
@@ -56,7 +57,7 @@
 						android:src="@drawable/ic_close"
 						android:scaleType="fitCenter"
 						android:focusable="false"
-						android:contentDescription="Close" />
+						android:contentDescription="@string/m3ui_close" />
 				</LinearLayout>
 				<com.google.android.material.imageview.ShapeableImageView
 					android:id="@+id/icon_preview"
@@ -68,14 +69,14 @@
 					android:layout_gravity="center_horizontal"
 					android:focusable="true"
 					app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.Material3.CornerFull"
-					android:contentDescription="IconPreview" />
+					android:contentDescription="@string/m3ui_iconpreview" />
 				<TextView
 					android:id="@+id/title_text"
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
 					android:layout_marginTop="12dp"
 					android:gravity="center_horizontal|center_vertical"
-					android:text="Create Custom Component"
+					android:text="@string/m3ui_create_custom_component"
 					android:textSize="20sp"
 					android:textStyle="bold"
 					android:focusable="false" />
@@ -85,7 +86,7 @@
 					android:layout_height="wrap_content"
 					android:layout_marginBottom="16dp"
 					android:gravity="center_horizontal|center_vertical"
-					android:text="Add new global custom component"
+					android:text="@string/m3ui_add_new_global_custom_component"
 					android:textSize="14sp"
 					android:focusable="false" />
 				<View
@@ -99,7 +100,7 @@
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
 					android:layout_marginBottom="8dp"
-					android:text="Required Information"
+					android:text="@string/m3ui_required_information"
 					android:textSize="14sp"
 					android:textStyle="bold"
 					android:focusable="false" />
@@ -117,7 +118,7 @@
 						android:layout_width="match_parent"
 						android:layout_height="wrap_content"
 						android:textSize="12sp"
-						android:hint="Component Name *"
+						android:hint="@string/m3ui_component_name"
 						android:focusable="true"
 						android:focusableInTouchMode="true"
 						android:maxLines="1" />
@@ -135,7 +136,7 @@
 						android:layout_width="match_parent"
 						android:layout_height="wrap_content"
 						android:textSize="12sp"
-						android:hint="Description"
+						android:hint="@string/m3ui_description"
 						android:inputType="textMultiLine"
 						android:focusable="true"
 						android:focusableInTouchMode="true"
@@ -155,7 +156,7 @@
 						android:layout_width="match_parent"
 						android:layout_height="wrap_content"
 						android:textSize="12sp"
-						android:hint="Icon Name (e.g., widget_custom)"
+						android:hint="@string/m3ui_icon_name_e_g_widget_custom"
 						android:focusable="true"
 						android:focusableInTouchMode="true"
 						android:maxLines="1" />
@@ -171,7 +172,7 @@
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
 					android:layout_marginBottom="8dp"
-					android:text="Optional Information"
+					android:text="@string/m3ui_optional_information"
 					android:textSize="14sp"
 					android:textStyle="bold"
 					android:focusable="false" />
@@ -189,7 +190,7 @@
 						android:layout_width="match_parent"
 						android:layout_height="wrap_content"
 						android:textSize="12sp"
-						android:hint="Type Name"
+						android:hint="@string/m3ui_type_name"
 						android:focusable="true"
 						android:focusableInTouchMode="true"
 						android:maxLines="1" />
@@ -208,7 +209,7 @@
 						android:layout_width="match_parent"
 						android:layout_height="wrap_content"
 						android:textSize="12sp"
-						android:hint="Class Name"
+						android:hint="@string/m3ui_class_name"
 						android:focusable="true"
 						android:focusableInTouchMode="true"
 						android:maxLines="1" />
@@ -227,7 +228,7 @@
 						android:layout_width="match_parent"
 						android:layout_height="wrap_content"
 						android:textSize="12sp"
-						android:hint="Build Class"
+						android:hint="@string/m3ui_build_class"
 						android:focusable="true"
 						android:focusableInTouchMode="true"
 						android:maxLines="1" />
@@ -246,7 +247,7 @@
 						android:layout_width="match_parent"
 						android:layout_height="wrap_content"
 						android:textSize="12sp"
-						android:hint="Imports (comma separated)"
+						android:hint="@string/m3ui_imports_comma_separated"
 						android:focusable="true"
 						android:focusableInTouchMode="true"
 						android:maxLines="1" />
@@ -265,7 +266,7 @@
 						android:layout_width="match_parent"
 						android:layout_height="wrap_content"
 						android:textSize="12sp"
-						android:hint="Additional Variables"
+						android:hint="@string/m3ui_additional_variables"
 						android:focusable="true"
 						android:focusableInTouchMode="true"
 						android:maxLines="1" />
@@ -284,7 +285,7 @@
 						android:layout_width="match_parent"
 						android:layout_height="wrap_content"
 						android:textSize="12sp"
-						android:hint="Define Additional Variables"
+						android:hint="@string/m3ui_define_additional_variables"
 						android:focusable="true"
 						android:focusableInTouchMode="true"
 						android:maxLines="1" />
@@ -303,7 +304,7 @@
 						android:layout_width="match_parent"
 						android:layout_height="wrap_content"
 						android:textSize="12sp"
-						android:hint="Documentation URL"
+						android:hint="@string/m3ui_documentation_url"
 						android:inputType="textUri"
 						android:focusable="true"
 						android:focusableInTouchMode="true"
@@ -324,7 +325,7 @@
 						android:layout_width="match_parent"
 						android:layout_height="wrap_content"
 						android:textSize="12sp"
-						android:hint="Properties (JSON format)"
+						android:hint="@string/m3ui_properties_json_format"
 						android:inputType="textMultiLine"
 						android:focusable="true"
 						android:focusableInTouchMode="true"
@@ -347,7 +348,7 @@
 						android:id="@+id/cancel_button"
 						android:layout_width="0dp"
 						android:layout_height="wrap_content"
-						android:text="Cancel"
+						android:text="@string/m3ui_cancel"
 						android:textSize="12sp"
 						android:layout_weight="1"
 						style="@style/Widget.Material3.Button.OutlinedButton"
@@ -357,7 +358,7 @@
 						android:id="@+id/delete_button"
 						android:layout_width="0dp"
 						android:layout_height="wrap_content"
-						android:text="Delete"
+						android:text="@string/m3ui_delete"
 						android:textSize="12sp"
 						android:layout_weight="1"
 						style="@style/Widget.Material3.Button.OutlinedButton"
@@ -368,7 +369,7 @@
 						android:id="@+id/save_button"
 						android:layout_width="0dp"
 						android:layout_height="wrap_content"
-						android:text="Save Component"
+						android:text="@string/m3ui_save_component"
 						android:textSize="12sp"
 						android:layout_weight="1"
 						android:textColor="@android:color/white"

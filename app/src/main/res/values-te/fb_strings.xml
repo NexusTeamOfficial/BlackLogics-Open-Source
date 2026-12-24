@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fb_cd_back">వెనక్కి</string>
+    <string name="fb_cd_console">Firebase కన్సోల్ తెరువు</string>
+    <string name="fb_cd_app_icon">యాప్ చిహ్నం</string>
+    <string name="fb_cd_selected">ఎంచుకున్నవి</string>
+    <string name="fb_menu_help">సహాయం</string>
+    <string name="fb_menu_settings">సెట్టింగ్‌లు</string>
+</resources>

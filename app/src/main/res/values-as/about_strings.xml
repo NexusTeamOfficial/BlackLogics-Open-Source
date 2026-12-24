@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_title">BlackLogics ৰ বিষয়ে</string>
+    <string name="about_tab_team">দলৰ সদস্য</string>
+    <string name="about_tab_changelog">পৰিৱৰ্তনৰ তালিকা</string>
+    <string name="about_tab_major">প্ৰধান পৰিৱৰ্তন</string>
+    <string name="about_join_discord">আমাৰ Discord ত যোগ দিয়ক</string>
+    <string name="about_refresh">ৰিফ্ৰেচ</string>
+    <string name="about_copy_invite">Discord নিমন্ত্ৰণ কপি কৰক</string>
+    <string name="about_updated_on">%1$s ত আপডেট কৰা হ’ল</string>
+    <string name="about_loading_title">ডাটা লোৱা হৈছে</string>
+    <string name="about_loading_desc">চিন্তা নকৰিব, এক ছেকেণ্ডতকৈ অধিক নালাগে…</string>
+    <string name="about_retry">পুনৰ চেষ্টা কৰক</string>
+    <string name="about_error_fetch">দলৰ ডাটা লোড কৰিব নোৱাৰিলোঁ। আপোনাৰ সংযোগ পৰীক্ষা কৰি পুনৰ চেষ্টা কৰক।</string>
+    <string name="about_error_parse">দলৰ ডাটা পঢ়িব নোৱাৰিলোঁ। অনুগ্ৰহ কৰি পিছত পুনৰ চেষ্টা কৰক।</string>
+    <string name="about_offline">ছেভ কৰা ডাটা দেখুওৱা হৈছে — ছাৰ্ভাৰত পাব নোৱাৰিলোঁ</string>
+    <string name="about_empty_team_title">এতিয়ালৈকে দলৰ সদস্য নাই</string>
+    <string name="about_empty_team_msg">দলৰ বিৱৰণ প্ৰকাশ কৰিলে ইয়াত দেখা যাব।</string>
+    <string name="about_empty_changelog_title">এই ফিল্টাৰত একো নাই</string>
+    <string name="about_empty_changelog_msg">বেলেগ ফিল্টাৰ চেষ্টা কৰক বা নতুন ডাটা লওক।</string>
+    <string name="about_filter_all">সকলো</string>
+    <string name="about_filter_official">official</string>
+    <string name="about_filter_beta">বেটা</string>
+    <string name="about_variant_beta">বেটা</string>
+    <string name="about_variant_official">official</string>
+    <string name="about_major_changes">BlackLogics ৰ প্ৰধান পৰিৱৰ্তনবোৰ ইয়াত দেখা যাব।</string>
+    <string name="about_cd_toggle_details">বিৱৰণ টগল কৰক</string>
+    <string name="about_discord_unavailable">Discord নিমন্ত্ৰণ লিংক এতিয়াও উপলব্ধ নহয়</string>
+    <string name="about_invite_copied">Discord নিমন্ত্ৰণ ক্লিপব’ৰ্ডলৈ কপি কৰা হ’ল</string>
+    <string name="about_invite_missing">কপি কৰিবলৈ নিমন্ত্ৰণ লিংক এতিয়াও নাই</string>
+</resources>

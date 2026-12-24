@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ast_cd_back">ব্যাক</string>
+    <string name="ast_cd_next">খোলা</string>
+    <string name="ast_cd_icon">সেকশন আইকন</string>
+    <string name="ast_events">কাস্টম ইভেন্টস</string>
+    <string name="ast_events_sub">আপনার নিজস্ব ইভেন্ট যোগ করুন</string>
+    <string name="ast_listeners">কাস্টম লিসেনার</string>
+    <string name="ast_listeners_sub">আপনার নিজস্ব লিসেনার যোগ করুন</string>
+</resources>

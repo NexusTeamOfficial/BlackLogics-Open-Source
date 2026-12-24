@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="admob_edit">എഡിറ്റ്</string>
+    <string name="admob_no_ad_units">കാണിക്കാൻ Ad Units ഇല്ല</string>
+    <string name="admob_cd_back">പിന്നോട്ട്</string>
+    <string name="admob_cd_console">AdMob കൺസോൾ തുറക്കുക</string>
+    <string name="admob_cd_add_ad_unit">Ad unit ചേർക്കുക</string>
+    <string name="admob_cd_import_ad_units">Ad units ഇറക്കുമതി ചെയ്യുക</string>
+    <string name="admob_cd_add_test_device">ടെസ്റ്റ് ഉപകരണം ചേർക്കുക</string>
+    <string name="admob_cd_app_icon">ആപ്പ് ഐക്കൺ</string>
+    <string name="admob_cd_selected">തിരഞ്ഞെടുത്തത്</string>
+    <string name="admob_cd_delete">ഇല്ലാതാക്കുക</string>
+    <string name="admob_cd_delete_device">ഉപകരണം ഇല്ലാതാക്കുക</string>
+    <string name="admob_hint_name">പേര്</string>
+    <string name="admob_hint_ad_unit_id">Ad Unit ID</string>
+    <string name="admob_hint_device_id">ഉപകരണ ID</string>
+    <string name="admob_menu_help">സഹായം</string>
+    <string name="admob_menu_settings">ക്രമീകരണങ്ങൾ</string>
+    <string name="admob_subscription_required">AdMob-ന് സജീവ സബ്സ്ക്രിപ്ഷൻ ആവശ്യമാണ്. ഓണാക്കാൻ സബ്സ്ക്രൈബ് ചെയ്യുക.</string>
+</resources>
