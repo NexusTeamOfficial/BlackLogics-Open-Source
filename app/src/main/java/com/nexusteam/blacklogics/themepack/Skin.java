@@ -135,9 +135,20 @@ public final class Skin {
     // Apply
     // ------------------------------------------------------------------
 
+    /** Jin activities ka UI skin nahi chhoota (home screen ka apna look hai). */
+    private static boolean skip(Activity a) {
+        try {
+            String n = a.getClass().getName();
+            return n.endsWith(".MyProjectsActivity");
+        } catch (Throwable t) {
+            return false;
+        }
+    }
+
     /** Ek activity pe poori skin. Har activity ke resume pe chalta hai. */
     public static void apply(Activity a) {
         if (a == null) return;
+        if (skip(a)) return;
         try {
             ThemePack p = pack(a);
             if (p == null) return;
