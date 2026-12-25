@@ -198,6 +198,23 @@ public final class Skin {
                 walk(decor, primary, secondary, onPrimary, bg, surface, text, muted,
                         tintText, tintCards, tintBars, false, 0);
             }
+
+            // Status bar / navigation bar bhi theme ke primary colour me + icons ka
+            // light/dark appearance primary ki luminance se.
+            if (tintBars && primary != 0 && a.getWindow() != null) {
+                try {
+                    a.getWindow().setStatusBarColor(primary);
+                    a.getWindow().setNavigationBarColor(primary);
+                    androidx.core.view.WindowInsetsControllerCompat bars =
+                            androidx.core.view.WindowCompat.getInsetsController(
+                                    a.getWindow(), a.getWindow().getDecorView());
+                    boolean light = androidx.core.graphics.ColorUtils
+                            .calculateLuminance(primary) > 0.5;
+                    bars.setAppearanceLightStatusBars(light);
+                    bars.setAppearanceLightNavigationBars(light);
+                } catch (Throwable ignored) {
+                }
+            }
         } catch (Throwable t) {
             Log.e(TAG, "apply failed", t);
         }
@@ -208,7 +225,19 @@ public final class Skin {
                              boolean tintBars, boolean inBar, int depth) {
         if (v == null || depth > MAX_DEPTH) return;
         try {
-            if (v instanceof MaterialToolbar) {
+            if (v instanceof com.google.android.material.appbar.CollapsingToolbarLayout) {
+                // CollapsingToolbar ka title khud draw karta hai (koi TextView nahi hota),
+                // isliye iske expanded/collapsed title colours alag set karne padte hain.
+                com.google.android.material.appbar.CollapsingToolbarLayout ctl =
+                        (com.google.android.material.appbar.CollapsingToolbarLayout) v;
+                if (tintBars && primary != 0) {
+                    ctl.setContentScrimColor(primary);
+                    ctl.setStatusBarScrimColor(primary);
+                    ctl.setCollapsedTitleTextColor(onPrimary);
+                    ctl.setExpandedTitleTextColor(ColorStateList.valueOf(onPrimary));
+                }
+                inBar = true;
+            } else if (v instanceof MaterialToolbar) {
                 if (tintBars && primary != 0) v.setBackgroundColor(primary);
                 ((MaterialToolbar) v).setTitleTextColor(onPrimary);
                 ((MaterialToolbar) v).setSubtitleTextColor(onPrimary);
