@@ -207,6 +207,10 @@ public final class ViewLayoutHelper {
         if (parent instanceof LinearLayoutCompat) return KIND_LLCOMPAT;
         if (parent instanceof ConstraintLayout) return KIND_CONSTRAINT;
         if (parent instanceof RelativeLayout) return KIND_RELATIVE;
+        // TextInputLayout is a LinearLayout subclass, but Material moves the EditText into its
+        // inner inputFrame (a FrameLayout). LinearLayout params on that child crash onMeasure:
+        // ClassCastException: LinearLayout$LayoutParams cannot be cast to FrameLayout$LayoutParams
+        if (parent instanceof com.google.android.material.textfield.TextInputLayout) return KIND_FRAME;
         if (parent instanceof LinearLayout) return KIND_LINEAR;
         if (parent instanceof FrameLayout) return KIND_FRAME;
 

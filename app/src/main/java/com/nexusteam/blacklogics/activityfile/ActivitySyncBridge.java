@@ -54,7 +54,10 @@ public final class ActivitySyncBridge {
 		
 		String layout = resolveLayout(bean);
 		String javaName = resolveJavaBase(bean, layout);
-		String fullActName = ActivityNaming.toActivityClassName(javaName);
+		// Type pehle padho — fragment/dialog/sheet ko "Fragment" suffix chahiye, "Activity" nahi
+		ActivityType existingType = readExistingType(context, sc,
+				ActivityNaming.toActivityClassName(javaName), javaName, layout);
+		String fullActName = ActivityNaming.toClassName(javaName, existingType);
 		
 		boolean toolbar = bean.hasActivityOption(ProjectFileBean.OPTION_ACTIVITY_TOOLBAR);
 		boolean fab     = bean.hasActivityOption(ProjectFileBean.OPTION_ACTIVITY_FAB);
@@ -66,7 +69,6 @@ public final class ActivitySyncBridge {
 		
 		saveLy(sc, bean, allowInsert);   // ← pass flag
 		
-		ActivityType existingType = readExistingType(context, sc, fullActName, javaName, layout);
 		writeSdkActivityConfig(context, sc, fullActName, status, toolbar, drawer, fab, layout, orientation);
 		writeTypeRegistry(context, sc, fullActName, existingType, layout);
 		writeStructureRegistry(context, sc, fullActName, layout);
@@ -88,7 +90,9 @@ public final class ActivitySyncBridge {
 		if (layout.isEmpty()) return;
 		
 		String javaName = resolveJavaBase(bean, layout);
-		String fullActName = ActivityNaming.toActivityClassName(javaName);
+		ActivityType type = readExistingType(context, sc,
+				ActivityNaming.toActivityClassName(javaName), javaName, layout);
+		String fullActName = ActivityNaming.toClassName(javaName, type);
 		
 		Log.i(TAG, "REMOVE " + fullActName + " / " + layout);
 		

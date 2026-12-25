@@ -520,7 +520,19 @@ public class ex {
     public static String[] c(hc hcVar) {
         if (hcVar == null) return new String[0];
         ArrayList arrayList = new ArrayList();
-        if (hcVar.a("View") || hcVar.a("Clickable")) {
+        // Wahi rule jo ex.a(hc) (Add Event list) me hai: display-only widgets pe click / touch /
+        // focus events offered nahi hote, isliye codegen me bhi unke listener wrappers nahi banne
+        // chahiye (Space, ProgressBar, Divider, Chronometer, Group/Barrier/Guideline ...).
+        // List widgets ke apne events (adapter / item click) neeche alag se add hote hain.
+        boolean isListWidget = hcVar.a("RecyclerView") || hcVar.a("ListView")
+                || hcVar.a("GridView") || hcVar.a("ExpandableListView");
+        boolean interactive = !isListWidget
+                && !(hcVar.b("Space") || hcVar.b("MaterialDivider") || hcVar.b("TabItem")
+                || hcVar.b("Guideline") || hcVar.b("Barrier") || hcVar.b("Flow") || hcVar.b("Group")
+                || hcVar.b("AnalogClock") || hcVar.b("DigitalClock") || hcVar.b("Chronometer")
+                || hcVar.b("ProgressBar") || hcVar.b("LinearProgressIndicator")
+                || hcVar.b("CircularProgressIndicator") || hcVar.b("ContentLoadingProgressBar"));
+        if (interactive && (hcVar.a("View") || hcVar.a("Clickable"))) {
             arrayList.add("onClickListener");
             arrayList.add("onLongClickListener");
             arrayList.add("onTouchListener");
@@ -556,6 +568,9 @@ public class ex {
         }
         if (hcVar.a("MapView")) {
             arrayList.add("onMapReadyCallback");
+            // Add Event list me "onMarkerClicked" bhi offered hai — is listener ke bina wo event
+            // kabhi generate nahi hota tha (attach match hi nahi karta).
+            arrayList.add("onMapMarkerClickListener");
         }
         if (hcVar.a("TabLayout")) {
             arrayList.add("onTabSelectedListener");

@@ -429,14 +429,11 @@ while (it2.hasNext()) {
                         this.c.add(new d(str2));
                     }
                 }
-                // Force-generate listener wrappers for these component types.
-                // InterstitialAd removed — modern AdMob 25+ uses InterstitialAdLoadCallback, not old AdListener.
-                if (hcVar.a().equals("FirebaseDB") || hcVar.a().equals("FirebaseStorage") || hcVar.a().equals("FirebaseAuth") || hcVar.a().equals("Gyroscope") || hcVar.a().equals("WebView") || hcVar.a().equals("RequestNetwork") || hcVar.a().equals("BluetoothConnect") || hcVar.a().equals("PhoneAuth") || hcVar.a().equals("RewardedAd") || hcVar.a().equals("BroadcastReceiver")) {
-                    Iterator<d> it = this.c.iterator();
-                    while (it.hasNext()) {
-                        it.next().b = true;
-                    }
-                }
+                // PEHLE yahan "force-generate" list thi (WebView, FirebaseDB, ...): un types ke
+                // SAARE listener wrappers bina event ke bhi emit ho jaate the — khaali bodies ke
+                // saath (w_webview.setOnClickListener(...) {} ). Isse aisa lagta tha ki events
+                // generate ho rahe hain, jabki user ne koi event add hi nahi kiya tha.
+                // Ab wrapper sirf tab banta hai jab us event par sach me blocks/event ho.
             }
         }
 

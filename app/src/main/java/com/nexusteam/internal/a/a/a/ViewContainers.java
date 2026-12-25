@@ -256,6 +256,12 @@ public final class ViewContainers {
             out = new ConstraintLayout.LayoutParams(w, h);
         } else if (parent instanceof RelativeLayout) {
             out = new RelativeLayout.LayoutParams(w, h);
+        } else if (parent instanceof com.google.android.material.textfield.TextInputLayout) {
+            // TextInputLayout ka child inputFrame (FrameLayout) me rehta hai — LinearLayout params crash karte hain
+            android.widget.FrameLayout.LayoutParams p =
+                    new android.widget.FrameLayout.LayoutParams(w, h);
+            p.gravity = gravityOf(like);
+            out = p;
         } else if (parent instanceof android.widget.LinearLayout) {
             android.widget.LinearLayout.LayoutParams p =
                     new android.widget.LinearLayout.LayoutParams(w, h);

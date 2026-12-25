@@ -116,10 +116,13 @@ public class lw {
 	}
 	
 	public void e() {
-		android.util.Log.d("BL_LOAD", "lw.e() save start: " + this.f364a);
-		String e2 = fe.e(this.f364a);
-		this.j.e(e2 + File.separator + Promotion.ACTION_VIEW);
-		this.j.e(e2 + File.separator + "logic");
+		// PEHLE: ye view + logic files ko DELETE karta tha (kk.e -> File.delete()).
+		// Lekin iske saare callers (ViewBuilderFragmentActivity ka XML import, BlbBackup,
+		// SketchwareImporter) ise "persist" samajh kar bulate hain. Delete hone se logic
+		// file (events + blocks) ud jaati thi -> generate me koi event nahi aata.
+		// Ab yahi theek se save karta hai.
+		android.util.Log.d("BL_LOAD", "lw.e() persist start: " + this.f364a);
+		c();
 	}
 	
 	private void m(String str) {
@@ -386,7 +389,20 @@ public class lw {
 	private long loadedViewMtime = -1;
 	private long loadedLogicMtime = -1;
 
+	/**
+	 * Wahi file jo loader padhta hai: pehle fe.e ("bak") - wahin lw.c()/n() save karte hain -
+	 * aur agar wahan file nahi hai to fe.d ("data").
+	 *
+	 * Pehle ye hamesha fe.d (data) dekhta tha, jabki load/save fe.e (bak) par hote hain.
+	 * Isliye mtime compare galat file se hota tha aur reloadIfChanged() data-dir ki
+	 * purani/khaali logic padh kar memory ke events mitata tha.
+	 */
 	private File dataFile(String name) {
+		try {
+			File bak = new File(fe.e(this.f364a) + File.separator + name);
+			if (bak.exists()) return bak;
+		} catch (Throwable ignored) {
+		}
 		return new File(fe.d(this.f364a) + File.separator + name);
 	}
 
@@ -412,7 +428,10 @@ public class lw {
 				j();
 				reloaded = true;
 			}
-			if (loadedLogicMtime != dataFile("logic").lastModified()) {
+			// Safety: khaali logic file se reload karne par this.h/this.c clear ho kar
+			// events/blocks hamesha ke liye mit jaate the. Khaali file par reload mat karo.
+			if (loadedLogicMtime != dataFile("logic").lastModified()
+					&& dataFile("logic").length() > 0) {
 				k();
 				reloaded = true;
 			}

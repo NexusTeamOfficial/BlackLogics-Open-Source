@@ -65,6 +65,43 @@ public final class ActivityNaming {
         return toPascalCase(base) + suffix;
     }
 
+    /** Suffix for the given type: fragment types get "Fragment", everything else "Activity". */
+    public static String suffixFor(ActivityType type) {
+        if (type != null && type.isFragment()) return fragmentSuffix();
+        return activitySuffix();
+    }
+
+    /**
+     * Class name for a screen of the given type.
+     *   sheet1 + BottomSheetDialogFragment -> "Sheet1Fragment"
+     *   sheet1 + Activity                   -> "Sheet1Activity"
+     * An existing Activity/Fragment suffix is replaced, not doubled.
+     */
+    public static String toClassName(String fileName, ActivityType type) {
+        if (fileName == null || fileName.trim().isEmpty()) {
+            return DataModel.DEFAULT_ACTIVITY;
+        }
+        String base = stripJava(stripXml(fileName.trim()));
+        if (base.isEmpty()) return DataModel.DEFAULT_ACTIVITY;
+
+        String suffix = suffixFor(type);
+        if (base.length() > suffix.length()
+                && base.regionMatches(true, base.length() - suffix.length(),
+                                      suffix, 0, suffix.length())) {
+            return base;
+        }
+        String act = activitySuffix();
+        String frag = fragmentSuffix();
+        if (base.length() > act.length()
+                && base.regionMatches(true, base.length() - act.length(), act, 0, act.length())) {
+            base = base.substring(0, base.length() - act.length());
+        } else if (base.length() > frag.length()
+                && base.regionMatches(true, base.length() - frag.length(), frag, 0, frag.length())) {
+            base = base.substring(0, base.length() - frag.length());
+        }
+        return toPascalCase(base) + suffix;
+    }
+
     /** Strip ".java" if present. */
     public static String stripJava(String s) {
         if (s == null) return "";

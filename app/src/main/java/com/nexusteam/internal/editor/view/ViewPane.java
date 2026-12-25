@@ -2928,7 +2928,8 @@ public class ViewPane extends RelativeLayout {
 		&& (viewBean.parentType == 0 || ViewBeanXmlRegistry.isLinearLike(viewBean.parentType)
 			// any LinearLayout based parent (ProgressBar / AdView previews, custom widgets)
 			// casts its children to LinearLayout.LayoutParams in onMeasure
-			|| realParent instanceof LinearLayout))) {
+			|| (realParent instanceof LinearLayout
+				&& !(realParent instanceof com.google.android.material.textfield.TextInputLayout))))) {
 			LinearLayout.LayoutParams layoutParams2 = rowParent
 					? new android.widget.TableRow.LayoutParams(i, i2)
 					: new LinearLayout.LayoutParams(i, i2);
