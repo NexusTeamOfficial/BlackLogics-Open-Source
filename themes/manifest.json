@@ -3,6 +3,65 @@
   "updated": "2026-12-25",
   "themes": [
     {
+      "id": "christmas",
+      "version": 2,
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "theme": {
+        "name": "Christmas",
+        "colors": {
+          "primary": "#B3202E",
+          "secondary": "#146B3A",
+          "on_primary": "#FFFFFF",
+          "stroke_1": "#B3202E",
+          "stroke_2": "#146B3A",
+          "background": "#FFF7F3",
+          "surface": "#FFFFFF",
+          "text": "#3A0D12",
+          "text_muted": "#8A5A5A"
+        },
+        "colors_dark": {
+          "background": "#1A0D10",
+          "primary": "#FF8A87",
+          "secondary": "#7FD9A0",
+          "on_primary": "#1A0D10",
+          "stroke_1": "#FF8A87",
+          "stroke_2": "#7FD9A0"
+        },
+        "strings": {
+          "greeting": "🎄 Merry Christmas 🎄"
+        },
+        "particles": {
+          "type": "snow",
+          "colors": [
+            "#8CBAEB"
+          ],
+          "colors_dark": [
+            "#FFFFFF"
+          ]
+        },
+        "wishes": {
+          "title": "🎄 Merry Christmas 🎄",
+          "message": "BlackLogics ki taraf se shubhkamnayein!"
+        },
+        "effects": {
+          "christmas": true
+        },
+        "icons": {
+          "splash_hat": "builtin:ic_santa_hat",
+          "home_logo": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/icons/ic_blacklogics.png"
+        },
+        "flags": {
+          "skin": true,
+          "tint_text": true,
+          "tint_cards": true,
+          "tint_bars": true,
+          "splash_greeting": true,
+          "snow": true
+        }
+      }
+    },
+    {
       "id": "rose",
       "version": 2,
       "start": "2026-12-01",
@@ -112,53 +171,6 @@
         "wishes": {
           "title": "🌊 Ocean Theme",
           "message": "Naya skin — BlackLogics"
-        }
-      }
-    },
-    {
-      "id": "christmas",
-      "version": 1,
-      "start": "2026-12-20",
-      "end": "2026-12-30",
-      "theme": {
-        "name": "Christmas",
-        "colors": {
-          "primary": "#B3202E",
-          "secondary": "#146B3A",
-          "on_primary": "#FFFFFF",
-          "stroke_1": "#B3202E",
-          "stroke_2": "#146B3A",
-          "background": "#FFF7F3"
-        },
-        "colors_dark": {
-          "background": "#1A0D10",
-          "primary": "#FF8A87",
-          "secondary": "#7FD9A0",
-          "on_primary": "#1A0D10",
-          "stroke_1": "#FF8A87",
-          "stroke_2": "#7FD9A0"
-        },
-        "strings": {
-          "greeting": "🎄 Merry Christmas 🎄"
-        },
-        "particles": {
-          "type": "snow",
-          "colors": [
-            "#8CBAEB"
-          ],
-          "colors_dark": [
-            "#FFFFFF"
-          ]
-        },
-        "wishes": {
-          "title": "🎄 Merry Christmas 🎄",
-          "message": "BlackLogics ki taraf se shubhkamnayein!"
-        },
-        "effects": {
-          "christmas": true
-        },
-        "icons": {
-          "splash_hat": "builtin:ic_santa_hat"
         }
       }
     },
