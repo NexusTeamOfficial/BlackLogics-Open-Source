@@ -22,7 +22,7 @@ public final class FestivalSkin {
 
     private static final String TAG = "FestivalSkin";
 
-    /** Settings -> "Festival theme" toggle. Default OFF = app ka normal Material 3 look. */
+    /** Settings -> "Festival theme" toggle. Default ON = naya deep skin (JSON flags se control). */
     private static final String PREFS = "theme_pack_prefs";
     private static final String KEY_ENABLED = "festival_skin";
 
@@ -33,7 +33,7 @@ public final class FestivalSkin {
     public static boolean enabled(Context c) {
         try {
             return c.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
-                    .getBoolean(KEY_ENABLED, false);
+                    .getBoolean(KEY_ENABLED, true);
         } catch (Throwable t) {
             return false;
         }

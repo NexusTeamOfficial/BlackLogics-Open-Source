@@ -68,6 +68,8 @@ public class ApplicationLoader extends Application {
     public void onCreate() {
         super.onCreate();
         com.nexusteam.blacklogics.ui.ChristmasTheme.install(this);
+        // Deep skin: har activity pe theme ka colour / text / flag (downloaded JSON se).
+        com.nexusteam.blacklogics.themepack.Skin.install(this);
 
         applicationContext = this;
         if (applicationHandler == null) {
@@ -81,6 +83,12 @@ public class ApplicationLoader extends Application {
         // Naya theme aane par ek baar download hota hai, uske baad hamesha local file se load.
         try {
             com.nexusteam.blacklogics.themepack.ThemePackManager.get(this).onAppStart();
+        } catch (Throwable ignored) {
+        }
+
+        // Live events (festival campaigns) — silent, 6h throttled check.
+        try {
+            com.nexusteam.blacklogics.events.EventEngine.get(this).onAppStart();
         } catch (Throwable ignored) {
         }
 

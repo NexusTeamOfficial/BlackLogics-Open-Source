@@ -25,9 +25,10 @@ public final class ChristmasTheme {
     private static final String KEY_SNOW = "snow";
     private static final String SNOW_TAG = "christmas_snow";
 
+    /** Snow ka control USER ke haath me: Settings -> Snowfall. Default OFF. */
     public static boolean isSnowEnabled(Context context) {
         return context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
-                .getBoolean(KEY_SNOW, true);
+                .getBoolean(KEY_SNOW, false);
     }
 
     public static void setSnowEnabled(Activity activity, boolean on) {
@@ -50,16 +51,12 @@ public final class ChristmasTheme {
             View old = decor.findViewWithTag(SNOW_TAG);
             if (old != null) decor.removeView(old);
 
+            // Snow tabhi jab (a) user ne Settings se on kiya ho aur (b) theme JSON ka
+            // "flags": {"snow": true} ho (default true — flag na ho to bhi chalta hai).
             if (!ENABLED || !isSnowEnabled(activity)) return;
-            ThemePack pack = FestivalSkin.pack(activity);
-            JSONObject p = pack == null ? null : pack.particles();
-            if (p == null || "none".equals(p.optString("type", "snow"))) return;
+            if (!com.nexusteam.blacklogics.themepack.Skin.flag(activity, "snow", true)) return;
 
-            boolean night = FestivalSkin.night(activity);
             SnowView view = new SnowView(activity, null);
-           /* view.configure(p.optString("type", "snow"), p.optString("emoji", ""),
-                    colors(p, night), p.optInt("count", 40),
-                    "up".equals(p.optString("direction", "down")));*/
             view.setTag(SNOW_TAG);
             view.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
             decor.addView(view, new ViewGroup.LayoutParams(

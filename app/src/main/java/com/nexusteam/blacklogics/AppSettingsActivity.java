@@ -196,16 +196,17 @@ implements View.OnClickListener {
 		festivalSkinRow = addTwoLine(contentPrefs, KEY_FESTIVAL_SKIN, R.drawable.ic_ast_theme,
 		"Festival theme",
 		festivalSkinLabel());
+		// Snowfall user ke liye hamesha available — Settings se on/off.
 		if (com.nexusteam.blacklogics.ui.ChristmasTheme.ENABLED) {
 			snowRow = addTwoLine(contentPrefs, KEY_SNOW, R.drawable.ic_ast_snow,
-			getString(R.string.xmas_snow_title),
+			"Snowfall",
 			snowLabel());
 		}
 	}
 
 	private String snowLabel() {
-		return getString(com.nexusteam.blacklogics.ui.ChristmasTheme.isSnowEnabled(this)
-		? R.string.xmas_snow_on : R.string.xmas_snow_off);
+		return com.nexusteam.blacklogics.ui.ChristmasTheme.isSnowEnabled(this)
+		? "On — snow har screen pe" : "Off";
 	}
 
 	private View addTwoLine(LinearLayout parent, int key, int iconRes, String name, String desc) {

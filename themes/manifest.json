@@ -1,42 +1,59 @@
 {
-  "schema": 2,
+  "schema": 3,
   "updated": "2026-12-25",
   "themes": [
     {
-      "id": "midnight",
+      "id": "ocean",
       "version": 1,
       "start": "2026-12-01",
       "end": "2026-12-31",
       "theme": {
-        "name": "Midnight",
+        "name": "Ocean",
         "colors": {
-          "primary": "#7C4DFF",
-          "secondary": "#00E5FF",
+          "primary": "#1565C0",
+          "secondary": "#00897B",
           "on_primary": "#FFFFFF",
-          "stroke_1": "#7C4DFF",
-          "stroke_2": "#00E5FF",
-          "background": "#0E1116"
+          "stroke_1": "#1565C0",
+          "stroke_2": "#00897B",
+          "background": "#F4F8FD",
+          "surface": "#FFFFFF",
+          "text": "#10233B",
+          "text_muted": "#5B7185"
         },
         "colors_dark": {
-          "background": "#0E1116",
-          "primary": "#B39DFF",
-          "secondary": "#5FF3FF",
-          "on_primary": "#0E1116",
-          "stroke_1": "#B39DFF",
-          "stroke_2": "#5FF3FF"
+          "background": "#0B1220",
+          "surface": "#141D2E",
+          "primary": "#5AA9FF",
+          "secondary": "#4DD0C0",
+          "on_primary": "#08111E",
+          "stroke_1": "#5AA9FF",
+          "stroke_2": "#4DD0C0",
+          "text": "#E7F1FF",
+          "text_muted": "#93A6BF"
         },
         "strings": {
-          "greeting": "🌙 Midnight Theme 🌙"
+          "greeting": "🌊 Ocean Theme 🌊"
+        },
+        "flags": {
+          "skin": true,
+          "tint_text": true,
+          "tint_cards": true,
+          "tint_bars": true,
+          "splash_greeting": true,
+          "snow": true
         },
         "particles": {
-          "type": "emoji",
-          "emoji": "✨",
-          "count": 14,
-          "direction": "down"
+          "type": "snow",
+          "colors": [
+            "#9CC8FF"
+          ],
+          "colors_dark": [
+            "#FFFFFF"
+          ]
         },
         "wishes": {
-          "title": "🌙 Midnight Theme",
-          "message": "Dark theme test — BlackLogics"
+          "title": "🌊 Ocean Theme",
+          "message": "Naya skin — BlackLogics"
         }
       }
     },
