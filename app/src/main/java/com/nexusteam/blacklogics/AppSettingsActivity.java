@@ -64,6 +64,7 @@ implements View.OnClickListener {
 	private static final int KEY_CUSTOM_LISTENERS = 7;
 	private static final int KEY_THEME_UPDATES = 8;
 	private static final int KEY_FESTIVAL_SKIN = 9;
+	private static final int KEY_THEME_TRANSFER = 10;
 
 	private View root;
 	private AppBarLayout appBar;
@@ -196,6 +197,9 @@ implements View.OnClickListener {
 		festivalSkinRow = addTwoLine(contentPrefs, KEY_FESTIVAL_SKIN, R.drawable.ic_ast_theme,
 		"Festival theme",
 		festivalSkinLabel());
+		addTwoLine(contentPrefs, KEY_THEME_TRANSFER, R.drawable.ic_ast_theme,
+		"Import / export theme",
+		"Save a theme as .bltheme file, or load one from a file");
 		// Snowfall user ke liye hamesha available — Settings se on/off.
 		if (com.nexusteam.blacklogics.ui.ChristmasTheme.ENABLED) {
 			snowRow = addTwoLine(contentPrefs, KEY_SNOW, R.drawable.ic_ast_snow,
@@ -280,6 +284,10 @@ implements View.OnClickListener {
 			break;
 			case KEY_THEME_UPDATES:
 			checkThemeUpdates();
+			break;
+			case KEY_THEME_TRANSFER:
+			startActivity(new Intent(this,
+			com.nexusteam.blacklogics.themepack.ThemeTransferActivity.class));
 			break;
 			case KEY_FESTIVAL_SKIN:
 			com.nexusteam.blacklogics.themepack.FestivalSkin.setEnabled(this,

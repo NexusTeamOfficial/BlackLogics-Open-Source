@@ -3,6 +3,65 @@
   "updated": "2026-12-25",
   "themes": [
     {
+      "id": "nebula",
+      "version": 1,
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "theme": {
+        "name": "Nebula",
+        "colors": {
+          "primary": "#5B3FD8",
+          "secondary": "#00A8A8",
+          "on_primary": "#FFFFFF",
+          "stroke_1": "#5B3FD8",
+          "stroke_2": "#00A8A8",
+          "background": "#F7F6FD",
+          "surface": "#FFFFFF",
+          "text": "#1A1533",
+          "text_muted": "#6B6690"
+        },
+        "colors_dark": {
+          "background": "#0E0C1A",
+          "surface": "#17142B",
+          "primary": "#A996FF",
+          "secondary": "#4DE1E1",
+          "on_primary": "#0E0C1A",
+          "stroke_1": "#A996FF",
+          "stroke_2": "#4DE1E1",
+          "text": "#ECE9FF",
+          "text_muted": "#9A93C4"
+        },
+        "strings": {
+          "greeting": "🌌 Nebula Theme 🌌"
+        },
+        "particles": {
+          "type": "emoji",
+          "emoji": "✨",
+          "count": 14,
+          "direction": "down"
+        },
+        "wishes": {
+          "title": "🌌 Nebula Theme",
+          "message": "Deep space colours — BlackLogics"
+        },
+        "icons": {
+          "home_logo": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/icons/ic_blacklogics.png"
+        },
+        "lottie": {
+          "loading": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/lottie/loading.json",
+          "logo": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/lottie/logo.json"
+        },
+        "flags": {
+          "skin": true,
+          "tint_text": true,
+          "tint_cards": true,
+          "tint_bars": true,
+          "splash_greeting": true,
+          "snow": true
+        }
+      }
+    },
+    {
       "id": "christmas",
       "version": 3,
       "start": "2026-12-01",

@@ -46,10 +46,13 @@ public final class ThemePackManager {
     private static final String PREFS = "theme_pack_prefs";
     private static final String KEY_LAST_CHECK = "last_check";
     private static final String KEY_ETAG = "etag";
-    private static final String KEY_ACTIVE = "active_id";
+    // Sirf user ki manual choice. Khaali = schedule (start/end) ke hisaab se auto.
+    private static final String KEY_ACTIVE = "manual_id";
+    private String scheduleKey = "";
+    private String scheduledId = "";
     private static final String KEY_INSTALLED_PREFIX = "installed_";
 
-    private static final long CHECK_INTERVAL_MS = 12L * 60L * 60L * 1000L; // 12 ghante
+    private static final long CHECK_INTERVAL_MS = 3L * 60L * 60L * 1000L; // 3 ghante
     private static final int CONNECT_TIMEOUT_MS = 15000;
     private static final int READ_TIMEOUT_MS = 20000;
 
@@ -180,7 +183,7 @@ public final class ThemePackManager {
             conn.setRequestProperty("Accept", "application/json");
             conn.setRequestProperty("Cache-Control", "no-cache");
             String etag = prefs.getString(KEY_ETAG, "");
-            if (!force && !TextUtils.isEmpty(etag)) {
+            if (!force && !TextUtils.isEmpty(etag) && manifestFile().exists()) {
                 conn.setRequestProperty("If-None-Match", etag);
             }
 
@@ -196,9 +199,6 @@ public final class ThemePackManager {
 
             String body = readAll(conn.getInputStream());
             String newEtag = conn.getHeaderField("ETag");
-            if (!TextUtils.isEmpty(newEtag)) {
-                prefs.edit().putString(KEY_ETAG, newEtag).apply();
-            }
             if (body == null || body.trim().length() == 0) return false;
 
             JSONObject manifest = new JSONObject(body);
@@ -206,6 +206,7 @@ public final class ThemePackManager {
             if (themes == null) return false;
 
             boolean changed = false;
+            boolean allOk = true;
             for (int i = 0; i < themes.length(); i++) {
                 JSONObject t = themes.optJSONObject(i);
                 if (t == null) continue;
@@ -213,16 +214,31 @@ public final class ThemePackManager {
                 int version = t.optInt("version", 0);
                 String zipUrl = t.optString("zip", "");
                 String sha256 = t.optString("sha256", "");
-                if (id.length() == 0 || version <= 0 || zipUrl.length() == 0) continue;
+                JSONObject inline = t.optJSONObject("theme");
+                if (!safeName(id) || version <= 0 || (inline == null && zipUrl.length() == 0)) continue;
 
-                int installed = installedVersion(id);
-                if (version <= installed) continue;   // pehle se latest
+                int have = installedVersion(id);
+                if (version <= have && new File(packDir(id, have), "theme.json").exists()) continue;
 
-                if (install(id, version, zipUrl, sha256)) changed = true;
+                boolean ok = inline != null
+                        ? installInline(id, version, inline)
+                        : install(id, version, zipUrl, sha256);
+                if (ok) changed = true;
+                else allOk = false;
             }
 
-            if (changed) {
+            // Manifest hamesha save karo: sirf dates badalne par bhi asar hona chahiye.
+            String old = ThemePackFiles.readText(manifestFile());
+            if (!body.equals(old)) {
+                if (!rootDir().exists()) rootDir().mkdirs();
                 ThemePackFiles.writeText(manifestFile(), body);
+                changed = true;
+            }
+            // Koi download fail hua to ETag mat rakho, agli baar dobara try hoga.
+            if (allOk && !TextUtils.isEmpty(newEtag)) {
+                prefs.edit().putString(KEY_ETAG, newEtag).apply();
+            } else {
+                prefs.edit().remove(KEY_ETAG).apply();
             }
             return changed;
         } finally {
@@ -269,14 +285,11 @@ public final class ThemePackManager {
             }
 
             prefs.edit().putInt(KEY_INSTALLED_PREFIX + id, version).apply();
-            cache.put(id, pack);
+            synchronized (cache) {
+                cache.put(id, pack);
+            }
             cleanupOldVersions(id, version);
             Log.d(TAG, "installed " + id + " v" + version);
-
-            // agar koi theme active nahi hai to pehla install hi active ho jaye
-            if (TextUtils.isEmpty(prefs.getString(KEY_ACTIVE, ""))) {
-                setActiveTheme(id);
-            }
             return true;
         } catch (Throwable t) {
             Log.e(TAG, "install failed for " + id, t);
@@ -287,6 +300,94 @@ public final class ThemePackManager {
             } catch (Throwable ignored) {
             }
             ThemePackFiles.deleteTree(tmpDir);
+        }
+    }
+
+    private static boolean safeName(String s) {
+        return s != null && s.matches("[A-Za-z0-9_-]+");
+    }
+
+    /** Manifest ke andar hi likha theme (zip ki zaroorat nahi). http URLs yahin download hote hain. */
+    private boolean installInline(String id, int version, JSONObject theme) {
+        File tmpDir = new File(rootDir(), id + ".tmp");
+        try {
+            ThemePackFiles.deleteTree(tmpDir);
+            if (!tmpDir.mkdirs()) return false;
+            JSONObject copy = new JSONObject(theme.toString());
+            copy.put("id", id);
+            copy.put("version", version);
+            String[] sections = new String[] {"icons", "fonts", "lottie"};
+            for (int i = 0; i < sections.length; i++) {
+                JSONObject map = copy.optJSONObject(sections[i]);
+                if (map == null) continue;
+                JSONArray names = map.names();
+                for (int k = 0; names != null && k < names.length(); k++) {
+                    String key = names.getString(k);
+                    String value = map.optString(key, "");
+                    if (!value.startsWith("https://")) continue;
+                    String file = sections[i] + "_" + key.replaceAll("[^A-Za-z0-9_-]", "_");
+                    if (!download(value, new File(tmpDir, file))) return false;
+                    map.put(key, file);
+                }
+            }
+            ThemePackFiles.writeText(new File(tmpDir, "theme.json"), copy.toString());
+
+            File dest = packDir(id, version);
+            ThemePackFiles.deleteTree(dest);
+            File parent = dest.getParentFile();
+            if (parent != null && !parent.exists()) parent.mkdirs();
+            if (!tmpDir.renameTo(dest)) return false;
+            ThemePack pack = ThemePack.load(dest, id, version);
+            if (pack == null) return false;
+            prefs.edit().putInt(KEY_INSTALLED_PREFIX + id, version).apply();
+            synchronized (cache) {
+                cache.put(id, pack);
+            }
+            cleanupOldVersions(id, version);
+            return true;
+        } catch (Throwable t) {
+            Log.e(TAG, "installInline failed " + id, t);
+            return false;
+        } finally {
+            ThemePackFiles.deleteTree(tmpDir);
+        }
+    }
+
+    /** Aaj ki date jis theme ke start..end me aati hai (manifest me pehla match jeetta hai). */
+    private synchronized String scheduledThemeId() {
+        try {
+            String today = new java.text.SimpleDateFormat("yyyy-MM-dd", java.util.Locale.US)
+                    .format(new java.util.Date());
+            String key = today + ":" + manifestFile().lastModified() + ":" + manifestFile().length();
+            if (key.equals(scheduleKey)) return scheduledId;
+
+            String found = "";
+            String fallback = "";
+            String body = ThemePackFiles.readText(manifestFile());
+            if (body != null) {
+                JSONArray themes = new JSONObject(body).optJSONArray("themes");
+                for (int i = 0; themes != null && i < themes.length(); i++) {
+                    JSONObject t = themes.optJSONObject(i);
+                    if (t == null || !t.optBoolean("enabled", true)) continue;
+                    String id = t.optString("id", "");
+                    if (installedVersion(id) <= 0) continue;
+                    if (t.optBoolean("default", false) && fallback.length() == 0) fallback = id;
+                    String start = t.optString("start", "");
+                    String end = t.optString("end", "");
+                    if (start.length() == 0 || end.length() == 0) continue;
+                    if (today.compareTo(start) >= 0 && today.compareTo(end) <= 0) {
+                        found = id;
+                        break;
+                    }
+                }
+            }
+            scheduledId = found.length() > 0 ? found : fallback;
+            // Abhi download chal raha ho to result cache mat karo.
+            scheduleKey = running ? "" : key;
+            return scheduledId;
+        } catch (Throwable t) {
+            Log.e(TAG, "scheduledThemeId failed", t);
+            return "";
         }
     }
 
@@ -361,7 +462,10 @@ public final class ThemePackManager {
     /** Disk se ek theme load karta hai (cached). Nahi mila to null. */
     public ThemePack getTheme(String id) {
         if (TextUtils.isEmpty(id)) return null;
-        ThemePack cached = cache.get(id);
+        ThemePack cached;
+        synchronized (cache) {
+            cached = cache.get(id);
+        }
         if (cached != null) return cached;
         try {
             int v = installedVersion(id);
@@ -369,7 +473,11 @@ public final class ThemePackManager {
             File dir = packDir(id, v);
             if (!dir.exists()) return null;
             ThemePack p = ThemePack.load(dir, id, v);
-            if (p != null) cache.put(id, p);
+            if (p != null) {
+                synchronized (cache) {
+                    cache.put(id, p);
+                }
+            }
             return p;
         } catch (Throwable t) {
             Log.e(TAG, "getTheme failed " + id, t);
@@ -398,7 +506,8 @@ public final class ThemePackManager {
     }
 
     public String getActiveThemeId() {
-        return prefs.getString(KEY_ACTIVE, "");
+        String manual = prefs.getString(KEY_ACTIVE, "");
+        return TextUtils.isEmpty(manual) ? scheduledThemeId() : manual;
     }
 
     /** Abhi active theme. Kuch active nahi hai to null (app apna default use kare). */
@@ -429,6 +538,18 @@ public final class ThemePackManager {
         } catch (Throwable t) {
             Log.e(TAG, "setActiveTheme failed", t);
             return false;
+        }
+    }
+
+    /** Cache se ek theme hatao (import ke baad zaroori — warna purana pack memory se aata hai). */
+    public void invalidate(String id) {
+        try {
+            if (id == null) return;
+            synchronized (cache) {
+                cache.remove(id);
+            }
+        } catch (Throwable t) {
+            Log.e(TAG, "invalidate failed", t);
         }
     }
 
