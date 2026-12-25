@@ -4,7 +4,7 @@
   "themes": [
     {
       "id": "christmas",
-      "version": 2,
+      "version": 3,
       "start": "2026-12-01",
       "end": "2026-12-31",
       "theme": {
@@ -58,12 +58,16 @@
           "tint_bars": true,
           "splash_greeting": true,
           "snow": true
+        },
+        "lottie": {
+          "loading": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/lottie/loading.json",
+          "logo": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/lottie/logo.json"
         }
       }
     },
     {
       "id": "rose",
-      "version": 2,
+      "version": 3,
       "start": "2026-12-01",
       "end": "2026-12-31",
       "theme": {
@@ -116,12 +120,16 @@
         },
         "icons": {
           "home_logo": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/icons/ic_blacklogics.png"
+        },
+        "lottie": {
+          "loading": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/lottie/loading.json",
+          "logo": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/lottie/logo.json"
         }
       }
     },
     {
       "id": "ocean",
-      "version": 1,
+      "version": 2,
       "start": "2026-12-01",
       "end": "2026-12-31",
       "theme": {
@@ -171,6 +179,10 @@
         "wishes": {
           "title": "🌊 Ocean Theme",
           "message": "New skin — BlackLogics"
+        },
+        "lottie": {
+          "loading": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/lottie/loading.json",
+          "logo": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/lottie/logo.json"
         }
       }
     },
