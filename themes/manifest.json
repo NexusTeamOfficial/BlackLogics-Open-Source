@@ -3,6 +3,44 @@
   "updated": "2026-12-25",
   "themes": [
     {
+      "id": "midnight",
+      "version": 1,
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "theme": {
+        "name": "Midnight",
+        "colors": {
+          "primary": "#7C4DFF",
+          "secondary": "#00E5FF",
+          "on_primary": "#FFFFFF",
+          "stroke_1": "#7C4DFF",
+          "stroke_2": "#00E5FF",
+          "background": "#0E1116"
+        },
+        "colors_dark": {
+          "background": "#0E1116",
+          "primary": "#B39DFF",
+          "secondary": "#5FF3FF",
+          "on_primary": "#0E1116",
+          "stroke_1": "#B39DFF",
+          "stroke_2": "#5FF3FF"
+        },
+        "strings": {
+          "greeting": "🌙 Midnight Theme 🌙"
+        },
+        "particles": {
+          "type": "emoji",
+          "emoji": "✨",
+          "count": 14,
+          "direction": "down"
+        },
+        "wishes": {
+          "title": "🌙 Midnight Theme",
+          "message": "Dark theme test — BlackLogics"
+        }
+      }
+    },
+    {
       "id": "christmas",
       "version": 1,
       "start": "2026-12-20",
