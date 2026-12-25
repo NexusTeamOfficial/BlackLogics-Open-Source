@@ -44,7 +44,7 @@
           ]
         },
         "icons": {
-          "home_logo": "builtin:ic_blacklogics"
+          "home_logo": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/icons/ic_blacklogics.png"
         },
         "wishes": {
           "title": "🎨 Happy Holi 🎨",

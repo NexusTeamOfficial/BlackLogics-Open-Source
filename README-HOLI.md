@@ -42,3 +42,21 @@ Note: `start`/`end` hataana mat — dono ke bina engine us theme ko skip kar det
   `android:src="@drawable/ic_blacklogics"` kar do (default `ic_blacklogic_68dp` ki jagah).
 - Kisi aur festival me bhi icon chahiye to us theme ke `icons` me `"home_logo": "builtin:ic_blacklogics"`
   daal do.
+
+## Images kyun nahi badli thi (aur ab kya kiya)
+
+Pehle manifest me `"home_logo": "builtin:ic_blacklogics"` tha — `builtin:` ka matlab hai **APK ke andar
+ka drawable**. Wo APK me tabhi jaata hai jab `ic_blacklogics.xml` dono folder me daal ke APK rebuild karo.
+Rebuild na hua to `getIdentifier()` 0 deta hai aur logo purana hi rehta hai (colours phir bhi badal jaate
+hain kyunki wo manifest se aate hain).
+
+Ab `home_logo` ko **https URL** kar diya hai:
+```
+https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/icons/ic_blacklogics.png
+```
+Engine inline theme ke https icons khud download karke theme folder me rakh leta hai — **APK rebuild
+ki zaroorat nahi**. Bas ye PNG repo me push karo (`themes/icons/ic_blacklogics.png`), phir
+Settings → Theme updates.
+
+Icon: dark badge (#111318) + white bolt — light aur dark dono theme pe dikhta hai.
+`ic_blacklogics.xml` (vector) bhi zip me hai — agar APK me hamesha ke liye chahiye to use bhi rakh lo.
