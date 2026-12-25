@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="perm_title">Permissions</string>
+    <string name="perm_note">BlackLogics needs full storage access to load and save your projects.</string>
+    <string name="perm_storage_title">All files access</string>
+    <string name="perm_storage_sub">Needed to open and save project folders</string>
+    <string name="perm_grant">Grant</string>
+    <string name="perm_granted">Granted</string>
+    <string name="perm_howto">On the next screen, turn on \"Allow access to manage all files\" for BlackLogics.</string>
+    <string name="tt_title">Theme packs</string>
+    <string name="tt_active_none">No theme is active right now.</string>
+    <string name="tt_active">Active theme: %1$s (v%2$d)</string>
+    <string name="tt_export_title">Export theme</string>
+    <string name="tt_export_desc">Saves the active theme as a .bltheme file. You can edit its theme.json, share it, or keep it as a backup.</string>
+    <string name="tt_export_btn">Export</string>
+    <string name="tt_import_title">Import theme pack</string>
+    <string name="tt_import_desc">Pick a .bltheme file. It is checked, installed and set as the active theme right away.</string>
+    <string name="tt_import_btn">Choose file</string>
+    <string name="tt_status_ready">Ready.</string>
+    <string name="tt_export_none">No theme is active right now — nothing to export.</string>
+    <string name="tt_export_failed">Export failed for theme %1$s.</string>
+    <string name="tt_exported_to">Exported to: %1$s</string>
+    <string name="tt_share_title">Share theme pack</string>
+    <string name="tt_importing">Importing...</string>
+    <string name="tt_import_failed">Import failed: %1$s</string>
+    <string name="tt_imported">Theme imported and set as active: %1$s</string>
+    <string name="set_theme_updates">Theme updates</string>
+    <string name="set_theme_updates_desc">Check new themes, icons, fonts</string>
+    <string name="set_festival_theme">Festival theme</string>
+    <string name="set_festival_on">On — festival colours, cards, banner</string>
+    <string name="set_festival_off">Off — normal Material 3 look</string>
+    <string name="set_snowfall">Snowfall</string>
+    <string name="set_snowfall_on">On — snow on every screen</string>
+    <string name="set_snowfall_off">Off</string>
+    <string name="set_theme_transfer">Import / export theme</string>
+    <string name="set_theme_transfer_desc">Save a theme as .bltheme file, or load one from a file</string>
+</resources>

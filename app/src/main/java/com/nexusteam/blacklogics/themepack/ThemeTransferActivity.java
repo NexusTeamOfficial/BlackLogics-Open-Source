@@ -6,7 +6,6 @@ import android.os.Bundle;
 import android.view.View;
 import android.widget.TextView;
 
-import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.content.FileProvider;
 
@@ -17,11 +16,10 @@ import com.nexusteam.blacklogics.R;
 import java.io.File;
 
 /**
- * Theme pack import / export screen (Material 3).
+ * Theme packs — import / export screen (Material 3).
  *
- * - Export: abhi active theme ki ek .bltheme file banti hai
- *   (getExternalFilesDir(null)/theme_exports/&lt;id&gt;-v&lt;version&gt;.bltheme) aur share sheet khulta hai.
- * - Import: file picker se .bltheme choose karke theme install + active ho jaata hai.
+ * Export: saves the active theme as a .bltheme file and opens the share sheet.
+ * Import: pick a .bltheme file, it is validated, installed and made active.
  */
 public class ThemeTransferActivity extends AppCompatActivity {
 
@@ -29,16 +27,17 @@ public class ThemeTransferActivity extends AppCompatActivity {
     private static final String AUTHORITY = "com.nexusteam.blacklogics.provider";
 
     private TextView status;
+    private TextView activeLine;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
-        com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
+        ThemePackUi.applyDynamicColors(this);
         super.onCreate(savedInstanceState);
         setContentView(R.layout.theme_transfer_m3);
 
         MaterialToolbar toolbar = (MaterialToolbar) findViewById(R.id.toolbar);
         if (toolbar != null) {
-            toolbar.setTitle("Theme packs");
+            toolbar.setTitle(getString(R.string.tt_title));
             toolbar.setNavigationOnClickListener(new View.OnClickListener() {
                 @Override
                 public void onClick(View v) {
@@ -48,6 +47,7 @@ public class ThemeTransferActivity extends AppCompatActivity {
         }
 
         status = (TextView) findViewById(R.id.status);
+        activeLine = (TextView) findViewById(R.id.active_theme);
 
         MaterialButton export = (MaterialButton) findViewById(R.id.btn_export);
         if (export != null) {
@@ -69,17 +69,25 @@ public class ThemeTransferActivity extends AppCompatActivity {
             });
         }
 
-        showStatus(currentThemeLine());
+        refreshActiveLine();
+        showStatus(getString(R.string.tt_status_ready));
     }
 
-    private String currentThemeLine() {
+    @Override
+    protected void onResume() {
+        super.onResume();
+        refreshActiveLine();
+    }
+
+    private void refreshActiveLine() {
+        if (activeLine == null) return;
         try {
-            ThemePackManager m = ThemePackManager.get(this);
-            ThemePack p = m.getActiveTheme();
-            if (p == null) return "No theme active right now.";
-            return "Active theme: " + p.name + " (v" + p.version + ")";
+            ThemePack p = ThemePackManager.get(this).getActiveTheme();
+            activeLine.setText(p == null
+                    ? getString(R.string.tt_active_none)
+                    : getString(R.string.tt_active, p.name, p.version));
         } catch (Throwable t) {
-            return "";
+            activeLine.setText("");
         }
     }
 
@@ -94,18 +102,18 @@ public class ThemeTransferActivity extends AppCompatActivity {
             ThemePackManager m = ThemePackManager.get(this);
             String id = m.getActiveThemeId();
             if (id == null || id.length() == 0) {
-                showStatus("Koi theme active nahi hai.");
+                showStatus(getString(R.string.tt_export_none));
                 return;
             }
             File f = ThemePackTransfer.exportTheme(this, id);
             if (f == null) {
-                showStatus("Export fail: " + id);
+                showStatus(getString(R.string.tt_export_failed, id));
                 return;
             }
-            showStatus("Exported: " + f.getAbsolutePath());
+            showStatus(getString(R.string.tt_exported_to, f.getAbsolutePath()));
             share(f);
         } catch (Throwable t) {
-            showStatus("Export fail");
+            showStatus(getString(R.string.tt_export_failed, id));
         }
     }
 
@@ -116,9 +124,9 @@ public class ThemeTransferActivity extends AppCompatActivity {
             send.setType("application/octet-stream");
             send.putExtra(Intent.EXTRA_STREAM, uri);
             send.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
-            startActivity(Intent.createChooser(send, "Share theme pack"));
+            startActivity(Intent.createChooser(send, getString(R.string.tt_share_title)));
         } catch (Throwable t) {
-            // share sheet na khule to bhi file save ho chuki hai — path status me dikh raha hai
+            // share sheet could not open — the file is still saved, path is in the status text
         }
     }
 
@@ -129,7 +137,7 @@ public class ThemeTransferActivity extends AppCompatActivity {
             i.setType("*/*");
             startActivityForResult(i, REQ_IMPORT);
         } catch (Throwable t) {
-            showStatus("File picker nahi khula");
+            showStatus("Could not open the file picker.");
         }
     }
 
@@ -139,12 +147,15 @@ public class ThemeTransferActivity extends AppCompatActivity {
         if (requestCode != REQ_IMPORT || resultCode != RESULT_OK || data == null) return;
         Uri uri = data.getData();
         if (uri == null) return;
-        showStatus("Importing...");
+        showStatus(getString(R.string.tt_importing));
         String id = ThemePackTransfer.importTheme(this, uri);
         if (id == null) {
-            showStatus("Import fail — valid .bltheme file choose karo.");
+            String err = ThemePackTransfer.lastError;
+            if (err == null || err.length() == 0) err = "Not a valid .bltheme file";
+            showStatus(getString(R.string.tt_import_failed, err));
         } else {
-            showStatus("Imported & active: " + id);
+            showStatus(getString(R.string.tt_imported, id));
+            refreshActiveLine();
             recreate();
         }
     }

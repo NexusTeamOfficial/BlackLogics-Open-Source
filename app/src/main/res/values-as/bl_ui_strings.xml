@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="perm_title">অনুমতিসমূহ</string>
+    <string name="perm_note">আপোনাৰ প্ৰজেক্টসমূহ ল\'ড আৰু ছেভ কৰিবলৈ BlackLogics-ক সম্পূৰ্ণ ষ্ট\'ৰেজ এক্সেছৰ প্ৰয়োজন।</string>
+    <string name="perm_storage_title">সকলো ফাইলৰ এক্সেছ</string>
+    <string name="perm_storage_sub">প্ৰজেক্ট ফ\'ল্ডাৰসমূহ খোলিবলৈ আৰু ছেভ কৰিবলৈ প্ৰয়োজন</string>
+    <string name="perm_grant">প্ৰদান কৰক</string>
+    <string name="perm_granted">প্ৰদান কৰা হ\'ল</string>
+    <string name="perm_howto">পৰৱৰ্তী স্ক্ৰীণত, BlackLogics-ৰ বাবে \"Allow access to manage all files\" অন কৰক।</string>
+    <string name="tt_title">থীম পেকেজসমূহ</string>
+    <string name="tt_active_none">বৰ্তমান কোনো থীম সক্ৰিয় নহয়।</string>
+    <string name="tt_active">সক্ৰিয় থীম: %1$s (v%2$d)</string>
+    <string name="tt_export_title">থীম এক্সপ\'ৰ্ট কৰক</string>
+    <string name="tt_export_desc">সক্ৰিয় থীমটোক এটা .bltheme ফাইল হিচাপে ছেভ কৰে। আপুনি ইয়াৰ theme.json সম্পাদনা কৰিব পাৰে, ইয়াক শ্বেয়াৰ কৰিব পাৰে, বা বেকআপ হিচাপে ৰাখিব পাৰে।</string>
+    <string name="tt_export_btn">এক্সপ\'ৰ্ট</string>
+    <string name="tt_import_title">থীম পেকেজ ইমপ\'ৰ্ট কৰক</string>
+    <string name="tt_import_desc">এটা .bltheme ফাইল বাছনি কৰক। ইয়াক লগে লগে চেক কৰা হয়, ইনষ্টল কৰা হয় আৰু সক্ৰিয় থীম হিচাপে ছেট কৰা হয়।</string>
+    <string name="tt_import_btn">ফাইল বাছনি কৰক</string>
+    <string name="tt_status_ready">সাজু।</string>
+    <string name="tt_export_none">বৰ্তমান কোনো থীম সক্ৰিয় নহয় — এক্সপ\'ৰ্ট কৰিবলৈ একো নাই।</string>
+    <string name="tt_export_failed">%1$s থীমৰ বাবে এক্সপ\'ৰ্ট বিফল হ\'ল।</string>
+    <string name="tt_exported_to">ইয়ালৈ এক্সপ\'ৰ্ট কৰা হ\'ল: %1$s</string>
+    <string name="tt_share_title">থীম পেকেজ শ্বেয়াৰ কৰক</string>
+    <string name="tt_importing">ইমপ\'ৰ্ট কৰি থকা হৈছে...</string>
+    <string name="tt_import_failed">ইমপ\'ৰ্ট বিফল হ\'ল: %1$s</string>
+    <string name="tt_imported">থীম ইমপ\'ৰ্ট কৰা হ\'ল আৰু সক্ৰিয় হিচাপে ছেট কৰা হ\'ল: %1$s</string>
+    <string name="set_theme_updates">থীম আপডেটসমূহ</string>
+    <string name="set_theme_updates_desc">নতুন থীম, আইকন, ফণ্টসমূহ চেক কৰক</string>
+    <string name="set_festival_theme">ফেষ্টিভেল থীম</string>
+    <string name="set_festival_on">অন — ফেষ্টিভেল ৰং, কাৰ্ড, বেনাৰ</string>
+    <string name="set_festival_off">অফ — স্বাভাৱিক Material 3 ৰূপ</string>
+    <string name="set_snowfall">স্ন\'ফল</string>
+    <string name="set_snowfall_on">অন — প্ৰতিখন স্ক্ৰীণত বৰফ</string>
+    <string name="set_snowfall_off">অফ</string>
+    <string name="set_theme_transfer">থীম ইমপ\'ৰ্ট / এক্সপ\'ৰ্ট কৰক</string>
+    <string name="set_theme_transfer_desc">এটা থীমক .bltheme ফাইল হিচাপে ছেভ কৰক, বা ফাইলৰ পৰা এটা ল\'ড কৰক</string>
+</resources>

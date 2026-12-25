@@ -1,7 +1,6 @@
 package com.nexusteam.blacklogics.permission;
 
 import android.Manifest;
-import android.content.Context;
 import android.content.Intent;
 import android.content.pm.PackageManager;
 import android.net.Uri;
@@ -37,12 +36,11 @@ import com.nexusteam.blacklogics.R;
 import java.util.ArrayList;
 
 /**
- * Material 3 permissions screen — BlackLogics ko jo runtime permissions chahiye
- * (Storage, Camera, Microphone, Location, Notifications, Contacts, Phone, SMS, Nearby devices)
- * wo ek-ek card me dikhte hain, "Grant" dabane pe system dialog aata hai.
+ * Material 3 permissions screen.
  *
- * Language selector (LanguageSelectActivity) / AppCompat manager jaisa hi look:
- * CollapsingToolbar + MaterialCardView rows + RecyclerView.
+ * BlackLogics ko sirf ek hi permission chahiye: "All files access" (storage).
+ * - Android 11+ : Settings screen khulta hai (Allow access to manage all files)
+ * - Android 10 aur neeche : normal READ/WRITE_EXTERNAL_STORAGE dialog
  */
 public class PermissionCenterActivity extends AppCompatActivity {
 
@@ -55,22 +53,15 @@ public class PermissionCenterActivity extends AppCompatActivity {
     private PermAdapter adapter;
     private final ArrayList<Item> items = new ArrayList<Item>();
 
-    /** Ek permission row. */
     private static class Item {
         final String title;
         final String subtitle;
         final int icon;
-        final String[] perms;
-        final int minSdk;
-        final boolean special;   // "All files access" (Settings screen)
 
-        Item(String title, String subtitle, int icon, String[] perms, int minSdk, boolean special) {
+        Item(String title, String subtitle, int icon) {
             this.title = title;
             this.subtitle = subtitle;
             this.icon = icon;
-            this.perms = perms;
-            this.minSdk = minSdk;
-            this.special = special;
         }
     }
 
@@ -98,12 +89,10 @@ public class PermissionCenterActivity extends AppCompatActivity {
 
         CollapsingToolbarLayout collapsing =
                 (CollapsingToolbarLayout) findViewById(R.id.collapsing);
-        if (collapsing != null) collapsing.setTitle("Permissions");
+        if (collapsing != null) collapsing.setTitle(getString(R.string.perm_title));
 
         TextView note = (TextView) findViewById(R.id.note);
-        if (note != null) {
-            note.setText("BlackLogics needs these to build, export and manage your projects.");
-        }
+        if (note != null) note.setText(getString(R.string.perm_note));
 
         MaterialToolbar toolbar = (MaterialToolbar) findViewById(R.id.toolbar);
         if (toolbar != null) {
@@ -148,96 +137,46 @@ public class PermissionCenterActivity extends AppCompatActivity {
     }
 
     // ------------------------------------------------------------------
-    // Permission list
-    // ------------------------------------------------------------------
 
     private void buildItems() {
         items.clear();
-
-        items.add(new Item("Storage", "Read and write project files on the device",
-                R.drawable.ic_perm_storage,
-                new String[] {
-                        Manifest.permission.READ_EXTERNAL_STORAGE,
-                        Manifest.permission.WRITE_EXTERNAL_STORAGE
-                }, 1, false));
-
-        if (Build.VERSION.SDK_INT >= 30) {
-            items.add(new Item("All files access", "Full storage access for project folders",
-                    R.drawable.ic_perm_storage, new String[0], 30, true));
-        }
-
-        items.add(new Item("Camera", "Take photos for icons and app assets",
-                R.drawable.ic_perm_camera,
-                new String[] { Manifest.permission.CAMERA }, 1, false));
-
-        items.add(new Item("Microphone", "Record audio for sound resources",
-                R.drawable.ic_perm_mic,
-                new String[] { Manifest.permission.RECORD_AUDIO }, 1, false));
-
-        items.add(new Item("Location", "Used by apps that read the device location",
-                R.drawable.ic_perm_location,
-                new String[] {
-                        Manifest.permission.ACCESS_FINE_LOCATION,
-                        Manifest.permission.ACCESS_COARSE_LOCATION
-                }, 1, false));
-
-        if (Build.VERSION.SDK_INT >= 33) {
-            items.add(new Item("Notifications", "Build finished and update alerts",
-                    R.drawable.ic_perm_notification,
-                    new String[] { Manifest.permission.POST_NOTIFICATIONS }, 33, false));
-        }
-
-        items.add(new Item("Contacts", "Pick contacts for apps that need them",
-                R.drawable.ic_perm_contacts,
-                new String[] { Manifest.permission.READ_CONTACTS }, 1, false));
-
-        items.add(new Item("Phone", "Make calls from apps you build",
-                R.drawable.ic_perm_phone,
-                new String[] { Manifest.permission.CALL_PHONE }, 1, false));
-
-        items.add(new Item("SMS", "Send messages from apps you build",
-                R.drawable.ic_perm_sms,
-                new String[] { Manifest.permission.SEND_SMS }, 1, false));
-
-        if (Build.VERSION.SDK_INT >= 31) {
-            items.add(new Item("Nearby devices", "Connect to Bluetooth devices",
-                    R.drawable.ic_perm_bluetooth,
-                    new String[] { Manifest.permission.BLUETOOTH_CONNECT,
-                            Manifest.permission.BLUETOOTH_SCAN }, 31, false));
-        }
+        items.add(new Item(getString(R.string.perm_storage_title),
+                getString(R.string.perm_storage_sub),
+                R.drawable.ic_perm_storage));
     }
 
-    private boolean isGranted(Item it) {
+    /** All files access (API 30+) ya READ/WRITE_EXTERNAL_STORAGE (purane Android). */
+    private boolean isGranted() {
         try {
-            if (it.special) {
-                if (Build.VERSION.SDK_INT >= 30) {
-                    return Environment.isExternalStorageManager();
-                }
-                return true;
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+                return Environment.isExternalStorageManager();
             }
-            for (int i = 0; i < it.perms.length; i++) {
-                if (ContextCompat.checkSelfPermission(this, it.perms[i])
-                        != PackageManager.PERMISSION_GRANTED) {
-                    return false;
-                }
-            }
-            return true;
+            return ContextCompat.checkSelfPermission(this, Manifest.permission.READ_EXTERNAL_STORAGE)
+                    == PackageManager.PERMISSION_GRANTED
+                    && ContextCompat.checkSelfPermission(this,
+                    Manifest.permission.WRITE_EXTERNAL_STORAGE) == PackageManager.PERMISSION_GRANTED;
         } catch (Throwable t) {
             return false;
         }
     }
 
-    private void ask(Item it) {
+    private void ask() {
         try {
-            if (it.special) {
-                if (Build.VERSION.SDK_INT >= 30) {
-                    Intent i = new Intent(Settings.ACTION_MANAGE_APP_ALL_FILES_ACCESS_PERMISSION,
-                            Uri.parse("package:" + getPackageName()));
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+                Intent i = new Intent(Settings.ACTION_MANAGE_APP_ALL_FILES_ACCESS_PERMISSION,
+                        Uri.parse("package:" + getPackageName()));
+                i.addCategory(Intent.CATEGORY_DEFAULT);
+                try {
                     startActivity(i);
+                } catch (Throwable t) {
+                    startActivity(new Intent(Settings.ACTION_MANAGE_ALL_FILES_ACCESS_PERMISSION));
                 }
-                return;
+            } else {
+                ActivityCompat.requestPermissions(this, new String[] {
+                        Manifest.permission.READ_EXTERNAL_STORAGE,
+                        Manifest.permission.WRITE_EXTERNAL_STORAGE
+                }, REQUEST_CODE);
             }
-            ActivityCompat.requestPermissions(this, it.perms, REQUEST_CODE);
         } catch (Throwable ignored) {
         }
     }
@@ -249,8 +188,6 @@ public class PermissionCenterActivity extends AppCompatActivity {
         if (adapter != null) adapter.notifyDataSetChanged();
     }
 
-    // ------------------------------------------------------------------
-    // Adapter
     // ------------------------------------------------------------------
 
     private class PermAdapter extends RecyclerView.Adapter<PermAdapter.VH> {
@@ -285,23 +222,25 @@ public class PermissionCenterActivity extends AppCompatActivity {
             h.title.setText(it.title);
             h.subtitle.setText(it.subtitle);
 
-            boolean granted = isGranted(it);
-            h.action.setText(granted ? "Granted" : "Grant");
+            boolean granted = isGranted();
+            h.action.setText(granted
+                    ? getString(R.string.perm_granted) : getString(R.string.perm_grant));
             h.action.setEnabled(!granted);
             h.action.setAlpha(granted ? 0.6f : 1f);
 
-            h.action.setOnClickListener(new View.OnClickListener() {
+            View.OnClickListener click = new View.OnClickListener() {
                 @Override
                 public void onClick(View v) {
-                    ask(it);
+                    if (!isGranted()) {
+                        ask();
+                        android.widget.Toast.makeText(PermissionCenterActivity.this,
+                                getString(R.string.perm_howto),
+                                android.widget.Toast.LENGTH_LONG).show();
+                    }
                 }
-            });
-            h.itemView.setOnClickListener(new View.OnClickListener() {
-                @Override
-                public void onClick(View v) {
-                    if (!isGranted(it)) ask(it);
-                }
-            });
+            };
+            h.action.setOnClickListener(click);
+            h.itemView.setOnClickListener(click);
         }
 
         @Override

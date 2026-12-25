@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="perm_title">अनुमतियाँ</string>
+    <string name="perm_note">आपके प्रोजेक्ट्स को लोड और सेव करने के लिए BlackLogics को फुल स्टोरेज एक्सेस की ज़रूरत है।</string>
+    <string name="perm_storage_title">सभी फ़ाइलों का एक्सेस</string>
+    <string name="perm_storage_sub">प्रोजेक्ट फ़ोल्डर्स को खोलने और सेव करने के लिए ज़रूरी है</string>
+    <string name="perm_grant">अनुमति दें</string>
+    <string name="perm_granted">अनुमति दी गई</string>
+    <string name="perm_howto">अगले स्क्रीन पर, BlackLogics के लिए \"Allow access to manage all files\" चालू करें।</string>
+    <string name="tt_title">थीम पैक</string>
+    <string name="tt_active_none">अभी कोई थीम एक्टिव नहीं है।</string>
+    <string name="tt_active">एक्टिव थीम: %1$s (v%2$d)</string>
+    <string name="tt_export_title">थीम एक्सपोर्ट करें</string>
+    <string name="tt_export_desc">एक्टिव थीम को .bltheme फ़ाइल के रूप में सेव करता है। आप इसकी theme.json को एडिट कर सकते हैं, इसे शेयर कर सकते हैं, या बैकअप के रूप में रख सकते हैं।</string>
+    <string name="tt_export_btn">एक्सपोर्ट</string>
+    <string name="tt_import_title">थीम पैक इम्पोर्ट करें</string>
+    <string name="tt_import_desc">एक .bltheme फ़ाइल चुनें। इसे तुरंत चेक, इंस्टॉल और एक्टिव थीम के रूप में सेट कर दिया जाता है।</string>
+    <string name="tt_import_btn">फ़ाइल चुनें</string>
+    <string name="tt_status_ready">तैयार।</string>
+    <string name="tt_export_none">अभी कोई थीम एक्टिव नहीं है — एक्सपोर्ट करने के लिए कुछ नहीं है।</string>
+    <string name="tt_export_failed">थीम %1$s के लिए एक्सपोर्ट विफल रहा।</string>
+    <string name="tt_exported_to">यहाँ एक्सपोर्ट किया गया: %1$s</string>
+    <string name="tt_share_title">थीम पैक शेयर करें</string>
+    <string name="tt_importing">इम्पोर्ट हो रहा है...</string>
+    <string name="tt_import_failed">इम्पोर्ट विफल: %1$s</string>
+    <string name="tt_imported">थीम इम्पोर्ट हो गई और एक्टिव के रूप में सेट हो गई: %1$s</string>
+    <string name="set_theme_updates">थीम अपडेट्स</string>
+    <string name="set_theme_updates_desc">नई थीम, आइकन, फ़ॉन्ट चेक करें</string>
+    <string name="set_festival_theme">फ़ेस्टिवल थीम</string>
+    <string name="set_festival_on">चालू — फ़ेस्टिव रंग, कार्ड, बैनर</string>
+    <string name="set_festival_off">बंद — सामान्य Material 3 लुक</string>
+    <string name="set_snowfall">स्नोफ़ॉल</string>
+    <string name="set_snowfall_on">चालू — हर स्क्रीन पर बर्फ</string>
+    <string name="set_snowfall_off">बंद</string>
+    <string name="set_theme_transfer">थीम इम्पोर्ट / एक्सपोर्ट करें</string>
+    <string name="set_theme_transfer_desc">किसी थीम को .bltheme फ़ाइल के रूप में सेव करें, या किसी फ़ाइल से लोड करें</string>
+</resources>

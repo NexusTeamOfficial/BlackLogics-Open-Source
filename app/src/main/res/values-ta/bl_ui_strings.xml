@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="perm_title">அனுமதிகள்</string>
+    <string name="perm_note">உங்கள் ப்ராஜெக்ட்களை லோட் மற்றும் சேவ் செய்ய BlackLogics-க்கு முழு ஸ்டோரேஜ் அணுகல் தேவை.</string>
+    <string name="perm_storage_title">அனைத்து ஃபைல்களுக்கான அணுகல்</string>
+    <string name="perm_storage_sub">ப்ராஜெக்ட் ஃபோல்டர்களை திறக்கவும் சேவ் செய்யவும் தேவை</string>
+    <string name="perm_grant">வழங்கு</string>
+    <string name="perm_granted">வழங்கப்பட்டது</string>
+    <string name="perm_howto">அடுத்த ஸ்கிரீனில், BlackLogics-க்கு \"Allow access to manage all files\" என்பதை ஆன் செய்யவும்.</string>
+    <string name="tt_title">தீம் பேக்குகள்</string>
+    <string name="tt_active_none">இப்போது எந்த தீமும் ஆக்டிவாக இல்லை.</string>
+    <string name="tt_active">ஆக்டிவ் தீம்: %1$s (v%2$d)</string>
+    <string name="tt_export_title">தீமை எக்ஸ்போர்ட் செய்</string>
+    <string name="tt_export_desc">ஆக்டிவான தீமை .bltheme ஃபைலாக சேவ் செய்யும். இதன் theme.json-ஐ நீங்கள் எடிட் செய்யலாம், ஷேர் செய்யலாம் அல்லது பேக்கப்பாக வைத்திருக்கலாம்.</string>
+    <string name="tt_export_btn">எக்ஸ்போர்ட்</string>
+    <string name="tt_import_title">தீம் பேக்கை இம்போர்ட் செய்</string>
+    <string name="tt_import_desc">ஒரு .bltheme ஃபைலை தேர்ந்தெடுக்கவும். அது உடனடியாக செக் செய்யப்பட்டு, இன்ஸ்டால் செய்யப்பட்டு, ஆக்டிவ் தீமாக செட் செய்யப்படும்.</string>
+    <string name="tt_import_btn">ஃபைலை தேர்ந்தெடு</string>
+    <string name="tt_status_ready">தயார்.</string>
+    <string name="tt_export_none">இப்போது எந்த தீமும் ஆக்டிவாக இல்லை — எக்ஸ்போர்ட் செய்ய எதுவும் இல்லை.</string>
+    <string name="tt_export_failed">%1$s தீமுக்கான எக்ஸ்போர்ட் தோல்வியடைந்தது.</string>
+    <string name="tt_exported_to">எக்ஸ்போர்ட் செய்யப்பட்ட இடம்: %1$s</string>
+    <string name="tt_share_title">தீம் பேக்கை ஷேர் செய்</string>
+    <string name="tt_importing">இம்போர்ட் செய்யப்படுகிறது...</string>
+    <string name="tt_import_failed">இம்போர்ட் தோல்வியடைந்தது: %1$s</string>
+    <string name="tt_imported">தீம் இம்போர்ட் செய்யப்பட்டு ஆக்டிவாக செட் செய்யப்பட்டது: %1$s</string>
+    <string name="set_theme_updates">தீம் அப்டேட்கள்</string>
+    <string name="set_theme_updates_desc">புதிய தீம்கள், ஐகான்கள், ஃபான்ட்களை செக் செய்</string>
+    <string name="set_festival_theme">ஃபெஸ்டிவல் தீம்</string>
+    <string name="set_festival_on">ஆன் — ஃபெஸ்டிவல் நிறங்கள், கார்டுகள், பேனர்</string>
+    <string name="set_festival_off">ஆஃப் — சாதாரண Material 3 தோற்றம்</string>
+    <string name="set_snowfall">ஸ்னோஃபால்</string>
+    <string name="set_snowfall_on">ஆன் — ஒவ்வொரு ஸ்கிரீனிலும் பனி</string>
+    <string name="set_snowfall_off">ஆஃப்</string>
+    <string name="set_theme_transfer">தீமை இம்போர்ட் / எக்ஸ்போர்ட் செய்</string>
+    <string name="set_theme_transfer_desc">ஒரு தீமை .bltheme ஃபைலாக சேவ் செய்யவும், அல்லது ஒரு ஃபைலில் இருந்து லோட் செய்யவும்</string>
+</resources>

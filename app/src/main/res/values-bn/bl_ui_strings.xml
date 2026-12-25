@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="perm_title">পারমিশন</string>
+    <string name="perm_note">আপনার প্রজেক্টগুলো লোড এবং সেভ করার জন্য BlackLogics-এর সম্পূর্ণ স্টোরেজ অ্যাক্সেস প্রয়োজন।</string>
+    <string name="perm_storage_title">সমস্ত ফাইলে অ্যাক্সেস</string>
+    <string name="perm_storage_sub">প্রজেক্ট ফোল্ডার ওপেন এবং সেভ করার জন্য প্রয়োজন</string>
+    <string name="perm_grant">অ্যালাউ</string>
+    <string name="perm_granted">অ্যালাউড</string>
+    <string name="perm_howto">পরবর্তী স্ক্রিনে, BlackLogics-এর জন্য \"Allow access to manage all files\" চালু করুন।</string>
+    <string name="tt_title">থিম প্যাক</string>
+    <string name="tt_active_none">বর্তমানে কোনো থিম অ্যাক্টিভ নেই।</string>
+    <string name="tt_active">অ্যাক্টিভ থিম: %1$s (v%2$d)</string>
+    <string name="tt_export_title">থিম এক্সপোর্ট</string>
+    <string name="tt_export_desc">অ্যাক্টিভ থিমটিকে একটি .bltheme ফাইল হিসেবে সেভ করে। আপনি এর theme.json এডিট করতে, শেয়ার করতে বা ব্যাকআপ হিসেবে রাখতে পারেন।</string>
+    <string name="tt_export_btn">এক্সপোর্ট</string>
+    <string name="tt_import_title">থিম প্যাক ইমপোর্ট</string>
+    <string name="tt_import_desc">একটি .bltheme ফাইল বেছে নিন। এটি সাথে সাথে চেক, ইনস্টল এবং অ্যাক্টিভ থিম হিসেবে সেট হয়ে যাবে।</string>
+    <string name="tt_import_btn">ফাইল নির্বাচন করুন</string>
+    <string name="tt_status_ready">প্রস্তুত।</string>
+    <string name="tt_export_none">বর্তমানে কোনো থিম অ্যাক্টিভ নেই — এক্সপোর্ট করার মতো কিছুই নেই।</string>
+    <string name="tt_export_failed">থিম %1$s-এর জন্য এক্সপোর্ট ব্যর্থ হয়েছে।</string>
+    <string name="tt_exported_to">এখানে এক্সপোর্ট করা হয়েছে: %1$s</string>
+    <string name="tt_share_title">থিম প্যাক শেয়ার করুন</string>
+    <string name="tt_importing">ইমপোর্ট হচ্ছে...</string>
+    <string name="tt_import_failed">ইমপোর্ট ব্যর্থ: %1$s</string>
+    <string name="tt_imported">থিম ইমপোর্ট করা হয়েছে এবং অ্যাক্টিভ হিসেবে সেট করা হয়েছে: %1$s</string>
+    <string name="set_theme_updates">থিম আপডেট</string>
+    <string name="set_theme_updates_desc">নতুন থিম, আইকন, ফন্ট চেক করুন</string>
+    <string name="set_festival_theme">ফেস্টিভ্যাল থিম</string>
+    <string name="set_festival_on">চালু — ফেস্টিভ্যাল রং, কার্ড, ব্যানার</string>
+    <string name="set_festival_off">বন্ধ — স্বাভাবিক Material 3 লুক</string>
+    <string name="set_snowfall">স্নোফল</string>
+    <string name="set_snowfall_on">চালু — প্রতিটি স্ক্রিনে বরফ</string>
+    <string name="set_snowfall_off">বন্ধ</string>
+    <string name="set_theme_transfer">থিম ইমপোর্ট / এক্সপোর্ট</string>
+    <string name="set_theme_transfer_desc">একটি থিমকে .bltheme ফাইল হিসেবে সেভ করুন, অথবা কোনো ফাইল থেকে লোড করুন</string>
+</resources>

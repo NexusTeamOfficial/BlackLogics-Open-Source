@@ -192,25 +192,25 @@ implements View.OnClickListener {
 		getString(R.string.language),
 		languageLabel());
 		themeUpdatesRow = addTwoLine(contentPrefs, KEY_THEME_UPDATES, R.drawable.ic_ast_theme,
-		"Theme updates",
+		getString(R.string.set_theme_updates),
 		themeUpdatesLabel());
 		festivalSkinRow = addTwoLine(contentPrefs, KEY_FESTIVAL_SKIN, R.drawable.ic_ast_theme,
-		"Festival theme",
+		getString(R.string.set_festival_theme),
 		festivalSkinLabel());
 		addTwoLine(contentPrefs, KEY_THEME_TRANSFER, R.drawable.ic_ast_theme,
-		"Import / export theme",
-		"Save a theme as .bltheme file, or load one from a file");
+		getString(R.string.set_theme_transfer),
+		getString(R.string.set_theme_transfer_desc));
 		// Snowfall user ke liye hamesha available — Settings se on/off.
 		if (com.nexusteam.blacklogics.ui.ChristmasTheme.ENABLED) {
 			snowRow = addTwoLine(contentPrefs, KEY_SNOW, R.drawable.ic_ast_snow,
-			"Snowfall",
+			getString(R.string.set_snowfall),
 			snowLabel());
 		}
 	}
 
 	private String snowLabel() {
 		return com.nexusteam.blacklogics.ui.ChristmasTheme.isSnowEnabled(this)
-		? "On — snow har screen pe" : "Off";
+		? getString(R.string.set_snowfall_on) : getString(R.string.set_snowfall_off);
 	}
 
 	private View addTwoLine(LinearLayout parent, int key, int iconRes, String name, String desc) {
@@ -306,20 +306,20 @@ implements View.OnClickListener {
 
 	private String festivalSkinLabel() {
 		return com.nexusteam.blacklogics.themepack.FestivalSkin.enabled(this)
-		? "On — festival colours, cards, banner" : "Off — normal Material 3 look";
+		? getString(R.string.set_festival_on) : getString(R.string.set_festival_off);
 	}
 
 	private String themeUpdatesLabel() {
 		com.nexusteam.blacklogics.themepack.ThemePackManager m =
 		com.nexusteam.blacklogics.themepack.ThemePackManager.get(this);
 		long last = m.lastCheckTime();
-		if (last <= 0) return "Check new themes, icons, fonts";
+		if (last <= 0) return getString(R.string.set_theme_updates_desc);
 		try {
 			java.text.DateFormat df = java.text.DateFormat.getDateTimeInstance(
 			java.text.DateFormat.MEDIUM, java.text.DateFormat.SHORT);
 			return "Last check: " + df.format(new java.util.Date(last));
 		} catch (Throwable t) {
-			return "Check new themes, icons, fonts";
+			return getString(R.string.set_theme_updates_desc);
 		}
 	}
 

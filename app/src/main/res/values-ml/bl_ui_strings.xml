@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="perm_title">അനുമതികൾ</string>
+    <string name="perm_note">നിങ്ങളുടെ പ്രൊജക്റ്റുകൾ ലോഡ് ചെയ്യാനും സേവ് ചെയ്യാനും BlackLogics-ന് പൂർണ്ണ സ്റ്റോറേജ് ആക്സസ് ആവശ്യമാണ്.</string>
+    <string name="perm_storage_title">എല്ലാ ഫയലുകളിലേക്കുമുള്ള ആക്സസ്</string>
+    <string name="perm_storage_sub">പ്രൊജക്റ്റ് ഫോൾഡറുകൾ തുറക്കാനും സേവ് ചെയ്യാനും ആവശ്യമാണ്</string>
+    <string name="perm_grant">അനുവദിക്കുക</string>
+    <string name="perm_granted">അനുവദിച്ചു</string>
+    <string name="perm_howto">അടുത്ത സ്ക്രീനിൽ, BlackLogics-നായി \"Allow access to manage all files\" ഓൺ ചെയ്യുക.</string>
+    <string name="tt_title">തീം പാക്കുകൾ</string>
+    <string name="tt_active_none">നിലവിൽ ഒരു തീമും ആക്ടീവ് അല്ല.</string>
+    <string name="tt_active">ആക്ടീവ് തീം: %1$s (v%2$d)</string>
+    <string name="tt_export_title">തീം എക്സ്പോർട്ട് ചെയ്യുക</string>
+    <string name="tt_export_desc">ആക്ടീവ് തീം ഒരു .bltheme ഫയലായി സേവ് ചെയ്യുന്നു. നിങ്ങൾക്ക് ഇതിന്റെ theme.json എഡിറ്റ് ചെയ്യാനോ, ഷെയർ ചെയ്യാനോ, അല്ലെങ്കിൽ ഒരു ബാക്കപ്പായി സൂക്ഷിക്കാനോ കഴിയും.</string>
+    <string name="tt_export_btn">എക്സ്പോർട്ട്</string>
+    <string name="tt_import_title">തീം പാക്കുകൾ ഇമ്പോർട്ട് ചെയ്യുക</string>
+    <string name="tt_import_desc">ഒരു .bltheme ഫയൽ തിരഞ്ഞെടുക്കുക. അത് ഉടൻ തന്നെ ചെക്ക് ചെയ്യപ്പെടുകയും, ഇൻസ്റ്റാൾ ചെയ്യപ്പെടുകയും, ആക്ടീവ് തീമായി സെറ്റ് ചെയ്യപ്പെടുകയും ചെയ്യും.</string>
+    <string name="tt_import_btn">ഫയൽ തിരഞ്ഞെടുക്കുക</string>
+    <string name="tt_status_ready">തയ്യാറാണ്.</string>
+    <string name="tt_export_none">നിലവിൽ ഒരു തീമും ആക്ടീവ് അല്ല — എക്സ്പോർട്ട് ചെയ്യാൻ ഒന്നുമില്ല.</string>
+    <string name="tt_export_failed">%1$s തീം എക്സ്പോർട്ട് ചെയ്യുന്നതിൽ പരാജയപ്പെട്ടു.</string>
+    <string name="tt_exported_to">ഇവിടെ എക്സ്പോർട്ട് ചെയ്തു: %1$s</string>
+    <string name="tt_share_title">തീം പാക്കുകൾ ഷെയർ ചെയ്യുക</string>
+    <string name="tt_importing">ഇമ്പോർട്ട് ചെയ്യുന്നു...</string>
+    <string name="tt_import_failed">ഇമ്പോർട്ട് ചെയ്യുന്നതിൽ പരാജയപ്പെട്ടു: %1$s</string>
+    <string name="tt_imported">തീം ഇമ്പോർട്ട് ചെയ്ത് ആക്ടീവ് ആയി സെറ്റ് ചെയ്തു: %1$s</string>
+    <string name="set_theme_updates">തീം അപ്‌ഡേറ്റുകൾ</string>
+    <string name="set_theme_updates_desc">പുതിയ തീമുകൾ, ഐക്കണുകൾ, ഫോണ്ടുകൾ എന്നിവ പരിശോധിക്കുക</string>
+    <string name="set_festival_theme">ഫെസ്റ്റിവൽ തീം</string>
+    <string name="set_festival_on">ഓൺ — ഫെസ്റ്റിവൽ നിറങ്ങൾ, കാർഡുകൾ, ബാനർ</string>
+    <string name="set_festival_off">ഓഫ് — സാധാരണ Material 3 ലുക്ക്</string>
+    <string name="set_snowfall">സ്നോഫോൾ</string>
+    <string name="set_snowfall_on">ഓൺ — എല്ലാ സ്ക്രീനിലും മഞ്ഞ്</string>
+    <string name="set_snowfall_off">ഓഫ്</string>
+    <string name="set_theme_transfer">തീം ഇമ്പോർട്ട് / എക്സ്പോർട്ട് ചെയ്യുക</string>
+    <string name="set_theme_transfer_desc">ഒരു തീം .bltheme ഫയലായി സേവ് ചെയ്യുക, അല്ലെങ്കിൽ ഒരു ഫയലിൽ നിന്ന് ലോഡ് ചെയ്യുക</string>
+</resources>

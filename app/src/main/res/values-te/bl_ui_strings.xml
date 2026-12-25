@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="perm_title">పర్మిషన్లు</string>
+    <string name="perm_note">మీ ప్రాజెక్ట్‌లను లోడ్ చేయడానికి మరియు సేవ్ చేయడానికి BlackLogics కు పూర్తి స్టోరేజ్ యాక్సెస్ అవసరం.</string>
+    <string name="perm_storage_title">అన్ని ఫైల్స్ యాక్సెస్</string>
+    <string name="perm_storage_sub">ప్రాజెక్ట్ ఫోల్డర్‌లను ఓపెన్ చేయడానికి మరియు సేవ్ చేయడానికి అవసరం</string>
+    <string name="perm_grant">మంజూరు చేయి</string>
+    <string name="perm_granted">మంజూరు చేయబడింది</string>
+    <string name="perm_howto">తదుపరి స్క్రీన్‌పై, BlackLogics కోసం \"Allow access to manage all files\" ను ఆన్ చేయండి.</string>
+    <string name="tt_title">థీమ్ ప్యాక్‌లు</string>
+    <string name="tt_active_none">ప్రస్తుతం ఏ థీమ్ యాక్టివ్‌గా లేదు.</string>
+    <string name="tt_active">యాక్టివ్ థీమ్: %1$s (v%2$d)</string>
+    <string name="tt_export_title">థీమ్‌ను ఎక్స్‌పోర్ట్ చేయండి</string>
+    <string name="tt_export_desc">యాక్టివ్ థీమ్‌ను .bltheme ఫైల్‌గా సేవ్ చేస్తుంది. మీరు దాని theme.json ను ఎడిట్ చేయవచ్చు, షేర్ చేయవచ్చు లేదా బ్యాకప్‌గా ఉంచుకోవచ్చు.</string>
+    <string name="tt_export_btn">ఎక్స్‌పోర్ట్</string>
+    <string name="tt_import_title">థీమ్ ప్యాక్‌ను ఇంపోర్ట్ చేయండి</string>
+    <string name="tt_import_desc">ఒక .bltheme ఫైల్‌ను ఎంచుకోండి. ఇది వెంటనే చెక్ చేయబడి, ఇన్‌స్టాల్ చేయబడి, యాక్టివ్ థీమ్‌గా సెట్ చేయబడుతుంది.</string>
+    <string name="tt_import_btn">ఫైల్‌ను ఎంచుకోండి</string>
+    <string name="tt_status_ready">సిద్ధంగా ఉంది.</string>
+    <string name="tt_export_none">ప్రస్తుతం ఏ థీమ్ యాక్టివ్‌గా లేదు — ఎక్స్‌పోర్ట్ చేయడానికి ఏమీ లేదు.</string>
+    <string name="tt_export_failed">%1$s థీమ్ కోసం ఎక్స్‌పోర్ట్ విఫలమైంది.</string>
+    <string name="tt_exported_to">దీనికి ఎక్స్‌పోర్ట్ చేయబడింది: %1$s</string>
+    <string name="tt_share_title">థీమ్ ప్యాక్‌ను షేర్ చేయండి</string>
+    <string name="tt_importing">ఇంపోర్ట్ అవుతోంది...</string>
+    <string name="tt_import_failed">ఇంపోర్ట్ విఫలమైంది: %1$s</string>
+    <string name="tt_imported">థీమ్ ఇంపోర్ట్ చేయబడి, యాక్టివ్‌గా సెట్ చేయబడింది: %1$s</string>
+    <string name="set_theme_updates">థీమ్ అప్‌డేట్‌లు</string>
+    <string name="set_theme_updates_desc">కొత్త థీమ్‌లు, ఐకాన్‌లు, ఫాంట్‌లను చెక్ చేయండి</string>
+    <string name="set_festival_theme">ఫెస్టివల్ థీమ్</string>
+    <string name="set_festival_on">ఆన్ — ఫెస్టివల్ రంగులు, కార్డ్‌లు, బ్యానర్</string>
+    <string name="set_festival_off">ఆఫ్ — సాధారణ Material 3 లుక్</string>
+    <string name="set_snowfall">స్నోఫాల్</string>
+    <string name="set_snowfall_on">ఆన్ — ప్రతి స్క్రీన్‌పై మంచు</string>
+    <string name="set_snowfall_off">ఆఫ్</string>
+    <string name="set_theme_transfer">థీమ్‌ను ఇంపోర్ట్ / ఎక్స్‌పోర్ట్ చేయండి</string>
+    <string name="set_theme_transfer_desc">థీమ్‌ను .bltheme ఫైల్‌గా సేవ్ చేయండి లేదా ఫైల్ నుండి ఒకదాన్ని లోడ్ చేయండి</string>
+</resources>

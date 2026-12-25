@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="perm_title">પરવાનગીઓ</string>
+    <string name="perm_note">તમારા પ્રોજેક્ટ્સ લોડ અને સેવ કરવા માટે BlackLogics ને સંપૂર્ણ સ્ટોરેજ એક્સેસની જરૂર છે.</string>
+    <string name="perm_storage_title">બધી ફાઇલોનો એક્સેસ</string>
+    <string name="perm_storage_sub">પ્રોજેક્ટ ફોલ્ડર્સ ખોલવા અને સેવ કરવા માટે જરૂરી છે</string>
+    <string name="perm_grant">મંજૂરી આપો</string>
+    <string name="perm_granted">મંજૂર</string>
+    <string name="perm_howto">આગલી સ્ક્રીન પર, BlackLogics માટે \"Allow access to manage all files\" ચાલુ કરો.</string>
+    <string name="tt_title">થીમ પેક્સ</string>
+    <string name="tt_active_none">અત્યારે કોઈ થીમ સક્રિય નથી.</string>
+    <string name="tt_active">સક્રિય થીમ: %1$s (v%2$d)</string>
+    <string name="tt_export_title">થીમ એક્સપોર્ટ કરો</string>
+    <string name="tt_export_desc">સક્રિય થીમને .bltheme ફાઇલ તરીકે સેવ કરે છે. તમે તેની theme.json એડિટ કરી શકો છો, તેને શેર કરી શકો છો, અથવા બેકઅપ તરીકે રાખી શકો છો.</string>
+    <string name="tt_export_btn">એક્સપોર્ટ</string>
+    <string name="tt_import_title">થીમ પેક ઇમ્પોર્ટ કરો</string>
+    <string name="tt_import_desc">.bltheme ફાઇલ પસંદ કરો. તે તરત જ ચેક થઈ જાય છે, ઇન્સ્ટોલ થાય છે અને સક્રિય થીમ તરીકે સેટ થઈ જાય છે.</string>
+    <string name="tt_import_btn">ફાઇલ પસંદ કરો</string>
+    <string name="tt_status_ready">તૈયાર છે.</string>
+    <string name="tt_export_none">અત્યારે કોઈ થીમ સક્રિય નથી — એક્સપોર્ટ કરવા માટે કંઈ નથી.</string>
+    <string name="tt_export_failed">થીમ %1$s માટે એક્સપોર્ટ નિષ્ફળ ગયું.</string>
+    <string name="tt_exported_to">અહીં એક્સપોર્ટ થયું: %1$s</string>
+    <string name="tt_share_title">થીમ પેક શેર કરો</string>
+    <string name="tt_importing">ઇમ્પોર્ટ થઈ રહ્યું છે...</string>
+    <string name="tt_import_failed">ઇમ્પોર્ટ નિષ્ફળ: %1$s</string>
+    <string name="tt_imported">થીમ ઇમ્પોર્ટ થઈ ગઈ અને સક્રિય તરીકે સેટ થઈ ગઈ: %1$s</string>
+    <string name="set_theme_updates">થીમ અપડેટ્સ</string>
+    <string name="set_theme_updates_desc">નવી થીમ્સ, આઇકોન્સ, ફોન્ટ્સ તપાસો</string>
+    <string name="set_festival_theme">ફેસ્ટિવલ થીમ</string>
+    <string name="set_festival_on">ચાલુ — ફેસ્ટિવલ કલર્સ, કાર્ડ્સ, બેનર</string>
+    <string name="set_festival_off">બંધ — સામાન્ય Material 3 લુક</string>
+    <string name="set_snowfall">સ્નોફોલ</string>
+    <string name="set_snowfall_on">ચાલુ — દરેક સ્ક્રીન પર બરફ</string>
+    <string name="set_snowfall_off">બંધ</string>
+    <string name="set_theme_transfer">થીમ ઇમ્પોર્ટ / એક્સપોર્ટ કરો</string>
+    <string name="set_theme_transfer_desc">થીમને .bltheme ફાઇલ તરીકે સેવ કરો, અથવા ફાઇલમાંથી લોડ કરો</string>
+</resources>
