@@ -1,7 +1,223 @@
 {
-  "schema": 1,
+  "schema": 2,
   "updated": "2026-12-25",
   "themes": [
+    {
+      "id": "christmas",
+      "version": 1,
+      "start": "2026-12-20",
+      "end": "2026-12-30",
+      "theme": {
+        "name": "Christmas",
+        "colors": {
+          "primary": "#B3202E",
+          "secondary": "#146B3A",
+          "on_primary": "#FFFFFF",
+          "stroke_1": "#B3202E",
+          "stroke_2": "#146B3A",
+          "background": "#FFF7F3"
+        },
+        "colors_dark": {
+          "background": "#1A0D10",
+          "primary": "#FF8A87",
+          "secondary": "#7FD9A0",
+          "on_primary": "#1A0D10",
+          "stroke_1": "#FF8A87",
+          "stroke_2": "#7FD9A0"
+        },
+        "strings": {
+          "greeting": "🎄 Merry Christmas 🎄"
+        },
+        "particles": {
+          "type": "snow",
+          "colors": [
+            "#8CBAEB"
+          ],
+          "colors_dark": [
+            "#FFFFFF"
+          ]
+        },
+        "wishes": {
+          "title": "🎄 Merry Christmas 🎄",
+          "message": "BlackLogics ki taraf se shubhkamnayein!"
+        },
+        "effects": {
+          "christmas": true
+        },
+        "icons": {
+          "splash_hat": "builtin:ic_santa_hat"
+        }
+      }
+    },
+    {
+      "id": "newyear",
+      "version": 1,
+      "start": "2026-12-31",
+      "end": "2027-01-05",
+      "theme": {
+        "name": "New Year",
+        "colors": {
+          "primary": "#5B3FA8",
+          "secondary": "#A06A00",
+          "on_primary": "#FFFFFF",
+          "stroke_1": "#5B3FA8",
+          "stroke_2": "#A06A00",
+          "background": "#FBF8FF"
+        },
+        "colors_dark": {
+          "background": "#130F1F",
+          "primary": "#CBB6FF",
+          "secondary": "#FFC95C",
+          "on_primary": "#130F1F",
+          "stroke_1": "#CBB6FF",
+          "stroke_2": "#FFC95C"
+        },
+        "strings": {
+          "greeting": "🎉 Happy New Year 2027 🎉"
+        },
+        "particles": {
+          "type": "confetti",
+          "colors": [
+            "#FFB300",
+            "#7C4DFF",
+            "#EC407A",
+            "#26A69A"
+          ]
+        },
+        "wishes": {
+          "title": "🎉 Happy New Year 2027 🎉",
+          "message": "BlackLogics ki taraf se shubhkamnayein!"
+        }
+      }
+    },
+    {
+      "id": "sankranti",
+      "version": 1,
+      "start": "2027-01-12",
+      "end": "2027-01-17",
+      "theme": {
+        "name": "Makar Sankranti",
+        "colors": {
+          "primary": "#B35C00",
+          "secondary": "#00677D",
+          "on_primary": "#FFFFFF",
+          "stroke_1": "#B35C00",
+          "stroke_2": "#00677D",
+          "background": "#FFF8F0"
+        },
+        "colors_dark": {
+          "background": "#1C130A",
+          "primary": "#FFB868",
+          "secondary": "#6FD3EA",
+          "on_primary": "#1C130A",
+          "stroke_1": "#FFB868",
+          "stroke_2": "#6FD3EA"
+        },
+        "strings": {
+          "greeting": "🪁 Happy Makar Sankranti 🪁"
+        },
+        "particles": {
+          "type": "emoji",
+          "emoji": "🪁",
+          "count": 12,
+          "direction": "up"
+        },
+        "wishes": {
+          "title": "🪁 Happy Makar Sankranti 🪁",
+          "message": "BlackLogics ki taraf se shubhkamnayein!"
+        }
+      }
+    },
+    {
+      "id": "republic",
+      "version": 1,
+      "start": "2027-01-23",
+      "end": "2027-01-27",
+      "theme": {
+        "name": "Republic Day",
+        "colors": {
+          "primary": "#B85A00",
+          "secondary": "#0F6B2F",
+          "on_primary": "#FFFFFF",
+          "stroke_1": "#B85A00",
+          "stroke_2": "#0F6B2F",
+          "background": "#FFFBF5"
+        },
+        "colors_dark": {
+          "background": "#111418",
+          "primary": "#FFB86B",
+          "secondary": "#7FDA95",
+          "on_primary": "#111418",
+          "stroke_1": "#FFB86B",
+          "stroke_2": "#7FDA95"
+        },
+        "strings": {
+          "greeting": "🇮🇳 Happy Republic Day 🇮🇳"
+        },
+        "particles": {
+          "type": "confetti",
+          "colors": [
+            "#FF9933",
+            "#FFFFFF",
+            "#138808"
+          ]
+        },
+        "wishes": {
+          "title": "🇮🇳 Happy Republic Day 🇮🇳",
+          "message": "BlackLogics ki taraf se shubhkamnayein!"
+        }
+      }
+    },
+    {
+      "id": "holi",
+      "version": 1,
+      "start": "2027-03-21",
+      "end": "2027-03-23",
+      "theme": {
+        "name": "Holi",
+        "colors": {
+          "primary": "#C2185B",
+          "secondary": "#00796B",
+          "on_primary": "#FFFFFF",
+          "stroke_1": "#C2185B",
+          "stroke_2": "#00796B",
+          "background": "#FFF7FB"
+        },
+        "colors_dark": {
+          "background": "#1B0E14",
+          "primary": "#FFB1C8",
+          "secondary": "#7FD8C8",
+          "on_primary": "#1B0E14",
+          "stroke_1": "#FFB1C8",
+          "stroke_2": "#7FD8C8"
+        },
+        "strings": {
+          "greeting": "🎨 Happy Holi 🎨"
+        },
+        "particles": {
+          "type": "confetti",
+          "colors": [
+            "#E91E63",
+            "#FFC107",
+            "#00BCD4",
+            "#8BC34A"
+          ],
+          "colors_dark": [
+            "#FF80AB",
+            "#FFD54F",
+            "#4DD0E1",
+            "#AED581"
+          ]
+        },
+        "icons": {
+          "home_logo": "builtin:ic_blacklogics"
+        },
+        "wishes": {
+          "title": "🎨 Happy Holi 🎨",
+          "message": "BlackLogics ki taraf se rang-birangi shubhkamnayein!"
+        }
+      }
+    },
     {
       "id": "sunset",
       "name": "Sunset",
