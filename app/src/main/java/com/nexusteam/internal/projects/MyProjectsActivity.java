@@ -847,9 +847,12 @@ public class MyProjectsActivity extends BaseAppCompatActivity implements View.On
         }
         if (requestCode == REQ_STORAGE_LEGACY) {
             if (hasStorageAccess()) refreshProjects();
-            else showStoragePermissionDialog();
+            else openPermissionCenter();
         }
     }
+
+    /** Permission Center (Material 3 screen) ek baar khola, loop se bachne ke liye flag. */
+    private boolean permissionRedirected = false;
 
     @Override
     public void onResume() {
@@ -857,7 +860,24 @@ public class MyProjectsActivity extends BaseAppCompatActivity implements View.On
         if (hasStorageAccess()) {
             if (storageDialog != null && storageDialog.isShowing()) storageDialog.dismiss();
             refreshProjects();
+            return;
+        }
+        // Pehle yahan seedha storage dialog aata tha. Ab pehli baar Material 3
+        // PermissionCenterActivity khulta hai (Storage, Camera, Mic, Location ... sab ek jagah).
+        if (!permissionRedirected) {
+            permissionRedirected = true;
+            openPermissionCenter();
         } else {
+            // user grant kiye bina wapas aaya -> purana dialog (infinite loop se bachne ke liye)
+            showStoragePermissionDialog();
+        }
+    }
+
+    private void openPermissionCenter() {
+        try {
+            startActivity(new Intent(this,
+                    com.nexusteam.blacklogics.permission.PermissionCenterActivity.class));
+        } catch (Throwable t) {
             showStoragePermissionDialog();
         }
     }
