@@ -1,0 +1,33 @@
+{
+  "id": "sunset",
+  "name": "Sunset",
+  "version": 1,
+  "description": "Sunset theme: deep purple + orange, warm editor colours",
+  "colors": {
+    "primary": "#FF7043",
+    "primary_dark": "#E64A19",
+    "accent": "#9575CD",
+    "background": "#180F20",
+    "surface": "#241830",
+    "text": "#FFF3E0",
+    "text_muted": "#B39DDB",
+    "status_bar": "#E64A19",
+    "navigation_bar": "#E64A19"
+  },
+  "editor": {
+    "background": "#180F20",
+    "text": "#FFF3E0",
+    "keyword": "#FF7043",
+    "string": "#AED581",
+    "comment": "#7E57C2",
+    "number": "#FFD54F"
+  },
+  "icons": {
+    "ic_ast_theme": "icons/ic_ast_theme.png",
+    "ic_ast_snow": "icons/ic_ast_snow.png"
+  },
+  "fonts": {},
+  "lottie": {
+    "test": "lottie/test.json"
+  }
+}

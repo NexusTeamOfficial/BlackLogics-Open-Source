@@ -3,13 +3,13 @@
   "updated": "2026-12-25",
   "themes": [
     {
-      "id": "neon-test",
-      "name": "Neon Test",
+      "id": "sunset",
+      "name": "Sunset",
       "version": 1,
-      "description": "Theme pack test: colors + editor colors + icons + lottie",
-      "zip": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/packs/neon-test-v1.zip",
-      "sha256": "015c309fe9ca721bdc4108145753d88e2dcfc921bd603dab8c96ba0e3aae4f15",
-      "size": 1708
+      "description": "Sunset theme: deep purple + orange, warm editor colours",
+      "zip": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/packs/sunset-v1.zip",
+      "sha256": "3c84e1369b7a756bf30bfd0f70e4777bc1f8aaa0c77dca2692e0015a823ab5ca",
+      "size": 1719
     }
   ]
 }
