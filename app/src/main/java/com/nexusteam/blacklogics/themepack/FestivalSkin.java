@@ -194,7 +194,9 @@ public final class FestivalSkin {
                 fab.setIconTint(on);
             }
             picture(a, R.id.baseTop, "home_logo");
-            picture(a, R.id.festival_banner, "home_banner");
+            // festival_banner layout me optional hai (restored UI me nahi hai) -> naam se
+            // dhoondhte hain, id na mile to chup-chaap skip.
+            pictureByName(a, "festival_banner", "home_banner");
         } catch (Throwable t) {
             Log.e(TAG, "applyHome failed", t);
         }
@@ -203,6 +205,14 @@ public final class FestivalSkin {
     private static void text(Activity a, int id, int color) {
         TextView tv = (TextView) a.findViewById(id);
         if (tv != null) tv.setTextColor(color);
+    }
+
+    private static void pictureByName(Activity a, String idName, String key) {
+        try {
+            int id = a.getResources().getIdentifier(idName, "id", a.getPackageName());
+            if (id != 0) picture(a, id, key);
+        } catch (Throwable ignored) {
+        }
     }
 
     private static void picture(Activity a, int id, String key) {

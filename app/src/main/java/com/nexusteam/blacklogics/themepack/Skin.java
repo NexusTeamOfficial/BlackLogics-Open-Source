@@ -145,10 +145,32 @@ public final class Skin {
         }
     }
 
+    /**
+     * Home screen (MyProjectsActivity) pe skin ka sirf ek hissa lagta hai: theme ka home_logo.
+     * Baaki UI (background, text, cards) waisa hi rehta hai jaisa original layout me hai.
+     */
+    private static void applyHomeLogo(Activity a) {
+        try {
+            android.graphics.drawable.Drawable d = FestivalSkin.image(a, "home_logo");
+            if (d == null) return;
+            int id = a.getResources().getIdentifier("baseTop", "id", a.getPackageName());
+            View v = id == 0 ? null : a.findViewById(id);
+            if (v instanceof android.widget.ImageView) {
+                ((android.widget.ImageView) v).setImageDrawable(d);
+                v.setVisibility(View.VISIBLE);
+            }
+        } catch (Throwable t) {
+            Log.e(TAG, "applyHomeLogo failed", t);
+        }
+    }
+
     /** Ek activity pe poori skin. Har activity ke resume pe chalta hai. */
     public static void apply(Activity a) {
         if (a == null) return;
-        if (skip(a)) return;
+        if (skip(a)) {
+            applyHomeLogo(a);
+            return;
+        }
         try {
             ThemePack p = pack(a);
             if (p == null) return;

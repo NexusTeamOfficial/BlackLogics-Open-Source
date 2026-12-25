@@ -4,7 +4,7 @@
   "themes": [
     {
       "id": "rose",
-      "version": 1,
+      "version": 2,
       "start": "2026-12-01",
       "end": "2026-12-31",
       "theme": {
@@ -54,6 +54,9 @@
         "wishes": {
           "title": "🌸 Rose Theme",
           "message": "Pink skin — BlackLogics"
+        },
+        "icons": {
+          "home_logo": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/icons/ic_blacklogics.png"
         }
       }
     },
