@@ -107,7 +107,7 @@ public class DonateActivity extends AppCompatActivity {
 	
 	@Override
 	protected void onCreate(Bundle _savedInstanceState) {
-		DynamicColors.applyToActivityIfAvailable(this);
+		com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
 		super.onCreate(_savedInstanceState);
 		setContentView(R.layout.donate);
 		initialize(_savedInstanceState);
@@ -213,4 +213,4 @@ public class DonateActivity extends AppCompatActivity {
 	public int getDisplayHeightPixels() {
 		return getResources().getDisplayMetrics().heightPixels;
 	}
-}
+}

@@ -1,8 +1,8 @@
 {
   "id": "sunset",
   "name": "Sunset",
-  "version": 1,
-  "description": "Sunset theme: deep purple + orange, warm editor colours",
+  "version": 2,
+  "description": "Sunset theme v2: colors + editor + icons + loading lottie + effects (snow off)",
   "colors": {
     "primary": "#FF7043",
     "primary_dark": "#E64A19",
@@ -28,6 +28,11 @@
   },
   "fonts": {},
   "lottie": {
+    "loading": "lottie/loading.json",
     "test": "lottie/test.json"
+  },
+  "effects": {
+    "snow": false,
+    "christmas": false
   }
 }

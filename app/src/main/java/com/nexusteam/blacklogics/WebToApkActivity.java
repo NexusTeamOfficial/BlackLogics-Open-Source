@@ -142,7 +142,7 @@ public class WebToApkActivity extends AppCompatActivity {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
-        DynamicColors.applyToActivityIfAvailable(this);
+        com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
         super.onCreate(savedInstanceState);
 
         WindowCompat.setDecorFitsSystemWindows(getWindow(), false);

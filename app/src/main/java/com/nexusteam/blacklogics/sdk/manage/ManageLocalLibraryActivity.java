@@ -134,7 +134,7 @@ public class ManageLocalLibraryActivity extends com.nexusteam.blacklogics.lib.ba
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
-        DynamicColors.applyToActivityIfAvailable(this);
+        com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
         super.onCreate(savedInstanceState);
         setContentView(R.layout.manage_local_library);
         if (getIntent().hasExtra("sc_id")) {

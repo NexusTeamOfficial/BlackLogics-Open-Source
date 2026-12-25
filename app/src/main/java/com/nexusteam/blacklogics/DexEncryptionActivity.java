@@ -77,7 +77,8 @@ import org.benf.cfr.reader.*;
 import org.json.*;
 import q.rorbin.badgeview.*;
 import com.nexusteam.blacklogics.manager.ProjectSettingsManager;
-import com.nexusteam.blacklogics.utils.Helper;
+import com.nexusteam.blacklogics.utils.Helper;
+
 
 public class DexEncryptionActivity extends com.nexusteam.blacklogics.lib.base.LocaleBaseActivity {
 	
@@ -105,7 +106,7 @@ public class DexEncryptionActivity extends com.nexusteam.blacklogics.lib.base.Lo
 	
 	@Override
 	protected void onCreate(Bundle _savedInstanceState) {
-		DynamicColors.applyToActivityIfAvailable(this);
+		com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
 		super.onCreate(_savedInstanceState);
 		setContentView(R.layout.dex_encryption_m3);
 		setupM3Insets();
@@ -227,4 +228,4 @@ public class DexEncryptionActivity extends com.nexusteam.blacklogics.lib.base.Lo
 	public int getDisplayHeightPixels() {
 		return getResources().getDisplayMetrics().heightPixels;
 	}
-}
+}

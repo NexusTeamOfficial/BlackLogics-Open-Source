@@ -78,7 +78,7 @@ public class AddSoundCollectionActivity extends BaseAppCompatActivity implements
 
     @Override
     public void onCreate(Bundle bundle) {
-        DynamicColors.applyToActivityIfAvailable(this);
+        com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
         super.onCreate(bundle);
         
         WindowCompat.setDecorFitsSystemWindows(getWindow(), false);

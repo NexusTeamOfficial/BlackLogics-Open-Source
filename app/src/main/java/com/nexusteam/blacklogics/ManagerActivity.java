@@ -79,7 +79,8 @@ import org.antlr.v4.runtime.*;
 import org.benf.cfr.reader.*;
 import org.json.*;
 import q.rorbin.badgeview.*;
-import com.google.gson.reflect.TypeToken;
+import com.google.gson.reflect.TypeToken;
+
 
 public class ManagerActivity extends AppCompatActivity {
 	
@@ -111,7 +112,7 @@ public class ManagerActivity extends AppCompatActivity {
 	
 	@Override
 	protected void onCreate(Bundle _savedInstanceState) {
-		DynamicColors.applyToActivityIfAvailable(this);
+		com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
 		super.onCreate(_savedInstanceState);
 		setContentView(R.layout.manager);
 		initialize(_savedInstanceState);
@@ -1751,4 +1752,4 @@ iniColor = "";
 	public int getDisplayHeightPixels() {
 		return getResources().getDisplayMetrics().heightPixels;
 	}
-}
+}

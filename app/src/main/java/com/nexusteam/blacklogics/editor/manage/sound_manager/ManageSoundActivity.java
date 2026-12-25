@@ -42,7 +42,7 @@ public class ManageSoundActivity extends BaseAppCompatActivity implements ViewPa
 
     @Override
     public void onCreate(Bundle bundle) {
-        DynamicColors.applyToActivityIfAvailable(this);
+        com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
         super.onCreate(bundle);
         if (!super.n()) {
             finish();

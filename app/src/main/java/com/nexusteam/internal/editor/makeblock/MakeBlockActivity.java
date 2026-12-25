@@ -69,7 +69,7 @@ public class MakeBlockActivity extends BaseAppCompatActivity {
 
     @Override
     public void onCreate(Bundle bundle) {
-        if (USE_DYNAMIC_COLORS) DynamicColors.applyToActivityIfAvailable(this);
+        if (USE_DYNAMIC_COLORS) com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
         super.onCreate(bundle);
         if (!super.n()) {
             finish();

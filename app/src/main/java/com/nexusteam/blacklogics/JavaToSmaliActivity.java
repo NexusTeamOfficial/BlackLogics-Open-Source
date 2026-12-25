@@ -77,7 +77,8 @@ import java.io.*;
 import dalvik.system.*;
 import com.android.tools.r8.D8;
 import com.nexusteam.blacklogics.JarPackager;
-import io.github.rosemoe.sora.widget.schemes.SchemeDarcula;
+import io.github.rosemoe.sora.widget.schemes.SchemeDarcula;
+
 
 public class JavaToSmaliActivity extends AppCompatActivity {
 	
@@ -94,7 +95,7 @@ public class JavaToSmaliActivity extends AppCompatActivity {
 	
 	@Override
 	protected void onCreate(Bundle _savedInstanceState) {
-		DynamicColors.applyToActivityIfAvailable(this);
+		com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
 		super.onCreate(_savedInstanceState);
 		setContentView(R.layout.java_to_smali);
 		initialize(_savedInstanceState);
@@ -148,7 +149,8 @@ public class JavaToSmaliActivity extends AppCompatActivity {
 						pr.setCancelable(false);
 						
 						pr.show();
-					}
+					}
+
 					@Override
 					protected String doInBackground(String... params) {
 						String _param = params[0];
@@ -593,7 +595,8 @@ new AlertDialog.Builder(JavaToSmaliActivity.this)
 				prog.setCancelable(false);
 				
 				prog.show();
-			}
+			}
+
 			@Override
 			protected String doInBackground(String... params) {
 				String _param = params[0];
@@ -746,4 +749,4 @@ edi.setEdgeEnabled(false);
 	public int getDisplayHeightPixels() {
 		return getResources().getDisplayMetrics().heightPixels;
 	}
-}
+}

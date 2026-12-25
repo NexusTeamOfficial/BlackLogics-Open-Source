@@ -154,7 +154,7 @@ public class AdmobActivity extends BaseAppCompatActivity
 
     @Override
     public void onCreate(Bundle savedInstanceState) {
-        com.google.android.material.color.DynamicColors.applyToActivityIfAvailable(this);
+        com.google.android.material.color.com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
         super.onCreate(savedInstanceState);
         overridePendingTransition(R.anim.ani_fade_in, R.anim.ani_fade_out);
         setContentView(R.layout.manage_library_admob_m3);

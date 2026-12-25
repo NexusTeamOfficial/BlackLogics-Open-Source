@@ -109,7 +109,7 @@ implements View.OnClickListener {
 	
 	@Override
 	public void onCreate(Bundle savedInstanceState) {
-		DynamicColors.applyToActivityIfAvailable(this);
+		com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
 		super.onCreate(savedInstanceState);
 		if (!super.n()) {
 			finish();

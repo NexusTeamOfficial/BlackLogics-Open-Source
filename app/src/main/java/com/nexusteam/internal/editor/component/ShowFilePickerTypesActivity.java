@@ -28,7 +28,7 @@ public class ShowFilePickerTypesActivity extends BaseAppCompatActivity implement
     RadioGroup f1104a;
 
     public void onCreate(Bundle bundle) {
-        DynamicColors.applyToActivityIfAvailable(this);
+        com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
         super.onCreate(bundle);
 
         WindowCompat.setDecorFitsSystemWindows(getWindow(), false);

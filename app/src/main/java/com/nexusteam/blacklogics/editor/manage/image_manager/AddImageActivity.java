@@ -85,7 +85,7 @@ public class AddImageActivity extends BaseAppCompatActivity implements View.OnCl
 	
 	@Override
 	public void onCreate(Bundle bundle) {
-		DynamicColors.applyToActivityIfAvailable(this);
+		com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
 		super.onCreate(bundle);
 		
 		WindowCompat.setDecorFitsSystemWindows(getWindow(), false);

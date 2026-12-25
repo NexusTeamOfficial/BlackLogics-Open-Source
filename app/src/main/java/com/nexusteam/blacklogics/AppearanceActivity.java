@@ -78,7 +78,7 @@ public class AppearanceActivity extends AppCompatActivity {
 	
 	@Override
 	protected void onCreate(Bundle _savedInstanceState) {
-		DynamicColors.applyToActivityIfAvailable(this);
+		com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
 		super.onCreate(_savedInstanceState);
 		setContentView(R.layout.appearance);
 		initialize(_savedInstanceState);
@@ -162,4 +162,4 @@ public class AppearanceActivity extends AppCompatActivity {
 	public int getDisplayHeightPixels() {
 		return getResources().getDisplayMetrics().heightPixels;
 	}
-}
+}

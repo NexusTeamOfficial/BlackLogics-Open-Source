@@ -71,7 +71,8 @@ import org.antlr.v4.runtime.*;
 import org.benf.cfr.reader.*;
 import org.json.*;
 import q.rorbin.badgeview.*;
-import com.nexusteam.blacklogics.utils.Helper;
+import com.nexusteam.blacklogics.utils.Helper;
+
 
 public class LibraryManagerActivity extends com.nexusteam.blacklogics.lib.base.LocaleBaseActivity {
 	
@@ -86,7 +87,7 @@ public class LibraryManagerActivity extends com.nexusteam.blacklogics.lib.base.L
 	
 	@Override
 	protected void onCreate(Bundle _savedInstanceState) {
-		DynamicColors.applyToActivityIfAvailable(this);
+		com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
 		super.onCreate(_savedInstanceState);
 		setContentView(R.layout.library_manager);
 		initialize(_savedInstanceState);
@@ -174,4 +175,4 @@ public class LibraryManagerActivity extends com.nexusteam.blacklogics.lib.base.L
 	public int getDisplayHeightPixels() {
 		return getResources().getDisplayMetrics().heightPixels;
 	}
-}
+}

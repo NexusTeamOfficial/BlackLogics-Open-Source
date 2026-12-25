@@ -149,7 +149,7 @@ public class ManagePermissionActivity extends com.nexusteam.blacklogics.lib.base
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
-        DynamicColors.applyToActivityIfAvailable(this);
+        com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
         super.onCreate(savedInstanceState);
         setContentView(R.layout.manage_permission);
 

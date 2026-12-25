@@ -85,7 +85,7 @@ public class ManageFontActivity extends BaseAppCompatActivity
     @Override
     public void onCreate(Bundle savedInstanceState) {
         if (USE_DYNAMIC_COLORS) {
-            DynamicColors.applyToActivityIfAvailable(this);
+            com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
         }
         super.onCreate(savedInstanceState);
         setContentView(R.layout.manage_font_m3);

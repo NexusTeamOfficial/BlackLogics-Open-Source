@@ -70,7 +70,8 @@ import org.antlr.v4.runtime.*;
 import org.benf.cfr.reader.*;
 import org.json.*;
 import q.rorbin.badgeview.*;
-import com.nexusteam.blacklogics.utils.KeyStoreHelper;
+import com.nexusteam.blacklogics.utils.KeyStoreHelper;
+
 
 public class NewKeyStoreActivity extends com.nexusteam.blacklogics.lib.base.LocaleBaseActivity {
 	
@@ -109,7 +110,7 @@ public class NewKeyStoreActivity extends com.nexusteam.blacklogics.lib.base.Loca
 	
 	@Override
 	protected void onCreate(Bundle _savedInstanceState) {
-		DynamicColors.applyToActivityIfAvailable(this);
+		com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
 		super.onCreate(_savedInstanceState);
 		setContentView(R.layout.new_key_store);
 		initialize(_savedInstanceState);
@@ -281,4 +282,4 @@ public class NewKeyStoreActivity extends com.nexusteam.blacklogics.lib.base.Loca
 	public int getDisplayHeightPixels() {
 		return getResources().getDisplayMetrics().heightPixels;
 	}
-}
+}

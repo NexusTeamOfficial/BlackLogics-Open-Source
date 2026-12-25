@@ -86,7 +86,7 @@ public class AddFontCollectionActivity extends BaseAppCompatActivity implements 
 @Override
     public void onCreate(Bundle savedInstanceState) {
         if (USE_DYNAMIC_COLORS) {
-            DynamicColors.applyToActivityIfAvailable(this);
+            com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
         }
         super.onCreate(savedInstanceState);
         setBarTitle(kq.a().a(this, R.string.design_manager_font_title_add_font));

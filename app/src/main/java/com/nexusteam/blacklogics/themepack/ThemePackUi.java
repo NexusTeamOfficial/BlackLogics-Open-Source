@@ -7,6 +7,7 @@ import android.graphics.Typeface;
 import android.graphics.drawable.BitmapDrawable;
 import android.graphics.drawable.Drawable;
 import android.util.Log;
+import android.view.View;
 import android.widget.ImageView;
 import android.widget.TextView;
 
@@ -38,6 +39,66 @@ public final class ThemePackUi {
     private static final HashMap<String, Typeface> FONT_CACHE = new HashMap<String, Typeface>();
 
     private ThemePackUi() {
+    }
+
+    /**
+     * Activity ke Material colours pack ke primary colour se set karta hai (content-based
+     * dynamic colours, Material 1.11+). Pack active nahi hai to purana behaviour — system
+     * wallpaper wale dynamic colours.
+     */
+    public static void applyDynamicColors(Activity a) {
+        if (a == null) return;
+        try {
+            ThemePack pack = active(a);
+            if (pack != null && pack.hasColor("primary")) {
+                com.google.android.material.color.DynamicColorsOptions opts =
+                        new com.google.android.material.color.DynamicColorsOptions.Builder()
+                                .setContentBasedSource(pack.color("primary", 0))
+                                .build();
+                com.google.android.material.color.DynamicColors.applyToActivityIfAvailable(a, opts);
+                return;
+            }
+        } catch (Throwable t) {
+            Log.e(TAG, "applyDynamicColors failed", t);
+        }
+        try {
+            com.google.android.material.color.DynamicColors.applyToActivityIfAvailable(a);
+        } catch (Throwable ignored) {
+        }
+    }
+
+    /** Pack ka on/off switch (effects.snow, effects.christmas ...). */
+    public static boolean effect(Context c, String key, boolean fallback) {
+        try {
+            ThemePack pack = active(c);
+            return pack == null ? fallback : pack.effect(key, fallback);
+        } catch (Throwable t) {
+            return fallback;
+        }
+    }
+
+    /**
+     * Loading dialog (R.layout.loading / R.layout.progress) ke LottieAnimationView pe
+     * pack ki "loading" animation lagata hai. Pack me na ho to purani asset animation chalti rahegi.
+     */
+    public static void applyLoadingLottie(View root) {
+        if (root == null) return;
+        try {
+            ThemePack pack = active(root.getContext());
+            if (pack == null || pack.lottieFile("loading") == null) return;
+            int[] ids = new int[] {
+                    com.nexusteam.blacklogics.R.id.lottie1,
+                    com.nexusteam.blacklogics.R.id.anim_sketchware
+            };
+            for (int i = 0; i < ids.length; i++) {
+                View v = root.findViewById(ids[i]);
+                if (v instanceof LottieAnimationView) {
+                    applyLottie((LottieAnimationView) v, "loading");
+                }
+            }
+        } catch (Throwable t) {
+            Log.e(TAG, "applyLoadingLottie failed", t);
+        }
     }
 
     private static ThemePack active(Context c) {
@@ -171,7 +232,6 @@ public final class ThemePackUi {
                         public void onResult(LottieComposition composition) {
                             try {
                                 view.setComposition(composition);
-                                view.setRepeatCount(0);
                                 view.playAnimation();
                             } catch (Throwable t) {
                                 Log.e(TAG, "applyLottie setComposition failed", t);

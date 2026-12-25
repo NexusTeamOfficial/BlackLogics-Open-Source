@@ -144,7 +144,7 @@ public class SrcViewerActivity extends AppCompatActivity {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
-        if (USE_DYNAMIC_COLORS) DynamicColors.applyToActivityIfAvailable(this);
+        if (USE_DYNAMIC_COLORS) com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
         super.onCreate(savedInstanceState);
 
         MobileAds.initialize(this);
@@ -426,6 +426,7 @@ public class SrcViewerActivity extends AppCompatActivity {
         View view = LayoutInflater.from(this).inflate(R.layout.loading, null);
         LottieAnimationView lottieAnimationView = view.findViewById(R.id.lottie1);
         lottieAnimationView.setAnimation("process.json");
+        com.nexusteam.blacklogics.themepack.ThemePackUi.applyLottie(lottieAnimationView, "loading");
         lottieAnimationView.playAnimation();
         loadingDialog.setContentView(view);
         if (loadingDialog.getWindow() != null) {

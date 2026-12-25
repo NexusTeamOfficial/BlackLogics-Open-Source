@@ -5,11 +5,11 @@
     {
       "id": "sunset",
       "name": "Sunset",
-      "version": 1,
-      "description": "Sunset theme: deep purple + orange, warm editor colours",
-      "zip": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/packs/sunset-v1.zip",
-      "sha256": "3c84e1369b7a756bf30bfd0f70e4777bc1f8aaa0c77dca2692e0015a823ab5ca",
-      "size": 1719
+      "version": 2,
+      "description": "Sunset theme v2: colors + editor + icons + loading lottie + effects (snow off)",
+      "zip": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/packs/sunset-v2.zip",
+      "sha256": "c1e2c34bbb7cdd833b509c6671a75864a10819360e58eaba719f8ea8f5311e57",
+      "size": 2158
     }
   ]
 }

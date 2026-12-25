@@ -62,7 +62,7 @@ public class ManageFirebaseActivity extends BaseAppCompatActivity
 
     @Override
     public void onCreate(Bundle savedInstanceState) {
-        com.google.android.material.color.DynamicColors.applyToActivityIfAvailable(this);
+        com.google.android.material.color.com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
         super.onCreate(savedInstanceState);
         setContentView(R.layout.manage_library_manage_firebase_m3);
 

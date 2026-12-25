@@ -33,6 +33,7 @@ public class ThemePack {
     private final HashMap<String, String> icons = new HashMap<String, String>();
     private final HashMap<String, String> fonts = new HashMap<String, String>();
     private final HashMap<String, String> lottie = new HashMap<String, String>();
+    private final HashMap<String, Boolean> effects = new HashMap<String, Boolean>();
 
     ThemePack(String id, String name, int version, File dir) {
         this.id = id == null ? "" : id;
@@ -61,6 +62,7 @@ public class ThemePack {
             readPathMap(o.optJSONObject("icons"), p.icons);
             readPathMap(o.optJSONObject("fonts"), p.fonts);
             readPathMap(o.optJSONObject("lottie"), p.lottie);
+            readBoolMap(o.optJSONObject("effects"), p.effects);
             return p;
         } catch (Throwable t) {
             Log.e(TAG, "ThemePack.load failed " + dir, t);
@@ -86,6 +88,21 @@ public class ThemePack {
             String v = src.optString(k, null);
             if (v != null && v.trim().length() > 0) dst.put(k, v.trim());
         }
+    }
+
+    private static void readBoolMap(JSONObject src, HashMap<String, Boolean> dst) {
+        if (src == null) return;
+        Iterator<String> it = src.keys();
+        while (it.hasNext()) {
+            String k = it.next();
+            dst.put(k, Boolean.valueOf(src.optBoolean(k, true)));
+        }
+    }
+
+    /** effects.snow / effects.christmas jaise on-off switches. */
+    public boolean effect(String key, boolean fallback) {
+        Boolean v = effects.get(key);
+        return v == null ? fallback : v.booleanValue();
     }
 
     /** "#RRGGBB", "#AARRGGBB", "0xAARRGGBB" ya decimal — sab chalta hai. */

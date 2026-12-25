@@ -78,7 +78,8 @@ import org.benf.cfr.reader.*;
 import org.json.*;
 import q.rorbin.badgeview.*;
 import com.nexusteam.blacklogics.manager.ProjectSettingsManager;
-import com.nexusteam.blacklogics.utils.Helper;
+import com.nexusteam.blacklogics.utils.Helper;
+
 
 public class ResourceEncryptActivity extends com.nexusteam.blacklogics.lib.base.LocaleBaseActivity {
 	
@@ -112,7 +113,7 @@ public class ResourceEncryptActivity extends com.nexusteam.blacklogics.lib.base.
 	
 	@Override
 	protected void onCreate(Bundle _savedInstanceState) {
-		DynamicColors.applyToActivityIfAvailable(this);
+		com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
 		super.onCreate(_savedInstanceState);
 		setContentView(R.layout.resource_encrypt_m3);
 		setupM3Insets();
@@ -241,4 +242,4 @@ public class ResourceEncryptActivity extends com.nexusteam.blacklogics.lib.base.
 	public int getDisplayHeightPixels() {
 		return getResources().getDisplayMetrics().heightPixels;
 	}
-}
+}

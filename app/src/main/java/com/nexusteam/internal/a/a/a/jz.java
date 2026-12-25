@@ -16,6 +16,7 @@ public class jz extends Dialog {
         setContentView(R.layout.progress);
         f318a = ((TextView) findViewById(R.id.tv_progress));
         b = ((LottieAnimationView) findViewById(R.id.anim_sketchware));
+        com.nexusteam.blacklogics.themepack.ThemePackUi.applyLottie(b, "loading");
         this.f318a.setText(kq.a().a(context, R.string.common_message_loading));
         super.setCancelable(false);
     }

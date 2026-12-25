@@ -80,7 +80,7 @@ public class BlocksManagerActivity extends AppCompatActivity {
 
 	@Override
 	protected void onCreate(Bundle savedInstanceState) {
-		DynamicColors.applyToActivityIfAvailable(this);
+		com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
 		super.onCreate(savedInstanceState);
 		setContentView(R.layout.blocks_manager);
 		initialize();

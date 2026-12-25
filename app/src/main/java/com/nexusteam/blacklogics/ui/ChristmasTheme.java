@@ -42,7 +42,9 @@ public final class ChristmasTheme {
         }
         ViewGroup decor = (ViewGroup) activity.getWindow().getDecorView();
         View snow = decor.findViewWithTag(SNOW_TAG);
-        boolean wanted = ENABLED && isSnowEnabled(activity);
+        // Theme pack "effects": {"snow": false} se snow band ho jaata hai.
+        boolean wanted = ENABLED && isSnowEnabled(activity)
+                && com.nexusteam.blacklogics.themepack.ThemePackUi.effect(activity, "snow", true);
         if (wanted && snow == null) {
             snow = new SnowView(activity, null);
             snow.setTag(SNOW_TAG);
@@ -59,6 +61,11 @@ public final class ChristmasTheme {
 
     public static void apply(Activity activity) {
         if (!ENABLED) return;
+        // Theme pack active ho (effects.christmas false) to Christmas overlay skip —
+        // warna pack ke colours pe christmas overlay bhaari pad jaata hai.
+        if (!com.nexusteam.blacklogics.themepack.ThemePackUi.effect(activity, "christmas", true)) {
+            return;
+        }
         activity.getTheme().applyStyle(R.style.ThemeOverlay_Christmas, true);
         TypedValue value = new TypedValue();
         boolean translucent = activity.getTheme().resolveAttribute(

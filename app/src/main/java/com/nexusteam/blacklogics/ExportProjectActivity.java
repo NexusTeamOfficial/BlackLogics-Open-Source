@@ -74,7 +74,8 @@ import com.nexusteam.blacklogics.development.Complex.OnExportProgress;
 import com.nexusteam.blacklogics.development.Complex.OnExportFailed;
 import com.nexusteam.blacklogics.development.Complex.OnExportSuccess;
 import com.nexusteam.blacklogics.development.Complex;
-import java.io.File;
+import java.io.File;
+
 
 public class ExportProjectActivity extends AppCompatActivity {
 	
@@ -106,7 +107,7 @@ public class ExportProjectActivity extends AppCompatActivity {
 	
 	@Override
 	protected void onCreate(Bundle _savedInstanceState) {
-		DynamicColors.applyToActivityIfAvailable(this);
+		com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
 		super.onCreate(_savedInstanceState);
 		setContentView(R.layout.export_project);
 		initialize(_savedInstanceState);
@@ -2350,4 +2351,4 @@ public class ExportProjectActivity extends AppCompatActivity {
 	public int getDisplayHeightPixels() {
 		return getResources().getDisplayMetrics().heightPixels;
 	}
-}
+}

@@ -61,7 +61,7 @@ public class ImagePreviewActivity extends AppCompatActivity {
 
     @Override
     protected void onCreate(Bundle bundle) {
-        DynamicColors.applyToActivityIfAvailable(this);
+        com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
         super.onCreate(bundle);
 
         WindowCompat.setDecorFitsSystemWindows(getWindow(), false);

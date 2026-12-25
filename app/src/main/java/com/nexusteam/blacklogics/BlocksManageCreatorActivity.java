@@ -109,7 +109,8 @@ import android.text.TextWatcher;
 import android.graphics.Color;
 
 import com.nexusteam.internal.ViewHelper;
-import com.nexusteam.internal.fm;
+import com.nexusteam.internal.fm;
+
 
 public class BlocksManageCreatorActivity extends com.nexusteam.blacklogics.lib.base.LocaleBaseActivity {
 	
@@ -168,7 +169,7 @@ public class BlocksManageCreatorActivity extends com.nexusteam.blacklogics.lib.b
 	
 	@Override
 	protected void onCreate(Bundle _savedInstanceState) {
-		DynamicColors.applyToActivityIfAvailable(this);
+		com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
 		super.onCreate(_savedInstanceState);
 		setContentView(R.layout.blocks_manage_creator);
 		initialize(_savedInstanceState);
@@ -641,4 +642,4 @@ public class BlocksManageCreatorActivity extends com.nexusteam.blacklogics.lib.b
 	public int getDisplayHeightPixels() {
 		return getResources().getDisplayMetrics().heightPixels;
 	}
-}
+}

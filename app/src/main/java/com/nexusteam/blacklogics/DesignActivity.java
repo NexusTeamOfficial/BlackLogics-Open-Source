@@ -310,7 +310,7 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 		android.util.Log.d("BL_DESIGN", "onCreate start, sc_id=" + getIntent().getStringExtra("sc_id"));
 		logMem("onCreate start");
 		// same Material You colours as the other (already polished) screens
-		DynamicColors.applyToActivityIfAvailable(this);
+		com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
 		super.onCreate(_savedInstanceState);
 		
 		// edge-to-edge: toolbar aur neeche ke controls system bars ke peeche paint hote hain
@@ -1210,6 +1210,11 @@ public class DesignActivity extends BaseActivity implements CompilerLogListener,
 				loadingDialog.requestWindowFeature(Window.FEATURE_NO_TITLE);
 				loadingDialog.setCancelable(false);
 				loadingDialog.setContentView(R.layout.loading);
+				try {
+					com.nexusteam.blacklogics.themepack.ThemePackUi.applyLoadingLottie(
+						loadingDialog.getWindow() != null
+								? loadingDialog.getWindow().getDecorView() : null);
+				} catch (Throwable ignored) {}
 				
 				if (loadingDialog.getWindow() != null) {
 					loadingDialog.getWindow().setBackgroundDrawable(new ColorDrawable(Color.TRANSPARENT));

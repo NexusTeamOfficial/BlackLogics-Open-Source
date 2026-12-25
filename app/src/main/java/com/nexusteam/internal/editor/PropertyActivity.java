@@ -90,7 +90,7 @@ public class PropertyActivity extends BaseAppCompatActivity implements gi {
 
     @Override
     public void onCreate(Bundle bundle) {
-        if (USE_DYNAMIC_COLORS) DynamicColors.applyToActivityIfAvailable(this);
+        if (USE_DYNAMIC_COLORS) com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
         super.onCreate(bundle);
 
         WindowCompat.setDecorFitsSystemWindows(getWindow(), false);

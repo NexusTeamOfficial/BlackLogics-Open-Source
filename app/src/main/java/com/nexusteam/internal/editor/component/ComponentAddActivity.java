@@ -110,7 +110,7 @@ public class ComponentAddActivity extends BaseAppCompatActivity {
 	
 	@Override
 	public void onCreate(Bundle bundle) {
-		DynamicColors.applyToActivityIfAvailable(this);
+		com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
 		super.onCreate(bundle);
 		
 		WindowCompat.setDecorFitsSystemWindows(getWindow(), false);

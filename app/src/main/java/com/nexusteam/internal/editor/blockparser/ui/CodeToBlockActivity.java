@@ -76,7 +76,7 @@ public class CodeToBlockActivity extends AppCompatActivity {
 
     protected void onCreate(Bundle savedInstanceState) {
         try {
-            DynamicColors.applyToActivityIfAvailable(this);
+            com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
         } catch (Throwable t) {
         }
         super.onCreate(savedInstanceState);

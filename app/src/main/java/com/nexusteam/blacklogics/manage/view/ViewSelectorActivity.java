@@ -73,7 +73,7 @@ public class ViewSelectorActivity extends AppCompatActivity {
         boolean night = (getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK)
                 == Configuration.UI_MODE_NIGHT_YES;
         setTheme(R.style.Theme_ViewSelector);
-        DynamicColors.applyToActivityIfAvailable(this);
+        com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
         super.onCreate(bundle);
 
         Window w = getWindow();

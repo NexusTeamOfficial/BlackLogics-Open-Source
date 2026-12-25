@@ -68,7 +68,8 @@ import org.json.*;
 import q.rorbin.badgeview.*;
 import com.nexusteam.blacklogics.generator.source.ResourceManager;
 import com.nexusteam.blacklogics.utils.Helper;
-import com.nexusteam.blacklogics.development.Complex;
+import com.nexusteam.blacklogics.development.Complex;
+
 
 public class AndroidxBuiltInActivity extends com.nexusteam.blacklogics.lib.base.LocaleBaseActivity {
 	
@@ -88,7 +89,7 @@ public class AndroidxBuiltInActivity extends com.nexusteam.blacklogics.lib.base.
 	
 	@Override
 	protected void onCreate(Bundle _savedInstanceState) {
-		DynamicColors.applyToActivityIfAvailable(this);
+		com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
 		super.onCreate(_savedInstanceState);
 		setContentView(R.layout.androidx_built_in);
 		initialize(_savedInstanceState);
@@ -218,4 +219,4 @@ public class AndroidxBuiltInActivity extends com.nexusteam.blacklogics.lib.base.
 	public int getDisplayHeightPixels() {
 		return getResources().getDisplayMetrics().heightPixels;
 	}
-}
+}

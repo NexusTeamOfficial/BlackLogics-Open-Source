@@ -83,7 +83,7 @@ public class AddSoundActivity extends BaseAppCompatActivity implements View.OnCl
         String strA;
         super.onCreate(bundle);
         
-        DynamicColors.applyToActivityIfAvailable(this);
+        com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
         com.nexusteam.blacklogics.ui.ChristmasTheme.apply(this);
         WindowCompat.setDecorFitsSystemWindows(getWindow(), false);
         boolean night = (getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK)

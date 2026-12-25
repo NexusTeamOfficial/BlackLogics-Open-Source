@@ -23,6 +23,9 @@ public class LoadingDialog {
                 .inflate(R.layout.loading, null);
 
         dialog.setContentView(view);
+
+        // Theme pack ki "loading" lottie (agar pack me hai) — warna layout ki process.json chalti hai.
+        com.nexusteam.blacklogics.themepack.ThemePackUi.applyLoadingLottie(view);
         dialog.setCancelable(false);
 
         if (dialog.getWindow() != null) {

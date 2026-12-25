@@ -65,7 +65,7 @@ public class ManageViewActivity extends AppCompatActivity implements ViewPager.O
 	
 	@Override
 	public void onCreate(Bundle bundle) {
-		DynamicColors.applyToActivityIfAvailable(this);
+		com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
 		super.onCreate(bundle);
 		if (!isTaskRoot() && false) {
 			finish();

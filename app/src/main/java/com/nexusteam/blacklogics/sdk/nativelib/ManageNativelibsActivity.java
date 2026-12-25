@@ -258,7 +258,7 @@ public class ManageNativelibsActivity extends AppCompatActivity {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
-        if (USE_DYNAMIC_COLORS) DynamicColors.applyToActivityIfAvailable(this);
+        if (USE_DYNAMIC_COLORS) com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
         super.onCreate(savedInstanceState);
 
         numProj = getIntent().getStringExtra(EXTRA_SC_ID);

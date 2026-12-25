@@ -157,7 +157,7 @@ public class ImportIconActivity extends BaseAppCompatActivity {
 	// ---------------------------------------------------------------
 	@Override
 	public void onCreate(Bundle savedInstanceState) {
-		DynamicColors.applyToActivityIfAvailable(this);
+		com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
 		super.onCreate(savedInstanceState);
 		setContentView(R.layout.import_icon);
 		

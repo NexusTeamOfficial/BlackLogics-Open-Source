@@ -42,7 +42,7 @@ public class ManageImageActivity extends BaseAppCompatActivity implements ViewPa
 	
 	@Override
 	public void onCreate(Bundle bundle) {
-		DynamicColors.applyToActivityIfAvailable(this);
+		com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
 		super.onCreate(bundle);
 		setContentView(R.layout.manage_image_m3);
 		if (!super.n()) {

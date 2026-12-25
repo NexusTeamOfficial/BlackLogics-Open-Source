@@ -47,7 +47,7 @@ public class OssLicenseActivity extends AppCompatActivity {
 	
 	@Override
 	protected void onCreate(Bundle savedInstanceState) {
-		DynamicColors.applyToActivityIfAvailable(this);
+		com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
 		super.onCreate(savedInstanceState);
 		setContentView(R.layout.activity_oss_license);
 		

@@ -77,7 +77,8 @@ import com.nexusteam.blacklogics.utils.Helper;
 import androidx.appcompat.app.AlertDialog;
 import android.content.pm.PackageInfo;
 import android.content.pm.PackageManager;
-import com.nexusteam.blacklogics.activities.OssLicenseActivity;
+import com.nexusteam.blacklogics.activities.OssLicenseActivity;
+
 
 public class ProgramInformationActivity extends com.nexusteam.blacklogics.lib.base.LocaleBaseActivity {
 	
@@ -121,7 +122,7 @@ public class ProgramInformationActivity extends com.nexusteam.blacklogics.lib.ba
 	
 	@Override
 	protected void onCreate(Bundle _savedInstanceState) {
-		DynamicColors.applyToActivityIfAvailable(this);
+		com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
 		super.onCreate(_savedInstanceState);
 		setContentView(R.layout.program_information);
 		initialize(_savedInstanceState);
@@ -289,4 +290,4 @@ public class ProgramInformationActivity extends com.nexusteam.blacklogics.lib.ba
 	public int getDisplayHeightPixels() {
 		return getResources().getDisplayMetrics().heightPixels;
 	}
-}
+}

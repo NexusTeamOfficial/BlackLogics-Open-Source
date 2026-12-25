@@ -99,7 +99,8 @@ import androidx.core.content.ContextCompat;
 import android.content.pm.PackageManager;
 
 import com.nexusteam.internal.ViewHelper;
-import com.nexusteam.internal.fm;
+import com.nexusteam.internal.fm;
+
 
 public class BlocksManagerDetailsActivity extends AppCompatActivity {
 	
@@ -118,7 +119,7 @@ public class BlocksManagerDetailsActivity extends AppCompatActivity {
 	
 	@Override
 	protected void onCreate(Bundle _savedInstanceState) {
-		DynamicColors.applyToActivityIfAvailable(this);
+		com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
 		super.onCreate(_savedInstanceState);
 		setContentView(R.layout.blocks_manager_details);
 		initialize(_savedInstanceState);
@@ -601,4 +602,4 @@ public class BlocksManagerDetailsActivity extends AppCompatActivity {
 	public int getDisplayHeightPixels() {
 		return getResources().getDisplayMetrics().heightPixels;
 	}
-}
+}
