@@ -102,7 +102,7 @@ public class ComponentMakeActivity extends BaseDialogActivity {
     @Override
     public void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-		com.google.android.material.color.com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
+		com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
 com.nexusteam.blacklogics.ui.ChristmasTheme.apply(this);
 
         setContentView(R.layout.logic_activity_component_make);

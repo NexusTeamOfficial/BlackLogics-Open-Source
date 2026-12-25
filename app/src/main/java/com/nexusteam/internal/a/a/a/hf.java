@@ -1518,7 +1518,7 @@ private void collectImportsEvent() {
         final boolean _edge = isEdgeToEdge();
         final boolean _modern = isModernStructure();
         if (isModernMaterial()) {
-            sb.append("com.google.android.material.color.com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);");
+            sb.append("com.google.android.material.color.DynamicColors.applyToActivityIfAvailable(this);");
             sb.append(b);
         }
         if (_edge) {

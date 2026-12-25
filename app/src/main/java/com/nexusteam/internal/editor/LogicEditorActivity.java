@@ -379,7 +379,7 @@ this.startActivityForResult(var3, 464);*/
 
 	public void onCreate(Bundle var1) {
 		super.onCreate(var1);
-		com.google.android.material.color.com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
+		com.nexusteam.blacklogics.themepack.ThemePackUi.applyDynamicColors(this);
 com.nexusteam.blacklogics.ui.ChristmasTheme.apply(this);
 		com.nexusteam.internal.NewBlocks.registerConverters(getApplicationContext());
 		this.setContentView(com.nexusteam.blacklogics.R.layout.logic_editor);
