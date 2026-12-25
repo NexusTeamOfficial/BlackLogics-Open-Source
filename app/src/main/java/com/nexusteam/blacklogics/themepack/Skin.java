@@ -196,7 +196,8 @@ public final class Skin {
                 }
             } else if (v instanceof TextInputLayout) {
                 if (primary != 0) ((TextInputLayout) v).setBoxStrokeColor(primary);
-                if (secondary != 0) ((TextInputLayout) v).setHintTextColor(secondary);
+                if (secondary != 0) ((TextInputLayout) v).setHintTextColor(
+                        ColorStateList.valueOf(secondary));
             } else if (v instanceof MaterialCardView) {
                 if (tintCards) {
                     if (surface != 0) ((MaterialCardView) v).setCardBackgroundColor(surface);
