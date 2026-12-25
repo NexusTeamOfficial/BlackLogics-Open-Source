@@ -225,9 +225,6 @@ public class hc {
             case "FilterChip":
             v0 = "View.Clickable.TextView.Button.CompoundButton.Chip.FilterChip";
             break;
-            case "InputChip":
-            v0 = "View.Clickable.TextView.Button.CompoundButton.Chip.InputChip";
-            break;
             case "BottomNavigationView":
             v0 = "View.BottomNavigationView";
             break;

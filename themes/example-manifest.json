@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "updated": "2026-12-25",
+  "themes": [
+    {
+      "id": "christmas",
+      "name": "Christmas",
+      "version": 1,
+      "description": "Red/gold Christmas theme with snow lottie",
+      "zip": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/packs/christmas-v1.zip",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "size": 123456
+    }
+  ]
+}

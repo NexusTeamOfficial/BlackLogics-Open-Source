@@ -77,6 +77,13 @@ public class ApplicationLoader extends Application {
         installCrashHandler();
         applyThemeIfChanged();
 
+        // Remote theme packs (colors / icons / fonts / lottie): silent, 12h throttled check.
+        // Naya theme aane par ek baar download hota hai, uske baad hamesha local file se load.
+        try {
+            com.nexusteam.blacklogics.themepack.ThemePackManager.get(this).onAppStart();
+        } catch (Throwable ignored) {
+        }
+
         if (isAlreadyInitialized()) {
             Log.d(TAG, "onCreate: one-time init already done");
             return;

@@ -62,6 +62,7 @@ implements View.OnClickListener {
 	private static final int REQUEST_LANGUAGE = 431;
 	private static final int KEY_CUSTOM_EVENTS = 6;
 	private static final int KEY_CUSTOM_LISTENERS = 7;
+	private static final int KEY_THEME_UPDATES = 8;
 
 	private View root;
 	private AppBarLayout appBar;
@@ -76,6 +77,7 @@ implements View.OnClickListener {
 
 	private View themeRow;
 	private View languageRow;
+	private View themeUpdatesRow;
 
 	@Override
 	protected void onResume() {
@@ -186,6 +188,9 @@ implements View.OnClickListener {
 		languageRow = addTwoLine(contentPrefs, KEY_LANGUAGE, R.drawable.ic_ast_lang,
 		getString(R.string.language),
 		languageLabel());
+		themeUpdatesRow = addTwoLine(contentPrefs, KEY_THEME_UPDATES, R.drawable.ic_ast_theme,
+		"Theme updates",
+		themeUpdatesLabel());
 		if (com.nexusteam.blacklogics.ui.ChristmasTheme.ENABLED) {
 			snowRow = addTwoLine(contentPrefs, KEY_SNOW, R.drawable.ic_ast_snow,
 			getString(R.string.xmas_snow_title),
@@ -267,9 +272,45 @@ implements View.OnClickListener {
 			case KEY_LANGUAGE:
 			showLanguageDialog();
 			break;
+			case KEY_THEME_UPDATES:
+			checkThemeUpdates();
+			break;
 			default:
 			break;
 		}
+	}
+
+	// ------------------------------------------------------------------
+	// Theme packs (GitHub manifest se one-time download)
+	// ------------------------------------------------------------------
+
+	private String themeUpdatesLabel() {
+		com.nexusteam.blacklogics.themepack.ThemePackManager m =
+		com.nexusteam.blacklogics.themepack.ThemePackManager.get(this);
+		long last = m.lastCheckTime();
+		if (last <= 0) return "Check new themes, icons, fonts";
+		try {
+			java.text.DateFormat df = java.text.DateFormat.getDateTimeInstance(
+			java.text.DateFormat.MEDIUM, java.text.DateFormat.SHORT);
+			return "Last check: " + df.format(new java.util.Date(last));
+		} catch (Throwable t) {
+			return "Check new themes, icons, fonts";
+		}
+	}
+
+	private void checkThemeUpdates() {
+		setRowDesc(themeUpdatesRow, "Checking...");
+		com.nexusteam.blacklogics.themepack.ThemePackManager.get(this).checkNow(
+		new com.nexusteam.blacklogics.themepack.ThemePackManager.Callback() {
+			@Override
+			public void onDone(boolean changed, String message) {
+				if (isFinishing()) return;
+				setRowDesc(themeUpdatesRow, message);
+				if (root != null) {
+					Snackbar.make(root, message, Snackbar.LENGTH_SHORT).show();
+				}
+			}
+		});
 	}
 
 	private void openCustomStore(String kind) {
