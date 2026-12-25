@@ -98,9 +98,10 @@ public class ThemeTransferActivity extends AppCompatActivity {
     // ------------------------------------------------------------------
 
     private void doExport() {
+        String id = "";
         try {
             ThemePackManager m = ThemePackManager.get(this);
-            String id = m.getActiveThemeId();
+            id = m.getActiveThemeId();
             if (id == null || id.length() == 0) {
                 showStatus(getString(R.string.tt_export_none));
                 return;
@@ -113,7 +114,7 @@ public class ThemeTransferActivity extends AppCompatActivity {
             showStatus(getString(R.string.tt_exported_to, f.getAbsolutePath()));
             share(f);
         } catch (Throwable t) {
-            showStatus(getString(R.string.tt_export_failed, id));
+            showStatus(getString(R.string.tt_export_failed, id == null ? "" : id));
         }
     }
 

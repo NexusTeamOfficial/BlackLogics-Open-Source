@@ -33,7 +33,47 @@ public final class ThemePackTransfer {
     public static final String EXT = ".bltheme";
     private static final String[] SECTIONS = new String[] {"icons", "lottie", "fonts"};
 
+    /** Last import ka error message (activity me dikhane ke liye). */
+    public static String lastError = "";
+
     private ThemePackTransfer() {
+    }
+
+    /** theme.json validate karta hai. null = theek, warna error text. */
+    public static String validate(JSONObject o) {
+        try {
+            if (o == null) return "theme.json is empty";
+            String id = o.optString("id", "").trim();
+            if (id.length() == 0) return "Missing \"id\"";
+            if (!id.matches("[A-Za-z0-9_-]+")) {
+                return "\"id\" can use only letters, digits, _ and -";
+            }
+            JSONObject colors = o.optJSONObject("colors");
+            if (colors == null) return "Missing \"colors\"";
+            if (ThemePack.color(colors.optString("primary", "")) == null) {
+                return "colors.primary is not a valid colour";
+            }
+            String bad = badColor(colors);
+            if (bad != null) return "colors." + bad + " is not a valid colour";
+            JSONObject dark = o.optJSONObject("colors_dark");
+            if (dark != null) {
+                bad = badColor(dark);
+                if (bad != null) return "colors_dark." + bad + " is not a valid colour";
+            }
+            return null;
+        } catch (Throwable t) {
+            return "Invalid theme.json";
+        }
+    }
+
+    private static String badColor(JSONObject map) {
+        if (map == null) return null;
+        Iterator<String> it = map.keys();
+        while (it.hasNext()) {
+            String k = it.next();
+            if (ThemePack.color(map.optString(k, "")) == null) return k;
+        }
+        return null;
     }
 
     // ------------------------------------------------------------------
@@ -110,6 +150,7 @@ public final class ThemePackTransfer {
 
     /** .bltheme (zip) import karta hai. @return theme id, fail par null. */
     public static String importTheme(Context c, Uri uri) {
+        lastError = "";
         File tmpZip = new File(c.getCacheDir(), "theme_import.zip");
         File tmpDir = new File(c.getCacheDir(), "theme_import_dir");
         try {
@@ -135,6 +176,12 @@ public final class ThemePackTransfer {
             String text = ThemePackFiles.readText(new File(themeDir, "theme.json"));
             if (text == null) return null;
             JSONObject o = new JSONObject(text);
+
+            String err = validate(o);
+            if (err != null) {
+                lastError = err;
+                return null;
+            }
 
             String id = o.optString("id", "");
             id = id.replaceAll("[^A-Za-z0-9_-]", "_");
@@ -168,6 +215,9 @@ public final class ThemePackTransfer {
             return id;
         } catch (Throwable t) {
             Log.e(TAG, "importTheme failed", t);
+            if (lastError == null || lastError.length() == 0) {
+                lastError = "Not a valid .bltheme file";
+            }
             return null;
         } finally {
             try {
