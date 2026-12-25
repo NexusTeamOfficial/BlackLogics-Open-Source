@@ -3,6 +3,56 @@
   "updated": "2026-12-25",
   "themes": [
     {
+      "id": "holi",
+      "version": 1,
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "theme": {
+        "name": "Holi",
+        "colors": {
+          "primary": "#C2185B",
+          "secondary": "#00796B",
+          "on_primary": "#FFFFFF",
+          "stroke_1": "#C2185B",
+          "stroke_2": "#00796B",
+          "background": "#FFF7FB"
+        },
+        "colors_dark": {
+          "background": "#1B0E14",
+          "primary": "#FFB1C8",
+          "secondary": "#7FD8C8",
+          "on_primary": "#1B0E14",
+          "stroke_1": "#FFB1C8",
+          "stroke_2": "#7FD8C8"
+        },
+        "strings": {
+          "greeting": "🎨 Happy Holi 🎨"
+        },
+        "particles": {
+          "type": "confetti",
+          "colors": [
+            "#E91E63",
+            "#FFC107",
+            "#00BCD4",
+            "#8BC34A"
+          ],
+          "colors_dark": [
+            "#FF80AB",
+            "#FFD54F",
+            "#4DD0E1",
+            "#AED581"
+          ]
+        },
+        "icons": {
+          "home_logo": "builtin:ic_blacklogics"
+        },
+        "wishes": {
+          "title": "🎨 Happy Holi 🎨",
+          "message": "BlackLogics ki taraf se rang-birangi shubhkamnayein!"
+        }
+      }
+    },
+    {
       "id": "christmas",
       "version": 1,
       "start": "2026-12-20",
@@ -165,56 +215,6 @@
         "wishes": {
           "title": "🇮🇳 Happy Republic Day 🇮🇳",
           "message": "BlackLogics ki taraf se shubhkamnayein!"
-        }
-      }
-    },
-    {
-      "id": "holi",
-      "version": 1,
-      "start": "2027-03-21",
-      "end": "2027-03-23",
-      "theme": {
-        "name": "Holi",
-        "colors": {
-          "primary": "#C2185B",
-          "secondary": "#00796B",
-          "on_primary": "#FFFFFF",
-          "stroke_1": "#C2185B",
-          "stroke_2": "#00796B",
-          "background": "#FFF7FB"
-        },
-        "colors_dark": {
-          "background": "#1B0E14",
-          "primary": "#FFB1C8",
-          "secondary": "#7FD8C8",
-          "on_primary": "#1B0E14",
-          "stroke_1": "#FFB1C8",
-          "stroke_2": "#7FD8C8"
-        },
-        "strings": {
-          "greeting": "🎨 Happy Holi 🎨"
-        },
-        "particles": {
-          "type": "confetti",
-          "colors": [
-            "#E91E63",
-            "#FFC107",
-            "#00BCD4",
-            "#8BC34A"
-          ],
-          "colors_dark": [
-            "#FF80AB",
-            "#FFD54F",
-            "#4DD0E1",
-            "#AED581"
-          ]
-        },
-        "icons": {
-          "home_logo": "builtin:ic_blacklogics"
-        },
-        "wishes": {
-          "title": "🎨 Happy Holi 🎨",
-          "message": "BlackLogics ki taraf se rang-birangi shubhkamnayein!"
         }
       }
     },

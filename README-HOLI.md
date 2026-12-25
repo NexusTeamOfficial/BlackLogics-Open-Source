@@ -3,7 +3,8 @@
 Zip me:
 - `app/src/main/res/drawable/ic_blacklogics.xml` — naya brand mark (vector, dark ink — light theme ke liye)
 - `app/src/main/res/drawable-night/ic_blacklogics.xml` — wahi icon white ink me (dark theme)
-- `themes/manifest.json` — **Holi** theme entry add ki hui (21–23 March 2027) + baaki entries waisi hi
+- `themes/manifest.json` — **Holi** theme entry **sabse upar**, date window `2026-12-01` → `2026-12-31`
+  (aaj 25 Dec 2026 isi me aata hai) — testing ke liye abhi turant active ho jayega
 - `preview/ic_blacklogics_preview.png` — icon ka approximate preview (repo me nahi jaata)
 
 ## Holi theme me kya hai
@@ -22,8 +23,19 @@ Zip me:
    (drawable add hua hai). Manifest/theme entry khud remote se aati hai, uske liye rebuild nahi chahiye.
 3. Sketchware 601 me compile kar rahe ho to `ic_blacklogics.xml` dono folder me daalo:
    `601/files/resource/drawable/` aur `601/files/resource/drawable-night/` (agar night folder na ho to bana do).
-4. Test: device ki date Holi window (21–23 Mar 2027) me le jao, ya manifest me `start`/`end`
-   aaj ke aas-paas kar do → Settings → Theme updates → home screen pe naya logo + confetti.
+4. Test (abhi): Settings → Theme updates → "Theme pack updated". App restart / home screen pe
+   Holi colours + confetti + naya `ic_blacklogics` logo dikhna chahiye.
+   (Entry list me sabse pehle hai, aur pehla date-match jeetta hai — isliye christmas ke baad
+   bhi Holi hi chalega.)
+
+## Test ke baad
+Holi asli date par lane ke liye manifest me us entry ka `start`/`end` badal do:
+`"start": "2027-03-21", "end": "2027-03-23"` (Holi 2027 = 22 March, Holika Dahan 21 March).
+Aur usko list me sahi jagah (republic ke baad) le jaana — order matter karta hai, jo pehla match
+kare wahi theme lagta hai.
+
+Note: `start`/`end` hataana mat — dono ke bina engine us theme ko skip kar deta hai
+(`scheduledThemeId()` sirf date-window wali entries leta hai).
 
 ## Optional
 - Icon ko **hamesha** dikhana ho to `res/layout/myprojects_m3.xml` me `@+id/baseTop` ka
