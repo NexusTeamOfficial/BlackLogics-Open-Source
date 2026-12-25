@@ -1,0 +1,33 @@
+{
+  "id": "neon-test",
+  "name": "Neon Test",
+  "version": 1,
+  "description": "Theme pack test: colors + editor colors + icons + lottie",
+  "colors": {
+    "primary": "#00E5FF",
+    "primary_dark": "#00B8D4",
+    "accent": "#FF4081",
+    "background": "#0B0E14",
+    "surface": "#12161F",
+    "text": "#E6F7FF",
+    "text_muted": "#7A8899",
+    "status_bar": "#00B8D4",
+    "navigation_bar": "#00B8D4"
+  },
+  "editor": {
+    "background": "#0B0E14",
+    "text": "#E6F7FF",
+    "keyword": "#FF4081",
+    "string": "#00E676",
+    "comment": "#546E7A",
+    "number": "#FFD740"
+  },
+  "icons": {
+    "ic_ast_theme": "icons/ic_ast_theme.png",
+    "ic_ast_snow": "icons/ic_ast_snow.png"
+  },
+  "fonts": {},
+  "lottie": {
+    "test": "lottie/test.json"
+  }
+}

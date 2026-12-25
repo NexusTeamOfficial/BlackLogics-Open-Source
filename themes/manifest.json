@@ -1,5 +1,15 @@
 {
   "schema": 1,
   "updated": "2026-12-25",
-  "themes": []
+  "themes": [
+    {
+      "id": "neon-test",
+      "name": "Neon Test",
+      "version": 1,
+      "description": "Theme pack test: colors + editor colors + icons + lottie",
+      "zip": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/packs/neon-test-v1.zip",
+      "sha256": "015c309fe9ca721bdc4108145753d88e2dcfc921bd603dab8c96ba0e3aae4f15",
+      "size": 1708
+    }
+  ]
 }
