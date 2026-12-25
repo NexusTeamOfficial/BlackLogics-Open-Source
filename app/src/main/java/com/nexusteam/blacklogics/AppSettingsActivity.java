@@ -63,6 +63,7 @@ implements View.OnClickListener {
 	private static final int KEY_CUSTOM_EVENTS = 6;
 	private static final int KEY_CUSTOM_LISTENERS = 7;
 	private static final int KEY_THEME_UPDATES = 8;
+	private static final int KEY_FESTIVAL_SKIN = 9;
 
 	private View root;
 	private AppBarLayout appBar;
@@ -78,6 +79,7 @@ implements View.OnClickListener {
 	private View themeRow;
 	private View languageRow;
 	private View themeUpdatesRow;
+	private View festivalSkinRow;
 
 	@Override
 	protected void onResume() {
@@ -191,6 +193,9 @@ implements View.OnClickListener {
 		themeUpdatesRow = addTwoLine(contentPrefs, KEY_THEME_UPDATES, R.drawable.ic_ast_theme,
 		"Theme updates",
 		themeUpdatesLabel());
+		festivalSkinRow = addTwoLine(contentPrefs, KEY_FESTIVAL_SKIN, R.drawable.ic_ast_theme,
+		"Festival theme",
+		festivalSkinLabel());
 		if (com.nexusteam.blacklogics.ui.ChristmasTheme.ENABLED) {
 			snowRow = addTwoLine(contentPrefs, KEY_SNOW, R.drawable.ic_ast_snow,
 			getString(R.string.xmas_snow_title),
@@ -275,6 +280,12 @@ implements View.OnClickListener {
 			case KEY_THEME_UPDATES:
 			checkThemeUpdates();
 			break;
+			case KEY_FESTIVAL_SKIN:
+			com.nexusteam.blacklogics.themepack.FestivalSkin.setEnabled(this,
+			!com.nexusteam.blacklogics.themepack.FestivalSkin.enabled(this));
+			setRowDesc(festivalSkinRow, festivalSkinLabel());
+			recreate();
+			break;
 			default:
 			break;
 		}
@@ -283,6 +294,11 @@ implements View.OnClickListener {
 	// ------------------------------------------------------------------
 	// Theme packs (GitHub manifest se one-time download)
 	// ------------------------------------------------------------------
+
+	private String festivalSkinLabel() {
+		return com.nexusteam.blacklogics.themepack.FestivalSkin.enabled(this)
+		? "On — festival colours, cards, banner" : "Off — normal Material 3 look";
+	}
 
 	private String themeUpdatesLabel() {
 		com.nexusteam.blacklogics.themepack.ThemePackManager m =

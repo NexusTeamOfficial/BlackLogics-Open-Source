@@ -10,8 +10,13 @@ import android.view.ViewGroup;
 
 import com.nexusteam.blacklogics.R;
 import com.nexusteam.blacklogics.SnowView;
+import com.nexusteam.blacklogics.themepack.FestivalSkin;
+import com.nexusteam.blacklogics.themepack.ThemePack;
 
-/** App-wide Christmas colours. Set ENABLED to false after the season. Java 7 safe. */
+import org.json.JSONArray;
+import org.json.JSONObject;
+
+/** Festival effects (naam purana hai). Sab kuch active theme ke JSON se aata hai. Java 7 safe. */
 public final class ChristmasTheme {
 
     public static final boolean ENABLED = true;
@@ -40,20 +45,45 @@ public final class ChristmasTheme {
                 && value.data != 0) {
             return;
         }
-        ViewGroup decor = (ViewGroup) activity.getWindow().getDecorView();
-        View snow = decor.findViewWithTag(SNOW_TAG);
-        // Theme pack "effects": {"snow": false} se snow band ho jaata hai.
-        boolean wanted = ENABLED && isSnowEnabled(activity)
-                && com.nexusteam.blacklogics.themepack.ThemePackUi.effect(activity, "snow", true);
-        if (wanted && snow == null) {
-            snow = new SnowView(activity, null);
-            snow.setTag(SNOW_TAG);
-            snow.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
-            decor.addView(snow, new ViewGroup.LayoutParams(
+        try {
+            ViewGroup decor = (ViewGroup) activity.getWindow().getDecorView();
+            View old = decor.findViewWithTag(SNOW_TAG);
+            if (old != null) decor.removeView(old);
+
+            if (!ENABLED || !isSnowEnabled(activity)) return;
+            ThemePack pack = FestivalSkin.pack(activity);
+            JSONObject p = pack == null ? null : pack.particles();
+            if (p == null || "none".equals(p.optString("type", "snow"))) return;
+
+            boolean night = FestivalSkin.night(activity);
+            SnowView view = new SnowView(activity, null);
+           /* view.configure(p.optString("type", "snow"), p.optString("emoji", ""),
+                    colors(p, night), p.optInt("count", 40),
+                    "up".equals(p.optString("direction", "down")));*/
+            view.setTag(SNOW_TAG);
+            view.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
+            decor.addView(view, new ViewGroup.LayoutParams(
                     ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
-        } else if (!wanted && snow != null) {
-            decor.removeView(snow);
+        } catch (Throwable ignored) {
         }
+    }
+
+    private static int[] colors(JSONObject p, boolean night) {
+        JSONArray a = night ? p.optJSONArray("colors_dark") : null;
+        if (a == null) a = p.optJSONArray("colors");
+        if (a == null) return null;
+        int[] out = new int[a.length()];
+        for (int i = 0; i < out.length; i++) {
+            Integer c = ThemePack.color(a.optString(i, ""));
+            out[i] = c == null ? 0xFFFFFFFF : c.intValue();
+        }
+        return out;
+    }
+
+    /** Settings row tabhi dikhao jab current theme me particles hon. */
+    public static boolean hasParticles(Context context) {
+        ThemePack pack = FestivalSkin.pack(context);
+        return pack != null && pack.particles() != null;
     }
 
     private ChristmasTheme() {
@@ -61,9 +91,11 @@ public final class ChristmasTheme {
 
     public static void apply(Activity activity) {
         if (!ENABLED) return;
+        // Festival skin off (default) ho to Christmas overlay bhi nahi — app normal look me.
+        if (!FestivalSkin.enabled(activity)) return;
         // Theme pack active ho (effects.christmas false) to Christmas overlay skip —
         // warna pack ke colours pe christmas overlay bhaari pad jaata hai.
-        if (!com.nexusteam.blacklogics.themepack.ThemePackUi.effect(activity, "christmas", true)) {
+        if (!com.nexusteam.blacklogics.themepack.ThemePackUi.effect(activity, "christmas", false)) {
             return;
         }
         activity.getTheme().applyStyle(R.style.ThemeOverlay_Christmas, true);
@@ -85,6 +117,9 @@ public final class ChristmasTheme {
             @Override public void onActivityStarted(Activity activity) {}
             @Override public void onActivityResumed(Activity activity) {
                 syncSnow(activity);
+                if (activity.getClass().getName().endsWith(".MyProjectsActivity")) {
+                    com.nexusteam.blacklogics.themepack.ThemePackUi.showWishIfAny(activity);
+                }
             }
             @Override public void onActivityPaused(Activity activity) {}
             @Override public void onActivityStopped(Activity activity) {}
