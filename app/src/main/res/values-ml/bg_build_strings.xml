@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bg_title">BlackLogics ബിൽഡ്</string>
+    <string name="bg_started">ബാക്ക്ഗ്രൗണ്ട് ബിൽഡ് തുടങ്ങി</string>
+    <string name="bg_preparing">പ്രോജക്റ്റ് തയ്യാറാക്കുന്നു…</string>
+    <string name="bg_source">സോഴ്സ് കോഡ് നിർമ്മിക്കുന്നു…</string>
+    <string name="bg_resources">റിസോഴ്സുകൾ പകർത്തുന്നു…</string>
+    <string name="bg_aapt">റിസോഴ്സുകൾ കംപൈൽ ചെയ്യുന്നു (AAPT2)…</string>
+    <string name="bg_ecj">Java കംപൈൽ ചെയ്യുന്നു (ECJ)…</string>
+    <string name="bg_proguard">ProGuard പ്രവർത്തിക്കുന്നു…</string>
+    <string name="bg_encrypt">സ്ട്രിങ്ങുകൾ എൻക്രിപ്റ്റ് ചെയ്യുന്നു…</string>
+    <string name="bg_dex">DEX നിർമ്മിക്കുന്നു (%s)…</string>
+    <string name="bg_package">APK പാക്ക് ചെയ്യുന്നു…</string>
+    <string name="bg_sign">APK സൈൻ ചെയ്യുന്നു…</string>
+    <string name="bg_done">ബിൽഡ് പൂർത്തിയായി. ഇൻസ്റ്റാൾ ചെയ്യാൻ ടാപ്പ് ചെയ്യുക</string>
+    <string name="bg_done_short">ബിൽഡ് പൂർത്തിയായി</string>
+    <string name="bg_failed">ബിൽഡ് പരാജയപ്പെട്ടു</string>
+    <string name="bg_cancelled">ബിൽഡ് റദ്ദാക്കി</string>
+    <string name="bg_cancelling">റദ്ദാക്കുന്നു…</string>
+    <string name="bg_scheduled">ബിൽഡ് ഷെഡ്യൂൾ ചെയ്തു</string>
+    <string name="bg_schedule_failed">ബിൽഡ് ഷെഡ്യൂൾ ചെയ്യാനായില്ല</string>
+    <string name="bg_allow_alarm">“Alarms &amp; reminders” അനുവദിച്ച ശേഷം സമയം വീണ്ടും സജ്ജമാക്കുക</string>
+    <string name="bg_toggle_title">ബാക്ക്ഗ്രൗണ്ട് ബിൽഡ്</string>
+    <string name="bg_toggle_desc">ഓൺ ചെയ്ത് Save അമർത്തുക, ബിൽഡ് ബാക്ക്ഗ്രൗണ്ടിൽ തുടങ്ങും</string>
+    <string name="bg_sel_search">ഫയൽ തിരയുക</string>
+    <string name="bg_sel_all">എല്ലാം തിരഞ്ഞെടുക്കുക</string>
+    <string name="bg_sel_clear">മായ്ക്കുക</string>
+    <string name="bg_sel_save">സേവ് ചെയ്യുക</string>
+    <string name="bg_sel_title">തിരഞ്ഞെടുത്ത ഫയലുകൾ മാത്രം കമ്പൈൽ ചെയ്യുക</string>
+    <string name="bg_sel_desc">.java ഫയലുകൾ തിരഞ്ഞെടുക്കാൻ ടാപ്പ് ചെയ്യുക</string>
+    <string name="bg_sel_desc_n">%1$d ഫയലുകൾ തിരഞ്ഞെടുത്തു — മാറ്റാൻ ടാപ്പ് ചെയ്യുക</string>
+    <string name="bg_sel_open_fail">ഫയൽ പട്ടിക തുറന്നില്ല</string>
+    <string name="bg_sched_title">ബിൽഡ് ഷെഡ്യൂൾ ചെയ്യുക</string>
+    <string name="bg_sched_desc">സമയം സെറ്റ് ചെയ്യാൻ ടാപ്പ് ചെയ്യുക</string>
+    <string name="bg_sched_at">ഷെഡ്യൂൾ ചെയ്തു: %1$s</string>
+    <string name="bg_sched_done">ഷെഡ്യൂൾ ചെയ്തു</string>
+</resources>

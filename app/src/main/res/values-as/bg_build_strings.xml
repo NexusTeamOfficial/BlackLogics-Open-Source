@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bg_title">BlackLogics বিল্ড</string>
+    <string name="bg_started">বেকগ্ৰাউণ্ড বিল্ড আৰম্ভ হ’ল</string>
+    <string name="bg_preparing">প্ৰজেক্ট সাজু কৰা হৈছে…</string>
+    <string name="bg_source">ছ’ৰ্চ ক’ড তৈয়াৰ হৈছে…</string>
+    <string name="bg_resources">ৰিচ’ৰ্চ কপি হৈ আছে…</string>
+    <string name="bg_aapt">ৰিচ’ৰ্চ কম্পাইল হৈ আছে (AAPT2)…</string>
+    <string name="bg_ecj">Java কম্পাইল হৈ আছে (ECJ)…</string>
+    <string name="bg_proguard">ProGuard চলি আছে…</string>
+    <string name="bg_encrypt">ষ্ট্ৰিং এনক্ৰিপ্ট হৈ আছে…</string>
+    <string name="bg_dex">DEX তৈয়াৰ হৈ আছে (%s)…</string>
+    <string name="bg_package">APK পেক হৈ আছে…</string>
+    <string name="bg_sign">APK চাইন হৈ আছে…</string>
+    <string name="bg_done">বিল্ড সম্পূৰ্ণ। ইনষ্টল কৰিবলৈ টেপ কৰক</string>
+    <string name="bg_done_short">বিল্ড সম্পূৰ্ণ</string>
+    <string name="bg_failed">বিল্ড বিফল হ’ল</string>
+    <string name="bg_cancelled">বিল্ড বাতিল কৰা হ’ল</string>
+    <string name="bg_cancelling">বাতিল কৰা হৈছে…</string>
+    <string name="bg_scheduled">বিল্ড শ্বিডিউল হ’ল</string>
+    <string name="bg_schedule_failed">বিল্ড শ্বিডিউল কৰিব পৰা নগ’ল</string>
+    <string name="bg_allow_alarm">“Alarms &amp; reminders” অনুমতি দিয়ক, তাৰ পিছত সময় পুনৰ ছেট কৰক</string>
+    <string name="bg_toggle_title">বেকগ্ৰাউণ্ড বিল্ড</string>
+    <string name="bg_toggle_desc">অন কৰি Save টিপক, বিল্ড বেকগ্ৰাউণ্ডত আৰম্ভ হ’ব</string>
+    <string name="bg_sel_search">ফাইল বিচাৰক</string>
+    <string name="bg_sel_all">সকলো বাছক</string>
+    <string name="bg_sel_clear">আঁতৰাওক</string>
+    <string name="bg_sel_save">ছেভ কৰক</string>
+    <string name="bg_sel_title">বাছনি কৰা ফাইলসমূহহে কম্পাইল কৰক</string>
+    <string name="bg_sel_desc">.java ফাইলসমূহ বাছনি কৰিবলৈ টিপক</string>
+    <string name="bg_sel_desc_n">%1$d ফাইল বাছনি কৰা হ\'ল — সলনি কৰিবলৈ টিপক</string>
+    <string name="bg_sel_open_fail">ফাইল তালিকা খোলা নহ\'ল</string>
+    <string name="bg_sched_title">বিল্ড শ্বেডুল কৰক</string>
+    <string name="bg_sched_desc">সময় ছেট কৰিবলৈ টিপক</string>
+    <string name="bg_sched_at">শ্বেডুল কৰা হ\'ল: %1$s</string>
+    <string name="bg_sched_done">শ্বেডুল কৰা হ\'ল</string>
+</resources>

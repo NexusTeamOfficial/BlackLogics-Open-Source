@@ -238,7 +238,7 @@ public class ManageViewFragment extends BaseFragment {
             ProjectFileBean projectFileBean = (ProjectFileBean) ManageViewFragment.this.d.get(i);
             c0064a.c.setImageResource(a(projectFileBean.options));
             c0064a.d.setText(projectFileBean.getXmlName());
-            c0064a.e.setText(projectFileBean.getJavaName());
+            c0064a.e.setText(javaNameFor(projectFileBean));
             if (projectFileBean.isSelected) {
                 c0064a.f.setBackgroundResource(R.drawable.mv_select_bg);
                 c0064a.g.setImageResource(R.drawable.ic_mv_check);
@@ -331,6 +331,39 @@ public class ManageViewFragment extends BaseFragment {
             String strReplace = String.format("%4s", Integer.toBinaryString(i)).replace(' ', ExternalAnnotationProvider.NULLABLE);
             return ManageViewFragment.this.getContext().getResources().getIdentifier("activity_" + strReplace, "drawable", ManageViewFragment.this.getContext().getPackageName());
         }
+    }
+
+    /**
+     * Fragment screens ka naam "...Fragment" hota hai, activity ka "...Activity".
+     * Pehle yahan hamesha getJavaName() aata tha jo har jagah "Activity" laga deta hai,
+     * isliye Manage View me fragment bhi DrgaActivity dikhta tha jabki src me DrgaFragment.
+     */
+    private static String javaNameFor(ProjectFileBean bean) {
+        try {
+            if (bean != null) {
+                com.nexusteam.blacklogics.generator.source.model.ActivityTypeRegistry reg =
+                        com.nexusteam.blacklogics.generator.source.model.ActivityTypeRegistry.getInstance();
+                String layout = bean.getXmlName();
+                String base = bean.fileName != null ? bean.fileName : layout;
+                String[] keys = new String[] {
+                        bean.getJavaName(),
+                        com.nexusteam.blacklogics.generator.source.model.ActivityNaming
+                                .toActivityClassName(base),
+                        base
+                };
+                for (int i = 0; i < keys.length; i++) {
+                    if (keys[i] == null) continue;
+                    com.nexusteam.blacklogics.generator.source.model.ActivityConfig cfg =
+                            reg.getActivityConfig(keys[i]);
+                    if (cfg != null && cfg.getType() != null) {
+                        return com.nexusteam.blacklogics.generator.source.model.ActivityNaming
+                                .toClassName(base, cfg.getType()) + ".java";
+                    }
+                }
+            }
+        } catch (Throwable ignored) {
+        }
+        return bean != null ? bean.getJavaName() : "";
     }
 
     public void a(boolean z) {

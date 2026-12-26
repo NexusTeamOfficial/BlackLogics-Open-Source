@@ -171,6 +171,15 @@ for (ActivityStructureRegistry.ViewItem _a : this.activityManager.getActivities(
 					skippedCount++;
 					continue;
 				}
+
+				// Deleted screen ka stale entry: layout hi nahi hai to generate mat karo.
+				// Warna R.layout.xxx missing wala compile error aata tha.
+				if (!layoutFileExists(layoutName)) {
+					System.out.println("⏭️ Skipped (layout missing, deleted screen): " + activityName
+							+ " / " + layoutName);
+					skippedCount++;
+					continue;
+				}
 				
 				System.out.println("Extracting code for: " + activityName);
 				
@@ -189,6 +198,22 @@ for (ActivityStructureRegistry.ViewItem _a : this.activityManager.getActivities(
 	}
 	
 	
+	/** Project data me layout XML hai ya nahi (deleted screens ka stale entry pakadne ke liye). */
+	private boolean layoutFileExists(String layoutName) {
+		try {
+			if (layoutName == null) return false;
+			String n = layoutName.trim();
+			if (n.endsWith(".xml")) n = n.substring(0, n.length() - 4);
+			if (n.length() == 0) return false;
+			File a = new File(layoutPath + "/files/resource/layout/" + n + ".xml");
+			if (a.exists()) return true;
+			File b = new File(projectPath + "/files/resource/layout/" + n + ".xml");
+			return b.exists();
+		} catch (Throwable t) {
+			return true;   // check fail ho to purana behaviour (skip nahi)
+		}
+	}
+
 	private boolean isJavaFileAlreadyAvailable(String activityName) {
 		if (activityName == null || activityName.trim().isEmpty()) return false;
 		

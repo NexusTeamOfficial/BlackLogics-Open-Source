@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bg_title">BlackLogics బిల్డ్</string>
+    <string name="bg_started">బ్యాక్‌గ్రౌండ్ బిల్డ్ మొదలైంది</string>
+    <string name="bg_preparing">ప్రాజెక్ట్ సిద్ధమవుతోంది…</string>
+    <string name="bg_source">సోర్స్ కోడ్ తయారవుతోంది…</string>
+    <string name="bg_resources">రిసోర్స్‌లు కాపీ అవుతున్నాయి…</string>
+    <string name="bg_aapt">రిసోర్స్‌లు కంపైల్ అవుతున్నాయి (AAPT2)…</string>
+    <string name="bg_ecj">Java కంపైల్ అవుతోంది (ECJ)…</string>
+    <string name="bg_proguard">ProGuard నడుస్తోంది…</string>
+    <string name="bg_encrypt">స్ట్రింగ్‌లు ఎన్‌క్రిప్ట్ అవుతున్నాయి…</string>
+    <string name="bg_dex">DEX తయారవుతోంది (%s)…</string>
+    <string name="bg_package">APK ప్యాక్ అవుతోంది…</string>
+    <string name="bg_sign">APK సైన్ అవుతోంది…</string>
+    <string name="bg_done">బిల్డ్ పూర్తయింది. ఇన్‌స్టాల్ చేయడానికి నొక్కండి</string>
+    <string name="bg_done_short">బిల్డ్ పూర్తయింది</string>
+    <string name="bg_failed">బిల్డ్ విఫలమైంది</string>
+    <string name="bg_cancelled">బిల్డ్ రద్దు అయింది</string>
+    <string name="bg_cancelling">రద్దు అవుతోంది…</string>
+    <string name="bg_scheduled">బిల్డ్ షెడ్యూల్ అయింది</string>
+    <string name="bg_schedule_failed">బిల్డ్ షెడ్యూల్ చేయలేకపోయాం</string>
+    <string name="bg_allow_alarm">“Alarms &amp; reminders” అనుమతించి, సమయాన్ని మళ్లీ సెట్ చేయండి</string>
+    <string name="bg_toggle_title">బ్యాక్‌గ్రౌండ్ బిల్డ్</string>
+    <string name="bg_toggle_desc">ఆన్ చేసి Save నొక్కండి, బిల్డ్ బ్యాక్‌గ్రౌండ్‌లో మొదలవుతుంది</string>
+    <string name="bg_sel_search">ఫైల్ వెతకండి</string>
+    <string name="bg_sel_all">అన్నీ ఎంచుకోండి</string>
+    <string name="bg_sel_clear">తొలగించండి</string>
+    <string name="bg_sel_save">సేవ్ చేయండి</string>
+    <string name="bg_sel_title">ఎంచుకున్న ఫైల్స్ మాత్రమే కంపైల్ చేయి</string>
+    <string name="bg_sel_desc">.java ఫైల్స్ ఎంచుకోవడానికి ట్యాప్ చేయండి</string>
+    <string name="bg_sel_desc_n">%1$d ఫైల్స్ ఎంచుకున్నారు — మార్చడానికి ట్యాప్ చేయండి</string>
+    <string name="bg_sel_open_fail">ఫైల్ జాబితా తెరవలేదు</string>
+    <string name="bg_sched_title">బిల్డ్ షెడ్యూల్ చేయండి</string>
+    <string name="bg_sched_desc">సమయం సెట్ చేయడానికి ట్యాప్ చేయండి</string>
+    <string name="bg_sched_at">షెడ్యూల్ చేశారు: %1$s</string>
+    <string name="bg_sched_done">షెడ్యూల్ అయింది</string>
+</resources>

@@ -160,7 +160,13 @@ public class PresetSettingActivity extends BaseAppCompatActivity implements View
                 iD = -1;
                 break;
         }
-        this.c.setImageResource(iD);
+        // ez.d/e/f unknown naam par -1 deta hai -> setImageResource(-1) crash karta tha
+        // (Resources$NotFoundException). 0/-1 par image clear kar dete hain.
+        if (iD > 0) {
+            this.c.setImageResource(iD);
+        } else {
+            this.c.setImageDrawable(null);
+        }
         this.d.setText(str);
     }
 

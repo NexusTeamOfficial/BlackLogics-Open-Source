@@ -1104,7 +1104,9 @@ public class AndroidManifestGenerator {
 			autoRegisterComponentPermissions(this.sc_id);
 			autoRegisterServices(this.sc_id);
 			autoRegisterFirebaseMessagingService(this.sc_id);
-			registerDefaultDebugActivity();
+			// Project settings -> "Enable logging": OFF ho to DebugActivity (logcat screen)
+			// manifest me nahi jaati.
+			if (isLoggingEnabled()) registerDefaultDebugActivity();
 			applyCustomAppComponents(this.sc_id);
 			applyProjectSettings();
 			applyManifestInjection(this.sc_id);
@@ -1204,6 +1206,48 @@ public class AndroidManifestGenerator {
 * targetSdkVersion of this project (gradle / project settings), used for the attributes that
 * only exist on newer platforms. Falls back to 34 when the project is not loaded.
 */	
+	/** Project settings -> "Allow backup". */
+	private boolean isAllowBackup() {
+		try {
+			if (sc_id != null && !sc_id.trim().isEmpty() && loadedContext != null) {
+				com.nexusteam.blacklogics.manager.ProjectSettingsManager s =
+						new com.nexusteam.blacklogics.manager.ProjectSettingsManager(sc_id);
+				s.load(loadedContext);
+				return s.isBackupEnabled();
+			}
+		} catch (Throwable ignored) {
+		}
+		return true;
+	}
+
+	/** Project settings -> "Enable logging". */
+	private boolean isLoggingEnabled() {
+		try {
+			if (sc_id != null && !sc_id.trim().isEmpty() && loadedContext != null) {
+				com.nexusteam.blacklogics.manager.ProjectSettingsManager s =
+						new com.nexusteam.blacklogics.manager.ProjectSettingsManager(sc_id);
+				s.load(loadedContext);
+				return s.isEnableLogging();
+			}
+		} catch (Throwable ignored) {
+		}
+		return true;
+	}
+
+	/** Build settings -> "Don't include http-legacy-28.dex". */
+	private boolean isNoHttpLegacy() {
+		try {
+			if (sc_id != null && !sc_id.trim().isEmpty()) {
+				com.nexusteam.blacklogics.model.BuildSettings bs =
+						new com.nexusteam.blacklogics.model.BuildSettings(sc_id);
+				com.nexusteam.blacklogics.bean.BuildSettingsConfig c = bs.loadConfig();
+				return c != null && c.isNoHttpLegacy();
+			}
+		} catch (Throwable ignored) {
+		}
+		return false;
+	}
+
 	private int resolveTargetSdk() {
 		int target = 34;
 		try {
@@ -1258,7 +1302,8 @@ public class AndroidManifestGenerator {
 		xml.append("    </queries>\n\n");
 		
 		xml.append("    <application\n");
-		xml.append("        android:allowBackup=\"true\"\n");
+		xml.append("        android:allowBackup=\"")
+				.append(isAllowBackup() ? "true" : "false").append("\"\n");
 		xml.append("        android:icon=\"").append(safe(appIcon)).append("\"\n");
 		xml.append("        android:label=\"@string/app_name\"\n");
 		xml.append("        android:name=\"").append(safe(applicationClassName)).append("\"\n");
@@ -1437,6 +1482,15 @@ public class AndroidManifestGenerator {
 			xml.append("\n\n");
 		}
 		
+		// ---- Build Settings: "Don't include http-legacy-28.dex" ----
+		// OFF (default) -> apache http legacy library manifest me jaati hai (purane devices
+		// ke liye zaroori). ON -> nahi jaati.
+		if (!isNoHttpLegacy()) {
+			xml.append("        <uses-library\n");
+			xml.append("            android:name=\"org.apache.http.legacy\"\n");
+			xml.append("            android:required=\"false\" />\n\n");
+		}
+
 		xml.append("    </application>\n");
 		xml.append("</manifest>\n");
 		return xml.toString();

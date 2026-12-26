@@ -92,6 +92,9 @@ public class ProjectBuilder {
             dataManager.extractAllJavaCodes();
             extractJavaFiles();
             dataManager.extractAndSaveAllXmlCodes();
+            // Deleted screens ka generated source mysc/ aur files/java me pada rehta tha aur
+            // ECJ use phir bhi compile karta tha (R.layout.xxx missing wale errors).
+            removeStaleScreens();
             extractGradleFiles();
             extractProGuardRules();
             extractResources();
@@ -100,6 +103,109 @@ public class ProjectBuilder {
             Log.e(TAG, "buildProject failed", e);
             return false;
         }
+    }
+
+
+    /**
+     * Deleted screens ka generated java/layout ab build ke end me hat jata hai.
+     * Current screens (ActivityStructureRegistry) ke alawa ...Activity.java / ...Fragment.java
+     * mysc java dir, project data files/java aur files/resource/layout me se delete.
+     */
+    private void removeStaleScreens() {
+        try {
+            ActivityStructureRegistry reg = new ActivityStructureRegistry();
+            reg.load(context, sc_id);
+            List<ActivityStructureRegistry.ViewItem> items = reg.getActivities();
+
+            java.util.HashSet<String> keepJava = new java.util.HashSet<String>();
+            java.util.HashSet<String> keepXml = new java.util.HashSet<String>();
+            for (int i = 0; i < items.size(); i++) {
+                ActivityStructureRegistry.ViewItem it = items.get(i);
+                if (it == null) continue;
+                String j = it.getJavaName();
+                if (j != null && j.trim().length() > 0) {
+                    j = j.trim();
+                    if (!j.endsWith(".java")) j = j + ".java";
+                    keepJava.add(j);
+                }
+                String x = it.getXmlName();
+                if (x != null && x.trim().length() > 0) {
+                    x = x.trim();
+                    if (!x.endsWith(".xml")) x = x + ".xml";
+                    keepXml.add(x);
+                }
+            }
+            if (keepJava.isEmpty()) return;
+
+            int removed = 0;
+
+            // 1. mysc ka generated java package dir
+            removed += deleteStaleJava(new File(projectPath + "app/src/main/java/" + packagePath + "/"),
+                    keepJava, false);
+            // 2. project data ka files/java (ECJ isko bhi compile karta hai)
+            removed += deleteStaleJava(new File(basePath + "/.blacklogics/data/" + sc_id + "/files/java"),
+                    keepJava, true);
+            // 3. project data ka files/resource/layout
+            removed += deleteStaleLayouts(new File(basePath + "/.blacklogics/data/" + sc_id
+                    + "/files/resource/layout"), keepXml);
+            // 4. mysc ka res/layout
+            removed += deleteStaleLayouts(new File(projectPath + "app/src/main/res/layout"), keepXml);
+
+            if (removed > 0) Log.d(TAG, "stale deleted screens removed: " + removed + " file(s)");
+        } catch (Throwable t) {
+            Log.e(TAG, "removeStaleScreens failed", t);
+        }
+    }
+
+    private int deleteStaleJava(File dir, java.util.HashSet<String> keep, boolean recursive) {
+        int count = 0;
+        try {
+            if (dir == null || !dir.exists()) return 0;
+            File[] files = dir.listFiles();
+            if (files == null) return 0;
+            for (int i = 0; i < files.length; i++) {
+                File f = files[i];
+                if (f.isDirectory()) {
+                    if (recursive) count += deleteStaleJava(f, keep, true);
+                    continue;
+                }
+                String n = f.getName();
+                if (!n.endsWith(".java")) continue;
+                // sirf generated screen files; support classes (RequestNetwork etc.) chhodo
+                if (!(n.endsWith("Activity.java") || n.endsWith("Fragment.java"))) continue;
+                if (keep.contains(n)) continue;
+                if (f.delete()) {
+                    count++;
+                    Log.d(TAG, "stale java removed: " + f.getAbsolutePath());
+                }
+            }
+        } catch (Throwable t) {
+            Log.e(TAG, "deleteStaleJava failed", t);
+        }
+        return count;
+    }
+
+    private int deleteStaleLayouts(File dir, java.util.HashSet<String> keepXml) {
+        int count = 0;
+        try {
+            if (dir == null || !dir.exists() || keepXml == null || keepXml.isEmpty()) return 0;
+            File[] files = dir.listFiles();
+            if (files == null) return 0;
+            for (int i = 0; i < files.length; i++) {
+                File f = files[i];
+                if (!f.isFile()) continue;
+                String n = f.getName();
+                if (!n.endsWith(".xml")) continue;
+                if (keepXml.contains(n)) continue;
+                if (f.delete()) {
+                    count++;
+                    Log.d(TAG, "stale layout removed: " + f.getAbsolutePath());
+                }
+            }
+        } catch (Throwable t) {
+            Log.e(TAG, "deleteStaleLayouts failed", t);
+        }
+        return count;
     }
 
     private void createDirectories() {

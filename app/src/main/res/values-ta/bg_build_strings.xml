@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bg_title">BlackLogics பில்டு</string>
+    <string name="bg_started">பின்னணி பில்டு தொடங்கியது</string>
+    <string name="bg_preparing">ப்ராஜெக்ட் தயாராகிறது…</string>
+    <string name="bg_source">சோர்ஸ் கோடு உருவாகிறது…</string>
+    <string name="bg_resources">ரிசோர்ஸ்கள் நகலெடுக்கப்படுகின்றன…</string>
+    <string name="bg_aapt">ரிசோர்ஸ்கள் கம்பைல் ஆகின்றன (AAPT2)…</string>
+    <string name="bg_ecj">Java கம்பைல் ஆகிறது (ECJ)…</string>
+    <string name="bg_proguard">ProGuard இயங்குகிறது…</string>
+    <string name="bg_encrypt">ஸ்ட்ரிங்குகள் என்க்ரிப்ட் ஆகின்றன…</string>
+    <string name="bg_dex">DEX உருவாகிறது (%s)…</string>
+    <string name="bg_package">APK பேக் ஆகிறது…</string>
+    <string name="bg_sign">APK கையொப்பமிடப்படுகிறது…</string>
+    <string name="bg_done">பில்டு முடிந்தது. நிறுவ தட்டவும்</string>
+    <string name="bg_done_short">பில்டு முடிந்தது</string>
+    <string name="bg_failed">பில்டு தோல்வியடைந்தது</string>
+    <string name="bg_cancelled">பில்டு ரத்து செய்யப்பட்டது</string>
+    <string name="bg_cancelling">ரத்து செய்யப்படுகிறது…</string>
+    <string name="bg_scheduled">பில்டு திட்டமிடப்பட்டது</string>
+    <string name="bg_schedule_failed">பில்டை திட்டமிட முடியவில்லை</string>
+    <string name="bg_allow_alarm">“Alarms &amp; reminders” அனுமதித்து, நேரத்தை மீண்டும் அமைக்கவும்</string>
+    <string name="bg_toggle_title">பின்னணி பில்டு</string>
+    <string name="bg_toggle_desc">இயக்கி Save தட்டவும், பில்டு பின்னணியில் தொடங்கும்</string>
+    <string name="bg_sel_search">ஃபைல் தேடு</string>
+    <string name="bg_sel_all">அனைத்தும் தேர்வு</string>
+    <string name="bg_sel_clear">அழி</string>
+    <string name="bg_sel_save">சேமி</string>
+    <string name="bg_sel_title">தேர்ந்தெடுத்த ஃபைல்களை மட்டும் கம்பைல் செய்</string>
+    <string name="bg_sel_desc">.java ஃபைல்களை தேர்ந்தெடுக்க தட்டவும்</string>
+    <string name="bg_sel_desc_n">%1$d ஃபைல்கள் தேர்ந்தெடுக்கப்பட்டன — மாற்ற தட்டவும்</string>
+    <string name="bg_sel_open_fail">ஃபைல் பட்டியல் திறக்கவில்லை</string>
+    <string name="bg_sched_title">பில்டை ஷெட்யூல் செய்</string>
+    <string name="bg_sched_desc">நேரம் அமைக்க தட்டவும்</string>
+    <string name="bg_sched_at">ஷெட்யூல்: %1$s</string>
+    <string name="bg_sched_done">ஷெட்யூல் ஆனது</string>
+</resources>

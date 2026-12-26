@@ -78,6 +78,10 @@ public class BuildSettingsActivity extends AppCompatActivity {
     private MaterialSwitch swHttp;
     private MaterialSwitch swLogcat;
     private MaterialSwitch swIncremental;
+    private MaterialSwitch swBackground;
+    private MaterialSwitch swSelective;
+    private TextView tvScheduleDesc;
+    private long scheduledAt = 0L;
 
     private boolean advancedOpen = false;
 
@@ -101,6 +105,7 @@ public class BuildSettingsActivity extends AppCompatActivity {
         if (this.scId == null) this.scId = "";
         this.settings = new BuildSettings(this.scId);
         this.config = this.settings.loadConfig();
+        this.scheduledAt = com.nexusteam.blacklogics.compiler.BuildScheduler.scheduledAt(this);
 
         bindInputs();
         bindChoices();
@@ -369,6 +374,63 @@ public class BuildSettingsActivity extends AppCompatActivity {
             }
         }
 
+        // ---- Background build ----
+        View bgRow = findViewById(R.id.row_background_build);
+        if (bgRow != null) {
+            setToggle(bgRow, R.drawable.ic_bs_build,
+                    com.nexusteam.internal.StringResourceManager.a().a(BuildSettingsActivity.this, R.string.bg_toggle_title),
+                    com.nexusteam.internal.StringResourceManager.a().a(BuildSettingsActivity.this, R.string.bg_toggle_desc));
+            this.swBackground = (MaterialSwitch) bgRow.findViewById(R.id.switch_view);
+            if (this.swBackground != null) {
+                this.swBackground.setChecked(this.config.isBackgroundBuildActive());
+                this.swBackground.setOnCheckedChangeListener(
+                        new CompoundButton.OnCheckedChangeListener() {
+                            @Override
+                            public void onCheckedChanged(CompoundButton button, boolean checked) {
+                                updateSaveState();
+                            }
+                        });
+            }
+        }
+
+        // ---- Compile only selected files ----
+        View selRow = findViewById(R.id.row_selective);
+        if (selRow != null) {
+            setToggle(selRow, R.drawable.ic_bs_incremental,
+                    getString(R.string.bg_sel_title),
+                    selectiveDesc());
+            this.swSelective = (MaterialSwitch) selRow.findViewById(R.id.switch_view);
+            if (this.swSelective != null) {
+                this.swSelective.setChecked(this.config.isSelectiveCompileActive());
+                this.swSelective.setOnCheckedChangeListener(
+                        new CompoundButton.OnCheckedChangeListener() {
+                            @Override
+                            public void onCheckedChanged(CompoundButton button, boolean checked) {
+                                if (checked && !syncingSelective) openSelectFiles();
+                                updateSaveState();
+                            }
+                        });
+            }
+        }
+
+        // ---- Schedule build ----
+        View schRow = findViewById(R.id.row_schedule);
+        if (schRow != null) {
+            setToggle(schRow, R.drawable.ic_bs_advanced,
+                    getString(R.string.bg_sched_title),
+                    scheduleDesc());
+            View sw = schRow.findViewById(R.id.switch_view);
+            if (sw != null) sw.setVisibility(View.GONE);
+            TextView desc = (TextView) schRow.findViewById(R.id.desc);
+            this.tvScheduleDesc = desc;
+            schRow.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    pickScheduleTime();
+                }
+            });
+        }
+
         View header = findViewById(R.id.advanced_header);
         if (header != null) {
             header.setOnClickListener(new View.OnClickListener() {
@@ -377,6 +439,111 @@ public class BuildSettingsActivity extends AppCompatActivity {
                     toggleAdvanced();
                 }
             });
+        }
+    }
+
+    private String selectiveDesc() {
+        int n = 0;
+        try {
+            String raw = this.config == null ? "" : this.config.getSelectedFiles();
+            if (raw != null && raw.trim().length() > 0) {
+                n = raw.split("\n").length;
+            }
+        } catch (Throwable ignored) {
+        }
+        return n > 0 ? getString(R.string.bg_sel_desc_n, n)
+                : getString(R.string.bg_sel_desc);
+    }
+
+    private String scheduleDesc() {
+        if (this.scheduledAt <= 0L) return getString(R.string.bg_sched_desc);
+        try {
+            java.text.SimpleDateFormat f = new java.text.SimpleDateFormat("dd MMM, HH:mm",
+                    java.util.Locale.getDefault());
+            return getString(R.string.bg_sched_at, f.format(new java.util.Date(this.scheduledAt)));
+        } catch (Throwable t) {
+            return getString(R.string.bg_sched_done);
+        }
+    }
+
+    private boolean syncingSelective;
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        if (this.settings == null || this.config == null) return;
+        BuildSettingsConfig fresh = this.settings.loadConfig();
+        this.config.setSelectedFiles(fresh.getSelectedFiles());
+        this.config.setSelectiveCompileActive(fresh.isSelectiveCompileActive());
+        if (this.swSelective != null) {
+            syncingSelective = true;
+            this.swSelective.setChecked(fresh.isSelectiveCompileActive());
+            syncingSelective = false;
+        }
+        View row = findViewById(R.id.row_selective);
+        TextView desc = row == null ? null : (TextView) row.findViewById(R.id.desc);
+        if (desc != null) desc.setText(selectiveDesc());
+        updateSaveState();
+    }
+
+    private void openSelectFiles() {
+        try {
+            android.content.Intent i = new android.content.Intent(this,
+                    SelectCompileFilesActivity.class);
+            i.putExtra(SelectCompileFilesActivity.EXTRA_SC_ID, this.scId);
+            startActivity(i);
+        } catch (Throwable t) {
+            snack(getString(R.string.bg_sel_open_fail));
+        }
+    }
+
+    private void pickScheduleTime() {
+        try {
+            // Android 13+: notification permission
+            if (android.os.Build.VERSION.SDK_INT >= 33 && checkSelfPermission(
+                    "android.permission.POST_NOTIFICATIONS")
+                    != android.content.pm.PackageManager.PERMISSION_GRANTED) {
+                requestPermissions(new String[]{"android.permission.POST_NOTIFICATIONS"}, 91);
+                return;
+            }
+            // Android 12+: exact alarm ke bina scheduled service start nahi hoti
+            if (android.os.Build.VERSION.SDK_INT >= 31) {
+                Object am = getSystemService(ALARM_SERVICE);
+                Boolean ok = (Boolean) android.app.AlarmManager.class
+                        .getMethod("canScheduleExactAlarms").invoke(am);
+                if (!ok) {
+                    snack(com.nexusteam.internal.StringResourceManager.a().a(BuildSettingsActivity.this, R.string.bg_allow_alarm));
+                    startActivity(new android.content.Intent(
+                            "android.settings.REQUEST_SCHEDULE_EXACT_ALARM",
+                            android.net.Uri.parse("package:" + getPackageName())));
+                    return;
+                }
+            }
+            java.util.Calendar now = java.util.Calendar.getInstance();
+            android.app.TimePickerDialog dlg = new android.app.TimePickerDialog(this,
+                    new android.app.TimePickerDialog.OnTimeSetListener() {
+                        @Override
+                        public void onTimeSet(android.widget.TimePicker view, int hour, int minute) {
+                            java.util.Calendar c = java.util.Calendar.getInstance();
+                            c.set(java.util.Calendar.HOUR_OF_DAY, hour);
+                            c.set(java.util.Calendar.MINUTE, minute);
+                            c.set(java.util.Calendar.SECOND, 0);
+                            c.set(java.util.Calendar.MILLISECOND, 0);
+                            if (c.getTimeInMillis() <= System.currentTimeMillis()) {
+                                c.add(java.util.Calendar.DAY_OF_MONTH, 1);
+                            }
+                            scheduledAt = c.getTimeInMillis();
+                            boolean ok = com.nexusteam.blacklogics.compiler.BuildScheduler
+                                    .schedule(BuildSettingsActivity.this, scId, scheduledAt);
+                            if (tvScheduleDesc != null) tvScheduleDesc.setText(scheduleDesc());
+                            snack(com.nexusteam.internal.StringResourceManager.a().a(BuildSettingsActivity.this,
+                                    ok ? R.string.bg_scheduled : R.string.bg_schedule_failed));
+                        }
+                    }, now.get(java.util.Calendar.HOUR_OF_DAY),
+                    now.get(java.util.Calendar.MINUTE), true);
+            dlg.show();
+        } catch (Throwable t) {
+            snack("Could not open the time picker");
         }
     }
 
@@ -493,6 +660,10 @@ public class BuildSettingsActivity extends AppCompatActivity {
         defaults.setNoHttpLegacy(false);
         defaults.setEnableLogcat(true);
         defaults.setIncrementalBuildActive(false);
+        defaults.setBackgroundBuildActive(false);
+        defaults.setSelectiveCompileActive(false);
+        defaults.setSelectedFiles("");
+        defaults.setScheduledBuildAt(0L);
         apply(defaults);
         refreshSummary();
         updateSaveState();
@@ -522,6 +693,11 @@ public class BuildSettingsActivity extends AppCompatActivity {
         next.setNoHttpLegacy(this.swHttp != null && this.swHttp.isChecked());
         next.setEnableLogcat(isLogcat());
         next.setIncrementalBuildActive(isIncremental());
+        next.setBackgroundBuildActive(this.swBackground != null && this.swBackground.isChecked());
+        next.setSelectiveCompileActive(this.swSelective != null && this.swSelective.isChecked());
+        // picker seedha file me save karta hai, isliye taaza value lo
+        next.setSelectedFiles(this.settings.loadConfig().getSelectedFiles());
+        next.setScheduledBuildAt(this.scheduledAt);
         return next;
     }
 
@@ -536,6 +712,10 @@ public class BuildSettingsActivity extends AppCompatActivity {
         if (this.swHttp != null) this.swHttp.setChecked(c.isNoHttpLegacy());
         if (this.swLogcat != null) this.swLogcat.setChecked(c.isEnableLogcat());
         if (this.swIncremental != null) this.swIncremental.setChecked(c.isIncrementalBuildActive());
+        if (this.swBackground != null) this.swBackground.setChecked(c.isBackgroundBuildActive());
+        if (this.swSelective != null) this.swSelective.setChecked(c.isSelectiveCompileActive());
+        this.scheduledAt = c.getScheduledBuildAt();
+        if (this.tvScheduleDesc != null) this.tvScheduleDesc.setText(scheduleDesc());
     }
 
     private void selectInGroup(MaterialButtonToggleGroup group, String value) {
@@ -558,7 +738,10 @@ public class BuildSettingsActivity extends AppCompatActivity {
                 || now.isNoWarnings() != this.config.isNoWarnings()
                 || now.isNoHttpLegacy() != this.config.isNoHttpLegacy()
                 || now.isEnableLogcat() != this.config.isEnableLogcat()
-                || now.isIncrementalBuildActive() != this.config.isIncrementalBuildActive();
+                || now.isIncrementalBuildActive() != this.config.isIncrementalBuildActive()
+                || now.isBackgroundBuildActive() != this.config.isBackgroundBuildActive()
+                || now.isSelectiveCompileActive() != this.config.isSelectiveCompileActive()
+                || now.getScheduledBuildAt() != this.config.getScheduledBuildAt();
     }
 
     private boolean eq(String a, String b) {
@@ -567,7 +750,9 @@ public class BuildSettingsActivity extends AppCompatActivity {
 
     private void updateSaveState() {
         if (this.fab == null) return;
-        boolean dirty = isDirty();
+        // bg on ho to Save hamesha enabled, taaki dobara build chala sakein
+        boolean dirty = isDirty()
+                || (this.swBackground != null && this.swBackground.isChecked());
         this.fab.setEnabled(dirty);
         this.fab.setAlpha(dirty ? 1f : 0.6f);
     }
@@ -594,6 +779,14 @@ public class BuildSettingsActivity extends AppCompatActivity {
     }
 
     // ------------------------------------------------------------------ save
+
+    private boolean askedNotification;
+
+    @Override
+    public void onRequestPermissionsResult(int code, String[] perms, int[] results) {
+        super.onRequestPermissionsResult(code, perms, results);
+        if (code == 92) save(); // allow ho ya deny, build phir bhi chalega
+    }
 
     private void save() {
         String jarError = null;
@@ -627,6 +820,16 @@ public class BuildSettingsActivity extends AppCompatActivity {
 
         BuildSettingsConfig next = capture();
 
+        // Android 13+: build notification dikhane ke liye permission
+        if (next.isBackgroundBuildActive() && !this.askedNotification
+                && android.os.Build.VERSION.SDK_INT >= 33
+                && checkSelfPermission("android.permission.POST_NOTIFICATIONS")
+                != android.content.pm.PackageManager.PERMISSION_GRANTED) {
+            this.askedNotification = true;
+            requestPermissions(new String[]{"android.permission.POST_NOTIFICATIONS"}, 92);
+            return;
+        }
+
         // Compiler in dono fields ko use karta hai, isliye galat path pehle hi batao.
         // Save rok nahi rahe: compiler invalid path pe bundled android.jar use kar leta hai.
         String warning = null;
@@ -651,13 +854,23 @@ public class BuildSettingsActivity extends AppCompatActivity {
             warning = warning == null ? cpWarning : warning + " " + cpWarning;
         }
 
+        boolean saved = false;
         try {
             this.settings.saveConfig(next);
             this.config = this.settings.loadConfig();
+            saved = true;
         } catch (Throwable ignored) {
         }
 
-        snack(warning != null ? warning : getString(R.string.bs_saved));
+        // bg on + Save = build turant shuru, Run dabane ki zarurat nahi
+        if (saved && next.isBackgroundBuildActive()) {
+            com.nexusteam.blacklogics.compiler.BuildService.start(this, this.scId);
+            android.widget.Toast.makeText(this,
+                    warning != null ? warning : com.nexusteam.internal.StringResourceManager.a().a(BuildSettingsActivity.this, R.string.bg_started),
+                    android.widget.Toast.LENGTH_LONG).show();
+        } else {
+            snack(warning != null ? warning : getString(R.string.bs_saved));
+        }
         setResult(RESULT_OK);
         finish();
     }

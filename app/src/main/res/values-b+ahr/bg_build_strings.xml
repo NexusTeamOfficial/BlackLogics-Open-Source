@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bg_title">BlackLogics बिल्ड</string>
+    <string name="bg_started">बॅकग्राउंड बिल्ड सुरू व्हयनं</string>
+    <string name="bg_preparing">प्रोजेक्ट तयार व्हयी राहिना…</string>
+    <string name="bg_source">सोर्स कोड बनी राहिना…</string>
+    <string name="bg_resources">रिसोर्स कॉपी व्हयी राहिनात…</string>
+    <string name="bg_aapt">रिसोर्स कंपाइल व्हयी राहिनात (AAPT2)…</string>
+    <string name="bg_ecj">Java कंपाइल व्हयी राहिना (ECJ)…</string>
+    <string name="bg_proguard">ProGuard चाली राहिना…</string>
+    <string name="bg_encrypt">स्ट्रिंग एन्क्रिप्ट व्हयी राहिनात…</string>
+    <string name="bg_dex">DEX बनी राहिना (%s)…</string>
+    <string name="bg_package">APK पॅक व्हयी राहिनी…</string>
+    <string name="bg_sign">APK साइन व्हयी राहिनी…</string>
+    <string name="bg_done">बिल्ड पूरं व्हयनं. इंस्टॉल कराले टॅप करा</string>
+    <string name="bg_done_short">बिल्ड पूरं व्हयनं</string>
+    <string name="bg_failed">बिल्ड फेल व्हयनं</string>
+    <string name="bg_cancelled">बिल्ड रद्द करं</string>
+    <string name="bg_cancelling">रद्द व्हयी राहिना…</string>
+    <string name="bg_scheduled">बिल्ड शेड्यूल व्हयनं</string>
+    <string name="bg_schedule_failed">बिल्ड शेड्यूल व्हयनं नही</string>
+    <string name="bg_allow_alarm">“Alarms &amp; reminders” ले परवानगी द्या, मंग टाइम परत सेट करा</string>
+    <string name="bg_toggle_title">बॅकग्राउंड बिल्ड</string>
+    <string name="bg_toggle_desc">चालू करीसन Save दाबा, बिल्ड बॅकग्राउंडमा सुरू व्हई</string>
+    <string name="bg_sel_search">फाइल शोधा</string>
+    <string name="bg_sel_all">समदं निवडा</string>
+    <string name="bg_sel_clear">साफ करा</string>
+    <string name="bg_sel_save">सेव करा</string>
+    <string name="bg_sel_title">सिर्फ़ चुनी हुई फ़ाइलें कंपाइल करें</string>
+    <string name="bg_sel_desc">.java फ़ाइलें चुनने के लिए टैप करें</string>
+    <string name="bg_sel_desc_n">%1$d फ़ाइलें चुनी गईं — बदलने के लिए टैप करें</string>
+    <string name="bg_sel_open_fail">फ़ाइल सूची नहीं खुली</string>
+    <string name="bg_sched_title">बिल्ड शेड्यूल करें</string>
+    <string name="bg_sched_desc">समय सेट करने के लिए टैप करें</string>
+    <string name="bg_sched_at">शेड्यूल किया: %1$s</string>
+    <string name="bg_sched_done">शेड्यूल किया</string>
+</resources>

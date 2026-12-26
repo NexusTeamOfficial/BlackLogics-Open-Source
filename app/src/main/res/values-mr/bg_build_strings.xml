@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bg_title">BlackLogics बिल्ड</string>
+    <string name="bg_started">बॅकग्राउंड बिल्ड सुरू झाले</string>
+    <string name="bg_preparing">प्रोजेक्ट तयार होत आहे…</string>
+    <string name="bg_source">सोर्स कोड तयार होत आहे…</string>
+    <string name="bg_resources">रिसोर्स कॉपी होत आहेत…</string>
+    <string name="bg_aapt">रिसोर्स कंपाइल होत आहेत (AAPT2)…</string>
+    <string name="bg_ecj">Java कंपाइल होत आहे (ECJ)…</string>
+    <string name="bg_proguard">ProGuard चालू आहे…</string>
+    <string name="bg_encrypt">स्ट्रिंग एन्क्रिप्ट होत आहेत…</string>
+    <string name="bg_dex">DEX तयार होत आहे (%s)…</string>
+    <string name="bg_package">APK पॅक होत आहे…</string>
+    <string name="bg_sign">APK साइन होत आहे…</string>
+    <string name="bg_done">बिल्ड पूर्ण झाले. इंस्टॉल करण्यासाठी टॅप करा</string>
+    <string name="bg_done_short">बिल्ड पूर्ण झाले</string>
+    <string name="bg_failed">बिल्ड अयशस्वी झाले</string>
+    <string name="bg_cancelled">बिल्ड रद्द केले</string>
+    <string name="bg_cancelling">रद्द होत आहे…</string>
+    <string name="bg_scheduled">बिल्ड शेड्यूल झाले</string>
+    <string name="bg_schedule_failed">बिल्ड शेड्यूल करता आले नाही</string>
+    <string name="bg_allow_alarm">“Alarms &amp; reminders” ला परवानगी द्या, मग पुन्हा वेळ सेट करा</string>
+    <string name="bg_toggle_title">बॅकग्राउंड बिल्ड</string>
+    <string name="bg_toggle_desc">चालू करून Save दाबा, बिल्ड बॅकग्राउंडमध्ये सुरू होईल</string>
+    <string name="bg_sel_search">फाइल शोधा</string>
+    <string name="bg_sel_all">सर्व निवडा</string>
+    <string name="bg_sel_clear">साफ करा</string>
+    <string name="bg_sel_save">सेव्ह करा</string>
+    <string name="bg_sel_title">फक्त निवडलेल्या फाईल्स कंपाइल करा</string>
+    <string name="bg_sel_desc">.java फाईल्स निवडण्यासाठी टॅप करा</string>
+    <string name="bg_sel_desc_n">%1$d फाईल्स निवडल्या — बदलण्यासाठी टॅप करा</string>
+    <string name="bg_sel_open_fail">फाईल यादी उघडली नाही</string>
+    <string name="bg_sched_title">बिल्ड शेड्यूल करा</string>
+    <string name="bg_sched_desc">वेळ सेट करण्यासाठी टॅप करा</string>
+    <string name="bg_sched_at">शेड्यूल केले: %1$s</string>
+    <string name="bg_sched_done">शेड्यूल केले</string>
+</resources>

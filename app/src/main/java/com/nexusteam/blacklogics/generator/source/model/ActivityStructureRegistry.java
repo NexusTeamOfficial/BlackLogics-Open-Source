@@ -56,13 +56,34 @@ public class ActivityStructureRegistry {
         String n = name.trim();
         if (n.endsWith(".java")) n = n.substring(0, n.length() - 5);
         if (n.endsWith(".xml")) n = n.substring(0, n.length() - 4);
+        String nBase = baseName(n);
         for (int i = activities.size() - 1; i >= 0; i--) {
             ViewItem item = activities.get(i);
-            if (n.equals(item.javaName) || n.equals(item.xmlName)) {
+            // Pehle sirf exact match tha. Fragment ka entry "DrgaFragment" hota hai aur delete
+            // "DrgaActivity" se aata tha -> stale entry bach jaati thi aur deleted screen
+            // phir bhi generate hoti thi. Ab base naam (Activity/Fragment hata ke) bhi match.
+            if (n.equalsIgnoreCase(item.javaName) || n.equalsIgnoreCase(item.xmlName)
+                    || nBase.equalsIgnoreCase(baseName(item.javaName))
+                    || nBase.equalsIgnoreCase(item.xmlName)) {
                 activities.remove(i);
             }
         }
         return this;
+    }
+
+    /** "DrgaActivity.java" -> "Drga", "drga.xml" -> "drga". */
+    private static String baseName(String s) {
+        if (s == null) return "";
+        String t = s.trim();
+        if (t.endsWith(".java")) t = t.substring(0, t.length() - 5);
+        if (t.endsWith(".xml")) t = t.substring(0, t.length() - 4);
+        String lower = t.toLowerCase();
+        if (lower.endsWith("activity") && t.length() > 8) {
+            t = t.substring(0, t.length() - 8);
+        } else if (lower.endsWith("fragment") && t.length() > 8) {
+            t = t.substring(0, t.length() - 8);
+        }
+        return t;
     }
 
     public void save(Context context, String sc_id) {
