@@ -1690,20 +1690,23 @@ public class eu {
 	}
 
 	private static void putRootSpecParamsPart8() {
-		LEGACY_ROOT_SPEC_PARAMS.put("onChipChecked", new String[]{"_group", "_checkedIds"});
-		LEGACY_ROOT_SPEC_PARAMS.put("onButtonChecked", new String[]{"_group", "_checkedId", "_isChecked"});
-		LEGACY_ROOT_SPEC_PARAMS.put("onRadioCheckedChanged", new String[]{"_group", "_checkedId"});
-		LEGACY_ROOT_SPEC_PARAMS.put("onRangeSliderValueChange", new String[]{"_slider", "_value", "_fromUser"});
-		LEGACY_ROOT_SPEC_PARAMS.put("onCloseIconClick", new String[]{"_view"});
-		LEGACY_ROOT_SPEC_PARAMS.put("onEndIconClick", new String[]{"_view"});
-		LEGACY_ROOT_SPEC_PARAMS.put("onNavigationClick", new String[]{"_view"});
-		LEGACY_ROOT_SPEC_PARAMS.put("onMenuItemClick", new String[]{"_item"});
-		LEGACY_ROOT_SPEC_PARAMS.put("onReceivedError", new String[]{"_view", "_errorCode", "_description", "_failingUrl"});
-		LEGACY_ROOT_SPEC_PARAMS.put("onReceivedTitle", new String[]{"_view", "_title"});
-		LEGACY_ROOT_SPEC_PARAMS.put("onWebProgressChanged", new String[]{"_view", "_newProgress"});
-		LEGACY_ROOT_SPEC_PARAMS.put("onVideoError", new String[]{"_mp", "_what", "_extra"});
-		LEGACY_ROOT_SPEC_PARAMS.put("onPlaybackQualityChange", new String[]{"_youTubePlayer", "_playbackQuality"});
-		LEGACY_ROOT_SPEC_PARAMS.put("onYouTubeError", new String[]{"_youTubePlayer", "_error"});
+		// Logic editor sirf "%b.name" / "%d.name" / "%s.name" / "%m.name" token ko slot banata hai
+		// (LogicEditorActivity me kx.d() + charAt(1) check). Pehle yahan "_view" jaise raw naam
+		// the — wo socket nahi banate the, block me plain text " _view" chipak jata tha.
+		LEGACY_ROOT_SPEC_PARAMS.put("onChipChecked", new String[]{"%m.group", "%m.checkedIds"});
+		LEGACY_ROOT_SPEC_PARAMS.put("onButtonChecked", new String[]{"%m.group", "%d.checkedId", "%b.isChecked"});
+		LEGACY_ROOT_SPEC_PARAMS.put("onRadioCheckedChanged", new String[]{"%m.group", "%d.checkedId"});
+		LEGACY_ROOT_SPEC_PARAMS.put("onRangeSliderValueChange", new String[]{"%m.slider", "%d.value", "%b.fromUser"});
+		LEGACY_ROOT_SPEC_PARAMS.put("onCloseIconClick", new String[]{"%m.view"});
+		LEGACY_ROOT_SPEC_PARAMS.put("onEndIconClick", new String[]{"%m.view"});
+		LEGACY_ROOT_SPEC_PARAMS.put("onNavigationClick", new String[]{"%m.view"});
+		LEGACY_ROOT_SPEC_PARAMS.put("onMenuItemClick", new String[]{"%m.item"});
+		LEGACY_ROOT_SPEC_PARAMS.put("onReceivedError", new String[]{"%m.view", "%d.errorCode", "%s.description", "%s.failingUrl"});
+		LEGACY_ROOT_SPEC_PARAMS.put("onReceivedTitle", new String[]{"%m.view", "%s.title"});
+		LEGACY_ROOT_SPEC_PARAMS.put("onWebProgressChanged", new String[]{"%m.view", "%d.newProgress"});
+		LEGACY_ROOT_SPEC_PARAMS.put("onVideoError", new String[]{"%m.mp", "%d.what", "%d.extra"});
+		LEGACY_ROOT_SPEC_PARAMS.put("onPlaybackQualityChange", new String[]{"%m.youTubePlayer", "%s.playbackQuality"});
+		LEGACY_ROOT_SPEC_PARAMS.put("onYouTubeError", new String[]{"%m.youTubePlayer", "%s.error"});
 		LEGACY_ROOT_SPEC_PARAMS.put("onSearchClose", new String[]{});
 		LEGACY_ROOT_SPEC_PARAMS.put("onAdClicked", new String[]{});
 		LEGACY_ROOT_SPEC_PARAMS.put("onAdImpression", new String[]{});
