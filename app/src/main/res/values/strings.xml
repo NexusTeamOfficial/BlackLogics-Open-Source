@@ -2876,4 +2876,7 @@
     <string name="str_enc_how_title">How it works</string>
     <string name="str_enc_how_body">•  Build time: strings in .class files are encrypted (XOR / AES / Base64 / StringFog).\n•  Runtime: BlackLogics injects a tiny decoder so your app decrypts strings on the fly.\n•  Official engine uses megatronking StringFog. XOR is BlackLogics native and works without extra plugin jars.</string>
     <string name="ui_default_min_len">3</string>
+    <string name="path_settings_title">Path settings</string>
+    <string name="path_settings_desc">Project paths, SD card, auto save, vibrate</string>
+    <string name="path_settings_save">Save</string>
 </resources>

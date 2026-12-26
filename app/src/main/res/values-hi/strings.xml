@@ -1458,4 +1458,7 @@
     <string name="str_enc_min_len_helper">इससे छोटी स्ट्रिंग्स जैसी-की-तैसी छोड़ दी जाती हैं (1–64)</string>
     <string name="str_enc_how_title">यह कैसे काम करता है</string>
     <string name="str_enc_how_body">•  बिल्ड टाइम: .class फ़ाइलों में स्ट्रिंग्स एनक्रिप्ट होती हैं (XOR / AES / Base64 / StringFog)।\n•  रनटाइम: BlackLogics एक छोटा डिकोडर इंजेक्ट करता है ताकि ऐप स्ट्रिंग्स ऑन द फ्लाई डिक्रिप्ट करे।\n•  ऑफिशियल इंजन megatronking StringFog इस्तेमाल करता है। XOR BlackLogics नेटिव है और बिना अतिरिक्त प्लगइन जार के काम करता है।</string>
+    <string name="path_settings_title">पाथ सेटिंग</string>
+    <string name="path_settings_desc">प्रोजेक्ट पाथ, मेमोरी कार्ड, ऑटो सेव, वाइब्रेट</string>
+    <string name="path_settings_save">सेव करें</string>
 </resources>
