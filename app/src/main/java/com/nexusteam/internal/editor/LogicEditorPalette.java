@@ -385,6 +385,11 @@ public abstract class LogicEditorPalette extends LogicEditorViewSelector {
 		if (hasAnyViewType("YouTubePlayerView")) {
 			this.b(" ", "YTPVLifecycle");
 			this.b("c", "YTPVSetListener");
+			this.b(" ", "YTPVPlay");
+			this.b(" ", "YTPVPause");
+			this.b(" ", "YTPVLoadVideo");
+			this.b(" ", "YTPVCueVideo");
+			this.b(" ", "YTPVSeekTo");
 		}
 
 

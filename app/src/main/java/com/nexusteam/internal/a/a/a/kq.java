@@ -231,6 +231,14 @@ public class kq {
 		BL_PROFESSIONAL_LABELS.put("tilGetCounterMaxLength", "%m.textinputlayout getCounterMaxLength");
 		BL_PROFESSIONAL_LABELS.put("YTPVLifecycle", "%m.youtubeview getLifecycle");
 		BL_PROFESSIONAL_LABELS.put("YTPVSetListener", "%m.youtubeview addYouTubePlayerListener VideoID %s");
+		BL_PROFESSIONAL_LABELS.put("YTPVPlay", "%m.youtubeview play");
+		BL_PROFESSIONAL_LABELS.put("YTPVPause", "%m.youtubeview pause");
+		BL_PROFESSIONAL_LABELS.put("YTPVLoadVideo", "%m.youtubeview loadVideo videoId %s");
+		BL_PROFESSIONAL_LABELS.put("YTPVCueVideo", "%m.youtubeview cueVideo videoId %s");
+		BL_PROFESSIONAL_LABELS.put("YTPVSeekTo", "%m.youtubeview seekTo %d");
+		BL_PROFESSIONAL_LABELS.put("dialogFragmentShow", "show DialogFragment %s");
+		BL_PROFESSIONAL_LABELS.put("bottomSheetShow", "show BottomSheetDialogFragment %s");
+		BL_PROFESSIONAL_LABELS.put("fragmentDismiss", "%m.fragment dismiss");
 		BL_PROFESSIONAL_LABELS.put("launchApp", "%m.intent set app package %s");
 		BL_PROFESSIONAL_LABELS.put("changeStatebarColour", "%m.activity set statebar color %m.color");
 		BL_PROFESSIONAL_LABELS.put("Dialog SetIcon", "%m.dialog setIcon %m.resource_bg");

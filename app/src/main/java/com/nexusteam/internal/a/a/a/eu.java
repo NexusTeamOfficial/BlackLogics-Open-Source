@@ -258,6 +258,15 @@ public class eu {
 		putBuiltin("tilGetCounterMaxLength", "til_get_counter_max_length", "%m.textinputlayout");
 		putBuiltin("YTPVLifecycle", "ytpvlifecycle", "%m.youtubeview");
 		putBuiltin("YTPVSetListener", "ytpvset_listener", "%m.youtubeview", "%s");
+		putBuiltin("YTPVPlay", "ytpvplay", "%m.youtubeview");
+		putBuiltin("YTPVPause", "ytpvpause", "%m.youtubeview");
+		putBuiltin("YTPVLoadVideo", "ytpvload_video", "%m.youtubeview", "%s");
+		putBuiltin("YTPVCueVideo", "ytpvcue_video", "%m.youtubeview", "%s");
+		putBuiltin("YTPVSeekTo", "ytpvseek_to", "%m.youtubeview", "%d");
+		// Dialog / BottomSheet fragment
+		putBuiltin("dialogFragmentShow", "dialog_fragment_show", "%s");
+		putBuiltin("bottomSheetShow", "bottom_sheet_show", "%s");
+		putBuiltin("fragmentDismiss", "fragment_dismiss", "%m.fragment");
 		putBuiltin("launchApp", "launch_app", "%m.intent", "%s");
 		putBuiltin("changeStatebarColour", "change_statebar_colour", "%m.activity", "%m.color");
 		putBuiltin("Dialog SetIcon", "dialog_set_icon", "%m.dialog", "%m.resource_bg");

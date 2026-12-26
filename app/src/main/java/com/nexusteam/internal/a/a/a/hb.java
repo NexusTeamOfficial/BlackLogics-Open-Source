@@ -427,6 +427,11 @@ public class hb {
 		OPCODE_TO_INDEX.put("faReturnCount", (short)328);
 	}
 
+	/** Every built-in opcode the generator can write. */
+	public static java.util.Set<String> knownOpcodes() {
+		return new java.util.LinkedHashSet<String>(OPCODE_TO_INDEX.keySet());
+	}
+
 	private short resolveOpIndex(String opcode) {
 		Short idx = OPCODE_TO_INDEX.get(opcode);
 		return idx != null ? idx : -1;
@@ -5069,6 +5074,14 @@ public class hb {
 		putSpec("tilSetCounterEnabled", "%s.setCounterEnabled(%s);");
 		putSpec("tilSetCounterMaxLength", "%s.setCounterMaxLength(%s);");
 		putSpec("tilGetCounterMaxLength", "%s.getCounterMaxLength()");
+		putSpec("YTPVPlay", "%1$s.getYouTubePlayerWhenReady(new com.pierfrancescosoffritti.androidyoutubeplayer.core.player.listeners.YouTubePlayerCallback() {\r\n  @Override\r\n  public void onYouTubePlayer(com.pierfrancescosoffritti.androidyoutubeplayer.core.player.YouTubePlayer ytPlayer) {\r\n    ytPlayer.play();\r\n  }\r\n});");
+		putSpec("YTPVPause", "%1$s.getYouTubePlayerWhenReady(new com.pierfrancescosoffritti.androidyoutubeplayer.core.player.listeners.YouTubePlayerCallback() {\r\n  @Override\r\n  public void onYouTubePlayer(com.pierfrancescosoffritti.androidyoutubeplayer.core.player.YouTubePlayer ytPlayer) {\r\n    ytPlayer.pause();\r\n  }\r\n});");
+		putSpec("YTPVLoadVideo", "%1$s.getYouTubePlayerWhenReady(new com.pierfrancescosoffritti.androidyoutubeplayer.core.player.listeners.YouTubePlayerCallback() {\r\n  @Override\r\n  public void onYouTubePlayer(com.pierfrancescosoffritti.androidyoutubeplayer.core.player.YouTubePlayer ytPlayer) {\r\n    ytPlayer.loadVideo(%2$s, 0);\r\n  }\r\n});");
+		putSpec("YTPVCueVideo", "%1$s.getYouTubePlayerWhenReady(new com.pierfrancescosoffritti.androidyoutubeplayer.core.player.listeners.YouTubePlayerCallback() {\r\n  @Override\r\n  public void onYouTubePlayer(com.pierfrancescosoffritti.androidyoutubeplayer.core.player.YouTubePlayer ytPlayer) {\r\n    ytPlayer.cueVideo(%2$s, 0);\r\n  }\r\n});");
+		putSpec("YTPVSeekTo", "%1$s.getYouTubePlayerWhenReady(new com.pierfrancescosoffritti.androidyoutubeplayer.core.player.listeners.YouTubePlayerCallback() {\r\n  @Override\r\n  public void onYouTubePlayer(com.pierfrancescosoffritti.androidyoutubeplayer.core.player.YouTubePlayer ytPlayer) {\r\n    ytPlayer.seekTo((float)%2$s);\r\n  }\r\n});");
+		putSpec("dialogFragmentShow", "new %1$s().show(getSupportFragmentManager(), \"%1$s\");");
+		putSpec("bottomSheetShow", "new %1$s().show(getSupportFragmentManager(), \"%1$s\");");
+		putSpec("fragmentDismiss", "%1$s.dismiss();");
 		putSpec("YTPVLifecycle", "getLifecycle().addObserver(%1$s);");
 		putSpec("YTPVSetListener", "%1$s.addYouTubePlayerListener(new AbstractYouTubePlayerListener() {\r\n  @Override\r\n  public void onReady(@NonNull YouTubePlayer youTubePlayer) {\r\n    String videoId = %2$s;\r\n    youTubePlayer.cueVideo(videoId, 0);\r\n    %3$s\r\n  }\r\n});");
 		putSpec("launchApp", "%s = getPackageManager().getLaunchIntentForPackage(%s);");
