@@ -688,12 +688,12 @@
     },
     {
       "id": "newyear",
-      "version": 2,
+      "version": 3,
       "enabled": true,
-      "start": "2026-12-28",
-      "end": "2027-01-07",
-      "zip": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/packs/newyear-v2.zip",
-      "sha256": "b4dd387faeeb436072334f9ca23150b65cb7543ae23b80aed303ac9e1d8ae16c"
+      "start": "2026-12-27",
+      "end": "2027-01-01",
+      "zip": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/packs/newyear-v3.zip",
+      "sha256": "ccc03021609aab2b97b3a52e3f8b90f7a7b07f4148a1faf79e37cdd64ed854c1"
     },
     {
       "id": "sankranti",
