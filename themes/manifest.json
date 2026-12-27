@@ -688,42 +688,12 @@
     },
     {
       "id": "newyear",
-      "version": 1,
-      "theme": {
-        "name": "New Year",
-        "colors": {
-          "primary": "#5B3FA8",
-          "secondary": "#A06A00",
-          "on_primary": "#FFFFFF",
-          "stroke_1": "#5B3FA8",
-          "stroke_2": "#A06A00",
-          "background": "#FBF8FF"
-        },
-        "colors_dark": {
-          "background": "#130F1F",
-          "primary": "#CBB6FF",
-          "secondary": "#FFC95C",
-          "on_primary": "#130F1F",
-          "stroke_1": "#CBB6FF",
-          "stroke_2": "#FFC95C"
-        },
-        "strings": {
-          "greeting": "🎉 Happy New Year 2027 🎉"
-        },
-        "particles": {
-          "type": "confetti",
-          "colors": [
-            "#FFB300",
-            "#7C4DFF",
-            "#EC407A",
-            "#26A69A"
-          ]
-        },
-        "wishes": {
-          "title": "🎉 Happy New Year 2027 🎉",
-          "message": "Warm wishes from BlackLogics!"
-        }
-      }
+      "version": 2,
+      "enabled": true,
+      "start": "2026-12-28",
+      "end": "2027-01-07",
+      "zip": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/packs/newyear-v2.zip",
+      "sha256": "b4dd387faeeb436072334f9ca23150b65cb7543ae23b80aed303ac9e1d8ae16c"
     },
     {
       "id": "sankranti",
