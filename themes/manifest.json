@@ -3,9 +3,338 @@
   "updated": "2026-12-27",
   "themes": [
     {
-      "id": "obsidian",
+      "id": "sage",
       "version": 1,
       "default": true,
+      "theme": {
+        "name": "Forest Sage",
+        "colors": {
+          "primary": "#1F4D3A",
+          "secondary": "#B08D57",
+          "on_primary": "#FFFFFF",
+          "stroke_1": "#1F4D3A",
+          "stroke_2": "#B08D57",
+          "background": "#F5F7F4",
+          "surface": "#FFFFFF",
+          "text": "#17211C",
+          "text_muted": "#5C6B62"
+        },
+        "colors_dark": {
+          "background": "#0E1512",
+          "surface": "#151E19",
+          "primary": "#6FBF9A",
+          "secondary": "#D9B98A",
+          "on_primary": "#08150F",
+          "stroke_1": "#6FBF9A",
+          "stroke_2": "#D9B98A",
+          "text": "#E6F0EA",
+          "text_muted": "#9BB0A4"
+        },
+        "editor": {
+          "background": "#0E1512",
+          "text": "#E6F0EA",
+          "keyword": "#6FBF9A",
+          "string": "#D9B98A",
+          "comment": "#5F7268",
+          "number": "#E5C07B"
+        },
+        "material": {
+          "colorPrimary": "#1F4D3A",
+          "colorOnPrimary": "#FFFFFF",
+          "colorPrimaryContainer": "#CFE7DA",
+          "colorOnPrimaryContainer": "#05210F",
+          "colorSecondary": "#B08D57",
+          "colorOnSecondary": "#FFFFFF",
+          "colorSecondaryContainer": "#F1E3CC",
+          "colorOnSecondaryContainer": "#241A08",
+          "colorTertiary": "#3E6B7A",
+          "colorOnTertiary": "#FFFFFF",
+          "colorSurface": "#FFFFFF",
+          "colorOnSurface": "#17211C",
+          "colorSurfaceVariant": "#E7EDE8",
+          "colorOnSurfaceVariant": "#5C6B62",
+          "colorSurfaceContainer": "#EFF3EF",
+          "colorSurfaceContainerLow": "#F8FAF8",
+          "colorSurfaceContainerHigh": "#E6ECE7",
+          "colorSurfaceContainerHighest": "#DDE5DF",
+          "colorBackground": "#F5F7F4",
+          "colorOnBackground": "#17211C",
+          "colorOutline": "#C2CCC5",
+          "colorOutlineVariant": "#DCE4DE",
+          "colorError": "#B3261E",
+          "colorOnError": "#FFFFFF"
+        },
+        "material_dark": {
+          "colorPrimary": "#6FBF9A",
+          "colorOnPrimary": "#08150F",
+          "colorPrimaryContainer": "#1F4D3A",
+          "colorOnPrimaryContainer": "#CFE7DA",
+          "colorSecondary": "#D9B98A",
+          "colorOnSecondary": "#2A1E0B",
+          "colorSecondaryContainer": "#4A3A1E",
+          "colorOnSecondaryContainer": "#F1E3CC",
+          "colorTertiary": "#8FC7D6",
+          "colorOnTertiary": "#0A2229",
+          "colorSurface": "#151E19",
+          "colorOnSurface": "#E6F0EA",
+          "colorSurfaceVariant": "#1D2A23",
+          "colorOnSurfaceVariant": "#9BB0A4",
+          "colorSurfaceContainer": "#18231D",
+          "colorSurfaceContainerLow": "#131B17",
+          "colorSurfaceContainerHigh": "#223028",
+          "colorSurfaceContainerHighest": "#2A3A31",
+          "colorBackground": "#0E1512",
+          "colorOnBackground": "#E6F0EA",
+          "colorOutline": "#3E5148",
+          "colorOutlineVariant": "#2A3A31",
+          "colorError": "#FF5449",
+          "colorOnError": "#08150F"
+        },
+        "strings": {
+          "greeting": "BlackLogics — Forest Sage"
+        },
+        "wishes": {
+          "title": "🌿 Forest Sage",
+          "message": "Deep forest green with brass accents — BlackLogics"
+        },
+        "icons": {
+          "home_logo": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/icons/ic_blacklogics.png"
+        },
+        "lottie": {
+          "loading": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/lottie/sage_loading.json",
+          "logo": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/lottie/sage_logo.json"
+        },
+        "flags": {
+          "skin": true,
+          "tint_text": true,
+          "tint_cards": true,
+          "tint_bars": true,
+          "splash_greeting": false,
+          "snow": false
+        }
+      }
+    },
+    {
+      "id": "ember",
+      "version": 1,
+      "theme": {
+        "name": "Ivory Ember",
+        "colors": {
+          "primary": "#8C4A2F",
+          "secondary": "#1F5E5B",
+          "on_primary": "#FFFFFF",
+          "stroke_1": "#8C4A2F",
+          "stroke_2": "#1F5E5B",
+          "background": "#FBF8F4",
+          "surface": "#FFFFFF",
+          "text": "#1E1A16",
+          "text_muted": "#6B6259"
+        },
+        "colors_dark": {
+          "background": "#14100D",
+          "surface": "#1C1714",
+          "primary": "#E9A178",
+          "secondary": "#6FB3AE",
+          "on_primary": "#20130C",
+          "stroke_1": "#E9A178",
+          "stroke_2": "#6FB3AE",
+          "text": "#F5EFE8",
+          "text_muted": "#A79C92"
+        },
+        "editor": {
+          "background": "#14100D",
+          "text": "#F5EFE8",
+          "keyword": "#E9A178",
+          "string": "#6FB3AE",
+          "comment": "#7A6F66",
+          "number": "#E8C170"
+        },
+        "material": {
+          "colorPrimary": "#8C4A2F",
+          "colorOnPrimary": "#FFFFFF",
+          "colorPrimaryContainer": "#F6DDD0",
+          "colorOnPrimaryContainer": "#34160A",
+          "colorSecondary": "#1F5E5B",
+          "colorOnSecondary": "#FFFFFF",
+          "colorSecondaryContainer": "#CDEBE7",
+          "colorOnSecondaryContainer": "#06201F",
+          "colorTertiary": "#5A4A7A",
+          "colorOnTertiary": "#FFFFFF",
+          "colorSurface": "#FFFFFF",
+          "colorOnSurface": "#1E1A16",
+          "colorSurfaceVariant": "#EFE9E2",
+          "colorOnSurfaceVariant": "#6B6259",
+          "colorSurfaceContainer": "#F6F1EA",
+          "colorSurfaceContainerLow": "#FCF9F5",
+          "colorSurfaceContainerHigh": "#EFE9E1",
+          "colorSurfaceContainerHighest": "#E8E1D8",
+          "colorBackground": "#FBF8F4",
+          "colorOnBackground": "#1E1A16",
+          "colorOutline": "#CFC5BA",
+          "colorOutlineVariant": "#E5DDD4",
+          "colorError": "#B3261E",
+          "colorOnError": "#FFFFFF"
+        },
+        "material_dark": {
+          "colorPrimary": "#E9A178",
+          "colorOnPrimary": "#20130C",
+          "colorPrimaryContainer": "#5A2E1C",
+          "colorOnPrimaryContainer": "#FFDBCA",
+          "colorSecondary": "#6FB3AE",
+          "colorOnSecondary": "#04211F",
+          "colorSecondaryContainer": "#1F4644",
+          "colorOnSecondaryContainer": "#CDEBE7",
+          "colorTertiary": "#C3B4E0",
+          "colorOnTertiary": "#241A3A",
+          "colorSurface": "#1C1714",
+          "colorOnSurface": "#F5EFE8",
+          "colorSurfaceVariant": "#262019",
+          "colorOnSurfaceVariant": "#A79C92",
+          "colorSurfaceContainer": "#1F1A16",
+          "colorSurfaceContainerLow": "#1A1512",
+          "colorSurfaceContainerHigh": "#2A241E",
+          "colorSurfaceContainerHighest": "#332C25",
+          "colorBackground": "#14100D",
+          "colorOnBackground": "#F5EFE8",
+          "colorOutline": "#4A4038",
+          "colorOutlineVariant": "#332C25",
+          "colorError": "#FF5449",
+          "colorOnError": "#20130C"
+        },
+        "strings": {
+          "greeting": "BlackLogics — Ivory Ember"
+        },
+        "wishes": {
+          "title": "🔥 Ivory Ember",
+          "message": "Warm ivory with ember accents — BlackLogics"
+        },
+        "icons": {
+          "home_logo": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/icons/ic_blacklogics.png"
+        },
+        "lottie": {
+          "loading": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/lottie/ember_loading.json",
+          "logo": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/lottie/ember_logo.json"
+        },
+        "flags": {
+          "skin": true,
+          "tint_text": true,
+          "tint_cards": true,
+          "tint_bars": true,
+          "splash_greeting": false,
+          "snow": false
+        }
+      }
+    },
+    {
+      "id": "slate",
+      "version": 1,
+      "theme": {
+        "name": "Slate Pro",
+        "colors": {
+          "primary": "#2B3A55",
+          "secondary": "#C9A227",
+          "on_primary": "#FFFFFF",
+          "stroke_1": "#2B3A55",
+          "stroke_2": "#C9A227",
+          "background": "#F4F5F7",
+          "surface": "#FFFFFF",
+          "text": "#14181F",
+          "text_muted": "#5B6472"
+        },
+        "colors_dark": {
+          "background": "#0F1216",
+          "surface": "#171B21",
+          "primary": "#D4AF37",
+          "secondary": "#8FB3D9",
+          "on_primary": "#14181F",
+          "stroke_1": "#D4AF37",
+          "stroke_2": "#8FB3D9",
+          "text": "#E8EAED",
+          "text_muted": "#98A1AE"
+        },
+        "editor": {
+          "background": "#0F1216",
+          "text": "#E8EAED",
+          "keyword": "#D4AF37",
+          "string": "#8FB3D9",
+          "comment": "#6B7280",
+          "number": "#E5A85C"
+        },
+        "material": {
+          "colorPrimary": "#2B3A55",
+          "colorOnPrimary": "#FFFFFF",
+          "colorPrimaryContainer": "#D9E2F0",
+          "colorOnPrimaryContainer": "#101B2B",
+          "colorSecondary": "#C9A227",
+          "colorOnSecondary": "#1B1503",
+          "colorSecondaryContainer": "#F6E7B8",
+          "colorOnSecondaryContainer": "#241C05",
+          "colorTertiary": "#3E6B8A",
+          "colorOnTertiary": "#FFFFFF",
+          "colorSurface": "#FFFFFF",
+          "colorOnSurface": "#14181F",
+          "colorSurfaceVariant": "#E9EBEF",
+          "colorOnSurfaceVariant": "#5B6472",
+          "colorSurfaceContainer": "#EFF1F4",
+          "colorSurfaceContainerLow": "#F6F7F9",
+          "colorSurfaceContainerHigh": "#E7E9EE",
+          "colorSurfaceContainerHighest": "#DFE2E8",
+          "colorBackground": "#F4F5F7",
+          "colorOnBackground": "#14181F",
+          "colorOutline": "#C3C8D1",
+          "colorOutlineVariant": "#DDE1E7",
+          "colorError": "#B3261E",
+          "colorOnError": "#FFFFFF"
+        },
+        "material_dark": {
+          "colorPrimary": "#D4AF37",
+          "colorOnPrimary": "#14181F",
+          "colorPrimaryContainer": "#3A3216",
+          "colorOnPrimaryContainer": "#F2DFA2",
+          "colorSecondary": "#8FB3D9",
+          "colorOnSecondary": "#0E2233",
+          "colorSecondaryContainer": "#22364A",
+          "colorOnSecondaryContainer": "#D6E6F5",
+          "colorTertiary": "#9CC2A0",
+          "colorOnTertiary": "#10241A",
+          "colorSurface": "#171B21",
+          "colorOnSurface": "#E8EAED",
+          "colorSurfaceVariant": "#1F242C",
+          "colorOnSurfaceVariant": "#98A1AE",
+          "colorSurfaceContainer": "#1A1F26",
+          "colorSurfaceContainerLow": "#151920",
+          "colorSurfaceContainerHigh": "#212731",
+          "colorSurfaceContainerHighest": "#2A313C",
+          "colorBackground": "#0F1216",
+          "colorOnBackground": "#E8EAED",
+          "colorOutline": "#3A414D",
+          "colorOutlineVariant": "#2A3038",
+          "colorError": "#FF5449",
+          "colorOnError": "#14181F"
+        },
+        "strings": {
+          "greeting": "BlackLogics — Slate Pro"
+        },
+        "icons": {
+          "home_logo": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/icons/ic_blacklogics.png"
+        },
+        "lottie": {
+          "loading": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/lottie/slate_loading.json",
+          "logo": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/lottie/slate_logo.json"
+        },
+        "flags": {
+          "skin": true,
+          "tint_text": true,
+          "tint_cards": true,
+          "tint_bars": true,
+          "splash_greeting": false,
+          "snow": false
+        }
+      }
+    },
+    {
+      "id": "obsidian",
+      "version": 1,
       "theme": {
         "name": "Midnight Black",
         "colors": {
@@ -59,6 +388,58 @@
           "tint_bars": true,
           "splash_greeting": true,
           "snow": false
+        },
+        "material": {
+          "colorPrimary": "#1A1A1F",
+          "colorOnPrimary": "#FFFFFF",
+          "colorPrimaryContainer": "#E4E4EC",
+          "colorOnPrimaryContainer": "#1A1A1F",
+          "colorSecondary": "#3B6FD4",
+          "colorOnSecondary": "#FFFFFF",
+          "colorSecondaryContainer": "#D6E4FF",
+          "colorOnSecondaryContainer": "#0E2340",
+          "colorTertiary": "#2E7D5B",
+          "colorOnTertiary": "#FFFFFF",
+          "colorSurface": "#15151A",
+          "colorOnSurface": "#F2F2F5",
+          "colorSurfaceVariant": "#1D1D23",
+          "colorOnSurfaceVariant": "#9A9AA3",
+          "colorSurfaceContainer": "#1B1B21",
+          "colorSurfaceContainerLow": "#17171C",
+          "colorSurfaceContainerHigh": "#22222A",
+          "colorSurfaceContainerHighest": "#2A2A33",
+          "colorBackground": "#0D0D10",
+          "colorOnBackground": "#F2F2F5",
+          "colorOutline": "#3A3A44",
+          "colorOutlineVariant": "#2A2A31",
+          "colorError": "#FF5449",
+          "colorOnError": "#000000"
+        },
+        "material_dark": {
+          "colorPrimary": "#FFFFFF",
+          "colorOnPrimary": "#000000",
+          "colorPrimaryContainer": "#1E1E24",
+          "colorOnPrimaryContainer": "#FFFFFF",
+          "colorSecondary": "#8AB4F8",
+          "colorOnSecondary": "#000000",
+          "colorSecondaryContainer": "#1E2A3A",
+          "colorOnSecondaryContainer": "#D6E4FF",
+          "colorTertiary": "#A5D6A7",
+          "colorOnTertiary": "#000000",
+          "colorSurface": "#0B0B0E",
+          "colorOnSurface": "#F2F2F5",
+          "colorSurfaceVariant": "#15151A",
+          "colorOnSurfaceVariant": "#8E8E96",
+          "colorSurfaceContainer": "#121216",
+          "colorSurfaceContainerLow": "#0F0F12",
+          "colorSurfaceContainerHigh": "#1A1A1F",
+          "colorSurfaceContainerHighest": "#222228",
+          "colorBackground": "#000000",
+          "colorOnBackground": "#F2F2F5",
+          "colorOutline": "#2A2A31",
+          "colorOutlineVariant": "#1E1E24",
+          "colorError": "#FF5449",
+          "colorOnError": "#000000"
         }
       }
     },
