@@ -3,61 +3,54 @@
   "updated": "2026-12-27",
   "themes": [
     {
-      "id": "aurora",
+      "id": "obsidian",
       "version": 1,
-      "start": "2026-12-27",
-      "end": "2027-01-10",
+      "default": true,
       "theme": {
-        "name": "Aurora Nights",
+        "name": "Midnight Black",
         "colors": {
-          "primary": "#0E7C86",
-          "secondary": "#7C4DFF",
+          "primary": "#1A1A1F",
+          "secondary": "#8AB4F8",
           "on_primary": "#FFFFFF",
-          "stroke_1": "#0E7C86",
-          "stroke_2": "#7C4DFF",
-          "background": "#F1FBFA",
-          "surface": "#FFFFFF",
-          "text": "#0B1F24",
-          "text_muted": "#5A7A80"
+          "stroke_1": "#2A2A31",
+          "stroke_2": "#8AB4F8",
+          "background": "#0D0D10",
+          "surface": "#15151A",
+          "text": "#F2F2F5",
+          "text_muted": "#9A9AA3"
         },
         "colors_dark": {
-          "background": "#06161B",
-          "surface": "#0E242B",
-          "primary": "#3DE0C2",
-          "secondary": "#9D8CFF",
-          "on_primary": "#04141A",
-          "stroke_1": "#3DE0C2",
-          "stroke_2": "#9D8CFF",
-          "text": "#E6FBF7",
-          "text_muted": "#7FA8A8"
+          "background": "#000000",
+          "surface": "#0B0B0E",
+          "primary": "#FFFFFF",
+          "secondary": "#8AB4F8",
+          "on_primary": "#000000",
+          "stroke_1": "#1E1E24",
+          "stroke_2": "#8AB4F8",
+          "text": "#F2F2F5",
+          "text_muted": "#8E8E96"
         },
         "editor": {
-          "background": "#0A1A20",
-          "text": "#D8F6EF",
-          "keyword": "#3DE0C2",
-          "string": "#9D8CFF",
-          "comment": "#4C6B72",
+          "background": "#000000",
+          "text": "#EDEDED",
+          "keyword": "#8AB4F8",
+          "string": "#A5D6A7",
+          "comment": "#6B6B73",
           "number": "#FFD166"
         },
         "strings": {
-          "greeting": "🌌 Aurora Nights 🌌"
-        },
-        "particles": {
-          "type": "emoji",
-          "emoji": "💫",
-          "count": 16,
-          "direction": "down"
+          "greeting": "◼ Midnight Black ◼"
         },
         "wishes": {
-          "title": "🌌 Aurora Nights",
-          "message": "Midnight aurora colours — BlackLogics"
+          "title": "◼ Midnight Black",
+          "message": "Pure black AMOLED — BlackLogics"
         },
         "icons": {
           "home_logo": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/icons/ic_blacklogics.png"
         },
         "lottie": {
-          "loading": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/lottie/aurora_loading.json",
-          "logo": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/lottie/aurora_logo.json"
+          "loading": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/lottie/obsidian_loading.json",
+          "logo": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/lottie/obsidian_logo.json"
         },
         "flags": {
           "skin": true,
@@ -72,8 +65,6 @@
     {
       "id": "nebula",
       "version": 1,
-      "start": "2026-12-01",
-      "end": "2026-12-31",
       "theme": {
         "name": "Nebula",
         "colors": {
@@ -131,8 +122,6 @@
     {
       "id": "christmas",
       "version": 3,
-      "start": "2026-12-01",
-      "end": "2026-12-31",
       "theme": {
         "name": "Christmas",
         "colors": {
@@ -194,8 +183,6 @@
     {
       "id": "rose",
       "version": 3,
-      "start": "2026-12-01",
-      "end": "2026-12-31",
       "theme": {
         "name": "Rose",
         "colors": {
@@ -256,8 +243,6 @@
     {
       "id": "ocean",
       "version": 2,
-      "start": "2026-12-01",
-      "end": "2026-12-31",
       "theme": {
         "name": "Ocean",
         "colors": {
@@ -315,8 +300,6 @@
     {
       "id": "newyear",
       "version": 1,
-      "start": "2026-12-31",
-      "end": "2027-01-05",
       "theme": {
         "name": "New Year",
         "colors": {
@@ -356,8 +339,6 @@
     {
       "id": "sankranti",
       "version": 1,
-      "start": "2027-01-12",
-      "end": "2027-01-17",
       "theme": {
         "name": "Makar Sankranti",
         "colors": {
@@ -394,8 +375,6 @@
     {
       "id": "republic",
       "version": 1,
-      "start": "2027-01-23",
-      "end": "2027-01-27",
       "theme": {
         "name": "Republic Day",
         "colors": {
