@@ -98,7 +98,15 @@
           "message": "Deep forest green with brass accents — BlackLogics"
         },
         "icons": {
-          "home_logo": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/icons/ic_blacklogics.png"
+          "home_logo": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/icons/sage_home_logo.png",
+          "ic_ast_theme": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/icons/sage_ic_ast_theme.png",
+          "ic_ast_lang": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/icons/sage_ic_ast_lang.png",
+          "ic_ast_snow": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/icons/sage_ic_ast_snow.png",
+          "ic_bs_back": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/icons/sage_ic_bs_back.png",
+          "ic_bs_save": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/icons/sage_ic_bs_save.png",
+          "ic_lang_back": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/icons/sage_ic_lang_back.png",
+          "ic_mv_add": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/icons/sage_ic_mv_add.png",
+          "ic_theme_export": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/icons/sage_ic_theme_export.png"
         },
         "lottie": {
           "loading": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/lottie/sage_loading.json",
