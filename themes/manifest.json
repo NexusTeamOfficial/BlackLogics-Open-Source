@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "themes": [
     {
       "id": "sage",
@@ -697,77 +697,21 @@
     },
     {
       "id": "sankranti",
-      "version": 1,
-      "theme": {
-        "name": "Makar Sankranti",
-        "colors": {
-          "primary": "#B35C00",
-          "secondary": "#00677D",
-          "on_primary": "#FFFFFF",
-          "stroke_1": "#B35C00",
-          "stroke_2": "#00677D",
-          "background": "#FFF8F0"
-        },
-        "colors_dark": {
-          "background": "#1C130A",
-          "primary": "#FFB868",
-          "secondary": "#6FD3EA",
-          "on_primary": "#1C130A",
-          "stroke_1": "#FFB868",
-          "stroke_2": "#6FD3EA"
-        },
-        "strings": {
-          "greeting": "🪁 Happy Makar Sankranti 🪁"
-        },
-        "particles": {
-          "type": "emoji",
-          "emoji": "🪁",
-          "count": 12,
-          "direction": "up"
-        },
-        "wishes": {
-          "title": "🪁 Happy Makar Sankranti 🪁",
-          "message": "Warm wishes from BlackLogics!"
-        }
-      }
+      "version": 2,
+      "enabled": true,
+      "start": "2027-01-13",
+      "end": "2027-01-15",
+      "zip": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/packs/sankranti-v2.zip",
+      "sha256": "582441218badbfe04a9e753a2aff3c34fe23f92043f8582aa1be50bddc67d151"
     },
     {
       "id": "republic",
-      "version": 1,
-      "theme": {
-        "name": "Republic Day",
-        "colors": {
-          "primary": "#B85A00",
-          "secondary": "#0F6B2F",
-          "on_primary": "#FFFFFF",
-          "stroke_1": "#B85A00",
-          "stroke_2": "#0F6B2F",
-          "background": "#FFFBF5"
-        },
-        "colors_dark": {
-          "background": "#111418",
-          "primary": "#FFB86B",
-          "secondary": "#7FDA95",
-          "on_primary": "#111418",
-          "stroke_1": "#FFB86B",
-          "stroke_2": "#7FDA95"
-        },
-        "strings": {
-          "greeting": "🇮🇳 Happy Republic Day 🇮🇳"
-        },
-        "particles": {
-          "type": "confetti",
-          "colors": [
-            "#FF9933",
-            "#FFFFFF",
-            "#138808"
-          ]
-        },
-        "wishes": {
-          "title": "🇮🇳 Happy Republic Day 🇮🇳",
-          "message": "Warm wishes from BlackLogics!"
-        }
-      }
+      "version": 2,
+      "enabled": true,
+      "start": "2027-01-24",
+      "end": "2027-01-27",
+      "zip": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/packs/republic-v2.zip",
+      "sha256": "11ae904a3b8507ffaee2dbe0717116b1a0fb5249aac8ae2254a86b240fe0f28f"
     },
     {
       "id": "sunset",
@@ -777,6 +721,15 @@
       "zip": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/packs/sunset-v2.zip",
       "sha256": "c1e2c34bbb7cdd833b509c6671a75864a10819360e58eaba719f8ea8f5311e57",
       "size": 2158
+    },
+    {
+      "id": "firstweek2027",
+      "version": 1,
+      "enabled": true,
+      "start": "2027-01-02",
+      "end": "2027-01-08",
+      "zip": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/packs/firstweek2027-v1.zip",
+      "sha256": "3d55ade9a224eedfa3edaa357eb7f6cf18211167545fbbd14d6ef51358cc3860"
     }
   ]
 }
