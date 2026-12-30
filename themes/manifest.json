@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "themes": [
     {
       "id": "sage",
@@ -184,10 +184,19 @@
       }
     },
     {
+      "id": "nye2026",
+      "version": 1,
+      "enabled": true,
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "zip": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/packs/nye2026-v1.zip",
+      "sha256": "0c06880f4e3a27052a847d7bf8ed7df94cc41eb4f2138009daafd987e8d8370a"
+    },
+    {
       "id": "newyear",
       "version": 7,
       "enabled": true,
-      "start": "2026-12-27",
+      "start": "2027-01-01",
       "end": "2027-01-01",
       "zip": "https://raw.githubusercontent.com/NexusTeamOfficial/BlackLogics-Open-Source/main/themes/packs/newyear-v7.zip",
       "sha256": "b862638224becb1330fc96f89370bcd5f4eedcf1a7dad98f07edddf9b177fc3a"
