@@ -194,6 +194,12 @@ A complete list of contributors can be found in [ATTRIBUTION.md](ATTRIBUTION.md)
 BlackLogics draws inspiration from Sketchware. Some naming conventions and internal utilities follow a similar design philosophy.  
 All third-party libraries and their respective licenses are documented in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
 
+### Sketchware 3.9.0 code notice
+
+The **Logic editor** and **block editor** in BlackLogics use code from the original **Sketchware 3.9.0**. That code has been modified for BlackLogics: the block definitions, UI and behaviour were changed, and the **code generation has been improved** (more blocks, better generated Java, and BlackLogics-specific features). The original Sketchware code remains the work of its original authors, and **BlackLogics does not claim any copyright over it**. Credit for that code belongs to the Sketchware 3.9.0 authors.
+
+**Why this code is used:** BlackLogics's goal is to open Sketchware's original projects in BlackLogics and build them better on Android, and to keep Sketchware's legacy alive. The original base stays the property of the original Sketchware authors — **whatever Sketchware (SK) code is here, all of it belongs to Sketchware, and BlackLogics acknowledges that**.
+
 ---
 
 ## License
